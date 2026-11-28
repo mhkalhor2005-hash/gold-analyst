@@ -43,7 +43,7 @@ def daily():
     st = bot.load_state()
     df = data.refresh_history()
     print(df.tail(3)); print(df.notna().sum())
-    sig = model.run_all(df)
+    sig = model.run_all_v2(df)
     snap = take_snapshot()
     bot.send(st, "☀️ <b>گزارش روزانه</b>\n\n" + report(snap, sig))
     bot.save_state(st)

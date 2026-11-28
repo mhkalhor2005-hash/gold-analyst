@@ -87,20 +87,23 @@ def bubble_note(b):
 
 
 def signal_text(sig: dict) -> str:
-    L = ["<b>📊 سیگنال احتمالی</b> (مدل آماری، بک‌تست‌شده)", ""]
+    L = ["<b>📊 احتمال‌ها</b> (۱۵ سال داده، آزمون روی داده‌های دیده‌نشده)", ""]
     names = {"ounce": "انس جهانی", "geram18": "طلای ۱۸ ایران"}
     hz_fa = {"short": "۱ هفته", "mid": "۱ ماه"}
     for tgt, d in sig.items():
         L.append(f"<b>{names.get(tgt, tgt)}</b>")
         for hz, v in d.items():
-            bt = v["backtest"]
-            trust = "✅ بهتر از حدس ساده" if bt["beats_baseline"] else "⚠️ در گذشته بهتر از حدس ساده نبوده"
-            L.append(f"  {hz_fa[hz]}: احتمال افزایش <b>{v['prob_up']}%</b> — {label(v['prob_up'])}")
-            L.append(f"     دقت گذشته {bt['accuracy']}% (پایه: همیشه صعود {bt['base_up_rate']}%) · {trust}")
-        top = d["short"]["drivers"][:3]
-        L.append("  عوامل اصلی: " + "، ".join(f"{x['fa']} {'↑' if x['push'] > 0 else '↓'}" for x in top))
+            a = v.get("analog", {})
+            L.append(f"  <b>{hz_fa[hz]}:</b> احتمال افزایش <b>{v['prob_up']}%</b>"
+                     + (" (فقط نرخ پایهٔ تاریخی)" if v.get("edge") == "ندارد" else " (مدل لبهٔ اثبات‌شده دارد ✅)"))
+            if a:
+                L.append(f"     شرایط مشابه گذشته ({a['n']} نمونه): {a['up_pct']}% صعود، "
+                         f"میانه {a['median_ret_pct']:+.1f}% (معمولاً بین {a['p25_pct']:+.1f}% تا {a['p75_pct']:+.1f}%)")
         L.append("")
-    L.append("<i>این عدد احتمال آماری است، نه توصیه. تصمیم خرید و فروش با خودتان است.</i>")
+    if any(v.get("edge") == "ندارد" for d in sig.values() for v in d.values()):
+        L.append("<i>⚠️ آزمون نشان داده اندیکاتورها جهت کوتاه‌مدت را بهتر از حدس ساده پیش‌بینی نمی‌کنند؛ "
+                 "«شرایط مشابه» فقط اطلاعات زمینه است. مزیت واقعی خریدار فیزیکی: خرید در حباب پایین و کم کردن کارمزد.</i>")
+    L.append("<i>احتمال است نه توصیه؛ تصمیم با خودتان.</i>")
     return "\n".join(L)
 
 

@@ -135,12 +135,12 @@ def evaluate(D, y, probs, horizon):
     return res
 
 
-def fit_latest(X, horizon):
+def fit_latest(X, horizon, C=0.3):
     cols = feature_cols(X)
     D = X.dropna(subset=cols)
     yv = D[f"y_{horizon}"]
     m = yv.notna()
-    mdl = make_pipeline(StandardScaler(), LogisticRegression(C=0.3, max_iter=500))
+    mdl = make_pipeline(StandardScaler(), LogisticRegression(C=C, max_iter=500))
     mdl.fit(D[cols][m], (yv[m] > 0).astype(int))
     last = D[cols].iloc[[-1]]
     prob = float(mdl.predict_proba(last)[0, 1])
@@ -179,3 +179,97 @@ def label(prob: float) -> str:
     if prob > 45: return "خنثی / نامشخص"
     if prob > 35: return "متمایل به نزول"
     return "نزولی قوی"
+
+
+# ================================================================ v2: honest blend + analogs
+KEY = {"geram18": ["usd20", "r20", "bubble", "dd52", "rsi"], "ounce": ["dd52", "rsi", "r60", "dxy20", "real20"]}
+
+
+def analog_walk(X, tgt, horizon, k=150, start_years=4):
+    """Nearest-neighbour 'similar past situations' — walk-forward evaluated."""
+    cols = [c for c in KEY[tgt] if c in X]
+    D = X.dropna(subset=cols)
+    h = HORIZONS[horizon]
+    Z = ((D[cols] - D[cols].mean()) / D[cols].std()).values
+    r = D[f"y_{horizon}"].values
+    first = np.argmax(D.index >= D.index[0] + pd.DateOffset(years=start_years))
+    P = np.full(len(D), np.nan); B = P.copy()
+    for i in range(first, len(D)):
+        j = i - h  # only outcomes known at time i
+        past_r = r[:j]; ok = ~np.isnan(past_r)
+        if ok.sum() < 300: continue
+        d = ((Z[:j][ok] - Z[i]) ** 2).sum(1)
+        nn = np.argsort(d)[:k]
+        P[i] = (past_r[ok][nn] > 0).mean(); B[i] = (past_r[ok] > 0).mean()
+    t = (D[f"y_{horizon}"] > 0).astype(float).where(D[f"y_{horizon}"].notna())
+    return D, pd.Series(P, D.index), pd.Series(B, D.index), t, cols
+
+
+def skill(p, b, t):
+    m = p.notna() & b.notna() & t.notna()
+    bs, bn = ((p[m] - t[m]) ** 2).mean(), ((b[m] - t[m]) ** 2).mean()
+    return float(100 * (1 - bs / bn)), int(m.sum())
+
+
+def analog_now(D, cols, horizon, k=150):
+    h = HORIZONS[horizon]
+    Z = (D[cols] - D[cols].mean()) / D[cols].std()
+    past = D.iloc[:-h]; r = past[f"y_{horizon}"]; ok = r.notna()
+    d = ((Z.iloc[:-h][ok] - Z.iloc[-1]) ** 2).sum(1)
+    nn = d.nsmallest(k).index
+    rr = r.loc[nn]
+    return {"up_pct": round(float((rr > 0).mean() * 100), 1), "median_ret_pct": round(float(rr.median() * 100), 2),
+            "p25_pct": round(float(rr.quantile(.25) * 100), 2), "p75_pct": round(float(rr.quantile(.75) * 100), 2),
+            "n": int(len(rr)), "base_up_pct": round(float((r[ok] > 0).mean() * 100), 1)}
+
+
+def run_all_v2(df=None) -> dict:
+    if df is None:
+        df = pd.read_csv(DATA / "history.csv", parse_dates=["date"], index_col="date")
+    out = {}
+    targets = ["ounce"] + (["geram18"] if "geram18" in df and df["geram18"].notna().sum() > 800 else [])
+    for tgt in targets:
+        X = build_features(df, tgt)
+        out[tgt] = {}
+        for hz in HORIZONS:
+            # 1) logistic model (strongly regularised), walk-forward
+            Dl, yl, pl = walk_forward_c(X, hz, C=0.01)
+            bl = yl.expanding().mean().shift(HORIZONS[hz])
+            sk_model, n1 = skill(pl, bl, yl)
+            # 2) analog model, walk-forward
+            Da, pa, ba, ta, cols = analog_walk(X, tgt, hz)
+            sk_an, n2 = skill(pa, ba, ta)
+            an = analog_now(Da, cols, hz)
+            prob_m, contrib, asof = fit_latest(X, hz, C=0.01)
+            base = an["base_up_pct"]
+            # blend weights proportional to proven skill (0 if none)
+            wm, wa = max(0, sk_model) / 3, max(0, sk_an) / 3
+            wm, wa = min(wm, 1), min(wa, 1)
+            tot = wm + wa
+            raw = (wm * prob_m * 100 + wa * an["up_pct"]) / tot if tot else base
+            prob = base + min(1, tot) * (raw - base)
+            out[tgt][hz] = {
+                "prob_up": round(prob, 1), "base_up": base, "asof": asof,
+                "edge": "دارد" if tot > 0 else "ندارد",
+                "skill_model_pct": round(sk_model, 1), "skill_analog_pct": round(sk_an, 1), "eval_n": n2,
+                "analog": an, "model_prob": round(prob_m * 100, 1),
+                "drivers": [{"f": c, "fa": FEATURE_FA.get(c, c), "push": round(float(v), 3)} for c, v in contrib],
+            }
+    (DATA / "signals.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    return out
+
+
+def walk_forward_c(X, horizon, C=0.01, start_years=4, step=60):
+    cols = feature_cols(X)
+    D = X.dropna(subset=cols)
+    y = (D[f"y_{horizon}"] > 0).astype(float).where(D[f"y_{horizon}"].notna())
+    first = np.argmax(D.index >= D.index[0] + pd.DateOffset(years=start_years))
+    h = HORIZONS[horizon]
+    probs = pd.Series(np.nan, index=D.index)
+    for k in range(first, len(D), step):
+        ytr = y.iloc[: k - h]; m = ytr.notna()
+        mdl = make_pipeline(StandardScaler(), LogisticRegression(C=C, max_iter=500))
+        mdl.fit(D[cols].iloc[: k - h][m], ytr[m])
+        sl = slice(k, min(k + step, len(D)))
+        probs.iloc[sl] = mdl.predict_proba(D[cols].iloc[sl])[:, 1]
+    return D, y, probs
