@@ -1,0 +1,302 @@
+{
+ "ounce": {
+  "short": {
+   "prob_up": 79.1,
+   "asof": "2026-11-27",
+   "backtest": {
+    "samples": 2511,
+    "from": "2016-11-28",
+    "base_up_rate": 56.6,
+    "accuracy": 50.9,
+    "brier": 0.2559,
+    "brier_naive": 0.2457,
+    "calibration": [
+     {
+      "range": "0-35%",
+      "n": 254,
+      "real_up_pct": 47.2,
+      "avg_return_pct": -0.32
+     },
+     {
+      "range": "35-45%",
+      "n": 651,
+      "real_up_pct": 55.0,
+      "avg_return_pct": 0.16
+     },
+     {
+      "range": "45-55%",
+      "n": 959,
+      "real_up_pct": 57.6,
+      "avg_return_pct": 0.37
+     },
+     {
+      "range": "55-65%",
+      "n": 445,
+      "real_up_pct": 60.7,
+      "avg_return_pct": 0.42
+     },
+     {
+      "range": "65-100%",
+      "n": 202,
+      "real_up_pct": 59.9,
+      "avg_return_pct": 0.28
+     }
+    ],
+    "confident_share_pct": 34.5,
+    "confident_accuracy": 54.7,
+    "beats_baseline": false
+   },
+   "drivers": [
+    {
+     "f": "sma50",
+     "fa": "فاصله از میانگین ۵۰",
+     "push": -1.085
+    },
+    {
+     "f": "sma20",
+     "fa": "فاصله از میانگین ۲۰",
+     "push": 1.074
+    },
+    {
+     "f": "r60",
+     "fa": "بازده ۳ ماهه",
+     "push": 1.021
+    },
+    {
+     "f": "r20",
+     "fa": "بازده ۲۰ روزه",
+     "push": 0.944
+    },
+    {
+     "f": "sma200",
+     "fa": "فاصله از میانگین ۲۰۰",
+     "push": -0.807
+    }
+   ]
+  },
+  "mid": {
+   "prob_up": 74.7,
+   "asof": "2026-11-27",
+   "backtest": {
+    "samples": 2496,
+    "from": "2016-11-28",
+    "base_up_rate": 56.9,
+    "accuracy": 50.7,
+    "brier": 0.2736,
+    "brier_naive": 0.2453,
+    "calibration": [
+     {
+      "range": "0-35%",
+      "n": 808,
+      "real_up_pct": 47.9,
+      "avg_return_pct": 0.35
+     },
+     {
+      "range": "35-45%",
+      "n": 589,
+      "real_up_pct": 60.1,
+      "avg_return_pct": 1.18
+     },
+     {
+      "range": "45-55%",
+      "n": 503,
+      "real_up_pct": 60.4,
+      "avg_return_pct": 1.34
+     },
+     {
+      "range": "55-65%",
+      "n": 331,
+      "real_up_pct": 61.9,
+      "avg_return_pct": 1.97
+     },
+     {
+      "range": "65-100%",
+      "n": 265,
+      "real_up_pct": 63.8,
+      "avg_return_pct": 1.3
+     }
+    ],
+    "confident_share_pct": 59.5,
+    "confident_accuracy": 52.6,
+    "beats_baseline": false
+   },
+   "drivers": [
+    {
+     "f": "sma20",
+     "fa": "فاصله از میانگین ۲۰",
+     "push": 1.403
+    },
+    {
+     "f": "sma200",
+     "fa": "فاصله از میانگین ۲۰۰",
+     "push": -1.389
+    },
+    {
+     "f": "sma50",
+     "fa": "فاصله از میانگین ۵۰",
+     "push": -1.261
+    },
+    {
+     "f": "r60",
+     "fa": "بازده ۳ ماهه",
+     "push": 1.246
+    },
+    {
+     "f": "gsr",
+     "fa": "نسبت طلا به نقره",
+     "push": 0.802
+    }
+   ]
+  }
+ },
+ "geram18": {
+  "short": {
+   "prob_up": 61.3,
+   "asof": "2026-11-26",
+   "backtest": {
+    "samples": 2328,
+    "from": "2018-06-30",
+    "base_up_rate": 59.8,
+    "accuracy": 57.0,
+    "brier": 0.2592,
+    "brier_naive": 0.2405,
+    "calibration": [
+     {
+      "range": "0-35%",
+      "n": 91,
+      "real_up_pct": 53.8,
+      "avg_return_pct": 0.57
+     },
+     {
+      "range": "35-45%",
+      "n": 173,
+      "real_up_pct": 47.4,
+      "avg_return_pct": -0.44
+     },
+     {
+      "range": "45-55%",
+      "n": 594,
+      "real_up_pct": 61.3,
+      "avg_return_pct": 1.51
+     },
+     {
+      "range": "55-65%",
+      "n": 928,
+      "real_up_pct": 63.0,
+      "avg_return_pct": 1.3
+     },
+     {
+      "range": "65-100%",
+      "n": 542,
+      "real_up_pct": 57.4,
+      "avg_return_pct": 0.94
+     }
+    ],
+    "confident_share_pct": 47.1,
+    "confident_accuracy": 60.2,
+    "beats_baseline": false
+   },
+   "drivers": [
+    {
+     "f": "ounce20",
+     "fa": "روند انس",
+     "push": 0.809
+    },
+    {
+     "f": "bubble",
+     "fa": "حباب طلا",
+     "push": -0.262
+    },
+    {
+     "f": "r5",
+     "fa": "بازده ۵ روزه",
+     "push": 0.249
+    },
+    {
+     "f": "usd5",
+     "fa": "دلار آزاد ۵ روزه",
+     "push": -0.248
+    },
+    {
+     "f": "sma50",
+     "fa": "فاصله از میانگین ۵۰",
+     "push": -0.215
+    }
+   ]
+  },
+  "mid": {
+   "prob_up": 66.4,
+   "asof": "2026-11-26",
+   "backtest": {
+    "samples": 2313,
+    "from": "2018-06-30",
+    "base_up_rate": 68.1,
+    "accuracy": 62.3,
+    "brier": 0.2611,
+    "brier_naive": 0.2173,
+    "calibration": [
+     {
+      "range": "0-35%",
+      "n": 200,
+      "real_up_pct": 72.0,
+      "avg_return_pct": 5.04
+     },
+     {
+      "range": "35-45%",
+      "n": 118,
+      "real_up_pct": 58.5,
+      "avg_return_pct": 2.26
+     },
+     {
+      "range": "45-55%",
+      "n": 303,
+      "real_up_pct": 64.4,
+      "avg_return_pct": 4.51
+     },
+     {
+      "range": "55-65%",
+      "n": 534,
+      "real_up_pct": 68.7,
+      "avg_return_pct": 4.67
+     },
+     {
+      "range": "65-100%",
+      "n": 1158,
+      "real_up_pct": 69.1,
+      "avg_return_pct": 4.59
+     }
+    ],
+    "confident_share_pct": 72.9,
+    "confident_accuracy": 64.4,
+    "beats_baseline": false
+   },
+   "drivers": [
+    {
+     "f": "ounce20",
+     "fa": "روند انس",
+     "push": 0.736
+    },
+    {
+     "f": "r5",
+     "fa": "بازده ۵ روزه",
+     "push": -0.395
+    },
+    {
+     "f": "bubble",
+     "fa": "حباب طلا",
+     "push": -0.234
+    },
+    {
+     "f": "vol20",
+     "fa": "نوسان ۲۰ روزه",
+     "push": 0.208
+    },
+    {
+     "f": "usd5",
+     "fa": "دلار آزاد ۵ روزه",
+     "push": -0.129
+    }
+   ]
+  }
+ }
+}
