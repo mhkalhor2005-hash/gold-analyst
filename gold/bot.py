@@ -56,7 +56,7 @@ def fmt(v, unit):
 
 # ---------------------------------------------------------------- snapshot
 def snapshot(g: dict, ir: dict) -> dict:
-    snap = {"ons": g.get("ounce") or ir.get("ons"), "dxy": g.get("dxy"), **{k: ir.get(k) for k in
+    snap = {"ons": ir.get("ons") or g.get("ounce"), "ons_fut": g.get("ounce"), "dxy": g.get("dxy"), **{k: ir.get(k) for k in
             ("dollar", "geram18", "mesghal", "sekee")}}
     if snap["ons"] and snap["dollar"]:
         f = intrinsic(snap["ons"], snap["dollar"])
