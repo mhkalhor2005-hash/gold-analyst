@@ -2,7 +2,15 @@
  "chat_ids": [],
  "alerts": [],
  "offset": 0,
- "last": {},
- "sent_signal": {},
+ "last": {
+  "ons": 3644.05,
+  "dollar": 2987000.0,
+  "geram18": 265603000.0,
+  "bubble_zone": "mid"
+ },
+ "sent_signal": {
+  "ounce_short": "خنثی / نامشخص",
+  "geram18_short": "متمایل به صعود"
+ },
  "move_pct": 1.5
 }
