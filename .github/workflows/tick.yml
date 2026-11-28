@@ -21,6 +21,6 @@ jobs:
       - name: save state
         run: |
           git config user.name gold-bot; git config user.email bot@users.noreply.github.com
-          git add -A data state debug 2>/dev/null || true
+          for d in data state debug; do [ -e $d ] && git add -A $d; done; true
           git diff --cached --quiet || git commit -m "tick" -q
           git pull --rebase -q && git push -q || true
