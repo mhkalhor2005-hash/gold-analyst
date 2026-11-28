@@ -30,7 +30,7 @@ def take_snapshot(log=True):
 
 
 def report(snap, sig):
-    return bot.price_text(snap) + "\n\n" + (bot.signal_text(sig) if sig else "")
+    return bot.price_text(snap) + "\n\n" + (bot.signal_text(sig, snap) if sig else "")
 
 
 def tick(duration=270):

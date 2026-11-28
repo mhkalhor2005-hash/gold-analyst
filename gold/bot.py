@@ -63,8 +63,29 @@ def snapshot(g: dict, ir: dict) -> dict:
         snap["fair18"], snap["fair_mesghal"] = f["g18"], f["mesghal"]
         snap["bubble"] = bubble(snap["geram18"], f["g18"])
         snap["bubble_mesghal"] = bubble(snap["mesghal"], f["mesghal"])
+    if snap.get("ons_fut") and snap.get("dollar") and snap.get("geram18"):
+        snap["bubble_fut"] = bubble(snap["geram18"], intrinsic(snap["ons_fut"], snap["dollar"])["g18"])
     snap["time"] = datetime.now(TEHRAN).strftime("%Y-%m-%d %H:%M")
+    snap["market_open"], snap["market_note"] = market_status()
     return snap
+
+
+def market_status():
+    """COMEX/Globex gold: Sun 18:00 – Fri 17:00 New York, daily break 17:00–18:00."""
+    from zoneinfo import ZoneInfo
+    ny = datetime.now(ZoneInfo("America/New_York"))
+    wd, hm = ny.weekday(), ny.hour + ny.minute / 60  # Mon=0
+    closed = (wd == 5) or (wd == 6 and hm < 18) or (wd == 4 and hm >= 17) or (wd < 4 and 17 <= hm < 18)
+    if not closed:
+        return True, "باز"
+    # next open in Tehran time
+    from datetime import timedelta as td
+    nxt = ny.replace(hour=18, minute=0, second=0, microsecond=0)
+    if wd == 4 and hm >= 17: nxt += td(days=2)
+    elif wd == 5: nxt += td(days=1)
+    t = nxt.astimezone(TEHRAN)
+    days = ["دوشنبه", "سه‌شنبه", "چهارشنبه", "پنجشنبه", "جمعه", "شنبه", "یکشنبه"]
+    return False, f"بسته — بازگشایی {days[t.weekday()]} ساعت {t:%H:%M} تهران"
 
 
 def add_intraday(snap):
@@ -98,7 +119,10 @@ def price_text(s):
     if s.get("fair18"):
         L += ["", f"ارزش ذاتی ۱۸ عیار: {fmt(s['fair18'], 'تومان')}"]
         if s.get("bubble") is not None:
-            L.append(f"حباب طلای ۱۸: <b>{s['bubble']:+.2f}%</b> {bubble_note(s['bubble'])}")
+            L.append(f"حباب طلای ۱۸: <b>{s['bubble']:+.2f}%</b>")
+    L.append(f"🌐 بازار جهانی انس: {s.get('market_note', '')}")
+    if s.get("market_open") is False:
+        L.append("<i>تا بازگشایی، طلای ایران فقط با دلار و حباب تکان می‌خورد.</i>")
     return "\n".join(L)
 
 
@@ -110,37 +134,50 @@ def bubble_note(b):
     return "(حباب بالا ⚠️)"
 
 
-def signal_text(sig: dict) -> str:
-    L = ["<b>📊 احتمال‌ها</b> (۱۵ سال داده، آزمون روی داده‌های دیده‌نشده)", ""]
-    names = {"ounce": "انس جهانی", "geram18": "طلای ۱۸ ایران"}
-    hz_fa = {"day": "تا فردا", "short": "۱ هفته", "mid": "۱ ماه"}
-    for tgt, d in sig.items():
-        L.append(f"<b>{names.get(tgt, tgt)}</b>")
-        rg = d.get("range")
-        if rg:
-            u = "$" if tgt == "ounce" else "تومان"
-            L.append(f"  📏 بازهٔ محتمل روز بعد: {fmt(rg['68'][0], u)} تا {fmt(rg['68'][1], u)} (۶۸٪)")
-            L.append(f"      {fmt(rg['90'][0], u)} تا {fmt(rg['90'][1], u)} (۹۰٪) · دقت ۳ سال اخیر: {rg['coverage']['90']}% در بازهٔ ۹۰٪")
-            L.append(f"  🧱 کف ۲۰ روزه {fmt(rg['lo20'], u)} · سقف ۲۰ روزه {fmt(rg['hi20'], u)} · میانگین ۵۰ روزه {fmt(rg['sma50'], u)}")
-        for hz, v in d.items():
-            if hz == "range": continue
-            a = v.get("analog", {})
-            L.append(f"  <b>{hz_fa[hz]}:</b> احتمال افزایش <b>{v['prob_up']}%</b>"
-                     + (" (فقط نرخ پایهٔ تاریخی)" if v.get("edge") == "ندارد" else " (مدل لبهٔ اثبات‌شده دارد ✅)"))
-            if a:
-                L.append(f"     شرایط مشابه گذشته ({a['n']} نمونه): {a['up_pct']}% صعود، "
-                         f"میانه {a['median_ret_pct']:+.1f}% (معمولاً بین {a['p25_pct']:+.1f}% تا {a['p75_pct']:+.1f}%)")
+ZONE_FA = {"cheap": "🟢 ارزان", "normal": "⚪️ معمولی", "expensive": "🔴 گران"}
+
+
+def zone_of(snap, sig):
+    z = (sig or {}).get("zones")
+    b = snap.get("bubble_fut", snap.get("bubble")) if snap else None
+    if not z or b is None: return None
+    return "cheap" if b < z["lo"] else "expensive" if b > z["hi"] else "normal"
+
+
+def signal_text(sig: dict, snap: dict | None = None) -> str:
+    L = ["<b>🎯 جمع‌بندی برای تصمیم</b>", ""]
+    z = sig.get("zones")
+    zone = zone_of(snap, sig)
+    if z and zone:
+        b = snap.get("bubble_fut", snap.get("bubble"))
+        m = z["stats"]["month"]
+        L.append(f"وضعیت قیمت نسبت به ارزش ذاتی: <b>{ZONE_FA[zone]}</b>")
+        L.append(f"شاخص حباب (روش آزمون‌شده) {b:+.1f}% · در ۲ سال اخیر: زیر {z['lo']:+.1f}% ارزان، بالای {z['hi']:+.1f}% گران")
         L.append("")
-    if any(isinstance(v, dict) and v.get("edge") == "ندارد" for d in sig.values() for v in d.values()):
-        L.append("<i>⚠️ آزمون نشان داده اندیکاتورها جهت کوتاه‌مدت را بهتر از حدس ساده پیش‌بینی نمی‌کنند؛ "
-                 "«شرایط مشابه» فقط اطلاعات زمینه است. مزیت واقعی خریدار فیزیکی: خرید در حباب پایین و کم کردن کارمزد.</i>")
-    L.append("<i>احتمال است نه توصیه؛ تصمیم با خودتان.</i>")
+        L.append("<b>نتیجهٔ ۱۲ سال گذشته (بازده ۱ ماه بعد از خرید):</b>")
+        for k in ("cheap", "normal", "expensive"):
+            mark = " ◀️ الان" if k == zone else ""
+            L.append(f"  {ZONE_FA[k]}: میانگین {m[k]['mean']:+.1f}% · احتمال سود {m[k]['up']:.0f}%{mark}")
+        L.append(f"  (خرید در حالت ارزان در {m['cheap_better_years']} سال بهتر از میانگین بوده)")
+        L.append("")
+    names = {"ounce": "انس", "geram18": "طلای ۱۸"}
+    for tgt in ("geram18", "ounce"):
+        d = sig.get(tgt)
+        if not d: continue
+        rg = d.get("range"); u = "$" if tgt == "ounce" else "تومان"
+        if rg:
+            L.append(f"<b>{names[tgt]}</b> · کف ۲۰ روزه {fmt(rg['lo20'], u)} · سقف {fmt(rg['hi20'], u)}")
+            L.append(f"  نوسان عادی یک روز معاملاتی: حدود ±{rg['sigma_pct'] * 0.674:.1f}% (نیمی از روزها کمتر از این)")
+    L.append("")
+    L.append("<b>جهت کوتاه‌مدت (فردا / یک هفته):</b> قابل پیش‌بینی نیست. "
+             "تست ۱۲ ساله نشان داد هیچ اندیکاتوری بهتر از شیر یا خط نبوده؛ برای همین عدد ساختگی نمی‌دهم.")
+    L.append("<i>آمار گذشته است نه تضمین؛ تصمیم با خودتان.</i>")
     return "\n".join(L)
 
 
 HELP = """<b>🤖 دستیار طلا</b>
 /price — قیمت‌ها، ارزش ذاتی و حباب
-/signal — احتمال صعود/نزول (هفته و ماه)
+/signal — ارزان یا گران؟ + آمار ۱۲ ساله
 /report — گزارش کامل
 /alert انس بالای 4200
 /alert طلا زیر 7000000   (تومان)
@@ -181,7 +218,7 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
             st["chat_ids"] = [cid]  # first person to message the bot becomes the owner
         if cid not in st["chat_ids"]: continue
         if text.startswith("/price"): send(st, price_text(snap), cid)
-        elif text.startswith("/signal"): send(st, signal_text(sig) if sig else "سیگنال هنوز آماده نیست.", cid)
+        elif text.startswith("/signal"): send(st, signal_text(sig, snap) if sig else "سیگنال هنوز آماده نیست.", cid)
         elif text.startswith("/report"): send(st, report_fn(), cid)
         elif text.startswith("/alerts"):
             al = st["alerts"]
@@ -225,19 +262,9 @@ def check_alerts(st, snap, sig):
                 last[k] = v
         elif v:
             last[k] = v
-    # bubble extremes (auto)
-    b = snap.get("bubble")
-    zone = None if b is None else ("low" if b < 0 else "high" if b > 5 else "mid")
-    if zone and zone != last.get("bubble_zone") and zone != "mid":
-        send(st, f"🫧 حباب طلای ۱۸ به <b>{b:+.2f}%</b> رسید {bubble_note(b)}")
-    if zone: last["bubble_zone"] = zone
-    # signal regime change
-    if sig:
-        for tgt, d in sig.items():
-            if "short" not in d: continue
-            lab = label(d["short"]["prob_up"])
-            key = f"{tgt}_short"
-            if st["sent_signal"].get(key) and st["sent_signal"][key] != lab and ("قوی" in lab):
-                send(st, f"📊 تغییر سیگنال {tgt}: <b>{lab}</b> (احتمال افزایش یک‌هفته‌ای {d['short']['prob_up']}%)")
-            st["sent_signal"][key] = lab
+    # zone change (the tested edge)
+    zone = zone_of(snap, sig)
+    if zone and last.get("zone") and zone != last["zone"]:
+        send(st, f"🫧 <b>تغییر وضعیت قیمت:</b> {ZONE_FA[last['zone']]} ← {ZONE_FA[zone]}\n\n" + signal_text(sig, snap))
+    if zone: last["zone"] = zone
     st["last"] = last

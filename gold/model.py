@@ -257,6 +257,8 @@ def run_all_v2(df=None) -> dict:
             }
     for tgt in list(out):
         out[tgt]["range"] = range_forecast(df[tgt])
+    if "geram18" in out:
+        out["zones"] = bubble_zones(df)
     (DATA / "signals.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
@@ -298,4 +300,27 @@ def range_forecast(p: pd.Series) -> dict:
         out[k] = [last * exp(-z * s), last * exp(z * s)]
     out["hi20"], out["lo20"] = float(p.iloc[-20:].max()), float(p.iloc[-20:].min())
     out["sma20"], out["sma50"] = float(p.iloc[-20:].mean()), float(p.iloc[-50:].mean())
+    return out
+
+
+# ================================================================ bubble zones (the tested edge)
+def bubble_zones(df: pd.DataFrame) -> dict:
+    """Walk-forward bubble percentiles (trailing ~2y) and the historical outcome of each zone."""
+    X = build_features(df, "geram18").dropna(subset=["bubble"])
+    b = X["bubble"]
+    lo = b.rolling(500, min_periods=250).quantile(.2).shift(1)
+    hi = b.rolling(500, min_periods=250).quantile(.8).shift(1)
+    out = {"lo": float(b.iloc[-500:].quantile(.2)) * 100, "hi": float(b.iloc[-500:].quantile(.8)) * 100,
+           "median": float(b.iloc[-500:].median()) * 100, "stats": {}}
+    for col, name in (("y_short", "week"), ("y_mid", "month")):
+        r = X[col]; ok = r.notna() & lo.notna()
+        zones = {"cheap": ok & (b < lo), "normal": ok & (b >= lo) & (b <= hi), "expensive": ok & (b > hi), "all": ok}
+        st = {}
+        for z, m in zones.items():
+            rr = r[m]
+            st[z] = {"n": int(m.sum()), "up": round(float((rr > 0).mean() * 100), 1),
+                     "mean": round(float(rr.mean() * 100), 2), "median": round(float(rr.median() * 100), 2)}
+        ex = r[zones["cheap"]].groupby(r[zones["cheap"]].index.year).mean() - r[ok].groupby(r[ok].index.year).mean()
+        st["cheap_better_years"] = f"{int((ex > 0).sum())}/{int(ex.notna().sum())}"
+        out["stats"][name] = st
     return out
