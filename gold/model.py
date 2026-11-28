@@ -18,7 +18,7 @@ from sklearn.preprocessing import StandardScaler
 
 from .data import DATA, OUNCE_G
 
-HORIZONS = {"short": 5, "mid": 20}  # trading days ≈ one week, one month
+HORIZONS = {"day": 1, "short": 5, "mid": 20}  # trading days ≈ one week, one month
 
 
 def rsi(s: pd.Series, n=14) -> pd.Series:
@@ -255,6 +255,8 @@ def run_all_v2(df=None) -> dict:
                 "analog": an, "model_prob": round(prob_m * 100, 1),
                 "drivers": [{"f": c, "fa": FEATURE_FA.get(c, c), "push": round(float(v), 3)} for c, v in contrib],
             }
+    for tgt in list(out):
+        out[tgt]["range"] = range_forecast(df[tgt])
     (DATA / "signals.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
@@ -273,3 +275,27 @@ def walk_forward_c(X, horizon, C=0.01, start_years=4, step=60):
         sl = slice(k, min(k + step, len(D)))
         probs.iloc[sl] = mdl.predict_proba(D[cols].iloc[sl])[:, 1]
     return D, y, probs
+
+
+# ================================================================ next-day range (testable)
+from math import exp
+Z = {"68": 0.994, "90": 1.645}
+
+
+def range_forecast(p: pd.Series) -> dict:
+    """Next-day price range from EWMA volatility, with walk-forward coverage check."""
+    p = p.dropna()
+    lr = np.log(p).diff().dropna()
+    var = lr.pow(2).ewm(alpha=0.06, adjust=False).mean()
+    sig = np.sqrt(var)
+    # coverage over last 3 years: was tomorrow's close inside today's interval?
+    nxt = lr.shift(-1)
+    m = nxt.notna() & (lr.index >= lr.index[-1] - pd.DateOffset(years=3))
+    cov = {k: round(float((nxt[m].abs() <= z * sig[m]).mean() * 100), 1) for k, z in Z.items()}
+    last, s = float(p.iloc[-1]), float(sig.iloc[-1])
+    out = {"last": last, "sigma_pct": round(s * 100, 2), "coverage": cov}
+    for k, z in Z.items():
+        out[k] = [last * exp(-z * s), last * exp(z * s)]
+    out["hi20"], out["lo20"] = float(p.iloc[-20:].max()), float(p.iloc[-20:].min())
+    out["sma20"], out["sma50"] = float(p.iloc[-20:].mean()), float(p.iloc[-50:].mean())
+    return out

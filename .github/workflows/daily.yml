@@ -25,4 +25,4 @@ jobs:
           git config user.name gold-bot; git config user.email bot@users.noreply.github.com
           for d in data state debug; do [ -e $d ] && git add -A $d; done; true
           git diff --cached --quiet || git commit -m "daily" -q
-          git pull --rebase -q && git push -q || true
+          for i in 1 2 3; do git pull --rebase -q -X theirs && git push -q && break; sleep 5; done; true

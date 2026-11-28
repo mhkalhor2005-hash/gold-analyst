@@ -15,10 +15,13 @@ def load_sig():
     return json.loads(SIG.read_text(encoding="utf-8")) if SIG.exists() else {}
 
 
-def take_snapshot():
+def take_snapshot(log=True):
     g, ir = data.global_live(), data.iran_live()
     print("global", g, "iran", ir)
     snap = bot.snapshot(g, ir)
+    bot.add_intraday(snap)
+    if not log:
+        return snap
     row = pd.DataFrame([{k: snap.get(k) for k in ("time", "ons", "dxy", "dollar", "geram18", "mesghal",
                                                     "sekee", "fair18", "bubble")}])
     row.to_csv(LIVE, mode="a", header=not LIVE.exists(), index=False)
@@ -30,12 +33,26 @@ def report(snap, sig):
     return bot.price_text(snap) + "\n\n" + (bot.signal_text(sig) if sig else "")
 
 
-def tick():
+def tick(duration=270):
+    """Runs ~4.5 min: prices + alerts every minute, Telegram long-poll in between (near-instant replies)."""
+    import time
+    t0 = time.time()
     st = bot.load_state()
-    snap = take_snapshot()
     sig = load_sig()
-    bot.handle_updates(st, snap, sig, lambda: report(snap, sig))
-    bot.check_alerts(st, snap, sig)
+    snap, last_px = None, 0
+    while True:
+        if time.time() - last_px >= 60 or snap is None:
+            try:
+                snap = take_snapshot(log=snap is None)
+                bot.check_alerts(st, snap, sig)
+            except Exception as e:  # keep the loop alive
+                print("snapshot error", e)
+            last_px = time.time()
+            bot.save_state(st)
+        left = duration - (time.time() - t0)
+        if left <= 5:
+            break
+        bot.handle_updates(st, snap, sig, lambda: report(snap, sig), wait=int(min(25, left - 3)))
     bot.save_state(st)
 
 

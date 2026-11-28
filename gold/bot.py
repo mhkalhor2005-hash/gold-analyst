@@ -67,10 +67,34 @@ def snapshot(g: dict, ir: dict) -> dict:
     return snap
 
 
+def add_intraday(snap):
+    """Change vs previous daily close and vs ~1 hour ago."""
+    import pandas as pd
+    try:
+        h = pd.read_csv(DATA / "history.csv", parse_dates=["date"], index_col="date")
+        today = pd.Timestamp.now(tz=TEHRAN).normalize().tz_localize(None)
+        prev = h[h.index < today]
+        for k, col in (("ons", "ounce"), ("dollar", "dollar"), ("geram18", "geram18")):
+            v, ref = snap.get(k), prev[col].dropna().iloc[-1] if col in prev and prev[col].notna().any() else None
+            if v and ref: snap[f"{k}_day"] = (v - ref) / ref * 100
+        lv = pd.read_csv(DATA / "live.csv")
+        if len(lv) > 12:
+            old = lv.iloc[-12]
+            for k in ("ons", "dollar", "geram18"):
+                if snap.get(k) and old.get(k) == old.get(k) and old.get(k):
+                    snap[f"{k}_1h"] = (snap[k] - old[k]) / old[k] * 100
+    except Exception as e:
+        print("intraday", e)
+
+
 def price_text(s):
     L = [f"<b>💰 وضعیت بازار</b>  <i>{s['time']} تهران</i>", ""]
     for k in ("ons", "dollar", "geram18", "mesghal", "sekee"):
-        if s.get(k): L.append(f"{ASSETS[k][0]}: <b>{fmt(s[k], ASSETS[k][1])}</b>")
+        if s.get(k):
+            ch = ""
+            if s.get(f"{k}_day") is not None: ch += f"  روز: {s[f'{k}_day']:+.2f}%"
+            if s.get(f"{k}_1h") is not None: ch += f"  ۱ساعت: {s[f'{k}_1h']:+.2f}%"
+            L.append(f"{ASSETS[k][0]}: <b>{fmt(s[k], ASSETS[k][1])}</b>{ch}")
     if s.get("fair18"):
         L += ["", f"ارزش ذاتی ۱۸ عیار: {fmt(s['fair18'], 'تومان')}"]
         if s.get("bubble") is not None:
@@ -89,10 +113,17 @@ def bubble_note(b):
 def signal_text(sig: dict) -> str:
     L = ["<b>📊 احتمال‌ها</b> (۱۵ سال داده، آزمون روی داده‌های دیده‌نشده)", ""]
     names = {"ounce": "انس جهانی", "geram18": "طلای ۱۸ ایران"}
-    hz_fa = {"short": "۱ هفته", "mid": "۱ ماه"}
+    hz_fa = {"day": "تا فردا", "short": "۱ هفته", "mid": "۱ ماه"}
     for tgt, d in sig.items():
         L.append(f"<b>{names.get(tgt, tgt)}</b>")
+        rg = d.get("range")
+        if rg:
+            u = "$" if tgt == "ounce" else "تومان"
+            L.append(f"  📏 بازهٔ محتمل روز بعد: {fmt(rg['68'][0], u)} تا {fmt(rg['68'][1], u)} (۶۸٪)")
+            L.append(f"      {fmt(rg['90'][0], u)} تا {fmt(rg['90'][1], u)} (۹۰٪) · دقت ۳ سال اخیر: {rg['coverage']['90']}% در بازهٔ ۹۰٪")
+            L.append(f"  🧱 کف ۲۰ روزه {fmt(rg['lo20'], u)} · سقف ۲۰ روزه {fmt(rg['hi20'], u)} · میانگین ۵۰ روزه {fmt(rg['sma50'], u)}")
         for hz, v in d.items():
+            if hz == "range": continue
             a = v.get("analog", {})
             L.append(f"  <b>{hz_fa[hz]}:</b> احتمال افزایش <b>{v['prob_up']}%</b>"
                      + (" (فقط نرخ پایهٔ تاریخی)" if v.get("edge") == "ندارد" else " (مدل لبهٔ اثبات‌شده دارد ✅)"))
@@ -100,7 +131,7 @@ def signal_text(sig: dict) -> str:
                 L.append(f"     شرایط مشابه گذشته ({a['n']} نمونه): {a['up_pct']}% صعود، "
                          f"میانه {a['median_ret_pct']:+.1f}% (معمولاً بین {a['p25_pct']:+.1f}% تا {a['p75_pct']:+.1f}%)")
         L.append("")
-    if any(v.get("edge") == "ندارد" for d in sig.values() for v in d.values()):
+    if any(isinstance(v, dict) and v.get("edge") == "ندارد" for d in sig.values() for v in d.values()):
         L.append("<i>⚠️ آزمون نشان داده اندیکاتورها جهت کوتاه‌مدت را بهتر از حدس ساده پیش‌بینی نمی‌کنند؛ "
                  "«شرایط مشابه» فقط اطلاعات زمینه است. مزیت واقعی خریدار فیزیکی: خرید در حباب پایین و کم کردن کارمزد.</i>")
     L.append("<i>احتمال است نه توصیه؛ تصمیم با خودتان.</i>")
@@ -117,7 +148,7 @@ HELP = """<b>🤖 دستیار طلا</b>
 /alert دلار بالای 120000
 /move 1.5 — هشدار حرکت تند بیش از ۱٫۵٪
 /alerts — لیست هشدارها   /del 2 — حذف هشدار ۲
-(ربات هر ~۱۵ دقیقه چک می‌کند، پس پاسخ ممکن است چند دقیقه طول بکشد)"""
+(قیمت‌ها هر دقیقه چک می‌شوند)"""
 
 
 def parse_alert(text):
@@ -132,10 +163,11 @@ def parse_alert(text):
     return {"asset": asset, "op": op, "value": val}
 
 
-def handle_updates(st, snap, sig, report_fn):
-    if not TOKEN: return
+def handle_updates(st, snap, sig, report_fn, wait=0):
+    if not TOKEN:
+        import time; time.sleep(wait); return
     try:
-        r = requests.get(f"{API}/getUpdates", params={"offset": st.get("offset", 0) + 1, "timeout": 0}, timeout=20).json()
+        r = requests.get(f"{API}/getUpdates", params={"offset": st.get("offset", 0) + 1, "timeout": wait}, timeout=wait + 15).json()
     except Exception as e:
         print("getUpdates failed", e); return
     owner = os.environ.get("TELEGRAM_CHAT_ID")
@@ -202,6 +234,7 @@ def check_alerts(st, snap, sig):
     # signal regime change
     if sig:
         for tgt, d in sig.items():
+            if "short" not in d: continue
             lab = label(d["short"]["prob_up"])
             key = f"{tgt}_short"
             if st["sent_signal"].get(key) and st["sent_signal"][key] != lab and ("قوی" in lab):
