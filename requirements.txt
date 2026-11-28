@@ -1,0 +1,5 @@
+pandas>=2.2
+numpy
+scikit-learn
+requests
+yfinance>=0.2.50
