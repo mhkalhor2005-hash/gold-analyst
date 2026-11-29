@@ -14,13 +14,21 @@ import requests
 from .data import DATA, UA
 
 GN = "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="
+GNFA = "https://news.google.com/rss/search?hl=fa&gl=IR&ceid=IR:fa&q="
 FEEDS = {
     # name: url
-    "GoogleNews·gold": GN + "gold+price+OR+bullion+when:1d",
-    "GoogleNews·Fed": GN + "Federal+Reserve+OR+Powell+OR+FOMC+when:1d",
-    "GoogleNews·banks": GN + "bank+failure+OR+FDIC+OR+%22bank+collapse%22+when:2d",
+    "GoogleNews·gold": GN + "gold+price+OR+bullion+OR+%22safe+haven%22+when:1d",
+    "GoogleNews·Fed": GN + "Federal+Reserve+OR+Powell+OR+FOMC+OR+%22rate+cut%22+when:1d",
+    "GoogleNews·banks": GN + "bank+failure+OR+FDIC+OR+%22bank+collapse%22+OR+%22credit+downgrade%22+when:2d",
     "GoogleNews·geopolitics": GN + "Iran+OR+Israel+OR+Russia+OR+Ukraine+OR+China+Taiwan+war+when:1d",
     "GoogleNews·US data": GN + "CPI+OR+inflation+OR+%22jobs+report%22+OR+payrolls+OR+PCE+when:1d",
+    "GoogleNews·oil": GN + "oil+prices+OR+OPEC+OR+Brent+OR+crude+when:1d",
+    "GoogleNews·Hormuz": GN + "%22Strait+of+Hormuz%22+OR+%22Red+Sea%22+OR+Houthi+OR+tanker+when:2d",
+    "GoogleNews·Iran nuclear": GN + "Iran+nuclear+OR+IAEA+OR+%22Iran+talks%22+OR+%22Iran+sanctions%22+when:2d",
+    "GoogleNews·trade": GN + "tariffs+OR+%22trade+war%22+OR+Trump+tariff+when:1d",
+    "GoogleNews·central banks": GN + "%22central+bank%22+gold+OR+BRICS+OR+dedollarization+OR+PBOC+gold+when:3d",
+    "GoogleNews·dollar": GN + "%22dollar+index%22+OR+%22Treasury+yields%22+OR+%22US+debt%22+when:1d",
+    "GoogleNews·فارسی": GNFA + "%D8%B7%D9%84%D8%A7+OR+%D8%AF%D9%84%D8%A7%D8%B1+OR+%D8%B3%DA%A9%D9%87+OR+%D8%A8%D8%A7%D9%86%DA%A9+%D9%85%D8%B1%DA%A9%D8%B2%DB%8C+when:1d",
     "ForexLive": "https://www.forexlive.com/feed/news",
     "Investing·commodities": "https://www.investing.com/rss/news_11.rss",
     "Investing·economy": "https://www.investing.com/rss/news_14.rss",
@@ -32,20 +40,37 @@ CALENDAR = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 
 # keyword -> (impact score, direction hint for gold, Persian tag)
 RULES = [
-    (r"\b(bank (failure|failed|collapse|run)|fdic|closed by regulators|receivership|bank seized)\b", 4, "+", "بحران بانکی"),
-    (r"\b(rate cut|cuts rates|dovish|easing)\b", 2, "+", "سیاست پولی انبساطی"),
+    # pattern, weight, direction for gold (+ up, - down, ? depends), Persian tag
+    (r"\b(bank (failure|failed|collapse|run)|fdic|closed by regulators|receivership|bank seized|bank rescue)\b", 4, "+", "بحران بانکی"),
+    (r"\b(rate cut|cuts rates|dovish|easing|pause)\b", 2, "+", "سیاست پولی انبساطی"),
     (r"\b(rate hike|raises rates|hawkish|tightening)\b", 2, "-", "سیاست پولی انقباضی"),
-    (r"\b(powell|fomc|federal reserve|fed (chair|minutes|decision))\b", 2, "?", "فدرال رزرو"),
-    (r"\b(cpi\b(?! \|)|inflation|pce|nonfarm|payrolls|jobs report|unemployment|gdp)\b", 2, "?", "دادهٔ اقتصادی آمریکا"),
-    (r"\b(war|missile|strike|attack|invasion|escalat|ceasefire|sanction)\w*", 2, "+", "ژئوپلیتیک"),
-    (r"\b(iran|israel|hormuz)\b", 2, "+", "ایران/خاورمیانه"),
-    (r"\b(tariff|trade war)\w*", 1, "+", "جنگ تجاری"),
-    (r"\b(central bank(s)? (buy|purchas)|pboc|reserves)\w*", 2, "+", "خرید بانک‌های مرکزی"),
-    (r"\b(dollar (rall|surge|jump|strength)|dxy)\w*", 1, "-", "دلار جهانی"),
-    (r"\b(treasury yields?|bond yields?|10-year)\b", 1, "?", "بازده اوراق"),
-    (r"\b(gold|bullion|xau)\b", 1, "?", "طلا"),
-    (r"\b(recession|default|crisis|crash|selloff|sell-off)\b", 2, "+", "ریسک بحران"),
-    (r"\b(shutdown|debt ceiling)\b", 1, "+", "ریسک سیاسی آمریکا"),
+    (r"\b(powell|fomc|federal reserve|fed (chair|minutes|decision|governor)|fed's)\b", 2, "?", "فدرال رزرو"),
+    (r"\b(cpi\b(?! \|)|inflation|pce|nonfarm|payrolls|jobs report|unemployment|gdp|retail sales|jobless claims)\b", 2, "?", "دادهٔ اقتصادی آمریکا"),
+    (r"\b(war|missile|airstrike|strikes? on|attack|invasion|escalat|drone|bombing|troops|military)\w*", 2, "+", "ژئوپلیتیک"),
+    (r"\b(ceasefire|peace (deal|talks|agreement)|truce|de-escalat)\w*", 2, "-", "کاهش تنش"),
+    (r"\b(iran|israel|tehran|gaza|lebanon|hezbollah)\b", 2, "+", "ایران/خاورمیانه"),
+    (r"\b(hormuz|red sea|houthi|tanker|shipping lane|blockade|naval)\w*", 3, "+", "تنگهٔ هرمز/کشتیرانی"),
+    (r"\b(nuclear|iaea|enrichment|snapback)\b", 2, "+", "پروندهٔ هسته‌ای"),
+    (r"\b(sanction)\w*", 2, "+", "تحریم"),
+    (r"\b(oil|crude|brent|wti|opec)\b", 2, "?", "نفت"),
+    (r"\b(opec\+? (agrees?|cuts?|hikes?|raises?|decision|meeting|output)|output (cut|hike))\w*", 2, "?", "تصمیم اوپک"),
+    (r"\b(oil (surge|jump|spike|soar)|crude (surge|jump|spike|soar)|supply disruption)\w*", 1, "+", "جهش نفت/تورم"),
+    (r"\b(russia|ukraine|putin|zelensky|kremlin)\b", 1, "+", "روسیه/اوکراین"),
+    (r"\b(china|taiwan|beijing|xi jinping|north korea)\b", 1, "?", "چین/شرق آسیا"),
+    (r"\b(tariff|trade war|trade deal|export ban)\w*", 2, "+", "جنگ تجاری"),
+    (r"\b(trump)\b", 1, "?", "ترامپ"),
+    (r"\b(central bank(s)? (buy|purchas|add)|pboc|reserves|brics|de-?dollari[sz]ation)\w*", 2, "+", "خرید بانک‌های مرکزی"),
+    (r"\b(dollar (rall|surge|jump|strength|gains)|dxy|dollar index)\w*", 1, "-", "دلار جهانی"),
+    (r"\b(dollar (slump|falls|weak|drops|slides))\w*", 1, "+", "ضعف دلار"),
+    (r"\b(treasury yields?|bond yields?|10-year|real yields?)\b", 1, "?", "بازده اوراق"),
+    (r"\b(gold|bullion|xau|precious metals?|safe[- ]haven)\b", 2, "?", "طلا"),
+    (r"\b(gold etf|spdr|gld)\b", 1, "?", "صندوق‌های طلا"),
+    (r"\b(recession|default|crisis|crash|selloff|sell-off|panic|turmoil)\b", 2, "+", "ریسک بحران"),
+    (r"\b(shutdown|debt ceiling|downgrade|deficit)\b", 1, "+", "ریسک مالی/سیاسی آمریکا"),
+    (r"\b(ecb|lagarde|boj|bank of japan|bank of england)\b", 1, "?", "بانک‌های مرکزی دیگر"),
+    # Persian (Iranian domestic market)
+    (r"(طلا|سکه|مثقال|دلار|ارز|ریال|بانک مرکزی|حراج|پیش.?فروش|نرخ ارز|مرکز مبادله)", 2, "?", "بازار داخلی ایران"),
+    (r"(تحریم|مذاکره|توافق|حمله|جنگ|تنش|اسنپ.?بک|آژانس)", 2, "?", "سیاست ایران"),
 ]
 
 
@@ -82,12 +107,25 @@ def fetch_feed(name, url):
     return items, "ok"
 
 
+MARKET_TAGS = {"طلا", "فدرال رزرو", "دادهٔ اقتصادی آمریکا", "نفت", "جهش نفت/تورم", "دلار جهانی", "ضعف دلار", "بازده اوراق",
+               "بحران بانکی", "سیاست پولی انبساطی", "سیاست پولی انقباضی", "خرید بانک‌های مرکزی", "صندوق‌های طلا",
+               "تنگهٔ هرمز/کشتیرانی", "بازار داخلی ایران", "ریسک بحران", "جنگ تجاری", "تحریم"}
+
+
 def score(title):
     t = title.lower()
     s, tags, dirs = 0, [], []
     for pat, w, d, fa in RULES:
         if re.search(pat, t):
             s += w; tags.append(fa); dirs.append(d)
+    if s and not MARKET_TAGS.intersection(tags):
+        s = min(s, 3)  # pure politics/war chatter without a market link: never an instant alert alone
+    if "تنگهٔ هرمز/کشتیرانی" in tags or "بحران بانکی" in tags:
+        s = max(s, 4)
+    if "ایران/خاورمیانه" in tags and {"کاهش تنش", "ژئوپلیتیک", "تحریم", "پروندهٔ هسته‌ای"} & set(tags):
+        s = max(s, 4)  # Iran war/peace/sanctions move both the ounce and Tehran's dollar
+    if re.search(r"\b(poll|survey|opinion|op-ed|explainer|podcast|how to|what to know|quiz|horoscope)\b", t):
+        s -= 2
     return s, tags, dirs
 
 
