@@ -7,8 +7,6 @@ import re
 
 import requests
 
-ENDPOINTS = [("https://models.github.ai/inference/chat/completions", ["openai/gpt-4.1", "openai/gpt-4.1-mini", "openai/gpt-4o-mini"]),
-             ("https://models.inference.ai.azure.com/chat/completions", ["gpt-4o", "gpt-4o-mini"])]
 
 SYSTEM = """تو تحلیلگر ارشد بازار طلا هستی و برای یک خریدار و فروشندهٔ طلای فیزیکی در ایران کار می‌کنی.
 همیشه فقط فارسی روان بنویس. صادق باش: اگر اثر خبر نامشخص یا کم است، همین را بگو. عدد یا رویداد از خودت نساز.
@@ -18,24 +16,46 @@ SYSTEM = """تو تحلیلگر ارشد بازار طلا هستی و برای 
 
 
 def chat(messages, max_tokens=600, json_mode=False):
-    tok = os.environ.get("GITHUB_TOKEN")
-    if not tok:
-        return None
-    for url, models in ENDPOINTS:
-      for m in models:
-        body = {"model": m, "messages": messages, "max_tokens": max_tokens, "temperature": 0.3}
-        if json_mode:
-            body["response_format"] = {"type": "json_object"}
+    """Uses whichever key is configured: ANTHROPIC_API_KEY (Claude) > OPENROUTER_API_KEY > GROQ_API_KEY."""
+    sys_msg = next((m["content"] for m in messages if m["role"] == "system"), "")
+    conv = [m for m in messages if m["role"] != "system"]
+    if json_mode:
+        conv[-1] = {**conv[-1], "content": conv[-1]["content"] + "\n\nفقط یک شیء JSON معتبر برگردان، بدون هیچ متن اضافه."}
+    k = os.environ.get("ANTHROPIC_API_KEY")
+    if k:
         try:
-            r = requests.post(url, headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json",
-                                            "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
-                              json=body, timeout=60, allow_redirects=False)
+            r = requests.post("https://api.anthropic.com/v1/messages", timeout=90, headers={
+                "x-api-key": k, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                json={"model": os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5"), "max_tokens": max_tokens,
+                      "system": sys_msg, "messages": conv})
             if r.status_code == 200:
-                return r.json()["choices"][0]["message"]["content"]
-            print("llm", m, r.status_code, r.text[:200])
+                return _clean("".join(b.get("text", "") for b in r.json()["content"]), json_mode)
+            print("claude", r.status_code, r.text[:200])
         except Exception as e:  # noqa
-            print("llm error", m, e, getattr(locals().get("r"), "status_code", None), (getattr(locals().get("r"), "text", "") or "")[:300])
+            print("claude error", e)
+    for env, url, model in (("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions",
+                             os.environ.get("OPENROUTER_MODEL", "anthropic/claude-sonnet-5.5")),
+                            ("GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions", "llama-3.3-70b-versatile")):
+        k = os.environ.get(env)
+        if not k:
+            continue
+        try:
+            r = requests.post(url, timeout=90, headers={"Authorization": f"Bearer {k}"},
+                              json={"model": model, "max_tokens": max_tokens, "temperature": 0.3,
+                                    "messages": ([{"role": "system", "content": sys_msg}] if sys_msg else []) + conv})
+            if r.status_code == 200:
+                return _clean(r.json()["choices"][0]["message"]["content"], json_mode)
+            print(env, r.status_code, r.text[:200])
+        except Exception as e:  # noqa
+            print(env, "error", e)
     return None
+
+
+def _clean(t, json_mode):
+    if json_mode:
+        m = re.search(r"\{.*\}", t, re.S)
+        return m.group(0) if m else t
+    return t
 
 
 def article_text(url, limit=3500):

@@ -72,14 +72,7 @@ def probe():
     from gold import news
     print("TRANSLATE", bot.translate("Small US bank closed by regulators, FDIC named receiver"))
     from gold import llm
-    import os, requests as rq
-    for u in ["https://api.groq.com/openai/v1/models", "https://openrouter.ai/api/v1/models", "https://generativelanguage.googleapis.com/v1beta/models", "https://api.anthropic.com/v1/models", "https://api.openai.com/v1/models"]:
-        try:
-            x = rq.get(u, timeout=15); print("LLMREACH", u, x.status_code, x.headers.get("content-type"), x.text[:80].replace("\n", " "))
-        except Exception as e: print("LLMREACH", u, "fail", str(e)[:80])
-    print("LLM", llm.chat([{"role": "user", "content": "در یک جمله: کاهش نرخ بهره فدرال رزرو چه اثری بر طلا دارد؟"}], 100))
-    it = {"title": "Fed's Waller says December rate cut is appropriate - Reuters", "link": "https://www.forexlive.com/", "src": "test", "time": None}
-    print("LLMNEWS", llm.analyze_news(it, "انس 3644 دلار"))
+    print("LLM", llm.chat([{"role": "user", "content": "در یک جمله: کاهش نرخ بهره فدرال رزرو چه اثری بر طلا دارد؟"}], 120))
     items, cal, status = news.refresh()
     for k, v in status.items(): print("NEWS", k, v)
     for it in items[:15]: print("TOP", it["score"], it["src"], it["title"][:110])
