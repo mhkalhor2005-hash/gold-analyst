@@ -72,15 +72,6 @@ def probe():
     from gold import news
     print("TRANSLATE", bot.translate("Small US bank closed by regulators, FDIC named receiver"))
     from gold import llm
-    import requests as rq, os, socket
-    for u in ["https://models.github.ai/catalog/models", "https://models.github.ai/inference/chat/completions"]:
-        try:
-            x = rq.get(u, timeout=15); print("GHM noauth", u, x.status_code, x.headers.get("content-type"), x.headers.get("server"), x.text[:60])
-        except Exception as e: print("GHM noauth", u, e)
-    print("GHM dns", socket.gethostbyname_ex("models.github.ai"))
-    x = rq.post("https://models.github.ai/inference/chat/completions", headers={"Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", ""), "Accept": "application/json", "Content-Type": "application/json"},
-                data='{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"say hi"}]}', timeout=30)
-    print("GHM auth", x.status_code, x.headers, x.text[:200])
     print("LLM", llm.chat([{"role": "user", "content": "در یک جمله: کاهش نرخ بهره فدرال رزرو چه اثری بر طلا دارد؟"}], 120))
     items, cal, status = news.refresh()
     for k, v in status.items(): print("NEWS", k, v)

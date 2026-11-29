@@ -85,7 +85,7 @@ def market_status():
     elif wd == 5: nxt += td(days=1)
     t = nxt.astimezone(TEHRAN)
     days = ["دوشنبه", "سه‌شنبه", "چهارشنبه", "پنجشنبه", "جمعه", "شنبه", "یکشنبه"]
-    return False, f"بسته — بازگشایی {days[t.weekday()]} ساعت {t:%H:%M} تهران"
+    return False, f"بسته، بازگشایی {days[t.weekday()]} ساعت {t:%H:%M} تهران"
 
 
 def add_intraday(snap):
@@ -280,7 +280,41 @@ def chart_line(snap):
     op = bool(snap and snap.get("market_open"))
     st = "باز" if op else "بسته (اعداد مربوط به آخرین روز معاملاتی)"
     return (f"📈 انس ${c['last']:,.1f} ({c.get('chg_day', 0):+.2f}% {'امروز' if op else 'آخرین روز'}) · روند {c.get('trend15')} · RSI {c.get('rsi15')} · "
-            f"حمایت ${c.get('S1', 0):,.0f} · مقاومت ${c.get('R1', 0):,.0f} · بازار {st}")
+            f"بازار {st}")
+
+
+def news_numbers(snap, d):
+    """Numeric scenario for the ounce + translation into Iranian 18k gold."""
+    c, sg = load_json("chart.json"), load_json("signals.json")
+    if not c: return ""
+    last = c["last"]
+    sig_pct = (sg.get("ounce", {}).get("range", {}) or {}).get("sigma_pct") or 1.0
+    cand = [c.get(k) for k in ("S2", "S1", "pivot", "R1", "R2", "prev_high", "prev_low", "today_high", "today_low")]
+    rng = (sg.get("ounce", {}).get("range", {}) or {})
+    cand += [rng.get("hi20"), rng.get("lo20"), rng.get("sma20"), rng.get("sma50")]
+    cand += [round(last / 50) * 50 + k * 50 for k in (-2, -1, 1, 2)]  # round-number levels
+    cand = sorted({round(x, 1) for x in cand if x})
+    up = [x for x in cand if x > last * 1.001] or [last * (1 + sig_pct * 0.674 / 100)]
+    dn = [x for x in cand if x < last * 0.999][::-1] or [last * (1 - sig_pct * 0.674 / 100)]
+    c = {**c, "R1": up[0], "R2": up[1] if len(up) > 1 else up[0] * (1 + sig_pct / 100),
+         "S1": dn[0], "S2": dn[1] if len(dn) > 1 else dn[0] * (1 - sig_pct / 100)}
+    L = []
+    if d == "+":
+        L.append(f"🎯 اگر بازار این خبر را مثبت بگیرد: مقاومت اول ${c['R1']:,.0f} ({(c['R1'] / last - 1) * 100:+.1f}%)، بعدی ${c['R2']:,.0f} ({(c['R2'] / last - 1) * 100:+.1f}%)")
+        L.append(f"↩️ اگر اثر نکند: حمایت ${c['S1']:,.0f} ({(c['S1'] / last - 1) * 100:+.1f}%)")
+    elif d == "-":
+        L.append(f"🎯 اگر بازار این خبر را منفی بگیرد: حمایت اول ${c['S1']:,.0f} ({(c['S1'] / last - 1) * 100:+.1f}%)، بعدی ${c['S2']:,.0f} ({(c['S2'] / last - 1) * 100:+.1f}%)")
+        L.append(f"↩️ اگر اثر نکند: مقاومت ${c['R1']:,.0f} ({(c['R1'] / last - 1) * 100:+.1f}%)")
+    else:
+        L.append(f"🎯 سطوح کلیدی: حمایت ${c['S1']:,.0f} · مقاومت ${c['R1']:,.0f}")
+    if sig_pct:
+        L.append(f"📏 نوسان معمول انس در یک روز معاملاتی: حدود ±${last * sig_pct * 0.674 / 100:,.0f} (±{sig_pct * 0.674:.1f}%)")
+    if snap and snap.get("dollar"):
+        per10 = 10 * snap["dollar"] / 31.1035 * 0.75 / 10  # toman per gram 18k for $10 ounce move
+        L.append(f"🇮🇷 هر ۱۰ دلار تغییر انس ≈ {per10:,.0f} تومان در هر گرم طلای ۱۸ (با دلار آزاد فعلی)")
+    if snap and snap.get("market_open") is False:
+        L.append(f"<i>بازار جهانی انس {snap.get('market_note', 'بسته')} است؛ واکنش انس بعد از بازگشایی دیده می‌شود.</i>")
+    return "\n".join(L)
 
 
 def news_item_ai(i, ctx):
@@ -398,7 +432,9 @@ def periodic(st, snap, sig):
             first_run = not sent
             for i in fresh[:3]:
                 if not first_run:
-                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_ai(i, market_ctx(snap, sig)) + "\n\n" + chart_line(snap))
+                    d = next((x for x in i["dirs"] if x in "+-"), None)
+                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_ai(i, market_ctx(snap, sig)) + "\n\n" + chart_line(snap)
+                         + "\n" + news_numbers(snap, d))
             st["news_sent"] = (sent + [i["id"] for i in items])[-400:]
         except Exception as e:
             print("news error", e)
