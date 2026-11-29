@@ -68,6 +68,16 @@ def daily():
 
 def probe():
     """Diagnostics: which sources work from this runner."""
+    from gold import news
+    items, cal, status = news.refresh()
+    for k, v in status.items(): print("NEWS", k, v)
+    for it in items[:15]: print("TOP", it["score"], it["src"], it["title"][:110])
+    for e in cal[:8]: print("CAL", e.get("date"), e.get("impact"), e.get("title"))
+    import yfinance as yf
+    for t in ("GC=F", "XAUUSD=X"):
+        try:
+            h = yf.Ticker(t).history(period="5d", interval="5m"); print("INTRADAY", t, len(h), h.index[-1] if len(h) else None)
+        except Exception as e: print("INTRADAY", t, "fail", e)
     print("global_live", data.global_live())
     print("iran_live", data.iran_live())
     for k, slug in data.TGJU.items():
