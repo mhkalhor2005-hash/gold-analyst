@@ -274,11 +274,21 @@ def market_ctx(snap, sig=None):
     return "\n".join(parts)
 
 
+def chart_line(snap):
+    c = load_json("chart.json")
+    if not c: return ""
+    st = "باز" if snap and snap.get("market_open") else "بسته"
+    return (f"📈 انس ${c['last']:,.1f} ({c.get('chg_day', 0):+.2f}% امروز) · روند {c.get('trend15')} · RSI {c.get('rsi15')} · "
+            f"حمایت ${c.get('S1', 0):,.0f} · مقاومت ${c.get('R1', 0):,.0f} · بازار {st}")
+
+
 def news_item_ai(i, ctx):
     from .llm import analyze_news
     d = analyze_news(i, ctx)
     if not d:
         return news_item_text(i)
+    if d.get("is_old") is True:
+        return news_item_text(i) + "\n<i>⚠️ این خبر مرور رویدادی قدیمی‌تر است.</i>"
     icon = {"مثبت": "🟢", "منفی": "🔴"}.get(d.get("impact"), "⚪️")
     pub = i["title"].rsplit(" - ", 1)[-1] if " - " in i["title"] else i["src"]
     return (f"🕒 {fa_time(i.get('time'))}\n"
@@ -368,6 +378,13 @@ def periodic(st, snap, sig):
                 if key not in st.setdefault("chart_sent", []):
                     st["chart_sent"] = (st["chart_sent"] + [key])[-50:]
                     send(st, f"📈 <b>انس: {ev}</b>\n\n" + chart.chart_text(a, snap.get("market_open", True)))
+            was = st.get("mkt_open")
+            st["mkt_open"] = bool(snap.get("market_open"))
+            if was is False and st["mkt_open"]:
+                send(st, "🔔 <b>بازار جهانی انس باز شد</b>\n\n" + chart.chart_text(a, True) + "\n\n" + news_text(load_json("news.json"), 4, 3))
+            if st["mkt_open"] and now - st.get("t_digest", 0) >= 3600:
+                st["t_digest"] = now
+                send(st, "⏱ <b>گزارش ساعتی</b>\n\n" + chart.chart_text(a, True) + "\n\n" + price_text(snap).split("\n", 2)[-1])
         except Exception as e:
             print("chart error", e)
         try:
@@ -376,10 +393,11 @@ def periodic(st, snap, sig):
             sent = st.setdefault("news_sent", [])
             fresh = [i for i in items if i["score"] >= 4 and i["id"] not in sent and i["time"]
                      and (dt.now(tz.utc) - dt.fromisoformat(i["time"])).total_seconds() < 7200]
+            fresh = [i for i in fresh[:6] if news.is_fresh(i, 2)]
             first_run = not sent
             for i in fresh[:3]:
                 if not first_run:
-                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_ai(i, market_ctx(snap, sig)))
+                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_ai(i, market_ctx(snap, sig)) + "\n\n" + chart_line(snap))
             st["news_sent"] = (sent + [i["id"] for i in items])[-400:]
         except Exception as e:
             print("news error", e)

@@ -136,3 +136,37 @@ def refresh():
                                                 "items": items[:80], "calendar": cal, "status": status},
                                                ensure_ascii=False, indent=1), encoding="utf-8")
     return items, cal, status
+
+
+def article_date(url):
+    """Publication date from the article page itself (meta tags / JSON-LD). None if unknown."""
+    try:
+        r = requests.get(url, headers=UA, timeout=12, allow_redirects=True)
+        if "news.google.com" in r.url:
+            return None
+        for pat in (r'article:published_time"\s+content="([^"]+)"', r'"datePublished"\s*:\s*"([^"]+)"',
+                    r'name="(?:pubdate|publishdate|date)"\s+content="([^"]+)"', r'itemprop="datePublished"\s+content="([^"]+)"'):
+            m = re.search(pat, r.text)
+            if m:
+                d = datetime.fromisoformat(m.group(1).replace("Z", "+00:00")[:25])
+                return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+    return None
+
+
+def is_fresh(item, max_hours=6):
+    """Reject items whose own article date is old even if the feed shows them as new."""
+    now = datetime.now(timezone.utc)
+    if not item.get("time"):
+        return False
+    if (now - datetime.fromisoformat(item["time"])).total_seconds() > max_hours * 3600:
+        return False
+    d = article_date(item["link"])
+    if d and (now - d).total_seconds() > 24 * 3600:
+        print("stale article skipped", item["title"][:80], d)
+        return False
+    # titles that explicitly refer to older periods
+    if re.search(r"\b(last week|weekly recap|week in review|month in review|this week in)\b", item["title"].lower()):
+        return False
+    return True
