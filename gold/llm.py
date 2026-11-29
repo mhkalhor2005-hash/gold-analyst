@@ -32,7 +32,7 @@ def chat(messages, max_tokens=600, json_mode=False):
                 return r.json()["choices"][0]["message"]["content"]
             print("llm", m, r.status_code, r.text[:200])
         except Exception as e:  # noqa
-            print("llm error", m, e)
+            print("llm error", m, e, getattr(locals().get("r"), "status_code", None), (getattr(locals().get("r"), "text", "") or "")[:300])
     return None
 
 
