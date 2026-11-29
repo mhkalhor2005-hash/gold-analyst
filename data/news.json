@@ -1,24 +1,6 @@
 {
- "updated": "2026-11-29T20:46:56.370689+00:00",
+ "updated": "2026-11-29T20:57:08.989275+00:00",
  "items": [
-  {
-   "src": "GoogleNews·US data",
-   "title": "Iran rial hits record low near three million per dollar as inflation, sanctions bite - The Edge Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03TzRVRS12U0RtVGV3QTNXX2ZYUUJsRkpULW5FX0dFd0ZVMzU2YW5xWkN2bkctZVhJd2hFWjktSWNjMElLd2NXSDJrVWhINFFH?oc=5",
-   "time": "2026-11-29T00:46:26+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "+"
-   ],
-   "id": "dff8aab95b"
-  },
   {
    "src": "GoogleNews·gold",
    "title": "India's forex reserves hit 16-week low: Gold crash accounts for 92% of weekly decline | What's next - Livemint",
@@ -38,6 +20,34 @@
    "id": "00c14a495e"
   },
   {
+   "src": "GoogleNews·banks",
+   "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024 - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2syM0phcGhGZTBlV01TajRNUlZNUGY1RV9uQ1VQWVZkX19TQUU1Q285cHYzZDlTWUYwTTAtLWxjQmJGSG5tMUNCM3FNRXQxNGtrdERuVGFMS1VfRWtBdFFkZ2lLc3VHMFppTXo5YzRPbGFLTWxVQ1QxR2V2QXV1VA?oc=5",
+   "time": "2026-11-29T20:53:00+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "71f3381cad"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVEtSkZVOEF3T1JHNFVTQTQzMzlNWnFqRjJHRVkzcWkyLWpScDdzX0NTRGJkdUROZVZnSERsWmthWUpEWmVLRXFfRjA3Z1k1UktEMk9kcWNULVRNSTRBLUVGdFQ0SmtQX2hjRkxxWHJib1I4bHE2ZloyODVrbDNXV3JCbmV3bTN4MTFFblZhOVRmR0trNDAzQ2tubFN1ck15Z0RRZFBvYXpSZmNzNUV2YlFRM1E?oc=5",
+   "time": "2026-11-29T20:47:31+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "a6ec08f4ae"
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "UPDATES: US War on Iran, Day 276 — Strike on Kuwait Kills 2 Italians - EA WorldView",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kMm9xY2xlR1F4aTRmNVE2V0FBX2hvbVVHVWxUazkzcVN3NXF4dEtiWXJsajhMYTF1X2d2OXFqSjM0VFAwYV9xQjlfYUpES3ktVmRpZGg0cml4WThDZWVJYWlyMkxuS1l2V3JiS1N3NHFEWWRUREYzaWpB?oc=5",
@@ -52,6 +62,20 @@
     "+"
    ],
    "id": "1681fb1c76"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Is The United Fidelity Bank Failure A Bigger Systemic Banking Issue? - GoldSeek",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONnd2SURmOFhyRzBzVlVaNjdZblh1dGxyUVYxNDNKLUJZY1d5ekNMVGFCT3VkQWtmVDdGdTY1Smc1Q29Gcm52cTA5Y296X0lJX2FqblFuTkpLQld6cHBfMmRuSnBvYlpOSnptY3ptbW1GbkViTy00N3VFZzQteHZuMVNvZ08zWkwycjFQbEJfS1Y?oc=5",
+   "time": "2026-11-29T18:36:20+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "6db87b0f1c"
   },
   {
    "src": "GoogleNews·US data",
@@ -82,6 +106,20 @@
     "+"
    ],
    "id": "e09afd5ef7"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - 6abc Philadelphia",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUmhsMzZab1pKQWVGLTlNR3JUdE9nRGJMSXhBcEI0N1FzakR6RG1Sa3RMMzVVN0VRRjcyQmZjMERBeHJpQlJycFlaUnA5bjU4bGxISDNNQU5XN1VITWZ6UDJoOFFjWTN6Um94Z3ZwTzk3MEFNRUlwbks4YmhET1B4Y1Rsak9SMDFHQ1hwMzJIbzlMdnBrVDJn?oc=5",
+   "time": "2026-11-29T17:45:04+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "1f6c5b13c2"
   },
   {
    "src": "GoogleNews·banks",
@@ -126,6 +164,126 @@
     "+"
    ],
    "id": "b6c9aa0eb2"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Why the 2026 Hormuz oil shock has not triggered a global inflation surge - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMzhwTEtzSVVwb09yV2xFSVlZZjhaYUFjTmtfNkw5Y2lSWFlqN0E0OGd5S09sZHJ1cnRVb18xN0tHa3N5bWIwVGI2ZVlSUVdKVE9LUWJpTnNHWWFrWC16VURkekhkaVJLbUp0bEJkMDVmU0VVZE5COGdZVGVmS05sS2VCT19jR0ZLaF9kMHlQY2d0N0JUQ2xETnhTQVd0b0VnUkF2TGRhMmRNb2FhRm04OXMzbUNGSFd4MHVjYTFLZmZQcnpOUzgtUUNDd0l2QjQtSzBtb1B2YTlCUdIB3wFBVV95cUxQdHlDTDFZU20ta0ZFbm9Ya2IwZF9vcGxQN0c3U1ZSaUZ1TVpZelBhM0diOHBVUUVMQVZFdlVlbTRnamxIOHhJQWV2TWdEeXRFdHNlYl8tT2ZVaWdQUjlBR0duZlFmVHl3S1dEVm5uRFA2VzBfSjNzUGw1aXBYdXpjNHVXS2hvdVJOVGg2NGxmYnp1V1RNT1Y4MTB1blEyWVA5aFhVN0hZOVhtVFRFa29iOER4M3VxbkZhQUl2cktIMDc4UmV6RmFSd1YweEZpU1pfb2x0dXpXY0FWYVMtMlJV?oc=5",
+   "time": "2026-11-29T17:08:13+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "185d770820"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Andrew Follett: Iran's oil export economy faces severe inflation and mounting bailout demands - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOejU4NzlCbVlHLUEtVy1ObFp3R2tKcEZUZXlTUkFfc0Y3TlF6YUxmUndzcDA2TzREeUM5S0dISTFocGxqakRrVzNwYVhabTZjUWRmZFdnNk13S2NxdlVBbFFyMTQ3b3NFRzU3UW1maWZQQWpncVpaYllVQnlhVUp6VnhJYTZ1MkhaTno5eA?oc=5",
+   "time": "2026-11-29T16:05:38+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "9a1218f5ac"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Federal regulators shut down United Fidelity in largest bank failure in nearly three years - WKYC",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRHFQMHZPMEFOQU5Bc20wVUZhajlxNXFPeW1hVkpMMjQybG91MUd3WmhIcGtyNFp1cERkVmZhbFJrX1BaTnlrN29mWVd0eXBDMlBXOW9KLTdxd2pPWl9vdEZfVEd2U21mY3ZQU2NBcG1qenZSbzNFcUJHLU16X21scmE4NnhRV01jQS1lc1gwS0cwa0xuV3dnMEU5WjRIQ190OGk1RW1jcDZ4MjJUVG9TdDkwZXUxQ2tRQmlIY0JKNDRhMUNnckpVY3RLN0N1dFFqSEFGYkMwS2I0UHNpQWIzdGdra0FIdmh4eG1ydjhKOVJwMFB2?oc=5",
+   "time": "2026-11-29T15:38:00+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "55249f6a33"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity Bank Closed in Largest U.S. Bank Failure in Two Years - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UWFFaNjVFN0JLMFRDbHRiV21Kbms4dGFkS2J1dE1oYm9xbWN6SENKU1Z6WUNBR2xwSVZfZ01QaG5ISzNTTEVLRDVneWFhZHZhenEwVkd5dnhxWWhrSFZYMmJheDhIcXpzMG9xWQ?oc=5",
+   "time": "2026-11-29T15:12:14+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "a7694ef905"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Shut Down United Fidelity Bank In Evansville, IN - www.wwbl.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkJGN19jTXdjVVUxaXRHVm51dDZUYmhycC11TzZSVHp6a21LSWRITkcyYkFkbHlCRlRFUDJTamdfcnFzTklRa2VZNERpSWw1OTJrRi1iZGsxYmlXT1JfZWRBaEJpWFpXdFNXVHRHdFhKUk5DSWFHQndqRE9reDNYQXlKdVpoRDVaVGhSUGp3?oc=5",
+   "time": "2026-11-29T15:11:31+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "a1cc889f26"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024 - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWgxZS11dXZ1VEt5dXlIQXRyWnZ1NWJTVmI5TS16eFV2V2ZPbkxlZHQwaDN6TmY4RU5uZ3V0VGdLQ1M4OTVYcXROM2lfVXNVaHc3UV9uMF9kdFRBcTBROVhZdjZ4SFdVVmh5QjRoc0hXMFpwNFhxZ21Vb3dRdlU2TzVmSDlKVUU3RGRoaUJwcDEzWEhlcFpCeUZBXzRWdmM2YnJpSExDUDZnWjRxTmNNMWs5U01DaUhpN183QWw3QzRydw?oc=5",
+   "time": "2026-11-29T15:01:17+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "d9355ee7f9"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Iran's annual inflation rate up to 74.5% in November - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFFybnRwNWtnbVMyU201dHR0a0pJMko2ejZmUld5MWVVRXp6UFM0UXVHamxGODBqcm5jWWFRbk5RamtEV19sWlY2R3h5c2dMVW1jbmR5NDBFUFZFVUs3UG5oNXBLWlBDRzZBSFBhdW5vZ2lQRzVJbHBhM2k5ODJYYldyTmYwb3lCc2RQQXJFMjZOaWVZLVl3TU4yX2I?oc=5",
+   "time": "2026-11-29T14:20:00+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "b6011afdb6"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Iran’s urban inflation hits 74.5%, goods prices more than double - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pNzIzem5MU1dPai1pYXNMOTFWLXowQlJ3cUxMM1hxY0hMUFp4NTFBd2kzSm9mQXp0ZFotRXNCamk2SGtla2N6QmZiUVpSdXRyYkE?oc=5",
+   "time": "2026-11-29T14:01:30+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "4df1536cd7"
   },
   {
    "src": "Investing·economy",
@@ -189,9 +347,9 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Biggest US bank failure in years – How a $5.9B bank collapsed on Black Friday night - The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNE53eWdOS0diZ2NnSzlCYkplc1NYM05zYUdrRWJGZDh2cUZweUJhRTlvdS1Wa1RWRVJYVDNYZ0VjSGg5V0NWekdJRldjVHphZ3FYaklaR05SSzNJVFBEV2NPQkhHNGpFYWRRdGQtWG1COUE1MC1zSnlTX1Z1SWoxVmdrUFNkMXlISjBocUlIRDNvejB3eTAzSWwySkJxaWF5RURHeURqWWFGSFR4VEp1ZHVHcW5CM2FBUF9TQV9YUjlGM29JSVFITnpTTnlNWVBjLUFRQ1paaXbSAd8BQVVfeXFMTThYQlJBSjhQcEJ2Mngzc0hyTjIxbUtkSXBnNlNBUTdsSVVXSmNVU1lxUG15Zng4dkE4aGdKZ2lIQU9tcmhnQy14Z0hHMjk5U2dEOTY1RGZVaTlRcEtqdWZnRV9CT1haYzFTN25rcEpvMzY5bnJVRDhsMVFzeEwwa3N4S3RwSThZOEJrUkdDRDhNTzdCdS1HX0M5aElreThuVkcyT2lFQUVHMXhFQUE2YU1pdVlOalZiU2F0b3lvVXIzRHVtRlZrYUdtNHJ0S0xSdTZQYVBOdGZGdnBXalFCQQ?oc=5",
-   "time": "2026-11-29T07:19:34+00:00",
+   "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - TelegraphHerald.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbm1rUkU3RU1tcHVEZllITlFvNFJsaFN0TUFsWUlsX3VOV2RpS2xKQkItRXJkWEpTOU5STXdlc1pVcUx2Ty1jLTlBdTltR1ZpVVdsUVNOTjZ5TUZ6dkxNdVVFTHNRbzlTRkRGQThqcEVRdTJzY0Z6bTBTcEdvdTRWeWozRVNyaWJZSWFHcE1oSVljX2ZEV1RzZA?oc=5",
+   "time": "2026-11-29T06:30:00+00:00",
    "score": 4,
    "tags": [
     "بحران بانکی"
@@ -199,35 +357,7 @@
    "dirs": [
     "+"
    ],
-   "id": "e0cde61966"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "U.S. United Fidelity Bank Fails... Largest Bank Failure in 2 Years and 7 Months - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SbTFNVmNLMVotYVBqLWhleFhrZkw2aVBLOTc0enFFOWZYTWVwQ3hMY1BJdTdETEJ5SGluOEtZSnlqZ0ZFM2JJN2QxQ210eGx0SFZuQTJkZzd0M1FTR3ZrMkxMc0k?oc=5",
-   "time": "2026-11-29T07:15:50+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "9359f496c9"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "United Fidelity Bank Failure Leaves FDIC Facing $1.83B Cost After $5.9B Collapse - CryptoNinjas",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR1FjLVdmbk1zMW5jWElON1dxM2hZRHBIV3RJY0JOaGVyeWdqUk9RSFZLOF9qSXNLV2RacDJKX2FOU0tvNXdTQmZQRWQyak1pLW54QzRoTXBTQ1ZaSkFNRTg2dURYNko5cC1EWXFZd0dlOVNlUDE3WjE0Yy1TcVhEOHo4dmxXcjVjZVpWa3lONEpjQzkxbGZSRWNUM0Q1SXJaR3FtUE92Zlh4R2hXY2hMOGFWONIBuAFBVV95cUxNenF3THhPeDhta3cwdl81bC1CWEJSQ3VrUDBOUmYwdjRzVHJhWHBzYkxGZUN3ZFhVSV9xUG1YVUxoY3ZET3AyWE9TOVBndTZSM1VBYzdnTUozeDBtSy1sWXhmb0Yxb3dTQl9rS1RSY2VqUF9SZ05ybTQyeS1lbWZMeTdyMktFSmZ0VE1RX1hRb0pxVlZtZ1FCUC1RTVZnQUR3dWhYTUJEb0hWQnRNUEpGdnJBbEVuNnVG?oc=5",
-   "time": "2026-11-29T05:06:54+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "e33f97f267"
+   "id": "d526a2155d"
   },
   {
    "src": "GoogleNews·banks",
@@ -245,20 +375,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "What The United Fidelity Bank Collapse Actually Means For Your Money - ИФЗ РАН",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGpEWjBBYmhERk5KdDgyOUU5T05Pc200aDdDMTJ2Zl9nbjJzS1lFcEtJTk53aGpobDA4NjMyN2w4OTk5S3ZLZ1NrN1hvendHYkt6TG13NHJwWU1ZTkdCdVdLbm9FRXE1Vk12ZEtGMVY4Zk5VYmlEa19ITGhNS29BeA?oc=5",
-   "time": "2026-11-29T05:03:33+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "6253b9329a"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "Dad Will Keep Mom’s $410,000 Nursing Home Fund at One Bank in His Name Alone. When the Bank Fails, FDIC Insurance Will Cover $250,000 of It - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDQ2WnRXNUNvcEJVRUhlSzBBNkpuamxzUnVNckQ5NE91UVpGNXpzMjl2Zkp4cE11RmdId2sxcWx4TmpnbXlHQ0gzLS1vSGNMbkNqeDd0N2tGUVV5NjdPa1JHOUF0d2tiTUFsQ0V2VFloNWhnTllXYkdZTFBTNmhueVZNd2hNaTgy?oc=5",
    "time": "2026-11-29T04:03:00+00:00",
@@ -270,22 +386,6 @@
     "+"
    ],
    "id": "90cb24e3f0"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Black Friday shopping: US shoppers face higher prices as Iran war hits economy - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0JpdEhOblNzTlpfekl2NGJ0SllJaS1sSGRFbmI4UHRJYnFpcnNkWHFfdzhyWk0zNHJRRllucVhyMjhCc1B6QjZ3Uk5YN29DcjNVazl2ZlFKRGdDZ2xBd3AtMGNoT3N1VVR6S0ZmYndNTW9hQU9CWlp5N2tmLVUzSWEwLTZZY1QyTXpqczFZM29KZzRiNzUxbUVySEkyS05udlE2OUlxLUc2SVFHSC1Oa1lxbTM5UVRzZ2ZEeXZIcll3WlXSAdYBQVVfeXFMT092U0gzTEw1cjBVcENIYXp0OHh2NUJPQ1hjeEV0aFcxenF4YzNwaGQwdDE3am5XclZCUW40YzhNUkQteVpjRTl0RjhmMmdpRW1XVWsxeTNlQzljMTBlOWR6VG9oZWFRYVFnbkpaNmpYMTRSbFhPaExzOU0tTUIwV1dEeERWNF9PWmt6cXRYaGkwQTJPTjBVM2txblRUbmQtTWdvWlhsWnlwMnVJX21GalgyVEc4dnFWRV9aYjR5cGhFRmhfNTk2MDNQbndLdVNSRUx1UkgwQQ?oc=5",
-   "time": "2026-11-29T03:51:49+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "3b1758f143"
   },
   {
    "src": "GoogleNews·banks",
@@ -362,28 +462,78 @@
    "id": "9b884d1067"
   },
   {
-   "src": "Investing·commodities",
-   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-   "link": "https://www.investing.com/news/commodities-news/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites-5054416",
-   "time": "2026-11-28T22:48:03+00:00",
-   "score": 2,
+   "src": "GoogleNews·US data",
+   "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’ - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
+   "time": "2026-11-28T23:22:09+00:00",
+   "score": 4,
    "tags": [
-    "ژئوپلیتیک"
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "9ad75eac54"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024 - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFNMakFiaWlRTE51Q1Juc2RsNE1wOGhhckg0dlkwcTdZc0NHREpiZU92LXRGWkNram90Yi13SEhDVjVHVS1tMXdzMWcxdmFnLUFFOVFLb0JNOEhfYkNlaWh2SGVMWDBMZ1VpRGdERmtDcjF6ZVRmZktYU3B1RkRKeDJGTDRPWjlJM1pneGtkLTJKUW1Ic1N5c0JNTHB4NUhYVDhmddIBqgFBVV95cUxPZEVSbVlaemZRMFlWNVliVV9fZXBDLUVhMEdLbGhoZFNQaFN1Wldsd3prQ01ZRmhzdXAwZm9ONWJ4QnoxRGJIcFFjS1NRaUp0QkFjZGI2VThORk9pUzUxekg2UGJ6MFlqMUJxaFc1bGZLSERxakM2RU9ZNXBlQWVNTXAzb1JWQ0FyVUdBclFHUXJFcEJfbEhSWEl4RkRNaWdqQ1dpeFByRXAtZw?oc=5",
+   "time": "2026-11-28T22:28:03+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
    ],
    "dirs": [
     "+"
    ],
-   "id": "7b7333b266"
+   "id": "31909260e8"
   },
   {
-   "src": "MarketWatch",
-   "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-   "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-   "time": "2026-11-29T19:15:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "c3e700b5b5"
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity bank failure news: FDIC says First Citizens bank agrees to assume deposits, assets as feds shut $6B Indiana lender - ABC7 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPV0xRS0MwRWJjYVVjcVRqX2NydkFyM1hsQUx1U0tBR0piZGhlcF9wU1pydFlRdmtTM3ZKQzZuOHBIZS1OQVVlN09acGlGUl9HeGZlQTZ4T28xZy13ZDZuY2lCMTJhLW8xbFI5VFRPdVBzNFNRR1NlcURIWmtjaXdVOUotby1GQ192WXNCSk5GRy1WX2Nxbm1HUUt0bkFmdE92eFBoblk5d1R4QXhzMXdEVmdDVl9pWmE4ODAyU0M0ZUhJTHFvc0djSTlMZXpoNlRVbHNpQ1JSVVY4Nl8yeGxEZ2JWUzN6eFZQZ0lr0gHwAUFVX3lxTE5lNlJRY2Y4U2NnbzB6elUzWnBrQmI1NVZZM3FRQVlvbnRNakhCdXMwNjcyb0NkQUJ4Wk5rX1FPOVU1bDhWNzBOcEV5d1lXdXhfZWlUYzRyRjhpdUQwLUJnTzZpTWZ3TE9xbTJLbzFtbGJwTEJzY185cng5bzl4U011ZUVqeXBZb24ySGw3NFlNdlRydXc4R1duRXR5NGNnRkVuM24ycXJKOVdBVzZHWWliajUwT0xnZy1zekNvWWM4YTV4VGZtNjVLMEtLOXNfLXNjdmh3c1JTOXR2b012RXkzZy1CY2p0eWdiRjFvSl9HMw?oc=5",
+   "time": "2026-11-28T22:09:41+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "b820746c99"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Indiana’s United Fidelity Is Largest U.S. Bank Failure Since 2024 - Ag Bull Trading",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVGhweHVLaXFWcEhEMzZpWEtaN2tRQ3VyYlFiNEJZVlBoaHVvTTk2ZDFPUHVsTnhwN0hEMUR0bjdjOExxMGRzb0tyeGJyWHJ2OUdHYjZlWS1IUUtXdEJHekIzM1g4V05Fa0h5NTNESW1TRDhDb0E1ZzlDa2h4dHVKaUg3UUsxVTZsRE5NQnd2R2o?oc=5",
+   "time": "2026-11-28T22:02:53+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "ac56a62239"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "US Military Strikes Merchant Ship Attempting to Breach Iran Blockade in Gulf of Oman - Kyiv Post",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DdlRrT0hUSm9ScE5GeHNxc0dUM1ZheWlsWXE1a2VXU1YwNDctY0NQcUxKYm9wUkxtSS1kLW9ZWlFKVm02dWxHX0lEOA?oc=5",
+   "time": "2026-11-28T21:28:28+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f90fdad327"
   },
   {
    "src": "GoogleNews·banks",
@@ -412,6 +562,22 @@
     "+"
    ],
    "id": "202d3aaf01"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Inflation has eased, but tariffs continue to impact everyday goods, expert weighs in - WUSA9",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOWlCU0FnLW9nWGVlMkJTcnUwUFRadnR0N3Zwbl9ZbnZGbkRsRDR0Z2szRFgtcEVUWTBhRFl6Y2g3c1Y5Nk1vdEd3TDhuZWFWb0JacEtPbEdfaDhQWVd0SmxjQWtveEJ2SEcxQ3JzeFhoeWl0M3pfUVlJWnM0dHRad1BnX2dyYkxjWFg2MWFEQnRPZWxoTzc1QTNyN2VrYjN0NjhBUWstT3JXaUpsd05maGxTejBuelZjd1h3MjBuMmRuWFlaeWZMR0JrdTRJR2taTk10TGhnWEdlLXkxaWk3WGNNTVotY2F0V1hjdw?oc=5",
+   "time": "2026-11-29T20:46:00+00:00",
+   "score": 3,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "c4562e7f5c"
   },
   {
    "src": "GoogleNews·gold",
@@ -444,22 +610,6 @@
     "+"
    ],
    "id": "e1d014262a"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Thanksgiving Inflation Bites as US Debt Burden Rises and China’s Gold Buying Counters Western Selling - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1RudkNEa2czUkx2TFVpVkhqcGxLSnRWNms5LWE1Zy1TR0g0dDR2T0tlMXVlakIyLXVPaVlZT2p6a2R6aHFwZDFtcUw3Sk5VeFFSY2FKWWYtN3lGSG1tclNYcW5Pek5Dcms4RFhiRFJrcGtMMk9CSUdUeXB5MTREd0tEd0ZWOEJxbDE1VjZZbElEZ3FVbVhnMV93WkRfemF5c0RIRGF5MC0xc1RhTHE2VWhXYVZtLXZEbEhheWtlLVlfMVpDb2lrR2pVX0E1bEExMXNTM3pqZmFZbHUyaE9N?oc=5",
-   "time": "2026-11-29T12:57:27+00:00",
-   "score": 3,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "89204797ee"
   },
   {
    "src": "GoogleNews·gold",
@@ -623,36 +773,6 @@
   },
   {
    "src": "GoogleNews·US data",
-   "title": "Tron slips with US tariff proposals and inflation in focus for global risk context - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMlFCaThDekZQRkprbkxZQ0Vtbzd4Q2w1TU1UbjFFc3h2R1VWVjZzSXUycEc2N2JZYlI1WDFHMUpkUEJxbVFxNjlncktJZjFYTGZYdC1QVFFDLW9ZaEk2LW5xazNOMmZQbW9GejFob2JrQTRTeElEVEh3ZEpvT1lCR2t0OEptVk1GdW1GWEZmOUY?oc=5",
-   "time": "2026-11-28T22:02:22+00:00",
-   "score": 3,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "aaec637f84"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "BPI economist sees tamer Nov. inflation - Daily Tribune",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42ZjRRNkctd3RyYXBvVU5fQlptOW40bENib0NOOHhWVE95WE1QSjRpZHJqQ2h0WXZMOE1mUWo3TmxhdU5xcmZMLVJWeVZJRWtBaGZULThYa3o0UGlVQnhXUDhySXdzV1QwMV9qT0hTd2J4MDNRWTc0cVcwN20?oc=5",
-   "time": "2026-11-29T20:26:59+00:00",
-   "score": 2,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "c724b9b35f"
-  },
-  {
-   "src": "GoogleNews·US data",
    "title": "BOE’s Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are - WSJ",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2pwMGFrdlZwVnNHTFdvQldXRlRYeUF2bEJLTlJIdGxmOWdHTmN5eEk1MUZsdEFac0I5MFlCaUpUR3BqejZyVXc5WmlWd0N1YUNFZkpWTWRzaF9idVY2YWNnLWhYZ2VJX1kyOGd0TlgwcjNsVWFSME1ZM3U5ZG9UWWNFRHNkaWZVYnZJcGRCTkxEeEhQVnJpdXl5RVZUMGM5UkQ0SGd6RTVaSzBrMmF3azhTalBmVFdqMDJiTUFtY0pHOXRlM2c?oc=5",
    "time": "2026-11-29T19:32:34+00:00",
@@ -664,20 +784,6 @@
     "?"
    ],
    "id": "c583a8bf4e"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "CPI (M) Organises Public Meetings at Sitanagar and Kalighat in Diglipur - Andaman Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeXFCbm5qTHV5aUxMLVhMVEloWDM3SE5KQkdRNGZTRFRyUzZ2T00zUklWZlZ1STRIa2x6amZLVFU1RlVYT0lnVDdjdGlIYUR4eG93eVdvNGxZR3hVaUFXVGVvb3Z6TURRTXRKQjE1TE12TjlOX2xJckpaYzNveFpDZXE1eVhERENxNEZMZlBCSnJZQXBKamdsTVJScm1EXzhr?oc=5",
-   "time": "2026-11-29T19:28:50+00:00",
-   "score": 2,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "a8165425ab"
   },
   {
    "src": "GoogleNews·Fed",
@@ -712,140 +818,210 @@
    "title": "Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week - Barron's",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTFY0eHRxeEp6VzJTRFNSUWhlWVpGcFBGdElUSjV0S1VnelY0bk4zb1JISFQ3OWdPeHRhU0Q3cjZpNFdHaUlTWk9QcjdBQmQ4cnZnOEpJV1hxdjk3QW8zSVN6RURGVXdRSmVyc1hOMFhxaWV6SGU3LUJEcU1FTXdLSXBmeEZnSnp5U21wWkwxYXRrRGxacDhyRW5VUWxuMC0xZ0dEc1dLMWJTRUNiYk9DcVp6NUxWYTdBOFRR?oc=5",
    "time": "2026-11-29T19:00:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "f20dc08697"
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "e964fdb7dd"
   },
   {
-   "src": "MarketWatch",
-   "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-   "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-   "time": "2026-11-29T16:01:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "cd4b903491"
+   "src": "GoogleNews·US data",
+   "title": "Inflation Slides in France, Spain on Declining Fuel Prices - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGpEN2JPdlI4eGUzUDcwbkJ4WTZRVEFTeldXU0lkWkwzZkFpOVE1QWxrcEhRRTM3c2t3aTc0OHdkT3daTTd1UTRQZzJpcE15algtU085UTdSWk5UY2xYdUlkRm5mWHFCRWpTV0U5ckMzYmljaDBCR2h3XzdITGJnUUcwVHUtdWJPMnlhS3l6YURldw?oc=5",
+   "time": "2026-11-29T18:36:42+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "a6290e66f4"
   },
   {
-   "src": "MarketWatch",
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-   "time": "2026-11-29T15:45:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "1a739e54a7"
+   "src": "GoogleNews·US data",
+   "title": "Poll: November inflation seen cooling to 7.6% - Inquirer.net",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXZvYjN5eUFnQnNZNDNwX2dyYnlaZ0JsUzZCeGtFQ0xZZFFPS1V3VkNiX19GNjh3M1hKMVdhM3ZlYXdoR1JSNFRNSTdMaHFzY21DcFpodk1kWEJHVFMxdDZCbzVfSmVLamNad1hSMEF6bU1DVGRWRTNzVTZ0Y0kxdHB6MnBCY1nSAYwBQVVfeXFMTzFEMnBlSEo1Z2NUSjZLMVJ6Yl9sTjVwTEVpYjJuVGl5TVVhQXlVVHJKQmxxR0hUU2pjWmJHRnNpX2llMi1KWGdieVhSNlVLREdwUWlNN3FQVGc1dTUyQ2hhWFVGMkQxNVJpTGJZWGFzV3h6WlVEYmpwcnJOaktBOW5jTElRN1JHZzlpWGg?oc=5",
+   "time": "2026-11-29T18:18:00+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "ebc10fbe49"
   },
   {
-   "src": "MarketWatch",
-   "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-   "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-   "time": "2026-11-29T15:15:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "33f7a9ed76"
+   "src": "GoogleNews·US data",
+   "title": "Online Black Friday sales beat expectations as shoppers spend $13.1 billion amid inflation - WXLV",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNemJiVkUtQkxEWEFkR3d0TTd6M1RnZUl6U1V5Z1hOUWtQV2paN3JXRHp3TUNrWXN4UG0wRHEzT1oxbVRfTlFNbXFIbnk2YXdOR0hTZ3J5Q1FQVXd2QldROFJlcVFYX3MxRGFZNk1kSkNBc3F4dmM1V0tuMWQ2anpwVkliQzBuLUNLMW03N0lETDZDd01pVExQXzNaRFVjUVFiRHJpMnNIenhUazlVTU1qdHllQllPeDd0RGpWaU1kU1poOTlJZ3JWdFRVWURYWjhLTXF0dnhSdG53T1JoQ0JDMnBUUkxLcl9SUHh2andmbDhLWlhiVmhwUHU2Tm5pd2RaRzZnWEE3dzIxTDNrSVhTMmtfWUIzNjdabksxdnV2YkFSN29EenZIUWNtWlAtZjFIeGVUVnlR?oc=5",
+   "time": "2026-11-29T18:17:04+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "bf9a0d20bd"
   },
   {
-   "src": "MarketWatch",
-   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "time": "2026-11-29T14:37:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "f2bdd340f9"
+   "src": "GoogleNews·US data",
+   "title": "Biz confidence plunges at -22% as skyrocketing inflation pummels Phl firms - Daily Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDBtNHhjN1E4bjNUSXN1cHBNYzQ3OEI1WkJHMTJMQ0RNZE15cXo4Y2NsR0FvMUh3SkdSN1FGUEx2RzhiMHZxZ3d2T2d1WEtwV0YzOUF2NkwtblEzRzlDaTczaG93RUZiTFBhMU9jWHBqOHZVM0toaVZJV1BMcXBlTEM4YVJJWlkxa3MxdTRVX1lacllYUHVGX3EzNE1tZXFURWRiVzc3N0xqQQ?oc=5",
+   "time": "2026-11-29T18:03:22+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "d95b4a5958"
   },
   {
-   "src": "Investing·economy",
-   "title": "Volatile stock market confronts jobs data, rate view as next tests",
-   "link": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510",
-   "time": "2026-11-29T14:00:18+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "a302f4eab2"
+   "src": "GoogleNews·US data",
+   "title": "BBS to digitise inflation data collection from Jan - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc1E5RnBZM3hLeGpOOWkzdkxDajIwZ2JUbXZnMHRfLVhvWXhRTjhrM2t5bUFEdXFlbTNQMXpvdXdlTS1SMHE4cThwdzJ4NUFiYUtGN3ZrNVY0d0xNazl2X2RkSWI2Sk0yYlg1eVpZV0lfYnJyZVZSVkFvWG81ZTdMSm1ZV1pobFdyVGltUTlJM1JrOFlVdDZHamtxSUotNFEyc1dJbDhfV3pWclhpOHVPd0Nn0gG-AUFVX3lxTFB4aXJYWnpyeFFlOW0yU2Q5Yk9LbWNobklhSFBrQVZhX1BzR0QwSE1EMW5pYVpPU3J5dUgyWVNZUVk4UVhYRjNZb0pxZS1qOWctb3lJU3dSWW1CeWRXNWl6QkJiWEhvT3dSOU03dVVVQ1ZiTFhZYlduV1FydnE2eWVNeXRUZm5mMkFuTHhvUmxlalN1QTlaMnUycUMyN0Y0WGVnMmhXZkVaaHR2ZlpzNThGcTFuYlJ1bFNSa2prcnc?oc=5",
+   "time": "2026-11-29T18:01:20+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "de57e99a51"
   },
   {
-   "src": "MarketWatch",
-   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-   "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-   "time": "2026-11-29T14:00:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "32741e9493"
+   "src": "GoogleNews·US data",
+   "title": "Is crushing inflation Modi government’s way of honouring women?: Congress - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM200SkFPNjQ0cEFZTTc2OS1GcXpmVm80VWxnWTdqY0YxTVE0bEpldk9hRUlHTFRDVXhyZl9ueldGMVFHYVBlZjRsaFNfRC1xckRUQTE0TkQzM2FiWDAxcko3LUNrUWJKRFIxN2FvTERGUmRScTVQUUpSdlpUbTRKRXNYTklZSmJYNVZQOTVjYUFjTWs0S1c5eVdRVTBXdTNXQWJ6Uk5RRkRDcFdzbU9fTW5PY0FZOUNOVGNScllsVkJmUGVfUjFJMtIBzwFBVV95cUxNRnVwZUJONEd6N3UweXR3R1Y1MVJTX0dYNkJSQVZuVDA5OTR4bF9NanRzX0JqVl80Y3R4OWVoVlVkN0FRelJiblc3eExCV3plMHZPTnZwcEVNTG1BU1pXMnI3Z1E1dE5EYzVmV1E5U3dxaUNPRjZNekJiaXROWVlrdjZrX093NTdLZ29jZnBOUlhzbnVmV2N1X05zdV9pZkplZjdHMVJnVWtQVUxVTzJsNS03Tm9iMnNXbzVyWmlhMnlPUWk2QmdMWVBVeF92eUU?oc=5",
+   "time": "2026-11-29T17:34:29+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "58a68f07c2"
   },
   {
-   "src": "MarketWatch",
-   "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
-   "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-   "time": "2026-11-29T13:34:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "efa0d3a6e2"
+   "src": "GoogleNews·Fed",
+   "title": "US Fed enters quiet period as policymakers see inflation broadening - www.thenationalnews.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
+   "time": "2026-11-29T17:27:54+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "ba4075fb3d"
   },
   {
-   "src": "Investing·economy",
-   "title": "Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports",
-   "link": "https://www.investing.com/news/economy-news/democrats-target-grats-tax-loophole-favored-by-us-tech-billionaires-ft-reports-5054505",
-   "time": "2026-11-29T12:52:19+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "70fd9bd0ef"
+   "src": "GoogleNews·US data",
+   "title": "Inflation tops RBI band as ministry flags festive-season pressure - food.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeVRfY0J5ODJicXVWTVRVVkhvVjBFckh5UUNIN3ZVa3NtODdZYUhaeEpKUS1STjUycVQzMFZmc05hRXRBR1NaZUJCQ3ZwalpIanhuNmtfb05ySWlpSDV6MUVEMl9LcFh1QXBNNzJWcEdla3k2Z0dkWExnTENrUUtwMU9ZdThtOURKamp4eEVsb0pzUkdWNzFpclM3eV9pUVpQbXphV2Q4NE1JWEFETVJrWlpIaHd4YTk1UFU1alNMNnJId2loTmQtSnpKVmNCUjl3UW9z?oc=5",
+   "time": "2026-11-29T17:06:09+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "620cf997f9"
   },
   {
-   "src": "MarketWatch",
-   "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-   "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
-   "time": "2026-11-29T12:36:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "8254368c46"
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve Nears December Meeting With Rate Increase Almost Fully Priced - kalkine.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWRrVUdGaWhDdGVXUVgtV0FJQl9aRi12QVkwYVFLN3ZYc05DMk9EYWR2VEZHei05bHJhcnVkRlVqbDhodXNxZV9yYlBFUnhTa1pnbU5sYVRqLUUtYUhKTEstRTZZS1poOUdIa1p3bU5jRTBhd01aMXQzMW85aVhjNC1XWEt6YjdrdEkyUGtSWXM5QWdGTFRpdkZOTlVGTTIwYWhsX2NKNEQwSlJ1OHRMbVgzQTU2UQ?oc=5",
+   "time": "2026-11-29T17:04:00+00:00",
+   "score": 2,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "1e03e4ffbc"
   },
   {
-   "src": "MarketWatch",
-   "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-   "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-   "time": "2026-11-29T12:26:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "563846a73f"
+   "src": "GoogleNews·US data",
+   "title": "Bitcoin Price Rebounds Towards $60,000 as Investors Await US Jobs Report - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iWDJ2WGF4SmwwTTQ4Yk50S19qZ25pNTdvNGRaQnBDaHpkZDY1UkFNQUlaYW43YVZjVmRSdEQyZmxlMHhGZDJrczFsbHhKcWpQb25jYllvS2x0d2JBTTUyZnd3bUp0RTdXQlVueF90QjlPTWNsZDZEZ1FhZw?oc=5",
+   "time": "2026-11-29T16:59:07+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "301651f5ae"
   },
   {
-   "src": "Investing·economy",
-   "title": "OPEC+ agrees in principle to keep oil quotas unchanged in Q1 2027 - Bloomberg",
-   "link": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
-   "time": "2026-11-29T10:37:24+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "bc34ae9016"
+   "src": "GoogleNews·Fed",
+   "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+   "time": "2026-11-29T16:54:14+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "a1188fbcb3"
   },
   {
-   "src": "Investing·economy",
-   "title": "Pakistan deploys troops to Saudi Arabia as regional security concerns mount",
-   "link": "https://www.investing.com/news/economy-news/pakistan-deploys-troops-to-saudi-arabia-as-regional-security-concerns-mount-5054496",
-   "time": "2026-11-29T09:24:05+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "c6eaacb51a"
+   "src": "GoogleNews·US data",
+   "title": "CPI | OpenAI Accuses Apple of Trade-Secret Theft as AI Rivalry Escalates - PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUG4xcFVTU0taY1dnUTlQUzdFQTJQUmE0alQyOURMSndFbG55cU9VMm5RWTFneFppOWVfV2h4c1QtRUJnanZaVFVObjBWeHA2b053QlMxVUFxQUhKdEpNTXh0RkFGaU9RbkRJMllXeUJDdGl1VTg0OFNYRTZKcXVob0R3VFZwTWk1ODA0elFyZk81azdLZGxPanp4U2QzclJnNEE?oc=5",
+   "time": "2026-11-29T16:51:25+00:00",
+   "score": 2,
+   "tags": [
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "d4d5bc0d08"
   },
   {
-   "src": "Investing·economy",
-   "title": "China renews Taiwan reunification push following local election results",
-   "link": "https://www.investing.com/news/economy-news/china-renews-taiwan-reunification-push-following-local-election-results-5054482",
-   "time": "2026-11-29T03:13:20+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "3bd91ddefd"
+   "src": "GoogleNews·US data",
+   "title": "RBI Rate Hike: SBI Sees Repo Rate Rising 50 Bps To 6% In December - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTW0tVlIxM09hNkhnZWJGUFVIdVRka1I2c3UxRDhnSzVpZVF3Y1RCdkNfbGdJRHV6bzNLT29UVmZnUjJicl80elBMOVJOU2hON1l2emVnRjVnclZBNkgzWHR0WXM0UVRtcTZmWW1yaVZqRGFnWi1BcUhIMllDcjBqUXcxMlhUd3R5cmFnWmxTeDlVYzhjZVRPb2V6MGVFZTNKdmtoSmIyYzlhNmttQlU1ek1yMWlDZmJwc3VCbA?oc=5",
+   "time": "2026-11-29T16:31:00+00:00",
+   "score": 2,
+   "tags": [
+    "سیاست پولی انقباضی"
+   ],
+   "dirs": [
+    "-"
+   ],
+   "id": "5a989ace9b"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Inflation likely hit 7.6% in November - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd2RSbDVCS2x0UHJQT3RqaWVfeENYMi04SlNtWXAtQUpHWnJOREFLSkRPM1hqRWhkUGJPQWpiVWhPYWxfd09XeDJQZVBxZ1YzTGFQVXV2MVRpcXJ0aUgteHBIQ0RLZ2Z5ckRQSmZOTEJCOW5kTjkxUF9ZdE5WZmhQQVEyQ3NsbkpHeF9BQk5FRUMxTWQ4S092ajJuTTJtc0xpTi1xOGE1UdIBrAFBVV95cUxNb2lZMUlKQTNWRWVsX0dGSzBoZ0FqMFlkNldSano0bGxjWlJUa3VzVERNeU9jMnFWUXc3X3ZUYVFHOFBnVWJJVFVZUVFjNmpCcVpfWnZTa0cwem9MekNwSTZzRDZOUVBCbXcwVmtuV2plR2NRNnVJTWlxTWY1V0drcndVMnJCZDVicVU2aFpVRUl5ZHYyaEt0VmNHUERoa1hYM3dyVW8xenBvcmpE?oc=5",
+   "time": "2026-11-29T16:30:00+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "7ce63ef72b"
   },
   {
    "src": "GoogleNews·US data",
@@ -877,9 +1053,9 @@
   },
   {
    "src": "GoogleNews·US data",
-   "title": "Investors brace for US payrolls, Opec+ and Australian GDP - National Business Review",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVlQZ2w4Y1gxU2tsUjVLWjhvcVlLVDgzb25PNDdVQXhkdDZhX3ZwRlpIREgtREtJNHNJME0zMTNvTE5WQW1udkxEOXRpSVhjSG1pNFBqTV9wWlV0dE1UVWtMR1J4d3A3RW1mM2hoNGV3SzNJcFJEZmVOdWJfRko1VFdiOEJPSW5ZdGJvUzZxZ1BnMk56U3lGNQ?oc=5",
-   "time": "2026-11-29T16:00:04+00:00",
+   "title": "Stocks to move sideways ahead of inflation report - Philstar.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR3dJQkxqTy1Da09PVFZEZklIWVJNY0JxYW5hQU1iS2NWSmctelg0Sy1MWUFYTFB2N2lqNTRsMXctV3FUNDM4bWE2cC1tbTRGMkRLWG1CR1hKTUdxdy1FWTRjRWdpSXczQ1g2T0xiQUhuZ0E2R3BYSTR4OUItVTFLcW5wbGlvZmRZUDMyM0lKbjJ6Y3NUaHByNkl1elTSAaMBQVVfeXFMUFVSeHU5U0ptZE02eGpVM3NheUxka3QxdUhxWk13Ty1xOE9SWjIxRnNSOFRNdE43cF9fYjhnNHNJeDcyYk5zNXNMQWFQNllRWmd5REY5TGNxeFpmaHI2am9oQmlGMGhjbTRRSllxSW5OZ2pyRWpKT1A2bzR5dEhwcHgwS3NjZWtHSTFvSHh2cUZGRmczazBjV0oxWnVkVmpVQ2VXUQ?oc=5",
+   "time": "2026-11-29T16:00:00+00:00",
    "score": 2,
    "tags": [
     "دادهٔ اقتصادی آمریکا"
@@ -887,7 +1063,119 @@
    "dirs": [
     "?"
    ],
-   "id": "752e60de15"
+   "id": "a7db3357b5"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Core CPI Explained: Formula, Shelter Lag & Headline Gap - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OT3dpanVwOVpKWFVXd2pxMUQ0bzhPSlBjbWhVLXJVb3NxTzh4c1ZTSVRfazBvU3dzWF9xZ3JBaFdrSXFVcjR6Tg?oc=5",
+   "time": "2026-11-29T15:40:47+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "26646bcb20"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Payrolls (NFP), Beveridge Curve & Sahm Rule Explained - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3BPblBnbjAtTkQ2b0pxTEdXSmN6SDN5OHlGa2ZfYkk0QzFSLXZYSDZ6TlRDUzFKUW5CTjJjMVdWWi1PaTZqdlNyRVNydnpscEk4aThCdEpPSF9YeEZReGdrR2oxMmFYLVVNcTIwOXg3bEhNaFRzclFuZUFmSFVUTERZSGZOTHBvdlROWmxNTnM4a19GMDVj?oc=5",
+   "time": "2026-11-29T15:40:37+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "85aa54eb10"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Shaheen and Three Others Resign From CPI(ML) Liberation, AISA, Allege Islamophobia and Misogyny - The Observer Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRG40NWduMkU1T2NqUk5RRTFhaDQzdFdIQ25NbU1ScUhMNUJwSVdlOGdOTy1WbXVNa09jUkZhcWg1ZXk0RndjQmk1TktBNTZ4bXBTRW50UVc4YUpGTXJORjRxaF9PYVRiZkN2NVEwSEN5cHRYREZSNWFCdmNHVkRUbWFyaU9QcjNhTi1sMEI2eFdIOTFrSUt0TkE1WldJMmk1QkNIYVc2dS0zQ0ZLYmlnOF9HVzhidjJwcXF4bg?oc=5",
+   "time": "2026-11-29T15:38:46+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "341add4079"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Istanbul workers protest rising prices as Turkish inflation hits 30% - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0psTXViSDFIZzRrcVlfVG1zaXlQZjVQS1JQd1p5dVRWbGhxOGNneVNmZTdPRzd3UU5NdXk2VVFNTFRLQXFGSjRYWnNnQlFJcXcyNmEySUw1ejVaSXVwMV9QSTBYeEEwUWZlX2dpelhaXzdMajJtNERCRGtXV0h6d0pZdmlnM1F2cWxwZ2VhNVV0R2ZZNGdERnR5OA?oc=5",
+   "time": "2026-11-29T15:33:35+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "69afb235d1"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "The November Jobs Report May Hand The Market A Big Surprise - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU1k1N0RnbzlONm5zS19sbGNMSUR1WFhkcWlTbHJWRnFicWRscVBPMkdTSVpTdzJHMzZUdTdIcWUydjRmRFZ6THZSZVlwa0tNMzNRQTZBejJaUGFqQmc4eDlVWXk4UkRzaW9Oenp0MWhhc1NvZHFhSDNoMlFwOHJGVWdVX25pU2ZjVWNHY0ZMbXRyUGpZ?oc=5",
+   "time": "2026-11-29T15:00:00+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "e9b66996fe"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "How Refugee Inflows Are Reshaping Jobs, Inflation and Public Finances Across the Middle East - Devdiscourse",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0pma3VPYVhMNjVlc3RFa29ONmRicjJyZ0djS0ZPUFBtUEl5SVI3aEdGdTZHcW1HNHFRRnZ4OGtGOExRVWNfYy1Ea1VGVkNFbXpTOGVtVUpiZnNlSXFIQUU5akE2QnBzY2Rhdjc1bzVBY0pPQU9CR2FqZDBmOGE3UGlwMGpRUVRlQUdKNHZaMENPY192Tk1iRmtkRGxOamdrU0JWYUdRYlphOFhibl9MZThaNEllZTg0RS1XVklKaUZnc2lVRW1GeDI4NnAya1dHZ29RWXg5NHEyQdIB3wFBVV95cUxOTVBTV1E3ZzJjNzd2dzNneTBOajlSbzh6TGZ0SktKVS1MdDNKZUNIN3QzR2VjZDVackJuQkI1UVNzMW1TdC1kajB5bl96SnV2OGtOcVVKZXhDd3FRMktJQXVDVW1ITGtsNUxJbGdiNG9rYTRGODVJSlJZRTF2Mlo0UFU4WnBiQVJlQjU3dDV4ZE15WHZWZUcxbjN4OHZsS1ZvY25BSDB2b3BqZzZXcElGTjlsbFpkOXpMVGNQcVE2YmJ3M1VBXzd1OW8zTTNMMVNIUGxqMmJoMjNncDJLcG1r?oc=5",
+   "time": "2026-11-29T14:49:49+00:00",
+   "score": 2,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "1ee3f99b26"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
+   "time": "2026-11-29T14:05:27+00:00",
+   "score": 2,
+   "tags": [
+    "سیاست پولی انقباضی"
+   ],
+   "dirs": [
+    "-"
+   ],
+   "id": "e538c97545"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUV5SHVqTkd5WmZyakgxOVFpQ21HdndRVVc0NGtwSDhzaGxXWG1vUkEtV0dKSG91WDlPRm9odHRQenFLQUJHYnBuTEt6T2VXaHgwa3VMX0N4cm1SNHpJbmZTMV9TRXhzTHc1VHlyZTZITFpFWUdlbVNLaWdxRGJ3NVZXbTJ5S05obzZmd3RxZDI0NGdRaGFnQXdhNUZSX19KUWhwYjNwY1FJSXZEZVFRam56Ylplb0HSAbwBQVVfeXFMUHJ2b0lacmFTNWJrQXotWkdSVlVrVUxlZkRLZkxxOEtoSldqZlNnSlZ2YVN0MjBmN2ZUZWs4bmlMa2xBYkpiLTg2TU00cHczdjV5cUJUYmhwbmNCT1pzSjl1MkVHa2MyaEJSblBJd2ZEdTBGMkZsN2pIeTNvRmN4eXJYZVpfbHJIU0J5NGN6U2tQV3hNTVZuSndKTHpidnkzd3RVeGNXV2tOSmN5OGhacExkbFJkSzFScmZCRzE?oc=5",
+   "time": "2026-11-29T13:52:14+00:00",
+   "score": 2,
+   "tags": [
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "a1240db26a"
   }
  ],
  "calendar": [
@@ -1110,8 +1398,8 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (85)",
-  "GoogleNews·Fed": "ok (50)",
-  "GoogleNews·banks": "ok (100)",
+  "GoogleNews·Fed": "ok (27)",
+  "GoogleNews·banks": "ok (71)",
   "GoogleNews·geopolitics": "ok (30)",
   "GoogleNews·US data": "ok (100)",
   "ForexLive": "ok (25)",
