@@ -481,6 +481,7 @@ HELP = """<b>🤖 دستیار طلا</b>
 /alert دلار بالای 120000
 /move 1.5 — هشدار حرکت تند بیش از ۱٫۵٪
 /alerts — لیست هشدارها   /del 2 — حذف هشدار ۲
+/users — کاربران ربات (فقط مدیر)
 (قیمت‌ها هر دقیقه چک می‌شوند)"""
 
 
@@ -503,16 +504,48 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
         r = requests.get(f"{API}/getUpdates", params={"offset": st.get("offset", 0) + 1, "timeout": wait}, timeout=wait + 15).json()
     except Exception as e:
         print("getUpdates failed", e); return
-    owner = os.environ.get("TELEGRAM_CHAT_ID")
     for u in r.get("result", []):
         st["offset"] = u["update_id"]
         msg = u.get("message") or {}
         cid, text = msg.get("chat", {}).get("id"), (msg.get("text") or "").strip()
         if not cid: continue
-        if owner and str(cid) != str(owner): continue
         if not st["chat_ids"]:
             st["chat_ids"] = [cid]  # first person to message the bot becomes the owner
-        if cid not in st["chat_ids"]: continue
+        own = st["chat_ids"][0]
+        if cid not in st["chat_ids"]:
+            u = msg.get("from", {})
+            name = " ".join(x for x in (u.get("first_name"), u.get("last_name")) if x) or "بدون نام"
+            pend = st.setdefault("pending", {})
+            if str(cid) not in pend:
+                pend[str(cid)] = name
+                send(st, f"👤 <b>{html_escape(name)}</b>" + (f" (@{u['username']})" if u.get("username") else "")
+                         + f" می‌خواهد پیام‌های ربات را دریافت کند.\nبرای تأیید: <code>/approve {cid}</code>\nبرای رد: <code>/deny {cid}</code>", own)
+                send(st, "درخواست شما برای مدیر ربات فرستاده شد؛ بعد از تأیید، پیام‌ها برایتان می‌آید.", cid)
+            continue
+        if text.startswith(("/approve", "/deny", "/users", "/remove")) and cid != own:
+            send(st, "این دستور فقط برای مدیر ربات است.", cid); continue
+        if text.startswith("/approve"):
+            try:
+                nid = int(text.split()[1]); st["chat_ids"].append(nid) if nid not in st["chat_ids"] else None
+                nm = st.get("pending", {}).pop(str(nid), str(nid)); st.setdefault("names", {})[str(nid)] = nm
+                send(st, f"✅ {html_escape(nm)} اضافه شد.", own); send(st, "✅ تأیید شدید. از این به بعد همهٔ اخبار، هشدارها و تحلیل‌ها برایتان می‌آید.\n\n" + HELP, nid)
+            except Exception: send(st, "مثال: /approve 123456", own)
+            continue
+        if text.startswith("/deny"):
+            try:
+                nid = text.split()[1]; st.get("pending", {}).pop(nid, None); send(st, "رد شد.", own)
+            except Exception: pass
+            continue
+        if text.startswith("/users"):
+            names = st.get("names", {})
+            send(st, "👥 کاربران:\n" + "\n".join(f"{'👑' if c == own else '•'} {html_escape(names.get(str(c), 'شما' if c == own else str(c)))} <code>{c}</code>" for c in st["chat_ids"]), own)
+            continue
+        if text.startswith("/remove"):
+            try:
+                rid = int(text.split()[1])
+                if rid != own and rid in st["chat_ids"]: st["chat_ids"].remove(rid); send(st, "حذف شد.", own)
+            except Exception: send(st, "مثال: /remove 123456", own)
+            continue
         if text.startswith("/price"): send(st, price_text(snap), cid)
         elif text.startswith("/signal"): send(st, signal_text(sig, snap) if sig else "سیگنال هنوز آماده نیست.", cid)
         elif text.startswith("/report"): send(st, report_fn(), cid)
