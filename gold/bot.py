@@ -277,8 +277,9 @@ def market_ctx(snap, sig=None):
 def chart_line(snap):
     c = load_json("chart.json")
     if not c: return ""
-    st = "باز" if snap and snap.get("market_open") else "بسته"
-    return (f"📈 انس ${c['last']:,.1f} ({c.get('chg_day', 0):+.2f}% امروز) · روند {c.get('trend15')} · RSI {c.get('rsi15')} · "
+    op = bool(snap and snap.get("market_open"))
+    st = "باز" if op else "بسته (اعداد مربوط به آخرین روز معاملاتی)"
+    return (f"📈 انس ${c['last']:,.1f} ({c.get('chg_day', 0):+.2f}% {'امروز' if op else 'آخرین روز'}) · روند {c.get('trend15')} · RSI {c.get('rsi15')} · "
             f"حمایت ${c.get('S1', 0):,.0f} · مقاومت ${c.get('R1', 0):,.0f} · بازار {st}")
 
 
