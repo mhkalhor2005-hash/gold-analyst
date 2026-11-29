@@ -7,8 +7,8 @@ import re
 
 import requests
 
-URL = "https://models.github.ai/inference/chat/completions"
-MODELS = ["openai/gpt-4.1", "openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
+ENDPOINTS = [("https://models.github.ai/inference/chat/completions", ["openai/gpt-4.1", "openai/gpt-4.1-mini", "openai/gpt-4o-mini"]),
+             ("https://models.inference.ai.azure.com/chat/completions", ["gpt-4o", "gpt-4o-mini"])]
 
 SYSTEM = """تو تحلیلگر ارشد بازار طلا هستی و برای یک خریدار و فروشندهٔ طلای فیزیکی در ایران کار می‌کنی.
 همیشه فقط فارسی روان بنویس. صادق باش: اگر اثر خبر نامشخص یا کم است، همین را بگو. عدد یا رویداد از خودت نساز.
@@ -21,13 +21,15 @@ def chat(messages, max_tokens=600, json_mode=False):
     tok = os.environ.get("GITHUB_TOKEN")
     if not tok:
         return None
-    for m in MODELS:
+    for url, models in ENDPOINTS:
+      for m in models:
         body = {"model": m, "messages": messages, "max_tokens": max_tokens, "temperature": 0.3}
         if json_mode:
             body["response_format"] = {"type": "json_object"}
         try:
-            r = requests.post(URL, headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
-                              json=body, timeout=60)
+            r = requests.post(url, headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json",
+                                            "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
+                              json=body, timeout=60, allow_redirects=False)
             if r.status_code == 200:
                 return r.json()["choices"][0]["message"]["content"]
             print("llm", m, r.status_code, r.text[:200])
