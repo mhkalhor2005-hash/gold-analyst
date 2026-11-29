@@ -4,7 +4,7 @@ on:
     - cron: "*/30 * * * *"   # backup: restarts the chain if it ever breaks
   workflow_dispatch:
 concurrency: { group: gold-tick, cancel-in-progress: false }
-permissions: { contents: write, actions: write }
+permissions: { contents: write, actions: write, models: read }
 jobs:
   tick:
     runs-on: ubuntu-latest

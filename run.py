@@ -71,6 +71,10 @@ def probe():
     """Diagnostics: which sources work from this runner."""
     from gold import news
     print("TRANSLATE", bot.translate("Small US bank closed by regulators, FDIC named receiver"))
+    from gold import llm
+    print("LLM", llm.chat([{"role": "user", "content": "در یک جمله: کاهش نرخ بهره فدرال رزرو چه اثری بر طلا دارد؟"}], 100))
+    it = {"title": "Fed's Waller says December rate cut is appropriate - Reuters", "link": "https://www.forexlive.com/", "src": "test", "time": None}
+    print("LLMNEWS", llm.analyze_news(it, "انس 3644 دلار"))
     items, cal, status = news.refresh()
     for k, v in status.items(): print("NEWS", k, v)
     for it in items[:15]: print("TOP", it["score"], it["src"], it["title"][:110])

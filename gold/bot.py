@@ -254,6 +254,43 @@ def news_item_text(i):
             f"🔗 <a href='{i['link']}'>متن اصلی ({html_escape(pub.strip() or i['src'])})</a>")
 
 
+def market_ctx(snap, sig=None):
+    c = load_json("chart.json"); n = load_json("news.json")
+    parts = []
+    if snap:
+        parts.append(f"انس {snap.get('ons')} دلار؛ دلار آزاد {snap.get('dollar', 0) / 10:,.0f} تومان؛ طلای ۱۸ {snap.get('geram18', 0) / 10:,.0f} تومان؛ "
+                     f"حباب {snap.get('bubble', 0) or 0:+.1f}%؛ بازار جهانی {snap.get('market_note')}")
+        z = zone_of(snap, sig or {})
+        if z: parts.append(f"وضعیت حباب نسبت به ۲ سال: {ZONE_FA[z]}")
+    if c:
+        parts.append(f"نمودار ۱۵ دقیقه‌ای انس: روند {c.get('trend15')}، RSI {c.get('rsi15')}، تغییر روز {c.get('chg_day', 0):+.2f}%، "
+                     f"S1 {c.get('S1', 0):.0f}، R1 {c.get('R1', 0):.0f}، سقف دیروز {c.get('prev_high', 0):.0f}، کف دیروز {c.get('prev_low', 0):.0f}")
+    top = [i["title"] for i in n.get("items", [])[:8]]
+    if top: parts.append("مهم‌ترین تیترهای ۲۴ ساعت: " + " | ".join(top))
+    cal = [f"{e.get('date')} {e.get('title')}" for e in n.get("calendar", [])[:8]]
+    if cal: parts.append("تقویم: " + " | ".join(cal))
+    a = load_json("ai_report.json")
+    if a.get("text"): parts.append("خلاصهٔ آخرین تحلیل عمیق: " + re.sub(r"<[^>]+>", "", a["text"])[:1500])
+    return "\n".join(parts)
+
+
+def news_item_ai(i, ctx):
+    from .llm import analyze_news
+    d = analyze_news(i, ctx)
+    if not d:
+        return news_item_text(i)
+    icon = {"مثبت": "🟢", "منفی": "🔴"}.get(d.get("impact"), "⚪️")
+    pub = i["title"].rsplit(" - ", 1)[-1] if " - " in i["title"] else i["src"]
+    return (f"🕒 {fa_time(i.get('time'))}\n"
+            f"📰 <b>{html_escape(d.get('title_fa', ''))}</b>\n"
+            + (f"{html_escape(d.get('summary_fa', ''))}\n" if d.get("summary_fa") else "")
+            + f"{icon} <b>برای انس: {d.get('impact', '')} ({d.get('strength', '')})</b> — {html_escape(d.get('reason_fa', ''))}\n"
+            + (f"🇮🇷 {html_escape(d.get('iran_fa', ''))}\n" if d.get("iran_fa") else "")
+            + (f"💡 <i>{html_escape(d.get('opinion_fa', ''))}</i>\n" if d.get("opinion_fa") else "")
+            + f"🔗 <a href='{i['link']}'>متن اصلی ({html_escape(pub)})</a>"
+            + ("" if d.get("has_body") else " · <i>تحلیل فقط بر اساس تیتر</i>"))
+
+
 def news_text(nj, n=8, min_score=2):
     items = [i for i in nj.get("items", []) if i["score"] >= min_score][:n]
     if not items: return "خبر مهمی در ۲۴ ساعت اخیر پیدا نشد."
@@ -342,7 +379,7 @@ def periodic(st, snap, sig):
             first_run = not sent
             for i in fresh[:3]:
                 if not first_run:
-                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_text(i))
+                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_ai(i, market_ctx(snap, sig)))
             st["news_sent"] = (sent + [i["id"] for i in items])[-400:]
         except Exception as e:
             print("news error", e)
@@ -382,6 +419,7 @@ HELP = """<b>🤖 دستیار طلا</b>
 /news — اخبار مؤثر
 /calendar — تقویم اقتصادی هفته
 /ai — آخرین تحلیل عمیق Claude
+💬 هر سؤالی داری همین‌جا بنویس (بدون /)؛ با دادهٔ زنده جواب می‌دهم
 /alert انس بالای 4200
 /alert طلا زیر 7000000   (تومان)
 /alert حباب زیر 1
@@ -446,6 +484,12 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
             a = parse_alert(text)
             if a: st["alerts"].append(a); send(st, "هشدار ثبت شد ✅", cid)
             else: send(st, "فرمت درست نیست. مثال: /alert انس بالای 4200", cid)
+        elif text.startswith("/ask") or (text and not text.startswith("/")):
+            q = text[4:].strip() if text.startswith("/ask") else text
+            if not q: send(st, "سؤالت را بنویس، مثلاً: الان برای خرید آب‌شده وقت خوبیه؟", cid); continue
+            from .llm import answer
+            a = answer(q, market_ctx(snap, sig))
+            send(st, ("🤖 " + a) if a else "الان نتوانستم به مدل هوش مصنوعی وصل شوم؛ چند دقیقهٔ دیگر دوباره بپرس.", cid)
         else: send(st, HELP, cid)
 
 
