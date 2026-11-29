@@ -33,7 +33,7 @@ def report(snap, sig):
     return bot.price_text(snap) + "\n\n" + (bot.signal_text(sig, snap) if sig else "")
 
 
-def tick(duration=270):
+def tick(duration=1500):
     """Runs ~4.5 min: prices + alerts every minute, Telegram long-poll in between (near-instant replies)."""
     import time
     t0 = time.time()

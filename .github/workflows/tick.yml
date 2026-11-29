@@ -1,14 +1,14 @@
 name: tick
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/30 * * * *"   # backup: restarts the chain if it ever breaks
   workflow_dispatch:
 concurrency: { group: gold-tick, cancel-in-progress: false }
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 jobs:
   tick:
     runs-on: ubuntu-latest
-    timeout-minutes: 9
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -18,9 +18,15 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
       - name: save state
+        if: always()
         run: |
           git config user.name gold-bot; git config user.email bot@users.noreply.github.com
           for d in data state debug; do [ -e $d ] && git add -A $d; done; true
           git diff --cached --quiet || git commit -m "tick" -q
           for i in 1 2 3; do git pull --rebase -q -X theirs && git push -q && break; sleep 5; done; true
+      - name: chain next run
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run tick.yml --ref main -R ${{ github.repository }}

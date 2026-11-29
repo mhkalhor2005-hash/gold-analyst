@@ -193,18 +193,56 @@ def news_text(nj, n=10, min_score=2):
     return "\n".join(L)
 
 
-def calendar_text(nj):
+def calendar_text(nj, today_only=False):
     cal = nj.get("calendar", [])
     if not cal: return "تقویم در دسترس نیست."
-    L = ["<b>🗓 رویدادهای اقتصادی آمریکا این هفته</b> (ساعت تهران)", ""]
+    L = ["<b>🗓 تقویم اقتصادی و سخنرانی‌های مهم این هفته</b> (ساعت تهران)", ""]
     for e in cal:
         try:
             t = datetime.fromisoformat(e["date"]).astimezone(TEHRAN).strftime("%a %d %H:%M")
         except Exception:
             t = e.get("date", "")
-        L.append(f"{'🔴' if e.get('impact') == 'High' else '🟠'} {t} — {e.get('title')}"
+        L.append(f"{'🔴' if e.get('impact') == 'High' else '🟠' if e.get('impact') == 'Medium' else '🟡'} {t} — {e.get('country')} {e.get('title')}"
                  + (f" (پیش‌بینی {e['forecast']}، قبلی {e['previous']})" if e.get('forecast') else ""))
     return "\n".join(L)
+
+
+def push_data():
+    """Mid-run commit so the analyst always reads fresh data from the repo."""
+    import subprocess
+    if not os.environ.get("GITHUB_ACTIONS"): return
+    cmd = ("git config user.name gold-bot && git config user.email bot@users.noreply.github.com && "
+           "git add -A data state && (git diff --cached --quiet || git commit -qm 'data') && "
+           "(git pull --rebase -q -X theirs && git push -q || true)")
+    subprocess.run(cmd, shell=True, cwd=ROOT, timeout=60)
+
+
+def gh_raw(path):
+    import base64
+    repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not repo: return None
+    try:
+        h = {"Accept": "application/vnd.github.raw"}
+        if tok: h["Authorization"] = f"Bearer {tok}"
+        r = requests.get(f"https://api.github.com/repos/{repo}/contents/{path}", headers=h, timeout=15)
+        return r.content if r.status_code == 200 else None
+    except Exception:
+        return None
+
+
+def gh_json(path):
+    b = gh_raw(path)
+    try: return json.loads(b) if b else {}
+    except Exception: return {}
+
+
+def send_doc(st, name, content: bytes):
+    if not TOKEN: print("[no token] doc", name); return
+    for cid in st["chat_ids"]:
+        try:
+            requests.post(f"{API}/sendDocument", data={"chat_id": cid}, files={"document": (name, content)}, timeout=40)
+        except requests.RequestException as e:
+            print("doc failed", e)
 
 
 def html_escape(t):
@@ -241,10 +279,32 @@ def periodic(st, snap, sig):
             st["news_sent"] = (sent + [i["id"] for i in items])[-400:]
         except Exception as e:
             print("news error", e)
-    a = load_json("ai_report.json")
-    if a.get("id") and a["id"] != st.get("ai_sent"):
-        st["ai_sent"] = a["id"]
-        send(st, a.get("text", ""))
+        save_state(st); push_data()
+    if now - st.get("t_ai", 0) >= 60:
+        st["t_ai"] = now
+        a = gh_json("data/ai_report.json") or load_json("ai_report.json")
+        if a.get("id") and a["id"] != st.get("ai_sent"):
+            st["ai_sent"] = a["id"]
+            send(st, a.get("text", ""))
+            if a.get("file"):
+                body = gh_raw(a["file"])
+                if body: send_doc(st, a["file"].split("/")[-1], body)
+    # calendar: morning digest + 30-min reminders before high-impact events
+    try:
+        from datetime import datetime as dt, timedelta
+        nj = load_json("news.json"); tnow = dt.now(TEHRAN)
+        if tnow.hour == 7 and st.get("cal_day") != tnow.date().isoformat():
+            st["cal_day"] = tnow.date().isoformat(); send(st, calendar_text(nj, today_only=False))
+        for e in nj.get("calendar", []):
+            t = dt.fromisoformat(e["date"]).astimezone(TEHRAN)
+            key = f"{e['date']}:{e.get('title')}"
+            if e.get("impact") == "High" and timedelta(0) < t - tnow <= timedelta(minutes=30) and key not in st.setdefault("cal_sent", []):
+                st["cal_sent"] = (st["cal_sent"] + [key])[-100:]
+                send(st, f"⏰ <b>تا {int((t - tnow).total_seconds() // 60)} دقیقهٔ دیگر:</b> {e.get('title')} ({e.get('country')})"
+                         + (f"\nپیش‌بینی {e.get('forecast')} · قبلی {e.get('previous')}" if e.get("forecast") else "")
+                         + "\n<i>این رویداد معمولاً نوسان شدید در انس ایجاد می‌کند.</i>")
+    except Exception as e:
+        print("calendar error", e)
 
 
 HELP = """<b>🤖 دستیار طلا</b>

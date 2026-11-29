@@ -119,7 +119,12 @@ def calendar():
         ev = r.json()
     except Exception as e:  # noqa
         return [], str(e)[:80]
-    keep = [e for e in ev if e.get("country") == "USD" and e.get("impact") in ("High", "Medium")]
+    def important(e):
+        t = (e.get("title") or "").lower()
+        if e.get("impact") == "High": return True
+        if e.get("country") == "USD" and e.get("impact") == "Medium": return True
+        return any(k in t for k in ("speaks", "crude oil", "opec", "fomc", "president", "testifies", "press conference"))
+    keep = [e for e in ev if important(e)]
     return keep, "ok"
 
 
