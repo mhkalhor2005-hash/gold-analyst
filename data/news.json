@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:59:41.010587+00:00",
+ "updated": "2026-11-29T20:09:39.069303+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -37,8 +37,8 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - ABC13 Houston",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXZVMVRBdXJDNDBjRlI3dk9pN21FX21yR0xVOTJheC1RSXFtUnZxWGZoLWFhMm5TNWxUMkpfVm5lM0lueHItSC1naWtxWm9sYV9RQy1KTVZqTXJ2LWpiRDNwckJKZDFsUnlDSjRWNnBHVEo0LUpYY3BNVUlVRzNhWTZmMzhnSjFtMi11TEowOXVtME8wU3N6WQ?oc=5",
+   "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - ABC7 Los Angeles",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMV82aE9uZF8wcEFUc0FJZ0tNWFBDRUZ1eW92d012enYyREljMzJDSld0V0VhY011SllLNWt5S3NxZFd2dFZoSlh4RFV6RFc0TDIxZU15SHpwM2JVdnhXaUw1M2NIcFpqSWtXNEh2U3VUdXdXSkJCSG5OVXozVUtJRlRUR1oxMTVZWklGckVOWFdsTGo2QW5V?oc=5",
    "time": "2026-11-29T17:45:04+00:00",
    "score": 4,
    "tags": [
@@ -47,7 +47,21 @@
    "dirs": [
     "+"
    ],
-   "id": "02342fa601"
+   "id": "e09afd5ef7"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - 6abc Philadelphia",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUmhsMzZab1pKQWVGLTlNR3JUdE9nRGJMSXhBcEI0N1FzakR6RG1Sa3RMMzVVN0VRRjcyQmZjMERBeHJpQlJycFlaUnA5bjU4bGxISDNNQU5XN1VITWZ6UDJoOFFjWTN6Um94Z3ZwTzk3MEFNRUlwbks4YmhET1B4Y1Rsak9SMDFHQ1hwMzJIbzlMdnBrVDJn?oc=5",
+   "time": "2026-11-29T17:45:04+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "1f6c5b13c2"
   },
   {
    "src": "GoogleNews·banks",
@@ -62,6 +76,20 @@
     "+"
    ],
    "id": "114ab11db8"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "The biggest US bank failure in 2 years will cost the FDIC $1.83B — and it’s the 7th of 2026. Here’s how to make sure your cash is protected - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XLWZkMGJTR2FHMUFJSGFuMk5PX3l2NlFXYXFMQURIZFR3VElBTm9ISVFtNWx5Zm45Wk10dWhQY3JpMkRyWHJkQXZVbW03SDQ5MjhMaGxxWHUyU0dqZTFQemswbWhiczZXeVZnd3YxMjdvLWdaemdFSQ?oc=5",
+   "time": "2026-11-29T17:30:00+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "23c6257f99"
   },
   {
    "src": "GoogleNews·banks",
@@ -316,6 +344,22 @@
    "id": "9359f496c9"
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "Iran Reportedly Used Starlink in Attacks on US Forces - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GYi1iMUduNlpZa0d2LXhSQUYwcG04c2U2N0xQSU13bW9mblRNSHA0cGk1T3RIdndaNHZra3g4U1VOd05xazJ0Q1pSTXNtazRaNUFB?oc=5",
+   "time": "2026-11-29T07:04:35+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ec1ce10437"
+  },
+  {
    "src": "GoogleNews·banks",
    "title": "United Fidelity Bank Failure Leaves FDIC Facing $1.83B Cost After $5.9B Collapse - CryptoNinjas",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR1FjLVdmbk1zMW5jWElON1dxM2hZRHBIV3RJY0JOaGVyeWdqUk9RSFZLOF9qSXNLV2RacDJKX2FOU0tvNXdTQmZQRWQyak1pLW54QzRoTXBTQ1ZaSkFNRTg2dURYNko5cC1EWXFZd0dlOVNlUDE3WjE0Yy1TcVhEOHo4dmxXcjVjZVpWa3lONEpjQzkxbGZSRWNUM0Q1SXJaR3FtUE92Zlh4R2hXY2hMOGFWONIBuAFBVV95cUxNenF3THhPeDhta3cwdl81bC1CWEJSQ3VrUDBOUmYwdjRzVHJhWHBzYkxGZUN3ZFhVSV9xUG1YVUxoY3ZET3AyWE9TOVBndTZSM1VBYzdnTUozeDBtSy1sWXhmb0Yxb3dTQl9rS1RSY2VqUF9SZ05ybTQyeS1lbWZMeTdyMktFSmZ0VE1RX1hRb0pxVlZtZ1FCUC1RTVZnQUR3dWhYTUJEb0hWQnRNUEpGdnJBbEVuNnVG?oc=5",
@@ -430,6 +474,22 @@
     "+"
    ],
    "id": "cfabcec408"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Iran used Musk's Starlink in war against US, leaving Musk 'furious': Report - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYy11czBIdXZkaElTWUdfa3d3WThna0FMaEt5VDl1SDFiaDZzVURfdTlhRVBSNFBtWDhzQ0phRV9CdWdwemtVVmNqTWtlWV9GN2dMdDZ0UWZkWUphelAzZW5veE9MMFFPWkJ0UVFRc1lBTzhmY1FjTzd1cmF5MGlWelc2djFqMXBneDVqUnFsYnNpWU8xRzNsNmY4blQ5LUQ0UDc4eXdVTU9aSHpyYndmRWlIWEVIeEJ3WWVDSNIBvAFBVV95cUxPYy11czBIdXZkaElTWUdfa3d3WThna0FMaEt5VDl1SDFiaDZzVURfdTlhRVBSNFBtWDhzQ0phRV9CdWdwemtVVmNqTWtlWV9GN2dMdDZ0UWZkWUphelAzZW5veE9MMFFPWkJ0UVFRc1lBTzhmY1FjTzd1cmF5MGlWelc2djFqMXBneDVqUnFsYnNpWU8xRzNsNmY4blQ5LUQ0UDc4eXdVTU9aSHpyYndmRWlIWEVIeEJ3WWVDSA?oc=5",
+   "time": "2026-11-29T01:52:42+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "dde0436f5f"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -814,7 +874,7 @@
   {
    "src": "GoogleNews·Fed",
    "title": "US jobs report, Fed rate outlook and Nvidia hearing to test Wall Street after volatile week | Hindustan Times - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUkZzUGVxLVNNYUdDZk9kRExzUWh2Q0JrNFNoQUlwSy1TQTVrdi1yVDd1S0ZHRUNSSlVEYmU0cUVkNUo2UWRmcXhuUENjeTZvamtpY1JUVkZkaE5nbkVDN1ozRHdaQ2FlTkxROHhzMmZwWmZkZUpBbml3WlFwWGRZdHRmcV94Y0NtOE5XLVVjeURQWEotUHlSTnpXaXJ2S0ZUOWl3STRyeTA5UWM4SHZPUnhDMHFhbG5pQ0V0b1VHam5zMGQ2NjNMRVJYMlpXMFJITzVzeHdhVkRiMjkyQ2dsV2lraUlWcndqUzMtYUZ1RWdXVVnSAfgBQVVfeXFMTmtQSDktaDB6ZTN0ZV9tU21LSDFOV2RtMEd2M0piZGFQN1FfWTRsVkVYVkxSUXVCMGdzLXNFSmsxeXBKYkk0N2lrZGVnQWw2X2FzeHBPQWZjLV81dkd0S3VQb2w0bEFjNkpNaVJhcUdpWmFrVDFOdnh5TkFibmp2NFlGVnd4dmFTWTgtWWNpZzE2LWljdnM3M0ZLajJjR0IzVF8wTWxYeEJFeVlqNVJrcE9tSnpKZDM2R293ekdRNVBDak9SRHRqTHFDQ1pCTlpLd1N2YW5VTHpvdGliMlVNNzF3aWw5UWFOcm53T3FCLXJ3LUZfeGthZ1o?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOa1BIOS1oMHplM3RlX21TbUtIMU5XZG0wR3YzSmJkYVA3UV9ZNGxWRVhWTFJRdUIwZ3Mtc0VKazF5cEpiSTQ3aWtkZWdBbDZfYXN4cE9BZmMtXzV2R3RLdVBvbDRsQWM2Sk1pUmFxR2laYWtUMU52eHlOQWJuanY0WUZWd3h2YVNZOC1ZY2lnMTYtaWN2czczRktqMmNHQjNUXzBNbFh4QkV5WWo1UmtwT21KekpkMzZHb3d6R1E1UENqT1JEdGpMcUNDWkJOWkt3U3ZhblVMem90aWIyVU03MXdpbDlRYU5ybndPcUItcnctRl94a2FnWtIB-AFBVV95cUxOa1BIOS1oMHplM3RlX21TbUtIMU5XZG0wR3YzSmJkYVA3UV9ZNGxWRVhWTFJRdUIwZ3Mtc0VKazF5cEpiSTQ3aWtkZWdBbDZfYXN4cE9BZmMtXzV2R3RLdVBvbDRsQWM2Sk1pUmFxR2laYWtUMU52eHlOQWJuanY0WUZWd3h2YVNZOC1ZY2lnMTYtaWN2czczRktqMmNHQjNUXzBNbFh4QkV5WWo1UmtwT21KekpkMzZHb3d6R1E1UENqT1JEdGpMcUNDWkJOWkt3U3ZhblVMem90aWIyVU03MXdpbDlRYU5ybndPcUItcnctRl94a2FnWg?oc=5",
    "time": "2026-11-29T19:05:14+00:00",
    "score": 2,
    "tags": [
@@ -852,20 +912,6 @@
     "?"
    ],
    "id": "e964fdb7dd"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Inflation Slides in France, Spain on Declining Fuel Prices - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGpEN2JPdlI4eGUzUDcwbkJ4WTZRVEFTeldXU0lkWkwzZkFpOVE1QWxrcEhRRTM3c2t3aTc0OHdkT3daTTd1UTRQZzJpcE15algtU085UTdSWk5UY2xYdUlkRm5mWHFCRWpTV0U5ckMzYmljaDBCR2h3XzdITGJnUUcwVHUtdWJPMnlhS3l6YURldw?oc=5",
-   "time": "2026-11-29T18:36:42+00:00",
-   "score": 2,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "a6290e66f4"
   },
   {
    "src": "GoogleNews·US data",
@@ -936,20 +982,6 @@
     "?"
    ],
    "id": "de57e99a51"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Rate Hike Fears Pressure S&P 500 and Nasdaq - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ldi1UMC1XeWZ2MVdtWENtSEp6TThUVHR3V282aWVWWkpKb0Jkem9CRUlEM0lhUjNhRVVSTjdfbnREQ0YwR2RpNzdUcV9zNWtTOTlTSnEweEhIWEFhSjJrRUtyTHFFYnJsX09vag?oc=5",
-   "time": "2026-11-29T17:49:00+00:00",
-   "score": 2,
-   "tags": [
-    "سیاست پولی انقباضی"
-   ],
-   "dirs": [
-    "-"
-   ],
-   "id": "9baabf0a4b"
   },
   {
    "src": "GoogleNews·US data",
@@ -1146,34 +1178,6 @@
     "?"
    ],
    "id": "da4af08566"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "The November Jobs Report May Hand The Market A Big Surprise - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU1k1N0RnbzlONm5zS19sbGNMSUR1WFhkcWlTbHJWRnFicWRscVBPMkdTSVpTdzJHMzZUdTdIcWUydjRmRFZ6THZSZVlwa0tNMzNRQTZBejJaUGFqQmc4eDlVWXk4UkRzaW9Oenp0MWhhc1NvZHFhSDNoMlFwOHJGVWdVX25pU2ZjVWNHY0ZMbXRyUGpZ?oc=5",
-   "time": "2026-11-29T15:00:00+00:00",
-   "score": 2,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "e9b66996fe"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
-   "time": "2026-11-29T14:05:27+00:00",
-   "score": 2,
-   "tags": [
-    "سیاست پولی انقباضی"
-   ],
-   "dirs": [
-    "-"
-   ],
-   "id": "e538c97545"
   }
  ],
  "calendar": [
@@ -1398,7 +1402,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (51)",
   "GoogleNews·banks": "ok (100)",
-  "GoogleNews·geopolitics": "ok (30)",
+  "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
