@@ -45,6 +45,7 @@ def tick(duration=270):
             try:
                 snap = take_snapshot(log=snap is None)
                 bot.check_alerts(st, snap, sig)
+                bot.periodic(st, snap, sig)
             except Exception as e:  # keep the loop alive
                 print("snapshot error", e)
             last_px = time.time()

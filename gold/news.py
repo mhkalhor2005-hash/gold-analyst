@@ -21,25 +21,22 @@ FEEDS = {
     "GoogleNews·banks": GN + "bank+failure+OR+FDIC+OR+%22bank+collapse%22+when:2d",
     "GoogleNews·geopolitics": GN + "Iran+OR+Israel+OR+Russia+OR+Ukraine+OR+China+Taiwan+war+when:1d",
     "GoogleNews·US data": GN + "CPI+OR+inflation+OR+%22jobs+report%22+OR+payrolls+OR+PCE+when:1d",
-    "Kitco": "https://www.kitco.com/news/category/mining/rss",
-    "FXStreet": "https://www.fxstreet.com/rss/news",
     "ForexLive": "https://www.forexlive.com/feed/news",
     "Investing·commodities": "https://www.investing.com/rss/news_11.rss",
     "Investing·economy": "https://www.investing.com/rss/news_14.rss",
     "CNBC·economy": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
     "MarketWatch": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
     "FederalReserve": "https://www.federalreserve.gov/feeds/press_all.xml",
-    "FDIC": "https://www.fdic.gov/news/press-releases/rss.xml",
 }
 CALENDAR = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 
 # keyword -> (impact score, direction hint for gold, Persian tag)
 RULES = [
-    (r"\b(bank (failure|collapse|run)|fdic|closed by regulators|receivership|bank seized)\b", 3, "+", "بحران بانکی"),
+    (r"\b(bank (failure|failed|collapse|run)|fdic|closed by regulators|receivership|bank seized)\b", 4, "+", "بحران بانکی"),
     (r"\b(rate cut|cuts rates|dovish|easing)\b", 2, "+", "سیاست پولی انبساطی"),
     (r"\b(rate hike|raises rates|hawkish|tightening)\b", 2, "-", "سیاست پولی انقباضی"),
     (r"\b(powell|fomc|federal reserve|fed (chair|minutes|decision))\b", 2, "?", "فدرال رزرو"),
-    (r"\b(cpi|inflation|pce|nonfarm|payrolls|jobs report|unemployment|gdp)\b", 2, "?", "دادهٔ اقتصادی آمریکا"),
+    (r"\b(cpi\b(?! \|)|inflation|pce|nonfarm|payrolls|jobs report|unemployment|gdp)\b", 2, "?", "دادهٔ اقتصادی آمریکا"),
     (r"\b(war|missile|strike|attack|invasion|escalat|ceasefire|sanction)\w*", 2, "+", "ژئوپلیتیک"),
     (r"\b(iran|israel|hormuz)\b", 2, "+", "ایران/خاورمیانه"),
     (r"\b(tariff|trade war)\w*", 1, "+", "جنگ تجاری"),

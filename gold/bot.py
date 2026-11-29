@@ -175,10 +175,86 @@ def signal_text(sig: dict, snap: dict | None = None) -> str:
     return "\n".join(L)
 
 
+def load_json(name):
+    p = DATA / name
+    try:
+        return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    except Exception:
+        return {}
+
+
+def news_text(nj, n=10, min_score=2):
+    items = [i for i in nj.get("items", []) if i["score"] >= min_score][:n]
+    if not items: return "خبر مهمی در ۲۴ ساعت اخیر پیدا نشد."
+    L = ["<b>📰 اخبار مؤثر بر طلا (۲۴ ساعت)</b>", ""]
+    for i in items:
+        d = {"+": "🟢 مثبت برای طلا", "-": "🔴 منفی برای طلا"}.get(next((x for x in i["dirs"] if x in "+-"), ""), "⚪️")
+        L.append(f"• <a href='{i['link']}'>{html_escape(i['title'][:140])}</a>\n  {('، '.join(dict.fromkeys(i['tags'])))} · {d}")
+    return "\n".join(L)
+
+
+def calendar_text(nj):
+    cal = nj.get("calendar", [])
+    if not cal: return "تقویم در دسترس نیست."
+    L = ["<b>🗓 رویدادهای اقتصادی آمریکا این هفته</b> (ساعت تهران)", ""]
+    for e in cal:
+        try:
+            t = datetime.fromisoformat(e["date"]).astimezone(TEHRAN).strftime("%a %d %H:%M")
+        except Exception:
+            t = e.get("date", "")
+        L.append(f"{'🔴' if e.get('impact') == 'High' else '🟠'} {t} — {e.get('title')}"
+                 + (f" (پیش‌بینی {e['forecast']}، قبلی {e['previous']})" if e.get('forecast') else ""))
+    return "\n".join(L)
+
+
+def html_escape(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def periodic(st, snap, sig):
+    """Every ~10 min: chart + news refresh, alerts; every minute: relay Claude's analysis."""
+    import time
+    from . import chart, news
+    now = time.time()
+    if now - st.get("t_periodic", 0) >= 540:
+        st["t_periodic"] = now
+        try:
+            a = chart.analyze()
+            day = a.get("time_ny", "")[:10]
+            for ev in a.get("events", []):
+                key = f"{day}:{ev}"
+                if key not in st.setdefault("chart_sent", []):
+                    st["chart_sent"] = (st["chart_sent"] + [key])[-50:]
+                    send(st, f"📈 <b>انس: {ev}</b>\n\n" + chart.chart_text(a, snap.get("market_open", True)))
+        except Exception as e:
+            print("chart error", e)
+        try:
+            items, cal, _ = news.refresh()
+            from datetime import datetime as dt, timezone as tz
+            sent = st.setdefault("news_sent", [])
+            fresh = [i for i in items if i["score"] >= 4 and i["id"] not in sent and i["time"]
+                     and (dt.now(tz.utc) - dt.fromisoformat(i["time"])).total_seconds() < 7200]
+            first_run = not sent
+            for i in fresh[:3]:
+                if not first_run:
+                    send(st, "🚨 <b>خبر مهم</b>\n" + news_text({"items": [i]}, 1, 0).split("\n", 2)[-1])
+            st["news_sent"] = (sent + [i["id"] for i in items])[-400:]
+        except Exception as e:
+            print("news error", e)
+    a = load_json("ai_report.json")
+    if a.get("id") and a["id"] != st.get("ai_sent"):
+        st["ai_sent"] = a["id"]
+        send(st, a.get("text", ""))
+
+
 HELP = """<b>🤖 دستیار طلا</b>
 /price — قیمت‌ها، ارزش ذاتی و حباب
 /signal — ارزان یا گران؟ + آمار ۱۲ ساله
 /report — گزارش کامل
+/chart — تحلیل نمودار انس
+/news — اخبار مؤثر
+/calendar — تقویم اقتصادی هفته
+/ai — آخرین تحلیل عمیق Claude
 /alert انس بالای 4200
 /alert طلا زیر 7000000   (تومان)
 /alert حباب زیر 1
@@ -220,6 +296,13 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
         if text.startswith("/price"): send(st, price_text(snap), cid)
         elif text.startswith("/signal"): send(st, signal_text(sig, snap) if sig else "سیگنال هنوز آماده نیست.", cid)
         elif text.startswith("/report"): send(st, report_fn(), cid)
+        elif text.startswith("/chart"):
+            from .chart import chart_text
+            send(st, chart_text(load_json("chart.json"), snap.get("market_open", True) if snap else True), cid)
+        elif text.startswith("/news"): send(st, news_text(load_json("news.json"), 10), cid)
+        elif text.startswith("/calendar"): send(st, calendar_text(load_json("news.json")), cid)
+        elif text.startswith("/ai"):
+            a = load_json("ai_report.json"); send(st, a.get("text", "هنوز تحلیلی ثبت نشده."), cid)
         elif text.startswith("/alerts"):
             al = st["alerts"]
             send(st, "\n".join(f"{i+1}. {ASSETS[a['asset']][0]} {'بالای' if a['op']=='>' else 'زیر'} "
