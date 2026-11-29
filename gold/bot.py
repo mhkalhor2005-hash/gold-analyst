@@ -429,6 +429,17 @@ def periodic(st, snap, sig):
             fresh = [i for i in items if i["score"] >= 4 and i["id"] not in sent and i["time"]
                      and (dt.now(tz.utc) - dt.fromisoformat(i["time"])).total_seconds() < 7200]
             fresh = [i for i in fresh[:6] if news.is_fresh(i, 2)]
+            # semantic de-dup: skip if it shares most key words with a story already sent in the last 24h
+            def words(t): return {w for w in re.findall(r"[a-z0-9\u0600-\u06ff]{4,}", t.lower())}
+            recent = st.setdefault("sent_titles", [])
+            uniq = []
+            for i in fresh:
+                w = words(i["title"])
+                if any(len(w & set(r)) >= max(3, 0.5 * min(len(w), len(r))) for r in recent + [list(words(u["title"])) for u in uniq]):
+                    continue
+                uniq.append(i)
+            fresh = uniq
+            st["sent_titles"] = (recent + [list(words(i["title"])) for i in fresh[:3]])[-60:]
             first_run = not sent
             for i in fresh[:3]:
                 if not first_run:
