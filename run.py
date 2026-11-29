@@ -73,11 +73,10 @@ def probe():
     print("TRANSLATE", bot.translate("Small US bank closed by regulators, FDIC named receiver"))
     from gold import llm
     import os, requests as rq
-    tk = os.environ.get("GITHUB_TOKEN", "")
-    c = rq.get("https://models.github.ai/catalog/models", headers={"Authorization": f"Bearer {tk}"}, timeout=20)
-    print("LLMCAT", c.status_code, dict(c.headers).get("content-type"), c.text[:200])
-    p = rq.post("https://models.github.ai/inference/chat/completions", headers={"Authorization": f"Bearer {tk}"}, json={"model": "openai/gpt-4o-mini", "messages": [{"role": "user", "content": "hi"}]}, timeout=30)
-    print("LLMRAW", p.status_code, p.url, dict(p.headers), p.text[:200], [h.status_code for h in p.history])
+    for u in ["https://api.groq.com/openai/v1/models", "https://openrouter.ai/api/v1/models", "https://generativelanguage.googleapis.com/v1beta/models", "https://api.anthropic.com/v1/models", "https://api.openai.com/v1/models"]:
+        try:
+            x = rq.get(u, timeout=15); print("LLMREACH", u, x.status_code, x.headers.get("content-type"), x.text[:80].replace("\n", " "))
+        except Exception as e: print("LLMREACH", u, "fail", str(e)[:80])
     print("LLM", llm.chat([{"role": "user", "content": "در یک جمله: کاهش نرخ بهره فدرال رزرو چه اثری بر طلا دارد؟"}], 100))
     it = {"title": "Fed's Waller says December rate cut is appropriate - Reuters", "link": "https://www.forexlive.com/", "src": "test", "time": None}
     print("LLMNEWS", llm.analyze_news(it, "انس 3644 دلار"))
