@@ -70,6 +70,7 @@ def daily():
 def probe():
     """Diagnostics: which sources work from this runner."""
     from gold import news
+    print("TRANSLATE", bot.translate("Small US bank closed by regulators, FDIC named receiver"))
     items, cal, status = news.refresh()
     for k, v in status.items(): print("NEWS", k, v)
     for it in items[:15]: print("TOP", it["score"], it["src"], it["title"][:110])

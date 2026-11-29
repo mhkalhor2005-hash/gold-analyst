@@ -183,14 +183,81 @@ def load_json(name):
         return {}
 
 
-def news_text(nj, n=10, min_score=2):
+REASON = {
+    "بحران بانکی": "نگرانی از سلامت بانک‌ها، تقاضا برای دارایی امن یعنی طلا را بالا می‌برد",
+    "سیاست پولی انبساطی": "کاهش نرخ بهره، نگه‌داشتن طلا را به‌صرفه‌تر و دلار را ضعیف‌تر می‌کند",
+    "سیاست پولی انقباضی": "نرخ بهرهٔ بالاتر، طلا را در برابر اوراق و سپرده کم‌جذاب‌تر می‌کند",
+    "فدرال رزرو": "مسیر نرخ بهرهٔ آمریکا مهم‌ترین محرک قیمت انس است",
+    "دادهٔ اقتصادی آمریکا": "دادهٔ ضعیف‌تر از انتظار معمولاً به نفع طلا و قوی‌تر به ضرر آن است",
+    "ژئوپلیتیک": "جنگ و تنش، تقاضا برای پناهگاه امن را زیاد می‌کند",
+    "ایران/خاورمیانه": "تنش منطقه هم انس را بالا می‌برد و هم دلار آزاد ایران را",
+    "جنگ تجاری": "تعرفه و جنگ تجاری عدم اطمینان می‌سازد که به نفع طلاست",
+    "خرید بانک‌های مرکزی": "خرید بانک‌های مرکزی پشتوانهٔ تقاضای بلندمدت طلاست",
+    "دلار جهانی": "دلار قوی‌تر معمولاً قیمت انس را پایین می‌آورد",
+    "بازده اوراق": "بازده بالاتر اوراق، رقیب طلاست و فشار نزولی می‌آورد",
+    "ریسک بحران": "ترس از بحران و ریزش بازارها تقاضای طلا را بالا می‌برد",
+    "ریسک سیاسی آمریکا": "بی‌ثباتی سیاسی آمریکا به نفع طلاست",
+    "طلا": "خبر مستقیم دربارهٔ بازار طلا",
+}
+FA_DAYS = ["دوشنبه", "سه‌شنبه", "چهارشنبه", "پنجشنبه", "جمعه", "شنبه", "یکشنبه"]
+FA_MONTHS = ["فروردین", "اردیبهشت", "خرداد", "تیر", "مرداد", "شهریور", "مهر", "آبان", "آذر", "دی", "بهمن", "اسفند"]
+
+
+def g2j(gy, gm, gd):
+    gdm = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334]
+    gy2 = gy + 1 if gm > 2 else gy
+    days = 355666 + 365 * gy + (gy2 + 3) // 4 - (gy2 + 99) // 100 + (gy2 + 399) // 400 + gd + gdm[gm - 1]
+    jy = -1595 + 33 * (days // 12053); days %= 12053
+    jy += 4 * (days // 1461); days %= 1461
+    if days > 365:
+        jy += (days - 1) // 365; days = (days - 1) % 365
+    if days < 186: jm, jd = 1 + days // 31, 1 + days % 31
+    else: jm, jd = 7 + (days - 186) // 30, 1 + (days - 186) % 30
+    return jy, jm, jd
+
+
+def fa_time(iso):
+    if not iso: return "زمان نامشخص"
+    t = datetime.fromisoformat(iso).astimezone(TEHRAN)
+    jy, jm, jd = g2j(t.year, t.month, t.day)
+    mins = int((datetime.now(TEHRAN) - t).total_seconds() // 60)
+    ago = f"{mins} دقیقه پیش" if mins < 60 else f"{mins // 60} ساعت پیش" if mins < 1440 else f"{mins // 1440} روز پیش"
+    return f"{FA_DAYS[t.weekday()]} {jd} {FA_MONTHS[jm - 1]} {jy}، ساعت {t:%H:%M} تهران ({ago})"
+
+
+_TR = {}
+
+
+def translate(text):
+    if text in _TR: return _TR[text]
+    try:
+        r = requests.get("https://translate.googleapis.com/translate_a/single",
+                         params={"client": "gtx", "sl": "auto", "tl": "fa", "dt": "t", "q": text}, timeout=10).json()
+        out = "".join(seg[0] for seg in r[0] if seg and seg[0])
+    except Exception:
+        out = text
+    _TR[text] = out
+    return out
+
+
+def news_item_text(i):
+    title = re.sub(r"\s+-\s+[^-]{2,40}$", "", i["title"])  # drop " - Publisher"
+    pub = i["title"][len(title) + 3:] if len(i["title"]) > len(title) else i["src"]
+    d = next((x for x in i["dirs"] if x in "+-"), None)
+    verdict = {"+": "🟢 مثبت برای طلا", "-": "🔴 منفی برای طلا"}.get(d, "⚪️ اثر بستگی به جزئیات دارد")
+    tags = list(dict.fromkeys(i["tags"]))
+    main = next((t for t, x in zip(i["tags"], i["dirs"]) if x == d), tags[0] if tags else None)
+    reason = REASON.get(main, "")
+    return (f"🕒 {fa_time(i.get('time'))}\n"
+            f"📰 <b>{html_escape(translate(title))}</b>\n"
+            f"{verdict}" + (f" — {reason}" if reason else "") + "\n"
+            f"🔗 <a href='{i['link']}'>متن اصلی ({html_escape(pub.strip() or i['src'])})</a>")
+
+
+def news_text(nj, n=8, min_score=2):
     items = [i for i in nj.get("items", []) if i["score"] >= min_score][:n]
     if not items: return "خبر مهمی در ۲۴ ساعت اخیر پیدا نشد."
-    L = ["<b>📰 اخبار مؤثر بر طلا (۲۴ ساعت)</b>", ""]
-    for i in items:
-        d = {"+": "🟢 مثبت برای طلا", "-": "🔴 منفی برای طلا"}.get(next((x for x in i["dirs"] if x in "+-"), ""), "⚪️")
-        L.append(f"• <a href='{i['link']}'>{html_escape(i['title'][:140])}</a>\n  {('، '.join(dict.fromkeys(i['tags'])))} · {d}")
-    return "\n".join(L)
+    return "<b>📰 اخبار مؤثر بر طلا (۲۴ ساعت اخیر)</b>\n\n" + "\n\n".join(news_item_text(i) for i in items)
 
 
 def calendar_text(nj, today_only=False):
@@ -275,7 +342,7 @@ def periodic(st, snap, sig):
             first_run = not sent
             for i in fresh[:3]:
                 if not first_run:
-                    send(st, "🚨 <b>خبر مهم</b>\n" + news_text({"items": [i]}, 1, 0).split("\n", 2)[-1])
+                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_text(i))
             st["news_sent"] = (sent + [i["id"] for i in items])[-400:]
         except Exception as e:
             print("news error", e)
