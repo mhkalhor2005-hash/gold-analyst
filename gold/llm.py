@@ -16,7 +16,7 @@ SYSTEM = """تو تحلیلگر ارشد بازار طلا هستی و برای 
 
 
 def chat(messages, max_tokens=600, json_mode=False):
-    """Uses whichever key is configured: ANTHROPIC_API_KEY (Claude) > OPENROUTER_API_KEY > GROQ_API_KEY."""
+    """Uses whichever key is configured: ANTHROPIC_API_KEY > GEMINI_API_KEY > OPENROUTER_API_KEY > GROQ_API_KEY."""
     sys_msg = next((m["content"] for m in messages if m["role"] == "system"), "")
     conv = [m for m in messages if m["role"] != "system"]
     if json_mode:
@@ -33,6 +33,22 @@ def chat(messages, max_tokens=600, json_mode=False):
             print("claude", r.status_code, r.text[:200])
         except Exception as e:  # noqa
             print("claude error", e)
+    k = os.environ.get("GEMINI_API_KEY")
+    if k:
+        for model in [os.environ.get("GEMINI_MODEL", "gemini-flash-latest"), "gemini-2.5-flash", "gemini-2.0-flash"]:
+            try:
+                body = {"contents": [{"role": "user" if m["role"] == "user" else "model", "parts": [{"text": m["content"]}]} for m in conv],
+                        "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0.3,
+                                             **({"responseMimeType": "application/json"} if json_mode else {})}}
+                if sys_msg: body["systemInstruction"] = {"parts": [{"text": sys_msg}]}
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  params={"key": k}, json=body, timeout=90)
+                if r.status_code == 200:
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    return _clean("".join(p.get("text", "") for p in parts), json_mode)
+                print("gemini", model, r.status_code, r.text[:200])
+            except Exception as e:  # noqa
+                print("gemini error", model, e)
     for env, url, model in (("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions",
                              os.environ.get("OPENROUTER_MODEL", "anthropic/claude-sonnet-5.5")),
                             ("GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions", "llama-3.3-70b-versatile")):
