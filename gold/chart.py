@@ -97,59 +97,78 @@ def analyze(spot_now: float | None = None) -> dict:
     return out
 
 
+DRV = (("dxy", "DX-Y.NYB", "شاخص دلار"), ("us10y", "^TNX", "بازده اوراق ۱۰ ساله"), ("oil", "CL=F", "نفت"),
+       ("silver", "SI=F", "نقره"), ("spx", "ES=F", "آتی سهام آمریکا"))
+
+
 def drivers() -> dict:
-    """Moves of the usual gold drivers over the last hour and since the day's start."""
+    """Moves of gold's usual drivers (1h) + their MEASURED relationship with gold over the last 30 days."""
+    import yfinance as yf
+    try:
+        g = yf.Ticker("GC=F").history(period="30d", interval="1h")["Close"]
+        g.index = g.index.tz_convert("UTC")
+        gr = np.log(g).diff()
+    except Exception:
+        gr = None
     d = {}
-    for k, tk in (("dxy", "DX-Y.NYB"), ("us10y", "^TNX"), ("oil", "CL=F"), ("silver", "SI=F"), ("spx", "ES=F")):
+    for k, tk, _ in DRV:
         s = _last(tk, "2d", "5m")
-        if len(s) < 3:
-            continue
-        stale = (datetime.now(timezone.utc) - s.index[-1].to_pydatetime()).total_seconds() > 3 * 3600
-        if stale:
-            continue
-        if k == "us10y":
-            ref1 = s[s.index <= s.index[-1] - pd.Timedelta(minutes=60)]
-            d[k] = {"last": float(s.iloc[-1]), "chg_1h_bp": float((s.iloc[-1] - ref1.iloc[-1]) * 100) if len(ref1) else None,
-                    "chg_day_bp": float((s.iloc[-1] - s.iloc[0]) * 100)}
-        else:
-            d[k] = {"last": float(s.iloc[-1]), "chg_1h": _chg(s, 60), "chg_6h": _chg(s, 360)}
+        info = {}
+        if len(s) >= 3 and (datetime.now(timezone.utc) - s.index[-1].to_pydatetime()).total_seconds() <= 3 * 3600:
+            if k == "us10y":
+                ref1 = s[s.index <= s.index[-1] - pd.Timedelta(minutes=60)]
+                info["chg_1h"] = float((s.iloc[-1] - ref1.iloc[-1]) * 100) if len(ref1) else None  # bp
+            else:
+                info["chg_1h"] = _chg(s, 60)
+            info["last"] = float(s.iloc[-1])
+        if gr is not None:
+            try:
+                h = yf.Ticker(tk).history(period="30d", interval="1h")["Close"]
+                h.index = h.index.tz_convert("UTC")
+                hr = h.diff() if k == "us10y" else np.log(h).diff()
+                j = pd.concat([gr.rename("g"), hr.rename("x")], axis=1, join="inner").dropna()
+                if len(j) > 100:
+                    info["corr30"] = round(float(j.g.corr(j.x)), 2)
+            except Exception:
+                pass
+        if info:
+            d[k] = info
     return d
 
 
 def why_text(a: dict, news: list | None = None) -> str:
-    """Rule-based explanation of the latest move."""
-    g1, gd = a.get("chg_1h"), a.get("chg_day")
+    """Explain the last hour's move using each driver's MEASURED 30-day correlation with gold."""
+    g1 = a.get("chg_1h")
     if g1 is None:
         return ""
     D = a.get("drivers", {})
-    L, reasons = [], []
     up = g1 > 0
-    if abs(g1) < 0.15:
-        L.append(f"🧭 <b>انس در یک ساعت اخیر تقریباً ثابت ({g1:+.2f}%)</b>")
-    else:
-        L.append(f"🧭 <b>چرا انس در یک ساعت اخیر {'بالا' if up else 'پایین'} رفت ({g1:+.2f}%)؟</b>")
-    dx = (D.get("dxy") or {}).get("chg_1h")
-    if dx is not None and abs(dx) >= 0.05:
-        reasons.append(f"شاخص دلار {dx:+.2f}% ({'دلار ضعیف‌تر به نفع طلا' if dx < 0 else 'دلار قوی‌تر به ضرر طلا'}) — "
-                       + ("✅ هم‌جهت؛ احتمالاً یکی از دلایل" if (dx < 0) == up else "↔️ خلاف جهت؛ عامل اصلی نبوده"))
-    def tag(effect_up: bool):
-        return "✅ هم‌جهت؛ احتمالاً یکی از دلایل" if effect_up == up else "↔️ خلاف جهت؛ عامل اصلی نبوده"
-    y = (D.get("us10y") or {}).get("chg_1h_bp")
-    if y is not None and abs(y) >= 2:
-        reasons.append(f"بازده اوراق ۱۰ ساله {y:+.0f} واحد پایه ({'افت بازده به نفع طلا' if y < 0 else 'رشد بازده به ضرر طلا'}) — {tag(y < 0)}")
-    o = (D.get("oil") or {}).get("chg_1h")
-    if o is not None and abs(o) >= 0.5:
-        reasons.append(f"نفت {o:+.1f}% ({'جهش نفت معمولاً به نفع طلا' if o > 0 else 'افت نفت معمولاً به ضرر طلا'}) — {tag(o > 0)}")
-    sv = (D.get("silver") or {}).get("chg_1h")
-    if sv is not None and abs(sv) >= 0.3:
-        reasons.append(f"نقره {sv:+.1f}% — " + ("کل فلزات گران‌بها هم‌جهت‌اند (حرکت گسترده)" if (sv > 0) == up else "فقط طلا حرکت کرده (احتمالاً خبر یا جریان خاص طلا)"))
-    sp = (D.get("spx") or {}).get("chg_1h")
-    if sp is not None and abs(sp) >= 0.3:
-        reasons.append(f"آتی سهام آمریکا {sp:+.1f}% ({'ریسک‌گریزی، به نفع طلا' if sp < 0 else 'اشتهای ریسک، به ضرر طلا'}) — {tag(sp < 0)}")
+    L = [f"🧭 <b>انس در یک ساعت اخیر تقریباً ثابت ({g1:+.2f}%)</b>" if abs(g1) < 0.15 else
+         f"🧭 <b>چرا انس در یک ساعت اخیر {'بالا' if up else 'پایین'} رفت ({g1:+.2f}%)؟</b>"]
+    thr = {"dxy": 0.05, "us10y": 2, "oil": 0.4, "silver": 0.3, "spx": 0.25}
+    reasons, explained = [], False
+    for k, _, fa in DRV:
+        v = D.get(k) or {}
+        ch, cr = v.get("chg_1h"), v.get("corr30")
+        if ch is None or abs(ch) < thr[k]:
+            continue
+        unit = " واحد پایه" if k == "us10y" else "%"
+        val = f"{ch:+.0f}{unit}" if k == "us10y" else f"{ch:+.2f}{unit}"
+        if cr is None or abs(cr) < 0.12:
+            reasons.append(f"{fa} {val} — در ۳۰ روز اخیر رابطهٔ معناداری با طلا نداشته (همبستگی {cr if cr is not None else '؟'})")
+            continue
+        rel = "هم‌جهت" if cr > 0 else "معکوس"
+        expect_up = (ch > 0) == (cr > 0)
+        match = expect_up == up
+        explained |= match and abs(g1) >= 0.15
+        reasons.append(f"{fa} {val} — در ۳۰ روز اخیر با طلا <b>{rel}</b> حرکت کرده (همبستگی {cr:+.2f})، پس انتظار {'صعود' if expect_up else 'افت'} طلا می‌رفت — "
+                       + ("✅ با حرکت طلا جور است؛ احتمالاً یکی از دلایل" if match else "↔️ با حرکت طلا جور نیست؛ عامل اصلی نبوده"))
     for n in (news or [])[:2]:
         reasons.append(f"خبر: {n}")
-    if not any("✅" in r or r.startswith("خبر") or "نقره" in r for r in reasons) and abs(g1) >= 0.15:
-        reasons.append("هیچ محرک بیرونیِ هم‌جهتی دیده نشد؛ احتمالاً حرکت تکنیکال (سود‌گیری، شکست سطح) یا سفارش‌های بزرگ است")
+    if not explained and abs(g1) >= 0.15 and not news:
+        reasons.append("هیچ عامل بیرونیِ هم‌جهتی دیده نشد؛ احتمالاً حرکت تکنیکال (سودگیری، شکست سطح) یا سفارش‌های بزرگ است")
+    if not reasons:
+        reasons.append("عوامل اصلی (دلار، اوراق، نفت، نقره، بورس) در ساعت اخیر تغییر محسوسی نداشته‌اند")
     L += [f"• {r}" for r in reasons]
     return "\n".join(L)
 

@@ -78,8 +78,9 @@ def daily():
 
 def probe():
     """Diagnostics: intraday backtest + a sample /now report."""
-    from gold import intraday, bot as B
-    r = intraday.backtest()
+    from gold import intraday, bot as B, chart as C
+    print("DRIVERS", json.dumps(C.drivers(), ensure_ascii=False))
+    r = json.loads(intraday.CALIB.read_text()) if intraday.CALIB.exists() else intraday.backtest()
     print("CAL", json.dumps({k: r[k] for k in ("from", "to", "bars", "cov1h", "regime_now")}, ensure_ascii=False))
     for name, v in r["cues"].items():
         for hz, x in v.items():
