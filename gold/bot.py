@@ -56,7 +56,7 @@ def fmt(v, unit):
 
 # ---------------------------------------------------------------- snapshot
 def snapshot(g: dict, ir: dict) -> dict:
-    snap = {"ons": ir.get("ons") or g.get("ounce"), "ons_fut": g.get("ounce"), "dxy": g.get("dxy"), **{k: ir.get(k) for k in
+    snap = {"ons": g.get("spot") or ir.get("ons") or g.get("ounce"), "ons_fut": g.get("ounce"), "dxy": g.get("dxy"), **{k: ir.get(k) for k in
             ("dollar", "geram18", "mesghal", "sekee")}}
     if snap["ons"] and snap["dollar"]:
         f = intrinsic(snap["ons"], snap["dollar"])
@@ -274,12 +274,26 @@ def market_ctx(snap, sig=None):
     return "\n".join(parts)
 
 
+def recent_news_fa(minutes=90, n=2):
+    """Persian titles of important news from the last N minutes (for 'why did it move')."""
+    from datetime import datetime as dt, timezone as tz
+    out = []
+    for i in load_json("news.json").get("items", []):
+        if i["score"] < 3 or not i.get("time"): continue
+        if (dt.now(tz.utc) - dt.fromisoformat(i["time"])).total_seconds() > minutes * 60: continue
+        t = re.sub(r"\s+-\s+[^-]{2,40}$", "", i["title"])
+        d = next((x for x in i["dirs"] if x in "+-"), None)
+        out.append(f"{translate(t)} ({ {'+': 'مثبت برای طلا', '-': 'منفی برای طلا'}.get(d, 'اثر نامشخص') })")
+        if len(out) >= n: break
+    return out
+
+
 def chart_line(snap):
     c = load_json("chart.json")
     if not c: return ""
     op = bool(snap and snap.get("market_open"))
     st = "باز" if op else "بسته (اعداد مربوط به آخرین روز معاملاتی)"
-    return (f"📈 انس ${c['last']:,.1f} ({c.get('chg_day', 0):+.2f}% {'امروز' if op else 'آخرین روز'}) · روند {c.get('trend15')} · RSI {c.get('rsi15')} · "
+    return (f"📈 انس اسپات ${c['last']:,.1f} ({c.get('chg_day', 0):+.2f}% {'امروز' if op else 'آخرین روز'}) · روند {c.get('trend15')} · RSI {c.get('rsi15')} · "
             f"بازار {st}")
 
 
@@ -406,20 +420,25 @@ def periodic(st, snap, sig):
     if now - st.get("t_periodic", 0) >= 540:
         st["t_periodic"] = now
         try:
-            a = chart.analyze()
+            a = chart.analyze(snap.get("ons") if snap else None)
             day = a.get("time_ny", "")[:10]
             for ev in a.get("events", []):
                 key = f"{day}:{ev}"
                 if key not in st.setdefault("chart_sent", []):
                     st["chart_sent"] = (st["chart_sent"] + [key])[-50:]
-                    send(st, f"📈 <b>انس: {ev}</b>\n\n" + chart.chart_text(a, snap.get("market_open", True)))
+                    send(st, f"📈 <b>انس: {ev}</b>\n\n" + chart.chart_text(a, snap.get("market_open", True), recent_news_fa()))
             was = st.get("mkt_open")
             st["mkt_open"] = bool(snap.get("market_open"))
             if was is False and st["mkt_open"]:
-                send(st, "🔔 <b>بازار جهانی انس باز شد</b>\n\n" + chart.chart_text(a, True) + "\n\n" + news_text(load_json("news.json"), 4, 3))
+                send(st, "🔔 <b>بازار جهانی انس باز شد</b>\n\n" + chart.chart_text(a, True, recent_news_fa()) + "\n\n" + news_text(load_json("news.json"), 4, 3))
             if st["mkt_open"] and now - st.get("t_digest", 0) >= 3600:
                 st["t_digest"] = now
-                send(st, "⏱ <b>گزارش ساعتی</b>\n\n" + chart.chart_text(a, True) + "\n\n" + price_text(snap).split("\n", 2)[-1])
+                send(st, "⏱ <b>گزارش ساعتی</b>\n\n" + chart.chart_text(a, True, recent_news_fa()) + "\n\n" + price_text(snap).split("\n", 2)[-1])
+            # sharp move in the last 15 minutes → instant explanation
+            m15 = a.get("chg_15m")
+            if st["mkt_open"] and m15 is not None and abs(m15) >= 0.5 and now - st.get("t_sharp", 0) >= 1800:
+                st["t_sharp"] = now
+                send(st, f"⚡️ <b>حرکت تند انس: {m15:+.2f}% در ۱۵ دقیقه</b>\n\n" + chart.chart_text(a, True, recent_news_fa(45)))
         except Exception as e:
             print("chart error", e)
         try:
@@ -562,7 +581,7 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
         elif text.startswith("/report"): send(st, report_fn(), cid)
         elif text.startswith("/chart"):
             from .chart import chart_text
-            send(st, chart_text(load_json("chart.json"), snap.get("market_open", True) if snap else True), cid)
+            send(st, chart_text(load_json("chart.json"), snap.get("market_open", True) if snap else True, recent_news_fa()), cid)
         elif text.startswith("/news"): send(st, news_text(load_json("news.json"), 10), cid)
         elif text.startswith("/calendar"): send(st, calendar_text(load_json("news.json")), cid)
         elif text.startswith("/ai"):

@@ -96,11 +96,27 @@ def global_history(period="15y") -> pd.DataFrame:
     return df.sort_index()
 
 
+def spot_ounce() -> float | None:
+    """Real-time XAU/USD spot (Swissquote broker feed, mid of best bid/ask)."""
+    r = _get("https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD")
+    if r is None:
+        return None
+    try:
+        quotes = [p for q in r.json() for p in q.get("spreadProfilePrices", [])]
+        best = min(quotes, key=lambda p: p["ask"] - p["bid"])
+        return round((best["bid"] + best["ask"]) / 2, 2)
+    except Exception:
+        return None
+
+
 def global_live() -> dict:
     """Latest intraday values (≈ real time during market hours)."""
     import yfinance as yf
 
     out = {}
+    sp = spot_ounce()
+    if sp:
+        out["spot"] = sp
     for k, t in {"ounce": "GC=F", "dxy": "DX-Y.NYB", "silver": "SI=F"}.items():
         try:
             h = yf.Ticker(t).history(period="2d", interval="5m")
@@ -108,11 +124,6 @@ def global_live() -> dict:
                 out[k] = float(h["Close"].iloc[-1])
         except Exception as e:  # noqa
             print("live failed", t, e)
-    # spot fallback
-    if "ounce" not in out:
-        r = _get("https://api.gold-api.com/price/XAU")
-        if r is not None:
-            out["ounce"] = num(r.json().get("price"))
     return out
 
 

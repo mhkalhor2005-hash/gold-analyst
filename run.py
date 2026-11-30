@@ -19,6 +19,10 @@ def take_snapshot(log=True):
     g, ir = data.global_live(), data.iran_live()
     print("global", g, "iran", ir)
     snap = bot.snapshot(g, ir)
+    if g.get("spot"):
+        import time as _t
+        with open(data.DATA / "spot.csv", "a") as f:
+            f.write(f"{_t.strftime('%Y-%m-%dT%H:%M:00Z', _t.gmtime())},{g['spot']},{g.get('dxy') or ''}\n")
     bot.add_intraday(snap)
     if not log:
         return snap
