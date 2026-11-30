@@ -428,6 +428,8 @@ def event_effect(e):
     t, c = (e.get("title") or "").lower(), e.get("country")
     strong = "🔴 اثر قوی بر انس"
     if c == "USD":
+        if ("powell" in t or "fed chair" in t) and ("speaks" in t or "testifies" in t):
+            return f"{strong}. اشارهٔ پاول به ادامهٔ افزایش نرخ ← <b>منفی برای طلا</b>؛ اشاره به توقف یا کاهش ← <b>مثبت</b>."
         if "speaks" in t or "testifies" in t:
             return "🟠 اثر متوسط. اشارهٔ سخنران به نرخ بهرهٔ بالاتر ← منفی برای طلا؛ اشاره به کاهش یا توقف ← مثبت. (در دورهٔ سکوت فدرال رزرو معمولاً دربارهٔ نرخ حرف نمی‌زنند.)"
         if "inflation expectations" in t:
