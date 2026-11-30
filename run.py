@@ -66,32 +66,29 @@ def daily():
     df = data.refresh_history()
     print(df.tail(3)); print(df.notna().sum())
     sig = model.run_all_v2(df)
+    try:
+        from gold import intraday
+        intraday.backtest()
+    except Exception as e:
+        print("intraday backtest error", e)
     snap = take_snapshot()
     bot.send(st, "☀️ <b>گزارش روزانه</b>\n\n" + report(snap, sig))
     bot.save_state(st)
 
 
 def probe():
-    """Diagnostics."""
-    from gold import news as N
-    for t in ["Oil jumps as tanker hit near Strait of Hormuz", "Fed's Waller backs another rate hike in December", "Gold slips as dollar firms ahead of payrolls"]:
-        print("TR", N.translate(t))
-    return
-    """old: compare ounce spot sources."""
-    import requests as rq, time, yfinance as yf
-    for name, fn in [
-        ("gold-api", lambda: rq.get("https://api.gold-api.com/price/XAU", timeout=10).json()),
-        ("tgju", lambda: rq.get("https://call1.tgju.org/ajax.json", timeout=10, headers=data.UA).json()["current"]["ons"]),
-        ("swissquote", lambda: rq.get("https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD", timeout=10).json()[0]["spreadProfilePrices"][0]),
-        ("yahoo XAUUSD=X", lambda: yf.Ticker("XAUUSD=X").history(period="1d", interval="1m").tail(1).to_dict()),
-        ("yahoo GC=F 1m", lambda: (lambda h: (str(h.index[-1]), float(h.Close.iloc[-1])))(yf.Ticker("GC=F").history(period="1d", interval="1m"))),
-        ("yahoo DX 1m", lambda: (lambda h: (str(h.index[-1]), float(h.Close.iloc[-1])))(yf.Ticker("DX-Y.NYB").history(period="1d", interval="1m"))),
-        ("yahoo TNX", lambda: (lambda h: (str(h.index[-1]), float(h.Close.iloc[-1])))(yf.Ticker("^TNX").history(period="1d", interval="5m"))),
-        ("yahoo CL=F", lambda: (lambda h: (str(h.index[-1]), float(h.Close.iloc[-1])))(yf.Ticker("CL=F").history(period="1d", interval="5m"))),
-    ]:
-        try: print("SPOT", name, str(fn())[:220])
-        except Exception as e: print("SPOT", name, "fail", str(e)[:100])
-    print("SPOT now utc", time.strftime("%H:%M:%S", time.gmtime()))
+    """Diagnostics: intraday backtest + a sample /now report."""
+    from gold import intraday, bot as B
+    r = intraday.backtest()
+    print("CAL", json.dumps({k: r[k] for k in ("from", "to", "bars", "cov1h", "regime_now")}, ensure_ascii=False))
+    for name, v in r["cues"].items():
+        for hz, x in v.items():
+            print("CUE", hz, name, x)
+    snap = take_snapshot()
+    from gold import chart
+    a = chart.analyze(snap.get("ons"))
+    nj = B.load_json("news.json")
+    print("NOW\n" + intraday.now_report(snap.get("ons"), snap, a, nj.get("items", []), nj.get("calendar", []), B.translate))
 
 
 if __name__ == "__main__":

@@ -303,6 +303,18 @@ def why_iran(snap, hours=None):
     return "\n".join(L)
 
 
+def now_text(snap, a=None):
+    from . import intraday
+    a = a or load_json("chart.json")
+    nj = load_json("news.json")
+    try:
+        return intraday.now_report(snap.get("ons") if snap else None, snap, a, nj.get("items", []), nj.get("calendar", []), translate)
+    except Exception as e:
+        print("now_report error", e)
+        from .chart import chart_text
+        return chart_text(a, snap.get("market_open", True) if snap else True, recent_news_fa())
+
+
 def recent_news_fa(minutes=90, n=2):
     """Persian titles of important news from the last N minutes (for 'why did it move')."""
     from datetime import datetime as dt, timezone as tz
@@ -494,12 +506,12 @@ def periodic(st, snap, sig):
                 send(st, "🔔 <b>بازار جهانی انس باز شد</b>\n\n" + chart.chart_text(a, True, recent_news_fa()) + "\n\n" + news_text(load_json("news.json"), 4, 3))
             if st["mkt_open"] and now - st.get("t_digest", 0) >= 3600:
                 st["t_digest"] = now
-                send(st, "⏱ <b>گزارش ساعتی</b>\n\n" + chart.chart_text(a, True, recent_news_fa()) + "\n\n" + price_text(snap).split("\n", 2)[-1])
+                send(st, "⏱ <b>گزارش ساعتی</b>\n\n" + now_text(snap, a))
             # sharp move in the last 15 minutes → instant explanation
             m15 = a.get("chg_15m")
             if st["mkt_open"] and m15 is not None and abs(m15) >= 0.5 and now - st.get("t_sharp", 0) >= 1800:
                 st["t_sharp"] = now
-                send(st, f"⚡️ <b>حرکت تند انس: {m15:+.2f}% در ۱۵ دقیقه</b>\n\n" + chart.chart_text(a, True, recent_news_fa(45)))
+                send(st, f"⚡️ <b>حرکت تند انس: {m15:+.2f}% در ۱۵ دقیقه</b>\n\n" + now_text(snap, a))
         except Exception as e:
             print("chart error", e)
         try:
@@ -562,6 +574,7 @@ HELP = """<b>🤖 دستیار طلا</b>
 /price — قیمت‌ها، ارزش ذاتی و حباب
 /signal — ارزان یا گران؟ + آمار ۱۲ ساله
 /report — گزارش کامل
+/now — تحلیل کامل لحظه‌ای انس: چرا حرکت کرد، ساختار، سطوح، بازهٔ ۱ ساعت و تا فردا
 /chart — تحلیل نمودار انس و دلیل حرکتش
 /why — چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب از دیروز)
 /why 3 — همین برای ۳ ساعت اخیر
@@ -646,6 +659,8 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
         elif text.startswith("/chart"):
             from .chart import chart_text
             send(st, chart_text(load_json("chart.json"), snap.get("market_open", True) if snap else True, recent_news_fa()), cid)
+        elif text.startswith("/now") or text.startswith("/الان"):
+            send(st, now_text(snap), cid)
         elif text.startswith("/why") or text.startswith("/چرا"):
             arg = text.split()[1] if len(text.split()) > 1 else ""
             send(st, why_iran(snap, int(arg) if arg.isdigit() else None), cid)
