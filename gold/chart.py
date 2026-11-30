@@ -130,25 +130,26 @@ def why_text(a: dict, news: list | None = None) -> str:
         L.append(f"🧭 <b>چرا انس در یک ساعت اخیر {'بالا' if up else 'پایین'} رفت ({g1:+.2f}%)؟</b>")
     dx = (D.get("dxy") or {}).get("chg_1h")
     if dx is not None and abs(dx) >= 0.05:
-        same = (dx < 0) == up
-        reasons.append(f"شاخص دلار {dx:+.2f}% — " + ("هم‌جهت با حرکت طلا (دلار ضعیف‌تر ⇐ طلا بالاتر)" if same and up else
-                       "هم‌جهت با حرکت طلا (دلار قوی‌تر ⇐ طلا پایین‌تر)" if same else "خلاف انتظار؛ عامل دیگری قوی‌تر بوده"))
+        reasons.append(f"شاخص دلار {dx:+.2f}% ({'دلار ضعیف‌تر به نفع طلا' if dx < 0 else 'دلار قوی‌تر به ضرر طلا'}) — "
+                       + ("✅ هم‌جهت؛ احتمالاً یکی از دلایل" if (dx < 0) == up else "↔️ خلاف جهت؛ عامل اصلی نبوده"))
+    def tag(effect_up: bool):
+        return "✅ هم‌جهت؛ احتمالاً یکی از دلایل" if effect_up == up else "↔️ خلاف جهت؛ عامل اصلی نبوده"
     y = (D.get("us10y") or {}).get("chg_1h_bp")
     if y is not None and abs(y) >= 2:
-        reasons.append(f"بازده اوراق ۱۰ ساله {y:+.0f} واحد پایه — " + ("افت بازده به نفع طلاست" if y < 0 else "رشد بازده به ضرر طلاست"))
+        reasons.append(f"بازده اوراق ۱۰ ساله {y:+.0f} واحد پایه ({'افت بازده به نفع طلا' if y < 0 else 'رشد بازده به ضرر طلا'}) — {tag(y < 0)}")
     o = (D.get("oil") or {}).get("chg_1h")
     if o is not None and abs(o) >= 0.5:
-        reasons.append(f"نفت {o:+.1f}% — " + ("جهش نفت معمولاً نشانهٔ تنش یا تورم و به نفع طلاست" if o > 0 else "افت نفت فشار تورمی و ریسک را کم می‌کند"))
+        reasons.append(f"نفت {o:+.1f}% ({'جهش نفت معمولاً به نفع طلا' if o > 0 else 'افت نفت معمولاً به ضرر طلا'}) — {tag(o > 0)}")
     sv = (D.get("silver") or {}).get("chg_1h")
     if sv is not None and abs(sv) >= 0.3:
-        reasons.append(f"نقره {sv:+.1f}% — " + ("کل فلزات گران‌بها هم‌جهت‌اند (حرکت گسترده)" if (sv > 0) == up else "فقط طلا حرکت کرده (احتمالاً خبر خاص طلا/پناهگاه امن)"))
+        reasons.append(f"نقره {sv:+.1f}% — " + ("کل فلزات گران‌بها هم‌جهت‌اند (حرکت گسترده)" if (sv > 0) == up else "فقط طلا حرکت کرده (احتمالاً خبر یا جریان خاص طلا)"))
     sp = (D.get("spx") or {}).get("chg_1h")
     if sp is not None and abs(sp) >= 0.3:
-        reasons.append(f"آتی سهام آمریکا {sp:+.1f}% — " + ("ریسک‌گریزی بازار به نفع طلاست" if sp < 0 else "اشتهای ریسک بالا، تقاضای پناهگاه کمتر"))
+        reasons.append(f"آتی سهام آمریکا {sp:+.1f}% ({'ریسک‌گریزی، به نفع طلا' if sp < 0 else 'اشتهای ریسک، به ضرر طلا'}) — {tag(sp < 0)}")
     for n in (news or [])[:2]:
         reasons.append(f"خبر: {n}")
-    if not reasons:
-        reasons.append("محرک مشخصی در دلار، اوراق، نفت یا اخبار دیده نشد؛ احتمالاً حرکت تکنیکال یا سفارش‌های بزرگ است")
+    if not any("✅" in r or r.startswith("خبر") or "نقره" in r for r in reasons) and abs(g1) >= 0.15:
+        reasons.append("هیچ محرک بیرونیِ هم‌جهتی دیده نشد؛ احتمالاً حرکت تکنیکال (سود‌گیری، شکست سطح) یا سفارش‌های بزرگ است")
     L += [f"• {r}" for r in reasons]
     return "\n".join(L)
 
