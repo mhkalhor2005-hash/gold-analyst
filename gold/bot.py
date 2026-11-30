@@ -407,7 +407,7 @@ def calendar_text(nj, today_only=False):
         if t < now: continue
         jy, jm, jd = g2j(t.year, t.month, t.day)
         eff = event_effect(e)
-        L.append(f"{eff[:2]} <b>{FA_DAYS[t.weekday()]} {jd} {FA_MONTHS[jm - 1]}، {t:%H:%M}</b> — {e.get('title')}"
+        L.append(f"{eff[:1]} <b>{FA_DAYS[t.weekday()]} {jd} {FA_MONTHS[jm - 1]}، {t:%H:%M}</b> — {e.get('title')}"
                  + (f" (پیش‌بینی {e['forecast']}، قبلی {e['previous']})" if e.get('forecast') else ""))
     L.append("\n🔴 اثر قوی · 🟠 اثر متوسط · 🟡 اثر کم")
     return "\n".join(L)
@@ -428,6 +428,10 @@ def event_effect(e):
     t, c = (e.get("title") or "").lower(), e.get("country")
     strong = "🔴 اثر قوی بر انس"
     if c == "USD":
+        if "speaks" in t or "testifies" in t:
+            return "🟠 اثر متوسط. اشارهٔ سخنران به نرخ بهرهٔ بالاتر ← منفی برای طلا؛ اشاره به کاهش یا توقف ← مثبت. (در دورهٔ سکوت فدرال رزرو معمولاً دربارهٔ نرخ حرف نمی‌زنند.)"
+        if "inflation expectations" in t:
+            return "🟠 اثر متوسط. انتظار تورم بالاتر ← نرخ بهرهٔ بالاتر ← منفی برای طلا؛ پایین‌تر ← مثبت."
         if any(k in t for k in ("non-farm", "nonfarm", "average hourly earnings", "unemployment rate")):
             return f"{strong}. اشتغال یا دستمزد <b>قوی‌تر</b> از پیش‌بینی ← انتظار نرخ بهرهٔ بالاتر ← <b>منفی برای طلا</b>؛ ضعیف‌تر ← <b>مثبت</b>."
         if "cpi" in t or "pce" in t or "ppi" in t or "inflation" in t:
@@ -436,8 +440,6 @@ def event_effect(e):
             return f"{strong}. لحن انقباضی یا افزایش بیش از انتظار نرخ ← <b>منفی</b>؛ لحن نرم یا اشاره به توقف ← <b>مثبت</b>."
         if any(k in t for k in ("ism", "retail sales", "gdp", "jolts", "jobless claims", "adp", "consumer sentiment", "pmi")):
             return "🟠 اثر متوسط بر انس. عدد <b>قوی‌تر</b> از پیش‌بینی ← دلار قوی‌تر ← <b>منفی برای طلا</b>؛ ضعیف‌تر ← <b>مثبت</b>."
-        if "speaks" in t or "testifies" in t:
-            return "🟠 اثر متوسط. اشارهٔ سخنران به نرخ بهرهٔ بالاتر ← منفی برای طلا؛ اشاره به کاهش یا توقف ← مثبت."
         if "crude oil" in t:
             return "🟡 اثر کم. افت ذخایر نفت ← نفت بالاتر ← انتظار تورم؛ اثرش بر طلا دوطرفه و ضعیف است."
         return None
