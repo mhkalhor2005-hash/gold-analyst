@@ -240,6 +240,7 @@ def news_item_text(i):
     reason = REASON.get(main, "")
     return (f"🕒 {fa_time(i.get('time'))}\n"
             f"📰 <b>{html_escape(i.get('title_fa') or translate(title))}</b>\n"
+            f"<i>{html_escape(title[:160])}</i>\n"
             f"{verdict}" + (f" — {reason}" if reason else "") + "\n"
             f"🔗 <a href='{i['link']}'>متن اصلی ({html_escape(pub.strip() or i['src'])})</a>")
 
