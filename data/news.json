@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:14:17.216531+00:00",
+ "updated": "2026-11-30T22:23:39.143093+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -44,6 +44,25 @@
    ],
    "id": "2ea13e4e7b",
    "title_fa": "تشدید بحران تورم ایران با هشدار قانونگذاران رژیم درباره خشم عمومی و فروپاشی قدرت خرید"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Bitcoin Faces Liquidity Risks as US Bank Failure and BOJ Rate Hike Loom - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTV9naXZlN0Z6NkxwSE1BVmVuNElDaGN1UHVLVGNOTWM2allEUW0waU9vSWtmRXN6QWV2TDJ1Nm1ocTdOLTl0UENmS2w5TklWMDJaSWVxZzlpSDVqS2VkckVrNkg5dG9RemdtdXZFNEdMQmNOTnBVcHRyWktIb0VHY1dqRUdUbWd3MG9xRGNqR3VUZk9ZSU8zNzBoNktpUUFlWmVkZzc5S2ZlSzRSSWhtMUVlSQ?oc=5",
+   "time": "2026-11-30T18:13:09+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی",
+    "سیاست پولی انقباضی",
+    "بانک‌های مرکزی دیگر"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "7493361fc8",
+   "title_fa": "بیت کوین با ورشکستگی بانک ایالات متحده و افزایش نرخ BOJ با خطر نقدینگی مواجه است"
   },
   {
    "src": "GoogleNews·banks",
@@ -236,25 +255,6 @@
    ],
    "id": "6805a48b4e",
    "title_fa": "طلا بالای 3600 دلار: هتفیلد هشدار می دهد که فدرال رزرو هاوکیش یک خطای سیاست گذاری است - اخبار و آمار"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "This Gold Analyst Warns Against Betting on Another Price Crash - CaptainAltcoin",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHVuMWpfWGxpUEd2bjRrQ0tkYUcxWXVselg1OG9MUDY1SXhTTFQzWnV3VDdlVXQzVWtRSG9xUWRJbTNZeFpUZzFIT3AxV1owWkFqLWxjVG9TQ2RiNUlleXdzSjNjMER6VkVVLXVlc1ZQbkhVSkU5S0lQSGZsajA2NVl0WWhua2xTM29peUxObWU3d2dM?oc=5",
-   "time": "2026-11-30T14:00:10+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "طلا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "505af3db62",
-   "title_fa": "این تحلیلگر طلا نسبت به شرط بندی در مورد سقوط قیمت دیگر هشدار می دهد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -625,23 +625,6 @@
    "title_fa": "اخبار | First-Citizens بزرگترین ورشکستگی بانک ایالات متحده در بیش از دو سال گذشته را بر عهده گرفت"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
-   "time": "2026-11-30T21:37:33+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "تصمیم اوپک"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "8507e89ab8",
-   "title_fa": "در حالی که معامله گران تصمیم اوپک پلاس و چشم انداز عرضه را ارزیابی می کنند، تسویه قیمت نفت به هم نمی خورد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "US destroys Iranian sea drone as Strait of Hormuz tensions escalate - Beinsure",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzBJQVZnUjV6RDIwUUs4WlpLYUJiUEJlVU9JUUFHMUkwbjRpWkpsTEgxS2xFWmFyOUVXcV9heGV6MGROMFFtWUFvR3A1RWVFQm11UmJUQjRhLTlUS05nc2Y3UkpRQTZweGpzQ3JSMVJKOEZ4LUFQNVlHdUd2TkxxWDg3RngtWjV4ZHBGd1NGMHJ4TkRQUXJlN2Rn?oc=5",
@@ -657,6 +640,57 @@
    ],
    "id": "cda864c332",
    "title_fa": "همزمان با تشدید تنش ها در تنگه هرمز، آمریکا پهپاد دریایی ایران را منهدم کرد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "U.S. Federal Reserve to stop processing Canadian cheques next month, Ottawa warns - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcndYTUVIY19aeVU1eVlua3g2em9QOTI0N0lzSm45YzllZ1RjN3FmMDRaeTQ5MTk4cEwyYjNCTGgwdUtLZ1h2X1h0NWZaWmc5STBpNUx2SjY1ZS1lVGJORkQ2OE1QMmJ1VkhHbWUwVlhrUG1OVDdwbG9Qd1FTYmpmNzllUnBZSVctRnU5NGVCbUtnbVNWUkp4QWJRdS1JR3E1dmxHR05VRVlmU0JadEYwVGRaeUpVX1BFbHVTazhuYVk3M2c?oc=5",
+   "time": "2026-11-30T21:13:14+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "9c45915a5a",
+   "title_fa": "اتاوا هشدار داد فدرال رزرو ایالات متحده پردازش چک های کانادایی را در ماه آینده متوقف می کند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
+   "time": "2026-11-30T21:12:00+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "تصمیم اوپک"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "8507e89ab8",
+   "title_fa": "در حالی که معامله گران تصمیم اوپک پلاس و چشم انداز عرضه را ارزیابی می کنند، تسویه قیمت نفت به هم نمی خورد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU3pYUklqZnpGWmMxSGFKTmRITlFsRk9TR3d4R0QtR1N6NHJnX3B1ZXo4Q3pXY3I2NnBOallfazdrdlctNG1uUlpCZ21EaWlOaW0tbS1TX0xiTkNscUoyald2dmgtOTUzVW9QZGJFM1V1dkNfWkVUcWdteDdzSEZWeU94ZzFNTl9RNC1SZFpFTWs1ai1IX1ZjMXZEeVNSdzI0dnMtaHlEeU5GenpkQzN4SFpSVVZnQlhpZVA3VkFZVWY4d9IBwgFBVV95cUxPU3pYUklqZnpGWmMxSGFKTmRITlFsRk9TR3d4R0QtR1N6NHJnX3B1ZXo4Q3pXY3I2NnBOallfazdrdlctNG1uUlpCZ21EaWlOaW0tbS1TX0xiTkNscUoyald2dmgtOTUzVW9QZGJFM1V1dkNfWkVUcWdteDdzSEZWeU94ZzFNTl9RNC1SZFpFTWs1ai1IX1ZjMXZEeVNSdzI0dnMtaHlEeU5GenpkQzN4SFpSVVZnQlhpZVA3VkFZVWY4dw?oc=5",
+   "time": "2026-11-30T21:07:25+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "118dbd2a9b",
+   "title_fa": "پیش بینی نفت خام: آیا اعتصابات مجدد در ایران می تواند WTI را به 90 دلار بازگرداند؟"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -791,6 +825,21 @@
    "title_fa": "ائتلاف تحت رهبری عربستان سعودی پس از حمله پهپاد حوثی ها از آتش سوزی در کارخانه گاز خبر داد | دیلی صباح"
   },
   {
+   "src": "GoogleNews·banks",
+   "title": "Is the United Fidelity Bank failure a bigger systemic banking issue? - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3ZKbUxpN21uVnZLSlJpbUs3WGlmRFRYN2t0WGd4RHZDQU9nRF9TUmRiaExuTm5qWG5LUFo4b3V2eG1XOHZfcVNQYjg1eHJVTXBydGJ0MEU0SERvZDdPWEJHSXNFY2ktWEJPelczT202NzhJMFhnOGh5VVNXUUpnUGZIRWN2TmZ2dkh6anY0SGo5WVJ6WWpjYmxLTGpFLTBJ?oc=5",
+   "time": "2026-11-30T19:49:07+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "6aec6f642c",
+   "title_fa": "آیا ورشکستگی بانک یونایتد فیدلیتی یک مسئله بانکداری سیستمیک بزرگتر است؟"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Both Escape Routes Under Fire: Hormuz Mines and Houthi Threats to Saudi Red Sea Ports - Energy News Beat",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORnd5NlE1RmF5N2FocnpjZThqOXpGZUgzMV9iaVh3MWw4NTRTRndIQk1qYzE5WGp5WkFlVF80R2R5MURQVDZxOGZpZUd0TXlROUM5dTQzc1pyVlpkRFg2R3UzcFFobG1kXzEzQXlPczlHanNmSGp0QnpsV2tEMmNsVE50X2l2VHhfR0dQeEk5ZUp1QW1YTDc3UmdHV2Q5LUFVb0QyUjNzLUF6dVVPMWJGTk1LTVB3MWRlaU9LeG13?oc=5",
@@ -920,21 +969,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Latest US bank failure reeks of SVB leftovers - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcjZSU0RKQWFuUzRvbUEyWExyRkp4c1k5aDI4Yjk3WDhTMmRPRlZWTXBHOXA1a1owWUF5QV91eTlhd3diOEVVcU5TMWtITWhvNWtwajFDbm45MWpKYXpHTkctSmxqVXdzald2T2c2cldNRGNWRE1NakFsbHZZQnRDQUdiZEladHg5c0JmdWhEOUdNb0hDa3NOc29WVkVwZV9oT2t6c3ltdllkSU5FcVIwSGxHYlhQUQ?oc=5",
-   "time": "2026-11-30T18:40:38+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "e7993dea20",
-   "title_fa": "آخرین ورشکستگی بانک های ایالات متحده بوی باقیمانده SVB می دهد"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "United Fidelity Bank Collapse: What It Means for Customers - Newsweek",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2N3VXp5RTF3YzJ1VEl1UGwzLW5UdGk5SUYyUDlyN2ZZSmVxNjJsR3VLQ21UcnhRYzYtVy1MbUJEeENnYTl5RkJJRHN3TzZ2dGZ5TU5NOENUenRyXzNvX1JIbGdRZ1BPcXJscFJRNk96ZzFRZmNnU0llZGpLQk93S0IyTGVEUHM4cFR2dG1xT0pQSk5vNVE?oc=5",
    "time": "2026-11-30T18:37:00+00:00",
@@ -963,23 +997,6 @@
     "?"
    ],
    "id": "a0a2433540",
-   "title_fa": "افزایش نرخ بهره فدرال رزرو در 9 دسامبر با بالا ماندن تورم انتظار می رود"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Rate Hike Expected December 9 As Inflation Stays High - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHBaU1ZGMktNREp0THZGQmZ3ZWV2YjI2U2dFdUZlMDFTX21idUxqUzNwVUFGWGl4MHo4UndPRVltWTljYXhET2xiU2FFTy1uOTl6SjlPdTdpVlk0UkMzeVZnUXZ0a2hfLXJ1WGtZb3Z1Sl9RXzQ5U0NfakVvM1hjNlpidVVJd0U?oc=5",
-   "time": "2026-11-30T18:31:35+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "2296224689",
    "title_fa": "افزایش نرخ بهره فدرال رزرو در 9 دسامبر با بالا ماندن تورم انتظار می رود"
   },
   {
@@ -1194,21 +1211,6 @@
    ],
    "id": "522a12e2b2",
    "title_fa": "ایالات متحده شاهد بزرگترین ورشکستگی بانک از سال 2024 است"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "America Just Had Its Biggest Bank Failure Since 2024. - Times Square Chronicles",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVS1FLUIxSFZTWnVmZlM0Vk5tTkZORlFMSk05b3BiUC1PNTZvTGJYMHEyRFFjZDVaMzA0b0NzTDZ4NnhlVTdHMXB4T19Dd2lIaFk2QnZha0pCNTVJUzhCbnNmUFZXT3dyMlh2ZGhVQTFxLWt4UWRhMlBXLUZNRUNZYg?oc=5",
-   "time": "2026-11-30T16:52:32+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "c0e07d8670",
-   "title_fa": "آمریکا بزرگترین ورشکستگی بانک خود از سال 2024 را تجربه کرد."
   },
   {
    "src": "GoogleNews·US data",
@@ -1601,14 +1603,14 @@
   }
  ],
  "status": {
-  "GoogleNews·gold": "ok (98)",
-  "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (100)",
+  "GoogleNews·gold": "ok (100)",
+  "GoogleNews·Fed": "ok (49)",
+  "GoogleNews·banks": "ok (88)",
   "GoogleNews·geopolitics": "ok (62)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (81)",
+  "GoogleNews·Iran nuclear": "ok (80)",
   "GoogleNews·trade": "ok (68)",
   "GoogleNews·central banks": "ok (73)",
   "GoogleNews·dollar": "ok (50)",
