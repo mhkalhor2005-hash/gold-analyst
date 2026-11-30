@@ -118,6 +118,11 @@ def score(title):
     for pat, w, d, fa in RULES:
         if re.search(pat, t):
             s += w; tags.append(fa); dirs.append(d)
+    # de-escalation wording flips the geopolitical tags to "negative for gold"
+    if re.search(r"\b(reopen|resum|transits? (rise|increase|jump|recover)|traffic (rise|increase|recover)|eases?|easing tension|calm|deal reached|agreement reached|truce)\w*", t):
+        dirs = ["-" if (tg in ("تنگهٔ هرمز/کشتیرانی", "ژئوپلیتیک", "ایران/خاورمیانه") and d == "+") else d for tg, d in zip(tags, dirs)]
+    if re.search(r"\b(oil|crude|brent)\b.*\b(fall|drop|slid|slump|tumbl|loss|lower|declin)\w*", t):
+        dirs = ["-" if tg in ("نفت", "جهش نفت/تورم") and d != "-" else d for tg, d in zip(tags, dirs)]
     if s and not MARKET_TAGS.intersection(tags):
         s = min(s, 3)  # pure politics/war chatter without a market link: never an instant alert alone
     if "بحران بانکی" in tags:

@@ -165,23 +165,30 @@ def now_report(spot: float | None, snap: dict | None, chart: dict, news_items: l
         L.append(f"<i>بازار جهانی {snap.get('market_note', 'بسته')} است.</i>")
     # ---- WHY
     from .chart import why_text
-    topics = {}
+    import re as _re
+    topics, seen = {}, []
     for i in news_items:
         if not i.get("time") or i["score"] < 3: continue
         age = (datetime.now(timezone.utc) - datetime.fromisoformat(i["time"])).total_seconds() / 3600
         if age > 3: continue
-        for t, d in zip(i["tags"], i["dirs"]):
-            topics.setdefault(t, {"n": 0, "+": 0, "-": 0, "ex": i})
-            topics[t]["n"] += 1
-            if d in "+-": topics[t][d] += 1
+        w = set(_re.findall(r"[a-z]{4,}", i["title"].lower()))
+        if any(len(w & x) >= max(3, 0.5 * min(len(w), len(x))) for x in seen): continue  # same story
+        seen.append(w)
+        d0 = next((d for d in i["dirs"] if d in "+-"), None)
+        main = next((t for t, d in zip(i["tags"], i["dirs"]) if d == d0), i["tags"][0] if i["tags"] else None)
+        if not main: continue
+        v = topics.setdefault(main, {"n": 0, "+": 0, "-": 0, "ex": []})
+        v["n"] += 1
+        if d0: v[d0] += 1
+        if len(v["ex"]) < 1: v["ex"].append(i)
     L += ["", why_text(chart, [])]
     if topics:
         top = sorted(topics.items(), key=lambda kv: -kv[1]["n"])[:4]
         L.append("📰 <b>موضوع‌های خبری ۳ ساعت اخیر:</b>")
         for t, v in top:
             tilt = "به نفع طلا" if v["+"] > v["-"] else "به ضرر طلا" if v["-"] > v["+"] else "اثر دوطرفه"
-            ex = v["ex"].get("title_fa") or translate(v["ex"]["title"].rsplit(" - ", 1)[0])
-            L.append(f"• {t}: {v['n']} خبر ({tilt}) — مثلاً: {ex[:110]}")
+            ex = v["ex"][0].get("title_fa") or translate(v["ex"][0]["title"].rsplit(" - ", 1)[0])
+            L.append(f"• {t}: {v['n']} خبر مستقل ({tilt}) — مثلاً: {ex[:120]}")
     # ---- STRUCTURE
     def tr(v): return "صعودی" if v > 0 else "نزولی" if v < 0 else "خنثی"
     vw = float(xr.vwap) if pd.notna(xr.vwap) else None
@@ -198,8 +205,14 @@ def now_report(spot: float | None, snap: dict | None, chart: dict, news_items: l
     cand += [vw, xr.asia_hi if pd.notna(xr.asia_hi) else None, xr.asia_lo if pd.notna(xr.asia_lo) else None]
     cand += [round(last / 25) * 25 + k * 25 for k in (-2, -1, 1, 2)]
     cand = sorted({round(float(x), 1) for x in cand if x})
-    up = [x for x in cand if x > last * 1.0008][:2]
-    dn = [x for x in cand if x < last * 0.9992][::-1][:2]
+    gap = 0.0015
+    def spaced(xs):
+        out = []
+        for x in xs:
+            if all(abs(x / y - 1) >= gap for y in out): out.append(x)
+        return out
+    up = spaced([x for x in cand if x > last * 1.0008])[:2]
+    dn = spaced([x for x in cand if x < last * 0.9992][::-1])[:2]
     L += ["", "<b>🎯 سطوح نزدیک:</b>",
           "مقاومت: " + " · ".join(f"${x:,.0f} ({(x / last - 1) * 100:+.1f}%)" for x in up),
           "حمایت: " + " · ".join(f"${x:,.0f} ({(x / last - 1) * 100:+.1f}%)" for x in dn)]
@@ -246,6 +259,8 @@ def now_report(spot: float | None, snap: dict | None, chart: dict, news_items: l
         L.append("<i>هیچ‌کدام از الگوهای فعال در آزمون، جهت کوتاه‌مدت را بهتر از حالت عادی پیش‌بینی نکرده‌اند؛ پس جهت بعدی قطعی نیست و فقط بازه و سطوح قابل اتکاست.</i>")
     else:
         net = sum(r["edge"] for _, _, r in edges)
+        if any("RSI یک‌ساعته بالای ۷۰" in a[0] for a in edges):
+            L.append("<i>نکته: در ۲ سال گذشته RSI بالای ۷۰ در طلا بیشتر نشانهٔ «قدرت روند» بوده تا «برگشت»؛ یعنی برخلاف تصور رایج، فروش فقط به‌خاطر اشباع خرید معمولاً اشتباه بوده.</i>")
         L.append(f"<b>جمع‌بندی آماری:</b> تمایل {'صعودی' if net > 0 else 'نزولی'} ضعیف ({net:+.1f} واحد درصد نسبت به حالت عادی)؛ احتمال است نه قطعیت.")
     # ---- SCENARIOS
     if up and dn:
@@ -258,7 +273,8 @@ def now_report(spot: float | None, snap: dict | None, chart: dict, news_items: l
         try: t = datetime.fromisoformat(e["date"]).astimezone(TEHRAN)
         except Exception: continue
         if timedelta(0) < t - datetime.now(TEHRAN) <= timedelta(hours=24) and e.get("country") == "USD" and e.get("impact") in ("High", "Medium"):
-            soon.append(f"{t:%H:%M} {e.get('title')}")
+            day = "امروز" if t.date() == datetime.now(TEHRAN).date() else "فردا"
+            soon.append(f"{day} {t:%H:%M} {e.get('title')}")
     if soon:
         L += ["", "⏰ <b>رویدادهای ۲۴ ساعت آینده:</b> " + " · ".join(soon[:5])]
     return "\n".join(L)
