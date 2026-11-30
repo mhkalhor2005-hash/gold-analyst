@@ -37,12 +37,11 @@ def save_state(st):
 
 
 KEYBOARD = {"keyboard": [[{"text": "/now"}, {"text": "/why"}, {"text": "/price"}],
-                         [{"text": "/claude"}, {"text": "/news"}, {"text": "/calendar"}],
+                         [{"text": "/news"}, {"text": "/calendar"}, {"text": "/signal"}],
                          [{"text": "/chart"}, {"text": "/ai"}, {"text": "/help"}]],
             "resize_keyboard": True, "is_persistent": True}
 COMMANDS = [("now", "تحلیل لحظه‌ای انس: چرا حرکت کرد، سطوح، بازهٔ ۱ ساعت و فردا"),
             ("why", "چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب)"),
-            ("claude", "درخواست تحلیل Claude: ۱ ساعت گذشته و ۱ ساعت آینده با اخبار"),
             ("price", "قیمت‌ها، ارزش ذاتی و حباب"),
             ("news", "اخبار مؤثر بر طلا با ترجمه"),
             ("calendar", "رویدادهای اقتصادی مؤثر این هفته"),
@@ -600,7 +599,6 @@ HELP = """<b>🤖 دستیار طلا</b>
 /price — قیمت‌ها، ارزش ذاتی و حباب
 /signal — ارزان یا گران؟ + آمار ۱۲ ساله
 /report — گزارش کامل
-/claude — درخواست تحلیل Claude (۱ ساعت گذشته و آینده با اخبار؛ تا حداکثر ۱ ساعت)
 /now — تحلیل کامل لحظه‌ای انس: چرا حرکت کرد، ساختار، سطوح، بازهٔ ۱ ساعت و تا فردا
 /chart — تحلیل نمودار انس و دلیل حرکتش
 /why — چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب از دیروز)
@@ -687,17 +685,7 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
             from .chart import chart_text
             send(st, chart_text(load_json("chart.json"), snap.get("market_open", True) if snap else True, recent_news_fa()), cid)
         elif text.startswith("/claude"):
-            reqs = gh_json("data/requests.json") or []  # fresh copy: Claude removes handled requests
-            if not isinstance(reqs, list): reqs = []
-            reqs.append({"id": f"{cid}-{int(datetime.now().timestamp())}", "chat": cid, "time": datetime.now(TEHRAN).isoformat(timespec="minutes")})
-            (DATA / "requests.json").write_text(json.dumps(reqs[-20:], ensure_ascii=False))
-            push_data()
-            from datetime import timedelta as _td
-            n = datetime.now(TEHRAN)
-            nxt = (n + _td(hours=1)).replace(minute=5) if n.minute >= 5 else n.replace(minute=5)
-            if nxt.hour < 7: nxt = nxt.replace(hour=7)
-            send(st, f"🧠 درخواست تحلیل Claude ثبت شد. Claude هر ساعت در دقیقهٔ ۵ (ساعت ۷ تا ۲۳) درخواست‌ها را می‌بیند؛ "
-                     f"تحلیل حدود ساعت <b>{nxt:%H:%M}</b> تا ۲۰ دقیقه بعدش می‌رسد.\nتا آن موقع تحلیل فوری خود ربات:", cid)
+            send(st, "برای تحلیل Claude، در اپ Claude داخل پروژهٔ «طلا» بپرس. تحلیل فوری خود ربات:", cid)
             send(st, now_text(snap), cid)
         elif text.startswith("/now") or text.startswith("/الان"):
             send(st, now_text(snap), cid)
