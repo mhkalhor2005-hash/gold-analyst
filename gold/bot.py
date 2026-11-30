@@ -244,7 +244,7 @@ def news_item_text(i):
     title = re.sub(r"\s+-\s+[^-]{2,40}$", "", i["title"])  # drop " - Publisher"
     pub = i["title"][len(title) + 3:] if len(i["title"]) > len(title) else i["src"]
     d = next((x for x in i["dirs"] if x in "+-"), None)
-    verdict = {"+": "🟢 مثبت برای طلا", "-": "🔴 منفی برای طلا"}.get(d, "⚪️ اثر بستگی به جزئیات دارد")
+    verdict = {"+": "🟢 احتمالاً مثبت برای طلا", "-": "🔴 احتمالاً منفی برای طلا"}.get(d, "⚪️ اثر بستگی به جزئیات دارد")
     tags = list(dict.fromkeys(i["tags"]))
     main = next((t for t, x in zip(i["tags"], i["dirs"]) if x == d), tags[0] if tags else None)
     reason = REASON.get(main, "")
@@ -395,16 +395,21 @@ def news_text(nj, n=8, min_score=2):
 
 
 def calendar_text(nj, today_only=False):
-    cal = nj.get("calendar", [])
-    if not cal: return "تقویم در دسترس نیست."
-    L = ["<b>🗓 تقویم اقتصادی و سخنرانی‌های مهم این هفته</b> (ساعت تهران)", ""]
+    cal = [e for e in nj.get("calendar", []) if event_effect(e)]
+    if not cal: return "این هفته رویداد مهمی که روی انس اثر بگذارد در تقویم نیست."
+    L = ["<b>🗓 رویدادهای مؤثر بر انس در این هفته</b> (ساعت تهران)", ""]
+    now = datetime.now(TEHRAN)
     for e in cal:
         try:
-            t = datetime.fromisoformat(e["date"]).astimezone(TEHRAN).strftime("%a %d %H:%M")
+            t = datetime.fromisoformat(e["date"]).astimezone(TEHRAN)
         except Exception:
-            t = e.get("date", "")
-        L.append(f"{'🔴' if e.get('impact') == 'High' else '🟠' if e.get('impact') == 'Medium' else '🟡'} {t} — {e.get('country')} {e.get('title')}"
+            continue
+        if t < now: continue
+        jy, jm, jd = g2j(t.year, t.month, t.day)
+        eff = event_effect(e)
+        L.append(f"{eff[:2]} <b>{FA_DAYS[t.weekday()]} {jd} {FA_MONTHS[jm - 1]}، {t:%H:%M}</b> — {e.get('title')}"
                  + (f" (پیش‌بینی {e['forecast']}، قبلی {e['previous']})" if e.get('forecast') else ""))
+    L.append("\n🔴 اثر قوی · 🟠 اثر متوسط · 🟡 اثر کم")
     return "\n".join(L)
 
 
