@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:23:58.490149+00:00",
+ "updated": "2026-11-30T11:33:09.428349+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -188,7 +188,7 @@
    "id": "e1d014262a"
   },
   {
-   "src": "GoogleNews·trade",
+   "src": "GoogleNews·geopolitics",
    "title": "Trump Resurrects the Trade War Against China: A Tariff and Chip Offensive That Also Hits Its Asian Allies - El Mundo America",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyT2lFMDBZNGZZZS1memo2NE9TLUFYUTJrd3MwN2ZBdkJNd3U0LVhqVm9XRm9PN2VUVVIta0xoci1nUF9STzJHWmlNUzdyZWVpdWhtYVQ0T1pPeUlza2gzM0Y4T1VyS0NaRWtwSnNCVFp6YXM1RUJQN2hfRHc3T1E?oc=5",
    "time": "2026-11-30T10:07:53+00:00",
@@ -368,6 +368,22 @@
    "id": "c5fb588018"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Pops Back Above $96 As Hormuz Risks Grow - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCOHRVMGlRMVpVMkxVeFpWNGhEZU5vQWFZWXc2T3c2c04xdXZRUG9LZnRtQ01oSFVsdVJEdFJHMWNKM01VVVFmUG0yMFYxS2s0NzdwbmlJcFhhckQzaVBkNHVaOHZJVEl4SFh3SzVvZVhEOWRjWEZlZUlRSEw?oc=5",
+   "time": "2026-11-30T11:04:20+00:00",
+   "score": 5,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "faec92addb"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Only an Israel-Saudi Alliance Can Stop Yemen’s Intelligence Vacuum from Handing the Red Sea to Iran - Middle East Forum",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOclNDU1A2UEJFVV9tb0RLbFFHZG1raERMWHp6UUgwcDBHdUpjZWJjVzlTaGFGLUJsZ3NQOVZRcnZ6aFhCV1QxMmVqRU1nMllDSEY1NlVQYUt2Ujlhbzlqc25oZ2FFbmpaLXFPbXZWTy1LUWFXMEVJdlJsWktQVllra1Vwekg4bjRIRGZhMG9oX1VUX0hlMUZ0NFVjQmdvaXFwMFAweVZkRFNiX0NsTFNHQXFOYjJNVUdTTFJXdkV5MTV2Z24yMWVNTFpSTG8wSk5R?oc=5",
@@ -382,6 +398,22 @@
     "+"
    ],
    "id": "62b931923b"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "🎥U.S. forces destroy Iranian sea drone in the Strait of Hormuz - North Platte Post",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GWWJBdEt1UmhjTEhrYWlJMWVOd0U1UjJyOWY2dkloTW9OYnM1bnA5TmpveTJSSV82cWN2NHlQdlZIT0g4cWlFMFlpVllvVmZrLS1oV1FEX1A0ZHpMX1FRQUlvWWZrZG40SkVackFPbVVublNaOFFXSDB3?oc=5",
+   "time": "2026-11-30T11:00:23+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "fba05c4f68"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1192,20 +1224,34 @@
    "id": "89204797ee"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks - NPR",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY3BtZUhORnB1YjN3QmNsVUZGbXI2ZGY4cU8yV3JNcjNMSkowU2swRVVIbXBsWnEtb1hobUJzMXlyT0JGYkFTeDVhWkdfRkZ5Y1BKcWt4NjNyV2VqS0ppN0QzMzhJR1NOLVZNN0xrdEdGT1BTUlhJWk5vYkRPLWFuak1iQi16X3pYVUZ2cGh1SVRhQmVMVkl1TGNwWTlqMFFRYWtpX0RKX2FiWmw1ajhRbnhULXl0Qko5X1hBRjFBUEdrbzYyWnNPbg?oc=5",
-   "time": "2026-11-29T11:29:44+00:00",
-   "score": 5,
+   "src": "GoogleNews·oil",
+   "title": "Irish inflation remains at 4% despite fall in global oil prices - The Irish Times",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUUySi1RTUlSYWhzeXVzUE12SVhNQWJQV2pneFdZNndiUUw5Nk9UMVpwanlMSFdWQWlpTDhCSVljVU5mb1JTYlFzTUJiQmI3LVNrSmF1bDJtUWhWaktHRnNOLVAtNEUyc3YwRDdCcFdPZHItY1N1R2JtRWFUdXJyUV83QmZZR0RQd0YwXzgxdWtvV1E0d3oxUU10b0hPeUxrOG1nRzJQazBSQkxGUkVyaVJKRUc0RHlCc1E?oc=5",
+   "time": "2026-11-30T11:30:44+00:00",
+   "score": 4,
    "tags": [
-    "ژئوپلیتیک",
+    "دادهٔ اقتصادی آمریکا",
+    "نفت"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "6bd3a043f8"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Yemen Dismantles 38 Houthi-Linked Terrorist Cells - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYW90enBLeTJEVW45SERfY1hnSWxFYTRjd1VFT0t6eVVVNWF5ZTlYdTZ2VTd0dFVJeHNSMkxHSHFsSk8zb2s1cV9ETVliNW9wcDgwaURmTEVFSkFockxxejB6U2ZnYUVwaHkzeVFzc3dEMXViYUpEZm1xMFk4NHRlQk1GRlNsWW1tMnBrNDdlNUZvak1wbEZzamJ0Yw?oc=5",
+   "time": "2026-11-30T11:03:32+00:00",
+   "score": 4,
+   "tags": [
     "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
-    "+",
     "+"
    ],
-   "id": "b51e7733f5"
+   "id": "32df478524"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1250,6 +1296,20 @@
    "id": "269266fd41"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Stena: YTD Q3 EBITDA rose to SEK 11.4bn as tanker gains offset weaker RoRo results - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUHhleDVGQmgxdms2enBYRE9rTXRZOW1Tc2J1NnZfSEZBQ25veDRFR1NGc3lwNkUyWXd1SGVncmV1azdKTVVBc3pBdG91UXVzeHdHNl9nX08yUTFIejFhZks3WnBzZ1RQQ2ZaSWxhaUplMVU2NjhSeHZGRXJNdFg1QjIxOGFPYzRkMkNCRWktMmVCVXZCbXl5SXZWYmVudFYwLXhpcTJFWnVDdmhyTThCZjdPeFNxMVRsVy1scXBDcFhmeTE4VnBfSkYyU1VnTW9heWtfdEYxaHJBbUktZVAwYjVXOFY3MWlqMWU2TUczMWtPY3NqRzZn?oc=5",
+   "time": "2026-11-30T10:33:45+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "92be396932"
+  },
+  {
    "src": "GoogleNews·gold",
    "title": "Gold prices struggle to recover, Fed decision is awaited - Laodong.vn",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOEJKRnB1QWw1S0taQjBpbzZOaHExalRzNDZTOG1vdklwbm1YUVdBY3lFbDE5RHRUWF9pTjBiczlLMkF2UlN1SzFpU256Qm5Hdko4QzVPM2FMdVRvQW1tRFR2dTE5ZHBGSFNrSDdELWd4SnV2TTBDNlRpT0dmMGdzWmp0elRXWHdjZkJrWDI2ZV9LUktlUzkwanBMbzhGWXlZYTdnTWtTbjFxQmNhd0E?oc=5",
@@ -1264,70 +1324,6 @@
     "?"
    ],
    "id": "3bda970069"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "🇮🇷 Iran’s FM Spox. Esmaeil Baghaei: \"Regarding Iran’s enriched nuclear material, our position has been stated at the highest level: This material is not something we intend to transfer anywhere.\" Putin has probably offered about a dozen times at this point to - X",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nLUtvSW9DQnlpSDllRHZ0TXQ2NVNSN0xOeDBzdzlsYXp6MjNfTEtYRlVTdktDMGJLN05NT0tGMEFBd0lEby1JaDd0Z3FqRzVJUmxaWHFiYk94VDk3cVJ4WVFkTjIzR1hNTVJ0ZQ?oc=5",
-   "time": "2026-11-30T10:25:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "fbd5bf9ac5"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Is Gold's Rebound Real, or Just a Pause in a Downtrend? - DailyForex",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGVKMG5HVUYzWnVCM1dsdGliSnNYSUl6UVVvdGNhNTBxTW1zenJkWEZIQ1c5SkthMWM3OEdoU0dyRmktRFBRTUpqRTU2b1lYOUZGTzBwR0prVnpuVmtSdlVnVXlXM2dDMmdNbWtqMzV5dkN5dldvbjc4UGpnX3ZoeXNVT1NBS3BhcHAyT2dYVkx6RVRENkJPX3p6Tmo5UQ?oc=5",
-   "time": "2026-11-30T10:16:54+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "ca0e345056"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In? - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmVsbm1UUFZIN3JLT0c0U3ljcjlFclM5cGpiRzE3akZQSXBqVDdteHJFMjVUZl9mdmlKYThWZWxqM3pPQ0JGTk5TRHpBbnQzNGwxN01MbkxIZVJvenVJdG9VUmhDQkF1TUN0b1VhLTRwd3ltdXlTZ1l6bDJ0dl9JNW9WYWlTUzVFM3gwVTBFSU9TTmhUeUE?oc=5",
-   "time": "2026-11-30T10:16:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "559a2e86fd"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Abandoned tanker Kairos runs aground near Bulgaria's Sozopol on Black Sea coast - БНР Новини",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3VHdXBBWUdxaGVKeFkzSnZEVTcyeEZyNkhtNnROaXkzS0J0X0kya3I5cjF3MDNaLTBxOXpuU1Z3VkVRUGdPVERLdHFuSEFobUVIQ1ZDeXJFMGU2eENFenItWlg1aERYalZ1SHd1bE9WZE8tTFhLeE05TlliWUV0RUxjaURBekZrTk03UEJiZ2UyRVlpOGVpLUFDQjFmN0NzUGE0Z1hR?oc=5",
-   "time": "2026-11-30T10:05:37+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "75c8663732"
   }
  ],
  "calendar": [
@@ -1550,16 +1546,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (40)",
-  "GoogleNews·banks": "ok (100)",
-  "GoogleNews·geopolitics": "ok (22)",
+  "GoogleNews·Fed": "ok (80)",
+  "GoogleNews·banks": "ok (70)",
+  "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (54)",
-  "GoogleNews·central banks": "ok (64)",
-  "GoogleNews·dollar": "ok (20)",
+  "GoogleNews·trade": "ok (68)",
+  "GoogleNews·central banks": "ok (49)",
+  "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
