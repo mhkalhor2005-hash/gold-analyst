@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:03:10.261999+00:00",
+ "updated": "2026-11-30T14:13:04.639863+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -22,7 +22,7 @@
    "id": "2ea13e4e7b"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·oil",
    "title": "War in Iran and soaring oil prices trigger worst toy inflation in 50 years - The Independent",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNalBCZFFyMG51ZFpwbHpsbmtvODZCNzZ1Z0RGQnA0dk9HZnVXUTFoSWJNbHljN3lCX3RoTklTTjFrUGo2ZGIyRTFFckdBaTltcTdFUmVqdTlNMEdEeEE1SHZoVU9QYXBpV3oxdVJvZDNCaWNFNUwzdzlGbjBoWmJucHVZSFdmeUJMTmhkMw?oc=5",
    "time": "2026-11-30T12:00:00+00:00",
@@ -58,24 +58,6 @@
     "?"
    ],
    "id": "e226da70aa"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Nuclear Islamic Power Joins Saudi-Houthi Conflict: Iran Weighs Options - وردنا",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1FvZ2MwckM1dVRhcjVMdWc5WTBubmp0QUgzQzE1RWMtQmFBX3VNbVJkTHF0MWhhUEF2akJSeWlva1FtN2lsbE52T0ZOelF1OFlwaXFBM1JHQWdlT0lya2xJSzRzX0NaV1ZCZi1TZl9SejBQR21XcDJBS1NtYzVxRGRWR05xRDBYc0w3RDFOS1hNODRXWFFyYjZTTEZfYmoyempPeEhMWjlFc3dsQjZCZC1R?oc=5",
-   "time": "2026-11-30T12:54:13+00:00",
-   "score": 7,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "acc052c093"
   },
   {
    "src": "GoogleNews·oil",
@@ -336,24 +318,6 @@
     "?"
    ],
    "id": "4360d36bdd"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ1RhZTZubW5yVWlMNGVMR0RyUkZVQUNITUtUUF91UGIya2hVdzlQQkxNWF9OZWVRdlhVRk9HNS01ejVVWU1XLXBxM2thVGpZWmRfS19HdktyX21HX29sZVB2VkJab0dVcm9MeVlETTI3UFlzdWJFOTg0WUVJb1ZFWHBtbmttY085WmNhM0M1eFRocHQyU1BfbXN2Rm5Lc3hWbHFtYWIxT29yWnZZRGhSNk55UkJmbkdaRzBRM1VFVzQ2a1MyQVNtMElTYjRQQjI5dnRvYWl5ZVhjQQ?oc=5",
-   "time": "2026-11-30T04:53:40+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "1c81899779"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -909,6 +873,22 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "US CENTCOM Says It Destroyed Iranian Sea Drone in Strait of Hormuz - The Diplomatic Insight",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc1ZKVFNfVlhETGZDR3p0b2NkUEhWM1RxZS1RRDJ0Y3hIR3VtZl9mWldxbG9yU2tXejc1V2x0bUJCYUpGWERVT01CMHRfVGhlcEx4aTZKQUFGNHlGaTNCUUp1SHBJazdNOWdGYUE3Ync5d3owcmpDMWczYm1LY2hSRVlB?oc=5",
+   "time": "2026-11-30T08:02:23+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e3d00b6fcc"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "US Strikes Iranian Sea Drone In Strait Of Hormuz, CENTCOM Says | LIVE BLOG - i24NEWS",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3BWdjFjZ3ZsT2wzYUQ3RVF5dzI3X2VDcmp0SFhPRDc0OTJ6bEduXzVRb2VqTTluVkVaVWxGTmFVaHM4Sklkc1B4M08yUklsWjhqYndORi1nX0JsR3hMN21CT0ZPUnVZMUphRU9EZUg1ai1xWkhzMGh0R2dLVFZoY0dsSTNKb0k1a05NZGtnLWNKLXNqMnl1RFl1V3FZbGRxbHZfQ0M3dWIyZ3FFcTBBV3BuaDdaVThEaEZj?oc=5",
    "time": "2026-11-30T07:54:00+00:00",
@@ -1297,7 +1277,7 @@
    "src": "GoogleNews·Fed",
    "title": "Gold and Silver Crash? Mark Thornton Says the Fed Will Blink - GoldSeek",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY09aTkNRQm9nVG9qYUMyNEtJLXZ2YmhVczJ0Qm9Dd0ZNTG83cEExbGxmTVFKN0RwaHhfdnJwQ0xXNnpsWlA5dE9XZ0JodzM5NFZLXzFvUG5kWDM0U081N2pjM0FHTHB6Q3VkRnlGbDZiZEM5aHRIUjBBelEwcDlwVFd1eWlZM3hhNzhpeQ?oc=5",
-   "time": "2026-11-30T13:49:03+00:00",
+   "time": "2026-11-30T13:54:23+00:00",
    "score": 4,
    "tags": [
     "طلا",
@@ -1338,6 +1318,20 @@
     "+"
    ],
    "id": "791f21ffab"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity Bank Failure: Where Better Tech Could Have Helped - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjF5SGlRQTJYdTdWOUl1Q3NfYVZubzh1MW8wTlZUenFRVGxZbHBfbUd1UllCRHhWZVVYYWhiR2dacUJjX1JSOHBZYjFsRmZ1Q3p3emRsRG9KQmhlYm9BZUpPVzZicURwUjJjcF9qTnJNSGV0cXp1ZjRXSnJkX0RhSGwxMVJTbERCbGtIY0JxRkdvYTdHQVhfNFVUSVIxTUFUTHJyTi1hU2YxdE5Ka3h4a2I2VQ?oc=5",
+   "time": "2026-11-30T13:30:00+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "7e9aee6bff"
   }
  ],
  "calendar": [
@@ -1559,17 +1553,17 @@
   }
  ],
  "status": {
-  "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (46)",
-  "GoogleNews·banks": "ok (100)",
-  "GoogleNews·geopolitics": "ok (28)",
+  "GoogleNews·gold": "ok (99)",
+  "GoogleNews·Fed": "ok (89)",
+  "GoogleNews·banks": "ok (71)",
+  "GoogleNews·geopolitics": "ok (27)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (78)",
-  "GoogleNews·central banks": "ok (69)",
-  "GoogleNews·dollar": "ok (19)",
+  "GoogleNews·trade": "ok (81)",
+  "GoogleNews·central banks": "ok (49)",
+  "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
