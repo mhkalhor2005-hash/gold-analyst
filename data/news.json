@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:57:51.342238+00:00",
+ "updated": "2026-11-30T13:07:00.267209+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -300,6 +300,24 @@
     "?"
    ],
    "id": "4360d36bdd"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ1RhZTZubW5yVWlMNGVMR0RyUkZVQUNITUtUUF91UGIya2hVdzlQQkxNWF9OZWVRdlhVRk9HNS01ejVVWU1XLXBxM2thVGpZWmRfS19HdktyX21HX29sZVB2VkJab0dVcm9MeVlETTI3UFlzdWJFOTg0WUVJb1ZFWHBtbmttY085WmNhM0M1eFRocHQyU1BfbXN2Rm5Lc3hWbHFtYWIxT29yWnZZRGhSNk55UkJmbkdaRzBRM1VFVzQ2a1MyQVNtMElTYjRQQjI5dnRvYWl5ZVhjQQ?oc=5",
+   "time": "2026-11-30T04:53:40+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1c81899779"
   },
   {
    "src": "GoogleNews·oil",
@@ -636,7 +654,7 @@
    "id": "099c693239"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "[MARKET ANALYSIS] Crude firmer as Houthi threats to Saudi infrastructure persist and OPEC+ rolls over quotas; TTF outperforms - Newsquawk",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNFZQM3V2UHlWeTVNWEhQNWxPdXVNblRlSGI5NWtwSkFPdy1haDdWdktkamVxRDFlLWI3TkIxYmRTdHFYYVdYUzJxVl9YX0dKaFpab0NabE9ORVliZEJqYmZfV1ZhRXV3RzF6dkl3Y2hTd3NkYlJYXzhKQm1HUXRhWWRuYjJaVTgyV2p2U2t3UU10eWJsVWZnVUJLN0pEemhrWmNhUVNncjgxU0VOcGNEckVYT0R6eW9adUMtR3VqTGg1SHFlV2RRU1U2RnpGZExxYjRPUUctbjZZR3hSRTBIaWNwVmh6QU5ta2hGZWZB?oc=5",
    "time": "2026-11-30T09:56:00+00:00",
@@ -842,22 +860,6 @@
     "+"
    ],
    "id": "8e14de0100"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US Strikes Iranian Sea Drone In Strait Of Hormuz, CENTCOM Says | LIVE BLOG - i24NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3BWdjFjZ3ZsT2wzYUQ3RVF5dzI3X2VDcmp0SFhPRDc0OTJ6bEduXzVRb2VqTTluVkVaVWxGTmFVaHM4Sklkc1B4M08yUklsWjhqYndORi1nX0JsR3hMN21CT0ZPUnVZMUphRU9EZUg1ai1xWkhzMGh0R2dLVFZoY0dsSTNKb0k1a05NZGtnLWNKLXNqMnl1RFl1V3FZbGRxbHZfQ0M3dWIyZ3FFcTBBV3BuaDdaVThEaEZj?oc=5",
-   "time": "2026-11-30T07:54:00+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "5b2cd8c839"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1087,6 +1089,22 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "US Strikes Iranian Sea Drone In Strait Of Hormuz, CENTCOM Says | LIVE BLOG - i24NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3BWdjFjZ3ZsT2wzYUQ3RVF5dzI3X2VDcmp0SFhPRDc0OTJ6bEduXzVRb2VqTTluVkVaVWxGTmFVaHM4Sklkc1B4M08yUklsWjhqYndORi1nX0JsR3hMN21CT0ZPUnVZMUphRU9EZUg1ai1xWkhzMGh0R2dLVFZoY0dsSTNKb0k1a05NZGtnLWNKLXNqMnl1RFl1V3FZbGRxbHZfQ0M3dWIyZ3FFcTBBV3BuaDdaVThEaEZj?oc=5",
+   "time": "2026-11-30T04:19:00+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "5b2cd8c839"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXlYck9Kb0RpbnpKd1V1eGRqM3FYRjlYLVR6X3VhX0YydTZrVmdlNWd5SjV2Zy1yanUwaUc0N1ZZdWUxMlhOLWRHUmgza242ejZIMGpCOVhOYy10U0g0NmYyNEhUMXM3aUFxb2xCQXVSV2ZjSmlwOTNrZXk2SDhTckhscVZqUllOTlVtenh6ZTBYX1FLS2YwTXVFTlh2TGFoVUNuSlhGZkVfR0lwRlM2UDBB0gG3AUFVX3lxTE42ZWQyTTZ6V2dERjFqOHhDZVVLUWZLa3VqVGgyekE3Rm1mWlZXTXhqYXltanNoaVNuNzFaX1dZT1JNQnR3T1hEZ3pNUmtZX050T0N3QzkzN2swNVFMTndZWlZ2UUx5OXQwUThKR1NmWG5FRFpSQkR3aEFhNl9CaVFBZkpKSTFQTlRIRkN6WXU0SHNaM3hELVZRcW5nNzJpbjNpRjhoRnN0MWRGUXFqUnA0MXpiTm9oWQ?oc=5",
    "time": "2026-11-30T04:05:37+00:00",
@@ -1264,6 +1282,22 @@
    "id": "a12d9008e4"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Irish inflation remains at 4% despite fall in global oil prices - The Irish Times",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUUySi1RTUlSYWhzeXVzUE12SVhNQWJQV2pneFdZNndiUUw5Nk9UMVpwanlMSFdWQWlpTDhCSVljVU5mb1JTYlFzTUJiQmI3LVNrSmF1bDJtUWhWaktHRnNOLVAtNEUyc3YwRDdCcFdPZHItY1N1R2JtRWFUdXJyUV83QmZZR0RQd0YwXzgxdWtvV1E0d3oxUU10b0hPeUxrOG1nRzJQazBSQkxGUkVyaVJKRUc0RHlCc1E?oc=5",
+   "time": "2026-11-30T12:44:13+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "نفت"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "6bd3a043f8"
+  },
+  {
    "src": "GoogleNews·banks",
    "title": "Federal regulators seize United Fidelity in biggest U.S. bank failure since 2024 - Quartz",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzSzBmZUluM2o5TUtDUDFyUDJNS0g0WkR5RHM0SnNhVVRLcHQ3eDZkdHhnR1RyRG95V2tleHdNcDVNcXJLVmJGbWZfaHBBX0ZJeWRfbVFIbjhGamdSYkNoem5KYi1rLXlrRy1MNk1WQVYzakE?oc=5",
@@ -1306,34 +1340,6 @@
     "?"
    ],
    "id": "c6795776f3"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "🚨🇮🇷 Another Monday, another tanker struck in the Strait of Hormuz. The IRGC claims they violated maritime traffic rules. More info to come... Source: NAYA (TG) / Writer: Jamie - X",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01cFllUU4zT2lWYjRZdVJHT21KZkhDQU52MDNINV9xR1BJVV9MVUJreU5hYW5wQlhxZG4wQjVsTU5NbWt4dHp0OU5iOTEyV1BDcHRPLTdhcFRHWHVWSVkzaGRDRXpfMTA5dmozcA?oc=5",
-   "time": "2026-11-30T12:00:02+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "dd6f572d8d"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "DHT Holdings (DHT) Declares a $1.45 Quarterly Dividend—Can the Tanker Windfall Last? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1F0bDRNVXd1am5uVDdOcFFsRVFLWTl2Qkd4TDNsUEVmT3ZRN0VSbjdIb0pZSElnZGdMZG1OSTZZUldpdWM3ckdraUFaWHNUZlNRLTVOUGpXS1ZfMU9IS05xNXRVd2hRalhfTHdTVGh3TmlGZjlLN3dfR0k3MEh0Q2pBSExSaTRuWlVoZGZ4MEFub2dobUpv?oc=5",
-   "time": "2026-11-30T11:54:20+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "3ab25d9a3c"
   }
  ],
  "calendar": [
@@ -1556,16 +1562,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (47)",
+  "GoogleNews·Fed": "ok (88)",
   "GoogleNews·banks": "ok (100)",
-  "GoogleNews·geopolitics": "ok (53)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (98)",
-  "GoogleNews·trade": "ok (77)",
-  "GoogleNews·central banks": "ok (49)",
-  "GoogleNews·dollar": "ok (20)",
+  "GoogleNews·Iran nuclear": "ok (100)",
+  "GoogleNews·trade": "ok (61)",
+  "GoogleNews·central banks": "ok (66)",
+  "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
