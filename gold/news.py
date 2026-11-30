@@ -49,7 +49,7 @@ RULES = [
     (r"\b(war|missile|airstrike|strikes? on|attack|invasion|escalat|drone|bombing|troops|military)\w*", 2, "+", "ژئوپلیتیک"),
     (r"\b(ceasefire|peace (deal|talks|agreement)|truce|de-escalat)\w*", 2, "-", "کاهش تنش"),
     (r"\b(iran|israel|tehran|gaza|lebanon|hezbollah)\b", 2, "+", "ایران/خاورمیانه"),
-    (r"\b(hormuz|red sea|houthi|tanker|shipping lane|blockade|naval)\w*", 3, "+", "تنگهٔ هرمز/کشتیرانی"),
+    (r"\b(hormuz|red sea|houthi|tanker|shipping lane|blockade|naval)\w*", 2, "+", "تنگهٔ هرمز/کشتیرانی"),
     (r"\b(nuclear|iaea|enrichment|snapback)\b", 2, "+", "پروندهٔ هسته‌ای"),
     (r"\b(sanction)\w*", 2, "+", "تحریم"),
     (r"\b(oil|crude|brent|wti|opec)\b", 2, "?", "نفت"),
@@ -120,7 +120,9 @@ def score(title):
             s += w; tags.append(fa); dirs.append(d)
     if s and not MARKET_TAGS.intersection(tags):
         s = min(s, 3)  # pure politics/war chatter without a market link: never an instant alert alone
-    if "تنگهٔ هرمز/کشتیرانی" in tags or "بحران بانکی" in tags:
+    if "بحران بانکی" in tags:
+        s = max(s, 4)
+    if "تنگهٔ هرمز/کشتیرانی" in tags and re.search(r"\b(attack|mine|seiz|clos|block|strike|explo|hit|sink|halt|disrupt|reopen)\w*", t):
         s = max(s, 4)
     if "ایران/خاورمیانه" in tags and {"کاهش تنش", "ژئوپلیتیک", "تحریم", "پروندهٔ هسته‌ای"} & set(tags):
         s = max(s, 4)  # Iran war/peace/sanctions move both the ounce and Tehran's dollar
@@ -168,6 +170,9 @@ def calendar():
 
 def refresh():
     items, status = collect()
+    for it in items:
+        if it["score"] >= 3 and len([x for x in items if x.get("title_fa")]) < 40:
+            it["title_fa"] = translate(clean_title(it["title"]))
     cal, cst = calendar()
     status["calendar"] = f"{cst} ({len(cal)})"
     (DATA / "news.json").write_text(json.dumps({"updated": datetime.now(timezone.utc).isoformat(),
@@ -208,3 +213,62 @@ def is_fresh(item, max_hours=6):
     if re.search(r"\b(last week|weekly recap|week in review|month in review|this week in)\b", item["title"].lower()):
         return False
     return True
+
+
+# ---------------------------------------------------------------- translation (reliable)
+TR_CACHE = DATA / "tr_cache.json"
+
+
+def _load_tr():
+    try:
+        return json.loads(TR_CACHE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+_TR = _load_tr()
+
+
+def _has_fa(t):
+    return bool(re.search(r"[\u0600-\u06FF]", t or ""))
+
+
+def translate(text: str) -> str:
+    """English → Persian. Google (2 tries) → MyMemory fallback. Cached on disk."""
+    if not text or _has_fa(text):
+        return text
+    if text in _TR:
+        return _TR[text]
+    import time
+    out = None
+    for i in range(2):
+        try:
+            r = requests.get("https://translate.googleapis.com/translate_a/single",
+                             params={"client": "gtx", "sl": "en", "tl": "fa", "dt": "t", "q": text}, timeout=10)
+            if r.status_code == 200:
+                out = "".join(seg[0] for seg in r.json()[0] if seg and seg[0])
+                if _has_fa(out): break
+            else:
+                print("translate google", r.status_code)
+        except Exception as e:  # noqa
+            print("translate google error", str(e)[:80])
+        time.sleep(1.5 * (i + 1))
+    if not _has_fa(out or ""):
+        try:
+            r = requests.get("https://api.mymemory.translated.net/get", params={"q": text[:480], "langpair": "en|fa"}, timeout=12)
+            cand = r.json().get("responseData", {}).get("translatedText", "")
+            if _has_fa(cand): out = cand
+            else: print("translate mymemory failed", r.status_code)
+        except Exception as e:  # noqa
+            print("translate mymemory error", str(e)[:80])
+    if _has_fa(out or ""):
+        _TR[text] = out
+        if len(_TR) > 3000:
+            for k in list(_TR)[:1000]: _TR.pop(k)
+        TR_CACHE.write_text(json.dumps(_TR, ensure_ascii=False), encoding="utf-8")
+        return out
+    return text
+
+
+def clean_title(t):
+    return re.sub(r"\s+-\s+[^-]{2,40}$", "", t)

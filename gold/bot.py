@@ -225,19 +225,9 @@ def fa_time(iso):
     return f"{FA_DAYS[t.weekday()]} {jd} {FA_MONTHS[jm - 1]} {jy}، ساعت {t:%H:%M} تهران ({ago})"
 
 
-_TR = {}
-
-
 def translate(text):
-    if text in _TR: return _TR[text]
-    try:
-        r = requests.get("https://translate.googleapis.com/translate_a/single",
-                         params={"client": "gtx", "sl": "auto", "tl": "fa", "dt": "t", "q": text}, timeout=10).json()
-        out = "".join(seg[0] for seg in r[0] if seg and seg[0])
-    except Exception:
-        out = text
-    _TR[text] = out
-    return out
+    from .news import translate as _t
+    return _t(text)
 
 
 def news_item_text(i):
@@ -249,7 +239,7 @@ def news_item_text(i):
     main = next((t for t, x in zip(i["tags"], i["dirs"]) if x == d), tags[0] if tags else None)
     reason = REASON.get(main, "")
     return (f"🕒 {fa_time(i.get('time'))}\n"
-            f"📰 <b>{html_escape(translate(title))}</b>\n"
+            f"📰 <b>{html_escape(i.get('title_fa') or translate(title))}</b>\n"
             f"{verdict}" + (f" — {reason}" if reason else "") + "\n"
             f"🔗 <a href='{i['link']}'>متن اصلی ({html_escape(pub.strip() or i['src'])})</a>")
 
@@ -321,7 +311,7 @@ def recent_news_fa(minutes=90, n=2):
         if (dt.now(tz.utc) - dt.fromisoformat(i["time"])).total_seconds() > minutes * 60: continue
         t = re.sub(r"\s+-\s+[^-]{2,40}$", "", i["title"])
         d = next((x for x in i["dirs"] if x in "+-"), None)
-        out.append(f"{translate(t)} ({ {'+': 'مثبت برای طلا', '-': 'منفی برای طلا'}.get(d, 'اثر نامشخص') })")
+        out.append(f"{i.get('title_fa') or translate(t)} ({ {'+': 'مثبت برای طلا', '-': 'منفی برای طلا'}.get(d, 'اثر نامشخص') })")
         if len(out) >= n: break
     return out
 

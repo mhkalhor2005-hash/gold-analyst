@@ -72,7 +72,12 @@ def daily():
 
 
 def probe():
-    """Diagnostics: compare ounce spot sources."""
+    """Diagnostics."""
+    from gold import news as N
+    for t in ["Oil jumps as tanker hit near Strait of Hormuz", "Fed's Waller backs another rate hike in December", "Gold slips as dollar firms ahead of payrolls"]:
+        print("TR", N.translate(t))
+    return
+    """old: compare ounce spot sources."""
     import requests as rq, time, yfinance as yf
     for name, fn in [
         ("gold-api", lambda: rq.get("https://api.gold-api.com/price/XAU", timeout=10).json()),
