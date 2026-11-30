@@ -176,7 +176,7 @@ def calendar():
 def refresh():
     items, status = collect()
     for it in items:
-        if it["score"] >= 3 and len([x for x in items if x.get("title_fa")]) < 40:
+        if it["score"] >= 3 and len([x for x in items if x.get("title_fa")]) < 70:
             it["title_fa"] = translate(clean_title(it["title"]))
     cal, cst = calendar()
     status["calendar"] = f"{cst} ({len(cal)})"
