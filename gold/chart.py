@@ -145,7 +145,7 @@ def why_text(a: dict, news: list | None = None) -> str:
     up = g1 > 0
     L = [f"🧭 <b>انس در یک ساعت اخیر تقریباً ثابت ({g1:+.2f}%)</b>" if abs(g1) < 0.15 else
          f"🧭 <b>چرا انس در یک ساعت اخیر {'بالا' if up else 'پایین'} رفت ({g1:+.2f}%)؟</b>"]
-    thr = {"dxy": 0.05, "us10y": 2, "oil": 0.4, "silver": 0.3, "spx": 0.25}
+    thr = {"dxy": 0.04, "us10y": 1.5, "oil": 0.3, "silver": 0.12, "spx": 0.12}
     reasons, explained = [], False
     for k, _, fa in DRV:
         v = D.get(k) or {}
