@@ -418,6 +418,29 @@ def push_data():
     subprocess.run(cmd, shell=True, cwd=ROOT, timeout=60)
 
 
+def event_effect(e):
+    """Only events that really move gold, with how a surprise usually affects it. None = don't remind."""
+    t, c = (e.get("title") or "").lower(), e.get("country")
+    strong = "🔴 اثر قوی بر انس"
+    if c == "USD":
+        if any(k in t for k in ("non-farm", "nonfarm", "average hourly earnings", "unemployment rate")):
+            return f"{strong}. اشتغال یا دستمزد <b>قوی‌تر</b> از پیش‌بینی ← انتظار نرخ بهرهٔ بالاتر ← <b>منفی برای طلا</b>؛ ضعیف‌تر ← <b>مثبت</b>."
+        if "cpi" in t or "pce" in t or "ppi" in t or "inflation" in t:
+            return f"{strong}. تورم <b>بالاتر</b> از پیش‌بینی ← نرخ بهرهٔ بالاتر ← <b>منفی برای طلا</b>؛ پایین‌تر ← <b>مثبت</b>."
+        if "fomc" in t or "federal funds" in t or "fed chair" in t or "powell" in t:
+            return f"{strong}. لحن انقباضی یا افزایش بیش از انتظار نرخ ← <b>منفی</b>؛ لحن نرم یا اشاره به توقف ← <b>مثبت</b>."
+        if any(k in t for k in ("ism", "retail sales", "gdp", "jolts", "jobless claims", "adp", "consumer sentiment", "pmi")):
+            return "🟠 اثر متوسط بر انس. عدد <b>قوی‌تر</b> از پیش‌بینی ← دلار قوی‌تر ← <b>منفی برای طلا</b>؛ ضعیف‌تر ← <b>مثبت</b>."
+        if "speaks" in t or "testifies" in t:
+            return "🟠 اثر متوسط. اشارهٔ سخنران به نرخ بهرهٔ بالاتر ← منفی برای طلا؛ اشاره به کاهش یا توقف ← مثبت."
+        if "crude oil" in t:
+            return "🟡 اثر کم. افت ذخایر نفت ← نفت بالاتر ← انتظار تورم؛ اثرش بر طلا دوطرفه و ضعیف است."
+        return None
+    if e.get("impact") == "High" and any(k in t for k in ("rate decision", "monetary policy", "main refinancing", "cash rate")) and c in ("EUR", "JPY", "CNY", "GBP"):
+        return "🟠 اثر غیرمستقیم بر انس، از مسیر دلار. سیاست انقباضی این بانک ← دلار ضعیف‌تر ← کمی مثبت برای طلا."
+    return None
+
+
 def gh_raw(path):
     import base64
     repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
@@ -525,11 +548,12 @@ def periodic(st, snap, sig):
         for e in nj.get("calendar", []):
             t = dt.fromisoformat(e["date"]).astimezone(TEHRAN)
             key = f"{e['date']}:{e.get('title')}"
-            if e.get("impact") == "High" and timedelta(0) < t - tnow <= timedelta(minutes=30) and key not in st.setdefault("cal_sent", []):
+            eff = event_effect(e)
+            if eff and timedelta(0) < t - tnow <= timedelta(minutes=30) and key not in st.setdefault("cal_sent", []):
                 st["cal_sent"] = (st["cal_sent"] + [key])[-100:]
                 send(st, f"⏰ <b>تا {int((t - tnow).total_seconds() // 60)} دقیقهٔ دیگر:</b> {e.get('title')} ({e.get('country')})"
                          + (f"\nپیش‌بینی {e.get('forecast')} · قبلی {e.get('previous')}" if e.get("forecast") else "")
-                         + "\n<i>این رویداد معمولاً نوسان شدید در انس ایجاد می‌کند.</i>")
+                         + f"\n{eff}")
     except Exception as e:
         print("calendar error", e)
 
