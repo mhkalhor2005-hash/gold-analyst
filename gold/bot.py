@@ -274,6 +274,44 @@ def market_ctx(snap, sig=None):
     return "\n".join(parts)
 
 
+def why_iran(snap, hours=None):
+    """Decompose the change in Iranian 18k gold into ounce, dollar and bubble since yesterday's last price (or N hours)."""
+    import math
+    import pandas as pd
+    try:
+        lv = pd.read_csv(DATA / "live.csv"); lv["time"] = pd.to_datetime(lv["time"])
+        lv = lv.dropna(subset=["ons", "dollar", "geram18"])
+        now_t = pd.Timestamp(datetime.now(TEHRAN).replace(tzinfo=None))
+        cut = now_t - pd.Timedelta(hours=hours) if hours else now_t.normalize()
+        ref = lv[lv.time < cut].iloc[-1]
+    except Exception:
+        return "دادهٔ کافی برای مقایسه نیست."
+    o0, d0, g0 = ref.ons, ref.dollar, ref.geram18
+    o1, d1, g1 = snap["ons"], snap["dollar"], snap["geram18"]
+    f0 = o0 * d0 / 31.1035 * 0.75; f1 = o1 * d1 / 31.1035 * 0.75
+    lg, lo, ld = math.log(g1 / g0), math.log(o1 / o0), math.log(d1 / d0)
+    lb = lg - lo - ld  # bubble change
+    pct = lambda x: (math.exp(x) - 1) * 100
+    since = f"از {ref.time:%H:%M} {'دیروز' if ref.time.date() < now_t.date() else 'امروز'}"
+    parts = [("انس جهانی", lo, f"${o0:,.0f} ← ${o1:,.0f}"), ("دلار آزاد", ld, f"{d0 / 10:,.0f} ← {d1 / 10:,.0f} تومان"),
+             ("حباب", lb, f"{(g0 / f0 - 1) * 100:+.2f}% ← {(g1 / f1 - 1) * 100:+.2f}%")]
+    L = [f"<b>🔍 چرا طلای ۱۸ ایران {'پایین' if lg < 0 else 'بالا'} رفت؟</b> ({since})",
+         f"طلای ۱۸: {g0 / 10:,.0f} ← <b>{g1 / 10:,.0f}</b> تومان (<b>{pct(lg):+.2f}%</b> = {(g1 - g0) / 10:+,.0f} تومان)", "",
+         "<b>سهم هر عامل:</b>"]
+    for name, x, det in sorted(parts, key=lambda p: -abs(p[1])):
+        share = (x / lg * 100) if abs(lg) > 1e-6 else 0
+        arrow = "🔻" if x < 0 else "🔺"
+        L.append(f"{arrow} {name}: {pct(x):+.2f}% ({det}) — حدود {abs(g0 * x) / 10:,.0f} تومان"
+                 + (f"، {share:.0f}% از کل حرکت" if (x < 0) == (lg < 0) and abs(lg) > 0.001 else "، خلاف جهت"))
+    main = max(parts, key=lambda p: abs(p[1]))[0]
+    L += ["", f"👈 <b>عامل اصلی: {main}</b>"]
+    hint = {"دلار آزاد": "علتش را باید در اخبار ارزی ایران دید: مذاکرات، تنش هرمز، سیاست بانک مرکزی و عرضهٔ ارز.",
+            "حباب": "حباب یعنی هیجان یا ترس بازار داخلی؛ کاهشش یعنی آرام‌شدن تقاضا یا عرضهٔ بیشتر. معمولاً با آرام‌شدن دلار هم‌زمان است.",
+            "انس جهانی": "علتش در بازار جهانی است: فدرال رزرو، دلار جهانی، بازده اوراق و ژئوپلیتیک (/chart را ببین)."}[main]
+    L.append(f"<i>{hint}</i>")
+    return "\n".join(L)
+
+
 def recent_news_fa(minutes=90, n=2):
     """Persian titles of important news from the last N minutes (for 'why did it move')."""
     from datetime import datetime as dt, timezone as tz
@@ -500,7 +538,9 @@ HELP = """<b>🤖 دستیار طلا</b>
 /price — قیمت‌ها، ارزش ذاتی و حباب
 /signal — ارزان یا گران؟ + آمار ۱۲ ساله
 /report — گزارش کامل
-/chart — تحلیل نمودار انس
+/chart — تحلیل نمودار انس و دلیل حرکتش
+/why — چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب از دیروز)
+/why 3 — همین برای ۳ ساعت اخیر
 /news — اخبار مؤثر
 /calendar — تقویم اقتصادی هفته
 /ai — آخرین تحلیل عمیق Claude
@@ -582,6 +622,9 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
         elif text.startswith("/chart"):
             from .chart import chart_text
             send(st, chart_text(load_json("chart.json"), snap.get("market_open", True) if snap else True, recent_news_fa()), cid)
+        elif text.startswith("/why") or text.startswith("/چرا"):
+            arg = text.split()[1] if len(text.split()) > 1 else ""
+            send(st, why_iran(snap, int(arg) if arg.isdigit() else None), cid)
         elif text.startswith("/news"): send(st, news_text(load_json("news.json"), 10), cid)
         elif text.startswith("/calendar"): send(st, calendar_text(load_json("news.json")), cid)
         elif text.startswith("/ai"):
