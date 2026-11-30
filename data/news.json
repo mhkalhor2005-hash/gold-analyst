@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:53:59.165104+00:00",
+ "updated": "2026-11-30T14:03:10.261999+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -58,6 +58,24 @@
     "?"
    ],
    "id": "e226da70aa"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Nuclear Islamic Power Joins Saudi-Houthi Conflict: Iran Weighs Options - وردنا",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1FvZ2MwckM1dVRhcjVMdWc5WTBubmp0QUgzQzE1RWMtQmFBX3VNbVJkTHF0MWhhUEF2akJSeWlva1FtN2lsbE52T0ZOelF1OFlwaXFBM1JHQWdlT0lya2xJSzRzX0NaV1ZCZi1TZl9SejBQR21XcDJBS1NtYzVxRGRWR05xRDBYc0w3RDFOS1hNODRXWFFyYjZTTEZfYmoyempPeEhMWjlFc3dsQjZCZC1R?oc=5",
+   "time": "2026-11-30T12:54:13+00:00",
+   "score": 7,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "acc052c093"
   },
   {
    "src": "GoogleNews·oil",
@@ -191,6 +209,24 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Houthis Claim 5 Strikes on Saudi Arabia, Offer Ceasefire Terms via Oman - https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rMWUwenZjRm9TalpwZDJtMmFQdFFTZmVwV2d1azhJQkc2ZUZUSkV6c2tkSWY4M3BUR3NrYWphMWpXajVyS3BkZ25jZU93SjBNRGJuWXRFMUNLc19CdjVqdXY0dDZLNXdoZzdTOE9HMA?oc=5",
+   "time": "2026-11-30T01:44:20+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "کاهش تنش",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "+"
+   ],
+   "id": "b9b02efef2"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Iran says third oil tanker caught fire after hitting mine in Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3pja2ZfSVVpTnowWXdXSjNFc0J6Y1JsRUxOT0R1TWNsNHBPTEV6RGpoLUNLTDc4U2lkdVpvMmZWbFcxTHBVR2otaUJBdVRUV2h5LUtmY2tXTWotZXpnZHVmOXV6ckhjZm1OWWIxTlFNWTNrNE1OcmFjbmUxbHpHRzNQcjdRYk5xdFNVUTNLdFY2OWhuLTdjQXJKLXE3VEZESkdaYVp2a2VyS0tQVTV3bTlBR3RoNjA5czZhRzhtRQ?oc=5",
    "time": "2026-11-29T21:18:44+00:00",
@@ -226,6 +262,24 @@
     "?"
    ],
    "id": "e1d014262a"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "This Gold Analyst Warns Against Betting on Another Price Crash - CaptainAltcoin",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHVuMWpfWGxpUEd2bjRrQ0tkYUcxWXVselg1OG9MUDY1SXhTTFQzWnV3VDdlVXQzVWtRSG9xUWRJbTNZeFpUZzFIT3AxV1owWkFqLWxjVG9TQ2RiNUlleXdzSjNjMER6VkVVLXVlc1ZQbkhVSkU5S0lQSGZsajA2NVl0WWhua2xTM29peUxObWU3d2dM?oc=5",
+   "time": "2026-11-30T12:55:11+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "طلا",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "505af3db62"
   },
   {
    "src": "GoogleNews·US data",
@@ -264,7 +318,7 @@
    "id": "b96f5bc8e7"
   },
   {
-   "src": "GoogleNews·geopolitics",
+   "src": "GoogleNews·trade",
    "title": "Trump Resurrects the Trade War Against China: A Tariff and Chip Offensive That Also Hits Its Asian Allies - El Mundo America",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyT2lFMDBZNGZZZS1memo2NE9TLUFYUTJrd3MwN2ZBdkJNd3U0LVhqVm9XRm9PN2VUVVIta0xoci1nUF9STzJHWmlNUzdyZWVpdWhtYVQ0T1pPeUlza2gzM0Y4T1VyS0NaRWtwSnNCVFp6YXM1RUJQN2hfRHc3T1E?oc=5",
    "time": "2026-11-30T10:07:53+00:00",
@@ -338,6 +392,38 @@
     "?"
    ],
    "id": "b6c9aa0eb2"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Making the Strait of Hormuz less relevant would cost $40 billion, but still faces risks, IEA warns - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQmMzZkc4a05WSHNMS2g2QXlDVDcxRDJGOEwyc29XNjdTSTRmZlpDaHlfVG5FMUE3RDNMc0luZUR5VzBON1NxeDhiSGtsMVlBZHU4aTZQeG9EeE9lUHRYVUtOaDRHWjJFMUF2ck9xcVN6SGFJMG5iSmxxQ2xyY0hGUXUxdWpYQi13VEZLZ2Rmb1BVUQ?oc=5",
+   "time": "2026-11-30T13:52:00+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "bdfdb36912"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Saudi Aramco head highlights supply recovery despite threat of Houthi attacks - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeGlsSHVHRjU4LVpoQmpuejl4WW10Zkp0bXBCNUxYYll4M1R6bU5vTnVsaWNYeTlWb282WDR1elh5bEs2MHdUbXMzNENkYzZMYVFTaVlwMU9wbG9PNVdtdm45bXRhMkExTXBaWEp3bURVS2FfVzM3aVN1LXl3all5NklZM0dsMkJieFpTYmMyc05landEY251c1FYM3dpQ090Y0UzZHlWZUtralpmZXZ5NlhDVDZKRWo0TzBCMUVFdkktQ1ZvUEhUWktQYV9pdw?oc=5",
+   "time": "2026-11-30T13:45:30+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c08d8eac14"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -487,6 +573,22 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "🎥U.S. forces destroy Iranian sea drone in the Strait of Hormuz - Great Bend Post",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oc0NVVkszVXVQVk4xdzdkVFY0T0NISjdjNVBTb01GVkxfRmMtV2xiQWNzRVpWSDVDZkpJa3lpT2JOeWZUY29QRDdfVkRBSTNDUmxJSmZKUDcxTVhxTUtfWEVMNlZQb084cU5xZVJWdGRzbVdwX1hZ?oc=5",
+   "time": "2026-11-30T11:41:01+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "67169decca"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "US Aircraft Destroys Iranian Sea Drone Attempting To Lay Mines In Strait Of Hormuz - Marine Insight",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDJlQ1RCbXRDRUUyV0tIT1NLeTk0eVdHck1lV3VGdGliNjBFMENoSzF3TXJlUzFISWVUUWpDUHppdFh5dHZfNE9tdFExUUN1eklZVExKZ09RTmxwTFBQQjNZQURJWUtuMWh0Wko2UGFfNkdiLUE3REM4aTlYZmlWVTFVSlhRN2RjSGc?oc=5",
    "time": "2026-11-30T11:37:41+00:00",
@@ -583,6 +685,38 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "🎥U.S. forces destroy Iranian sea drone in the Strait of Hormuz - North Platte Post",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GWWJBdEt1UmhjTEhrYWlJMWVOd0U1UjJyOWY2dkloTW9OYnM1bnA5TmpveTJSSV82cWN2NHlQdlZIT0g4cWlFMFlpVllvVmZrLS1oV1FEX1A0ZHpMX1FRQUlvWWZrZG40SkVackFPbVVublNaOFFXSDB3?oc=5",
+   "time": "2026-11-30T11:00:23+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "fba05c4f68"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Houthis float terms while Saudi-led coalition urges UN-backed truce | Daily Sabah - Daily Sabah",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUk9qUVpSbExUTjF2RkU1cjFFcnFqUE83VjlYVFZGbUZ1VDloQ0t4Zm9NUVVTZ2M1T2pTTHFUYy1weWlpZHUtZ2h1b2dpZXVtTVpHcjRleGRJYjNCUjUydzJRWEJNLV9HWVFzUzRwaFdwWEJBQm5pelUxMVBHQ25IR0tNc19aVk1fRks2OGR0Zmo1alNFdHhfV1d6WlVpQV9sX2F3cHNlRGVaRWlGckJ5SUdIb9IBswFBVV95cUxNUk9qUVpSbExUTjF2RkU1cjFFcnFqUE83VjlYVFZGbUZ1VDloQ0t4Zm9NUVVTZ2M1T2pTTHFUYy1weWlpZHUtZ2h1b2dpZXVtTVpHcjRleGRJYjNCUjUydzJRWEJNLV9HWVFzUzRwaFdwWEJBQm5pelUxMVBHQ25IR0tNc19aVk1fRks2OGR0Zmo1alNFdHhfV1d6WlVpQV9sX2F3cHNlRGVaRWlGckJ5SUdIbw?oc=5",
+   "time": "2026-11-30T10:19:00+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "1b2dfcece1"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "CENTCOM Destroys IRGC Sea Drone in Strait of Hormuz Mine-Laying Attempt - https://houseofsaud.com/",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UQ2ZVc3k1RWxQVlRlbnhHZHVWY3U2UlpZdldXS1c3dGtrWUpRQVB0c09UY0Z0N1B0REN2RDNWN2F4RTloNG4wckE5YVMwTlpJdlRmUnk3Wk9scnFMT2VmbmVtcFZUVjN1bThjNEliZXc?oc=5",
    "time": "2026-11-30T10:06:35+00:00",
@@ -632,7 +766,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says its mines struck three more ships in the Strait of Hormuz - NPR",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45N0hOeGtmVjdGSldIOXZUdlh2X3hpWExoWGZWeTRILThGWW8wc2ZhYTB5MzFpcjRvVVZ1U2k4M2FlMlFLanh1NmxyT0VuaXpidW55eDdEQkZnenRoUDRfb0w4cDJFUmZCNmIwMEpn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEJLOGdYTHlsSVh5cS1abHdjSi1rSVRrbDBIWmdfVVJyRElMSE1vdHBuYWpRQjdCdW9NRzA0eXFYTlpSaFYxV2k2XzBxN3c5R1NpZnZHTDl0dUVTaEU0eFAyOEJiUnNvNDZZeE5kNUZLb1AzRkVXelE5ckJoQXl6MDdZLU9Xcmh0ZGtzcERYYncwSzJnWjBaUzhLZnBrcFBHdnlycENIU1VKSUF5bG1JVXZB?oc=5",
    "time": "2026-11-30T09:37:04+00:00",
    "score": 5,
    "tags": [
@@ -664,8 +798,8 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran’s two-day proposal to reopen Strait of Hormuz remains on table, Araghchi says - Free Press Kashmir",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUlzc2xhbmhlZU5fa3ZZWlB1ZFdLMm9sOG1HQUttdm5hRmpxbVJaS2VqUG1FMTBaeFUtTFlEc0FNM2h2a2lMUDRZcE5xUHhVajJLalo1eTJZTXJtampKSDdYaC1qM1FST0dFN3BhWWFFSFRaSFVKZHpWcDh5dVIzQXp2Rll3TXhKTmJNYkJoRnU2ZjlSQjhVcW1JblVCUE5hLTJWZm03aXpKa1ZCdTVoeUduTlQtXzdvWFA1dDZOWdIBxAFBVV95cUxQQm51U3NpckNvNVdVMjVaZnVkMzlUS0dXWWI5cGk1UWdJQ08wNEExWVNSbHItMkRBa2ZQNnlxUG5fQXhMZS1ZQ2t0VzBVdjV3VkN4eG14dGZ2aU4zTHYzT3E2NkxVRE5NcHozNlhsR25QbWEteGRTRXhmQ3ZlS05yRzRnMFFwbHpBZEM3MkhNbVJJTTQyZzkwVWZHeU9HUVViNVVMYV9ZUDZ2dVU5NXoybjRkYlRybXVPeGhyS0tmaHY5cHAt?oc=5",
-   "time": "2026-11-30T09:05:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQm51U3NpckNvNVdVMjVaZnVkMzlUS0dXWWI5cGk1UWdJQ08wNEExWVNSbHItMkRBa2ZQNnlxUG5fQXhMZS1ZQ2t0VzBVdjV3VkN4eG14dGZ2aU4zTHYzT3E2NkxVRE5NcHozNlhsR25QbWEteGRTRXhmQ3ZlS05yRzRnMFFwbHpBZEM3MkhNbVJJTTQyZzkwVWZHeU9HUVViNVVMYV9ZUDZ2dVU5NXoybjRkYlRybXVPeGhyS0tmaHY5cHAt0gHEAUFVX3lxTFBCbnVTc2lyQ281V1UyNVpmdWQzOVRLR1dZYjlwaTVRZ0lDTzA0QTFZU1Jsci0yREFrZlA2eXFQbl9BeExlLVlDa3RXMFV2NXdWQ3h4bXh0ZnZpTjNMdjNPcTY2TFVETk1wejM2WGxHblBtYS14ZFNFeGZDdmVLTnJHNGcwUXBsekFkQzcySE1tUklNNDJnOTBVZkd5T0dRVWI1VUxhX1lQNnZ1VTk1ejJuNGRiVHJtdU94aHJLS2ZodjlwcC0?oc=5",
+   "time": "2026-11-30T09:12:57+00:00",
    "score": 5,
    "tags": [
     "ایران/خاورمیانه",
@@ -692,22 +826,6 @@
     "+"
    ],
    "id": "e71e591ddd"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Houthis Claim Attacks on Saudi Arabia's Jeddah Port, Gas Facilities - Marine News Magazine",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HYjM5Q29fOVBQQk5qVWc1QnVYODJrdEthRWlaNVlwU1lDaVplODFybmRwU0Jha3d6S1JhQ09wb3loOHgzVWlmd2tZLXY5WHRhVVZ3M3BKWDcyUi1Db2xNckxNaEhnb01jVzkwRU96MjlPVlpCUGRwQ3hkVEs1NVE?oc=5",
-   "time": "2026-11-30T08:55:38+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "791939b214"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -740,22 +858,6 @@
     "+"
    ],
    "id": "542687d275"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - ABS-CBN",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWkzb2lFSDRibWtHNnd1U0xISHBSNU9XcVZ3SXhWRnlVSnNwZ3NoMHB4eWhYZ2c0bUhvX2w1UWs2M01YVVJnN2R2SmoxVkhNRkpqQmV2bU5nOEo0NWN0SkxmeFhQTE5yUGFlWUpJaXdhRnd3bDl1d3h4cnM4OVFRMWh4MUg5MUdGdF9RcURlNkIyeEhQN1JFWm12S0lxMUp2MlpyeERyLXN6cUZjOWtMTkkxc2ZnUQ?oc=5",
-   "time": "2026-11-30T08:09:43+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "511b09f324"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -903,22 +1005,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "US military says it destroyed Iranian drone attempting to lay mines in Strait of Hormuz - Fox News",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jTmcxNEJKZDN3eEtEQ244UDBwOU5WMGpzeDh3UU5rd1RrQzI0RXd4N1VfZDRWMDMxTDB6dVFVZDZ6aWRtR05GRjlPWE1KZndYS0VKUlJB?oc=5",
-   "time": "2026-11-30T06:49:53+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "942483b8f5"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks - TelegraphHerald.com",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFB3UWI3aXREMy1Ub05HMFd6bHZwR1dsaGRGVm9RM1Jwc3p3U09UdTNweEJEd0pab0k5QmU4OXkxVk0xOTcxYzBHVUtqOWFyLUJyTWljemhOcHp2UThkaHF5MDJBZkxTRkgwN19aWHZvXzh1dUU3QnQxeTNsR0Y5RWxoQ2hVaDYyVmYxUUNjZHQ0ZTFpc0dKRA?oc=5",
    "time": "2026-11-30T06:30:00+00:00",
@@ -1014,22 +1100,6 @@
     "+"
    ],
    "id": "79f8b69d8d"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Coalition says it struck Houthi targets in Yemen after attempted attacks on civilians - アラブニュース",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnNFNlhIZU16eV9MV3BpM25PQkFCSkkyVWFjOVpEUTRrRjZoZlFpZkd0YTdTTjI3a0h0TVl1cENxVnkxWlZPWVFreUpSWms1UmpxMTd4azVtX2dZNXZFOEVhTXY1U1pLRF9UVzF1T0RKall6czNrOEUzUDEtU2R0ZmpGXzdZazhzdFJxT3pKYU9CSkVkZ2M0SXFwbWJGNVBBcllxU05XOVpQZU1zOUNDa1lidV9FYXpwNEdwczc0TzRraTRIRXBSLVBtS3I?oc=5",
-   "time": "2026-11-30T04:59:56+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "cb2b7d9111"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1210,6 +1280,20 @@
    "id": "0accffd5a8"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "US destroys Iranian vessel attempting to lay mines in Strait of Hormuz - KFOX",
+   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPOFpXZzBiZVkybkVDT3kwaktkaFBEMXF3V0lDZG93NnR5RkJhaWFVNHFOLV9mdFV2dU5HNk92STNWUXQ5SVVTMEd2WWVwUXZUUmtGRGZGUzJkSXFyUExWUmUzbTlJRXhxTkt3NldyanFmcHhJX1NKVzRHVDBEZl91R1hYR2VqQVdqMnlNNkw5OXRBQVhuM1lqMmZrV3hWaU1rQW1MWko2NFJCcTFkcGx5a2tocXg2S3dsdWhJdklSWDZheFM2YkFjeHFoYkhMOTI2YjlKZGJ1RW90djcxWlRUVUZYTUhDMVl4aXh5YXBCLUcwZnVBQXZZaW1KbG9yaXk4QTEtUklyU2FCeUUxUTZMRjFVOXY3ZUVtbW1Uc0ZBblYzM185TldfLTFuNXlpaW5VekhFa3Zib1VTMm02Y1VLekFFS3kwN3dPMVBBWDZ0eVdfUE9mRndwMFBNZHJXU3lvenQtU3dB?oc=5",
+   "time": "2026-11-30T13:55:40+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "6241026cb2"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "Gold and Silver Crash? Mark Thornton Says the Fed Will Blink - GoldSeek",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY09aTkNRQm9nVG9qYUMyNEtJLXZ2YmhVczJ0Qm9Dd0ZNTG83cEExbGxmTVFKN0RwaHhfdnJwQ0xXNnpsWlA5dE9XZ0JodzM5NFZLXzFvUG5kWDM0U081N2pjM0FHTHB6Q3VkRnlGbDZiZEM5aHRIUjBBelEwcDlwVFd1eWlZM3hhNzhpeQ?oc=5",
@@ -1224,20 +1308,6 @@
     "+"
    ],
    "id": "922c237481"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US destroys Iranian vessel attempting to lay mines in Strait of Hormuz - National News Desk",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPeXk1YlRiZjlQWElKTm9teEhYd2JOTDRCUHlQR1pJd1JLWEJXWlM0Q2ZLVFB6VWcwak9PXzU1WDc3Z0FkSjc0Nkp3akNRV2RET2swOWJjTmozdG92LWNUTm1nUlpyZlJNbHdMNXo2SVIwTWtIbW1fc3dBb1ZLZ2k3ZGRJWmpuSEZXcTVhRVgxYTFXTEE3aVNZcV9zeVpZNFgzOHBIWnV5NE92TXZNYmxlenFvXy1saFRta1RUSmdNcHRST0lSS1d2TGNTclBrZUJVcXg4SE1mR040OVFKYVRoOTlSOWdsM1ZoNFA2RjBaZUdBeGM2ZGdyMnRucHlVNVVOLVhXRjdnU0ZkV0p4YUE3MVZVZFc1NkhMWl9DZjZ4UXpKb3d1c1pvaExXUjB1TjdncXZkOXdBay1IOHVBS1BXVlZaNzc2RmxxRkZVMlgxZTJWLWNtQ2w0bQ?oc=5",
-   "time": "2026-11-30T13:47:16+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "6241026cb2"
   },
   {
    "src": "GoogleNews·US data",
@@ -1268,64 +1338,6 @@
     "+"
    ],
    "id": "791f21ffab"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "United Fidelity Bank Failure: Where Better Tech Could Have Helped - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjF5SGlRQTJYdTdWOUl1Q3NfYVZubzh1MW8wTlZUenFRVGxZbHBfbUd1UllCRHhWZVVYYWhiR2dacUJjX1JSOHBZYjFsRmZ1Q3p3emRsRG9KQmhlYm9BZUpPVzZicURwUjJjcF9qTnJNSGV0cXp1ZjRXSnJkX0RhSGwxMVJTbERCbGtIY0JxRkdvYTdHQVhfNFVUSVIxTUFUTHJyTi1hU2YxdE5Ka3h4a2I2VQ?oc=5",
-   "time": "2026-11-30T13:30:00+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "7e9aee6bff"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Capsized tanker to be towed to Spain - Lloyd's List",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtblBPd2JscTFJak9vb1gxckN1anN6alJwc19fajRVd0tWM0xySDl3Wk15UFZTOGJtYS1iSTVLRlRweVJUMWQwcC1VZWhXelpmRTEzeG1lVHZBTW02NXJvbEhEVTA4QUpyclhRYnNJbWhraFpPSGF6UFE1QVpBUQ?oc=5",
-   "time": "2026-11-30T13:22:42+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "2f746903e1"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "U.S. strikes unmanned vessel in Strait of Hormuz - KING5.com",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb3Y3WnhrQTE5c09aMDZybUhYZjFldExET2pxMm9PMW5NZ0FHaV9yWkVvS0JScFVETi16OEV4WWwyZFNQSDhmSVE0Z2tTVGthLXlPR1ZhMkNkNzVuUERmS1JLalhjM1hlUDgxWjd3VHBLaUlYMVVQaWhhZl9NakFVYmFFXzRBbXVtRERHbERNTkZrcmxMbXJqbWVqcFA3Q0ttRmdVVnN3bU5DZUdoRFdrRloxeGRkUllqUkpjbm1tT2pjV2xxUklER2ZPWEpYZG1xbmFJR0NGY0JKaTRSMW15bGVB?oc=5",
-   "time": "2026-11-30T13:16:00+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "c51c4368ca"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "TSX futures climb as metal, oil prices gain; domestic GDP data eyed - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDkzdVFJX3RVTzR2eWQ5UmstQTRwX2RrTm94NFlqY3ljeFdZR3EtZW8zVHAyelNYR0pGNUwwV05TX2k5WUlCTVo3bWFYVkpfd2xjZzRCSHVRWmxINmRhdDJ0MGpYNnNaSkFUeDJ5SWh5azFZMVhkZWNIaGg3STloUGs0UWlXS0RaVWRJT08yS3JyeHFicTR4aXZpdWhVakRlMHZJcnBiaG1RNFFNdUVhZnZDdw?oc=5",
-   "time": "2026-11-30T13:06:52+00:00",
-   "score": 4,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "نفت"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "adbcdf61a8"
   }
  ],
  "calendar": [
@@ -1549,14 +1561,14 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (46)",
-  "GoogleNews·banks": "ok (71)",
-  "GoogleNews·geopolitics": "ok (58)",
+  "GoogleNews·banks": "ok (100)",
+  "GoogleNews·geopolitics": "ok (28)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (79)",
-  "GoogleNews·central banks": "ok (67)",
+  "GoogleNews·trade": "ok (78)",
+  "GoogleNews·central banks": "ok (69)",
   "GoogleNews·dollar": "ok (19)",
   "GoogleNews·فارسی": "ok (0)",
   "ForexLive": "ok (25)",
