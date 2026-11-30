@@ -49,7 +49,7 @@ RULES = [
     (r"\b(war|missile|airstrike|strikes? on|attack|invasion|escalat|drone|bombing|troops|military)\w*", 2, "+", "ژئوپلیتیک"),
     (r"\b(ceasefire|peace (deal|talks|agreement)|truce|de-escalat)\w*", 2, "-", "کاهش تنش"),
     (r"\b(iran|israel|tehran|gaza|lebanon|hezbollah)\b", 2, "+", "ایران/خاورمیانه"),
-    (r"\b(hormuz|red sea|houthi|tanker|shipping lane|blockade|naval)\w*", 2, "+", "تنگهٔ هرمز/کشتیرانی"),
+    (r"\b(hormuz|red sea|houthi|persian gulf|gulf of oman|bab el-mandeb)\w*", 2, "+", "تنگهٔ هرمز/کشتیرانی"),
     (r"\b(nuclear|iaea|enrichment|snapback)\b", 2, "+", "پروندهٔ هسته‌ای"),
     (r"\b(sanction)\w*", 2, "+", "تحریم"),
     (r"\b(oil|crude|brent|wti|opec)\b", 2, "?", "نفت"),
