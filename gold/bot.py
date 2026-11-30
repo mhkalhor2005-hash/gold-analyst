@@ -36,13 +36,39 @@ def save_state(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def send(st, text, chat=None):
+KEYBOARD = {"keyboard": [[{"text": "/now"}, {"text": "/why"}, {"text": "/price"}],
+                         [{"text": "/claude"}, {"text": "/news"}, {"text": "/calendar"}],
+                         [{"text": "/chart"}, {"text": "/ai"}, {"text": "/help"}]],
+            "resize_keyboard": True, "is_persistent": True}
+COMMANDS = [("now", "تحلیل لحظه‌ای انس: چرا حرکت کرد، سطوح، بازهٔ ۱ ساعت و فردا"),
+            ("why", "چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب)"),
+            ("claude", "درخواست تحلیل Claude: ۱ ساعت گذشته و ۱ ساعت آینده با اخبار"),
+            ("price", "قیمت‌ها، ارزش ذاتی و حباب"),
+            ("news", "اخبار مؤثر بر طلا با ترجمه"),
+            ("calendar", "رویدادهای اقتصادی مؤثر این هفته"),
+            ("chart", "نمودار انس و دلیل حرکت"),
+            ("ai", "آخرین گزارش عمیق Claude"),
+            ("signal", "ارزان یا گران؟ آمار ۱۲ ساله"),
+            ("alerts", "هشدارهای من"),
+            ("help", "راهنما")]
+
+
+def setup_commands():
+    if not TOKEN: return
+    try:
+        requests.post(f"{API}/setMyCommands", json={"commands": [{"command": c, "description": d} for c, d in COMMANDS]}, timeout=15)
+    except requests.RequestException:
+        pass
+
+
+def send(st, text, chat=None, keyboard=False):
     if not TOKEN:
         print("[no token]", text); return
     for cid in ([chat] if chat else st["chat_ids"]):
         try:
-            requests.post(f"{API}/sendMessage", json={"chat_id": cid, "text": text, "parse_mode": "HTML",
-                                                     "disable_web_page_preview": True}, timeout=20)
+            body = {"chat_id": cid, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+            if keyboard: body["reply_markup"] = KEYBOARD
+            requests.post(f"{API}/sendMessage", json=body, timeout=20)
         except requests.RequestException as e:
             print("send failed", e)
 
@@ -574,6 +600,7 @@ HELP = """<b>🤖 دستیار طلا</b>
 /price — قیمت‌ها، ارزش ذاتی و حباب
 /signal — ارزان یا گران؟ + آمار ۱۲ ساله
 /report — گزارش کامل
+/claude — درخواست تحلیل Claude (۱ ساعت گذشته و آینده با اخبار؛ تا حداکثر ۱ ساعت)
 /now — تحلیل کامل لحظه‌ای انس: چرا حرکت کرد، ساختار، سطوح، بازهٔ ۱ ساعت و تا فردا
 /chart — تحلیل نمودار انس و دلیل حرکتش
 /why — چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب از دیروز)
@@ -659,6 +686,19 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
         elif text.startswith("/chart"):
             from .chart import chart_text
             send(st, chart_text(load_json("chart.json"), snap.get("market_open", True) if snap else True, recent_news_fa()), cid)
+        elif text.startswith("/claude"):
+            reqs = gh_json("data/requests.json") or []  # fresh copy: Claude removes handled requests
+            if not isinstance(reqs, list): reqs = []
+            reqs.append({"id": f"{cid}-{int(datetime.now().timestamp())}", "chat": cid, "time": datetime.now(TEHRAN).isoformat(timespec="minutes")})
+            (DATA / "requests.json").write_text(json.dumps(reqs[-20:], ensure_ascii=False))
+            push_data()
+            from datetime import timedelta as _td
+            n = datetime.now(TEHRAN)
+            nxt = (n + _td(hours=1)).replace(minute=5) if n.minute >= 5 else n.replace(minute=5)
+            if nxt.hour < 7: nxt = nxt.replace(hour=7)
+            send(st, f"🧠 درخواست تحلیل Claude ثبت شد. Claude هر ساعت در دقیقهٔ ۵ (ساعت ۷ تا ۲۳) درخواست‌ها را می‌بیند؛ "
+                     f"تحلیل حدود ساعت <b>{nxt:%H:%M}</b> تا ۲۰ دقیقه بعدش می‌رسد.\nتا آن موقع تحلیل فوری خود ربات:", cid)
+            send(st, now_text(snap), cid)
         elif text.startswith("/now") or text.startswith("/الان"):
             send(st, now_text(snap), cid)
         elif text.startswith("/why") or text.startswith("/چرا"):
@@ -690,7 +730,9 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
             from .llm import answer
             a = answer(q, market_ctx(snap, sig))
             send(st, ("🤖 " + a) if a else "الان نتوانستم به مدل هوش مصنوعی وصل شوم؛ چند دقیقهٔ دیگر دوباره بپرس.", cid)
-        else: send(st, HELP, cid)
+        elif text.startswith("/help") or text.startswith("/start"):
+            send(st, HELP, cid, keyboard=True)
+        else: send(st, HELP, cid, keyboard=True)
 
 
 def check_alerts(st, snap, sig):

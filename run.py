@@ -42,6 +42,7 @@ def tick(duration=1500):
     import time
     t0 = time.time()
     st = bot.load_state()
+    bot.setup_commands()
     sig = load_sig()
     snap, last_px = None, 0
     while True:
