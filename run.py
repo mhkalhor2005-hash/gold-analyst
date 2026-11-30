@@ -68,25 +68,21 @@ def daily():
 
 
 def probe():
-    """Diagnostics: which sources work from this runner."""
-    from gold import news
-    print("TRANSLATE", bot.translate("Small US bank closed by regulators, FDIC named receiver"))
-    from gold import llm
-    print("LLM", llm.chat([{"role": "user", "content": "در یک جمله: کاهش نرخ بهره فدرال رزرو چه اثری بر طلا دارد؟"}], 120))
-    items, cal, status = news.refresh()
-    for k, v in status.items(): print("NEWS", k, v)
-    for it in items[:15]: print("TOP", it["score"], it["src"], it["title"][:110])
-    for e in cal[:8]: print("CAL", e.get("date"), e.get("impact"), e.get("title"))
-    import yfinance as yf
-    for t in ("GC=F", "XAUUSD=X"):
-        try:
-            h = yf.Ticker(t).history(period="5d", interval="5m"); print("INTRADAY", t, len(h), h.index[-1] if len(h) else None)
-        except Exception as e: print("INTRADAY", t, "fail", e)
-    print("global_live", data.global_live())
-    print("iran_live", data.iran_live())
-    for k, slug in data.TGJU.items():
-        s = data.iran_history(slug, pages=2)
-        print("hist", k, len(s), s.tail(2).to_dict() if len(s) else "")
+    """Diagnostics: compare ounce spot sources."""
+    import requests as rq, time, yfinance as yf
+    for name, fn in [
+        ("gold-api", lambda: rq.get("https://api.gold-api.com/price/XAU", timeout=10).json()),
+        ("tgju", lambda: rq.get("https://call1.tgju.org/ajax.json", timeout=10, headers=data.UA).json()["current"]["ons"]),
+        ("swissquote", lambda: rq.get("https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD", timeout=10).json()[0]["spreadProfilePrices"][0]),
+        ("yahoo XAUUSD=X", lambda: yf.Ticker("XAUUSD=X").history(period="1d", interval="1m").tail(1).to_dict()),
+        ("yahoo GC=F 1m", lambda: (lambda h: (str(h.index[-1]), float(h.Close.iloc[-1])))(yf.Ticker("GC=F").history(period="1d", interval="1m"))),
+        ("yahoo DX 1m", lambda: (lambda h: (str(h.index[-1]), float(h.Close.iloc[-1])))(yf.Ticker("DX-Y.NYB").history(period="1d", interval="1m"))),
+        ("yahoo TNX", lambda: (lambda h: (str(h.index[-1]), float(h.Close.iloc[-1])))(yf.Ticker("^TNX").history(period="1d", interval="5m"))),
+        ("yahoo CL=F", lambda: (lambda h: (str(h.index[-1]), float(h.Close.iloc[-1])))(yf.Ticker("CL=F").history(period="1d", interval="5m"))),
+    ]:
+        try: print("SPOT", name, str(fn())[:220])
+        except Exception as e: print("SPOT", name, "fail", str(e)[:100])
+    print("SPOT now utc", time.strftime("%H:%M:%S", time.gmtime()))
 
 
 if __name__ == "__main__":
