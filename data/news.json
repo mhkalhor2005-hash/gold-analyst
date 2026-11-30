@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:05:17.898353+00:00",
+ "updated": "2026-11-30T11:14:39.009774+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -188,27 +188,7 @@
    "id": "e1d014262a"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "OPEC+ expected to keep oil output unchanged amid Iran war, capacity disputes - China Labour Bulletin",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVlxb29kMmQxN0duZy0yZWdfeUd0Z1pZeTJPTzNxSVlZVFVTMmNubVc3REsxeW1rNTcyb1pQMWFmTjY4ZVF5THhLdk84QXUwbHFIRWpnTFpST3k5XzZfeEViT2ZoV0RUYTZZeFJ4NDJfRHlhUm9iSWE5amJ0UWNaR0ktT3RwMUdLWHdlR3d6MHU4SlZPM1Bpb2lmWGRWMDA?oc=5",
-   "time": "2026-11-29T11:24:15+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "956fea0d13"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
+   "src": "GoogleNews·trade",
    "title": "Trump Resurrects the Trade War Against China: A Tariff and Chip Offensive That Also Hits Its Asian Allies - El Mundo America",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyT2lFMDBZNGZZZS1memo2NE9TLUFYUTJrd3MwN2ZBdkJNd3U0LVhqVm9XRm9PN2VUVVIta0xoci1nUF9STzJHWmlNUzdyZWVpdWhtYVQ0T1pPeUlza2gzM0Y4T1VyS0NaRWtwSnNCVFp6YXM1RUJQN2hfRHc3T1E?oc=5",
    "time": "2026-11-30T10:07:53+00:00",
@@ -338,22 +318,20 @@
    "id": "a81ebc7194"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Are oil companies profiting from the Iran war? Experts explain - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUV9YajZLcHUxLVFKVzBCLW41WS1vUGNuankwUmtqMWhRVEFLY3pxZmVCN3dMNUpIZlViQnR1dDVRazdxdExGelJnbjZfWFNVVEM4Q01KZjV3ZEM3UElMd3Z3bm52Nl9yck9FNWhBWXBLMGJMZ3ZhR1dNMmpyUFZqQWhHaDduNk9hWGxmaDY5ZlJiYzVQcnlRNEhXbjXSAaIBQVVfeXFMTjR2MEhxN0ROWG5zR0FWbGdCMHptdG5UVG10dmZwVE94S2xEdzdJeVJEeDBTaXNGbk4yWEF3bnIzUENPSzZJcnZoRzhJQUFRMk45VTB2aWVhMEdoa0ZlWExDcklnU0hpdkgya0hCLXczOU01aTEzci1Qb1pFY0hMMTJ4cVhabDRSM3dPU0xkc3RKV3B5RG9ZYl8wbkEyQVVYaDJB?oc=5",
-   "time": "2026-11-29T13:05:04+00:00",
-   "score": 6,
+   "src": "GoogleNews·Hormuz",
+   "title": "Incident Involving Oil Tanker Reported Off Oman’s Coast - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zelhoNXpiVDlzYVo4LVdCZUdRV1ExdEdZdy1rSm1CSHhEZmk2S3RZV0t1aVUyMXpJYUgwN2M3dDlEVWJDVFFsWjQ0YjF6cE95OTFjZnpvMWxGeHJ3b29TbGdIT1o5dEd2c1Rqcm1pSjh6SFZBX1ZKVUVyZVhiZW8?oc=5",
+   "time": "2026-11-30T11:12:56+00:00",
+   "score": 5,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
     "نفت"
    ],
    "dirs": [
     "+",
-    "+",
     "?"
    ],
-   "id": "eae60cd55b"
+   "id": "c5fb588018"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -450,22 +428,6 @@
     "+"
    ],
    "id": "8c8ba4150d"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says its mines struck three more ships in the Strait of Hormuz - NPR",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEJLOGdYTHlsSVh5cS1abHdjSi1rSVRrbDBIWmdfVVJyRElMSE1vdHBuYWpRQjdCdW9NRzA0eXFYTlpSaFYxV2k2XzBxN3c5R1NpZnZHTDl0dUVTaEU0eFAyOEJiUnNvNDZZeE5kNUZLb1AzRkVXelE5ckJoQXl6MDdZLU9Xcmh0ZGtzcERYYncwSzJnWjBaUzhLZnBrcFBHdnlycENIU1VKSUF5bG1JVXZB?oc=5",
-   "time": "2026-11-30T09:37:04+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "69a9d08da4"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -610,6 +572,22 @@
     "+"
    ],
    "id": "8e14de0100"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US CENTCOM Says It Destroyed Iranian Sea Drone in Strait of Hormuz - The Diplomatic Insight",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc1ZKVFNfVlhETGZDR3p0b2NkUEhWM1RxZS1RRDJ0Y3hIR3VtZl9mWldxbG9yU2tXejc1V2x0bUJCYUpGWERVT01CMHRfVGhlcEx4aTZKQUFGNHlGaTNCUUp1SHBJazdNOWdGYUE3Ync5d3owcmpDMWczYm1LY2hSRVlB?oc=5",
+   "time": "2026-11-30T08:02:23+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e3d00b6fcc"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -852,24 +830,6 @@
     "+"
    ],
    "id": "79f8b69d8d"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Crude Oil Settles 1.7% Lower at Rs 7,733 as Trump Offers Iran Fresh Chance at Deal - APAC Media",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5idEw3Y3ZXYUppMldhbFRyZWVlQ3MxenpHQlQ0S1h0SVRfMXV3OXYxQjk3MklndFpfSjNpc0JsaHZFcUlNMUU5UGNlS0ItSDZOTlNSSndaRktNbThrMUh3N3pHSXpRQjBNbkxfRjYtSEZ6cWFQYk8weXltOWU2R3M?oc=5",
-   "time": "2026-11-30T05:30:42+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "5127ba3a27"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1164,7 +1124,7 @@
   {
    "src": "GoogleNews·dollar",
    "title": "Thanksgiving Inflation Bites as US Debt Burden Rises and China’s Gold Buying Counters Western Selling - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1RudkNEa2czUkx2TFVpVkhqcGxLSnRWNms5LWE1Zy1TR0g0dDR2T0tlMXVlakIyLXVPaVlZT2p6a2R6aHFwZDFtcUw3Sk5VeFFSY2FKWWYtN3lGSG1tclNYcW5Pek5Dcms4RFhiRFJrcGtMMk9CSUdUeXB5MTREd0tEd0ZWOEJxbDE1VjZZbElEZ3FVbVhnMV93WkRfemF5c0RIRGF5MC0xc1RhTHE2VWhXYVZtLXZEbEhheWtlLVlfMVpDb2lrR2pVX0E1bEExMXNTM3pqZmFZbHUyaE9N?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSmo1TkxnbU5PNEpxdlRtN2VuTkNKd2l0a2RmU2hnblBYZFZVRUVOX0NfYktTRUdpUGc0d284NmRzb251STVac055X1B0LTN5WkpabTlTdlJZY05qR0JSWGxpTmQ0WjR0R0hiTjJQaWlXVUF3SnhHTW1hbkJUdDRqeGRncDdZRzN2NkZCcWFLMS1rbmlyalBEd081aU85REZQbEZaQldUUXhyMTN1S0poRnpsUElpWVpETHRrUFQzbGYta1JRLXBVZFY3TldSQzBIQ3ZzQy12OG5SYng3YjFr?oc=5",
    "time": "2026-11-29T12:57:27+00:00",
    "score": 5,
    "tags": [
@@ -1194,22 +1154,6 @@
     "+"
    ],
    "id": "b51e7733f5"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5",
-   "time": "2026-11-29T11:07:55+00:00",
-   "score": 5,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "2d0d26bf0b"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1318,6 +1262,20 @@
    "id": "559a2e86fd"
   },
   {
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity Bank Failure: $2.16 Billion in Loans Went Bad in 90 Days - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xNW1vdkdHMzVua1RQLWM1VUV0dGRsSDRfR05QM0s4aUlNNW9sLTJmSVJ6dzlhNXk2Q2pXV3lzMnduODdnc2I2RFBzcndYYXhRRXBJNzlRZVF6VGxxU2NsWWF5QUU?oc=5",
+   "time": "2026-11-30T10:09:58+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "1049e732c4"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Abandoned tanker Kairos runs aground near Bulgaria's Sozopol on Black Sea coast - БНР Новини",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3VHdXBBWUdxaGVKeFkzSnZEVTcyeEZyNkhtNnROaXkzS0J0X0kya3I5cjF3MDNaLTBxOXpuU1Z3VkVRUGdPVERLdHFuSEFobUVIQ1ZDeXJFMGU2eENFenItWlg1aERYalZ1SHd1bE9WZE8tTFhLeE05TlliWUV0RUxjaURBekZrTk03UEJiZ2UyRVlpOGVpLUFDQjFmN0NzUGE0Z1hR?oc=5",
@@ -1330,6 +1288,36 @@
     "+"
    ],
    "id": "75c8663732"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "‘Own your destiny’: Middle East energy giants stay hungry for tanker tonnage - TradeWinds News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDJadU94UHRQbE1GVzE0YUtiWEhndkp4em56MHdSOWVGRUtnSzN5VVlybnZTR25YSi1kdnNTUGlPTXhEbmVRVGFBZHF5TjVvVTZHZUxfb0xjUkJWeGgzMWIxYUpIU3pPenBWeERnZFNYVTZubktES3lpVC0ybjhFdGJEdjdYRFhfUDdMNXNxSFVpUWVBV3JOSXpQVW95V3ZJaEcyQnZrcURUeEk1b2xFYXZ5dEZNMy1heWJVMUtiSDVKMUE?oc=5",
+   "time": "2026-11-30T09:54:12+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "d42ee4eb57"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Iran's rial breaks through IRR3mn per dollar as goods inflation hits 118% - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFBPTWE3Uk5rTWpaTmdKX1F3UFBESUtQX1Jrem9MMXFyRlhWMEtZcFRHLXhpdWRENFVmV3hnMzBHZlFoRE0wbHRyY3hFQTR4WUdWcTMtT0J5RzJmSFJ6M2lwU0s5ekdGY1hubXZ4c0VJT3BiMWNxLUNhWkNPQ1puX2w3bE5sSWZpTV9iRThfNVdwLTdWaG43bQ?oc=5",
+   "time": "2026-11-30T09:51:23+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "0e4bcdfdc3"
   }
  ],
  "calendar": [
@@ -1552,16 +1540,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (78)",
-  "GoogleNews·banks": "ok (100)",
-  "GoogleNews·geopolitics": "ok (52)",
+  "GoogleNews·Fed": "ok (39)",
+  "GoogleNews·banks": "ok (67)",
+  "GoogleNews·geopolitics": "ok (24)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (58)",
-  "GoogleNews·trade": "ok (65)",
-  "GoogleNews·central banks": "ok (48)",
-  "GoogleNews·dollar": "ok (45)",
+  "GoogleNews·Iran nuclear": "ok (59)",
+  "GoogleNews·trade": "ok (68)",
+  "GoogleNews·central banks": "ok (50)",
+  "GoogleNews·dollar": "ok (20)",
   "GoogleNews·فارسی": "ok (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
