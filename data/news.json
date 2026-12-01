@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:41:11.814124+00:00",
+ "updated": "2026-12-01T09:50:23.723066+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -63,23 +63,25 @@
    "title_fa": "محاصره ایران به ما هشدار داد شاخص دلار اوپک خام آجای باگا"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Potential BOJ Rate Hike and U.S. Bank Failure Pressure Bitcoin Liquidity - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fa1pNQWRNOHFjZHBrTDcyQjFxZUJ5VG15U3dhTjM1VTRMSXhibnVPTzNhV1VYSnRLZ3BoN2dGM0JKWVU5RUtOV2FrMDY2UWNaR3FlS283NS1aQQ?oc=5",
-   "time": "2026-11-30T22:17:05+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil edges higher as Strait of Hormuz attacks fuel supply disruption fears - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVFoQ0NsNnhXSVlHU0NPVXRDdlZLcXNSOTloYV92ODhEUXlFRnRhQXlCV0pXYV9WOFhqWGY0VzNXWGpab1BkTTgyX3QxS3hybVZDbTZMZXRvQ0ZBR3dBZ3kyWENaUWhQUzl1bFFwQ21TRFM1N0c2NUJCZW13ZXNtRUFrRnk1YWtJYVZtQWFIUjE4S1BsbFo2TmR2bUlCZDV5TTZhR29BTTFIRzdvNHJjYkM2Yi1ULVo0dlRWcEE0ZDkzZmhSaGhSRnBuZE9ZbzFjaEpncNIB2gFBVV95cUxQRHlKeDlTajNWU3FtTHk4S3c4VnZwaTRRZHlDYzNBS0JqdHNkOXBkUHAyNlVqSDZRYTVOLXozanRLclg3cjVjajJHOGtjTzZyWndlZGNXOXdzMHdnSnNJN1drX2U3cDRvMXBfek1fOEFMWG8yUDhKR0dZdUd4ZjMzd1N0NllnWFB1eElYS2pqZ3RaMDdLQ3FCWmVEbXVzN1h4V2hOU2pKMHdiRzJ0WkN6M0xmZDM4LXp1WUdOWktmWmdfOG9nUExQTmMwY0pvd1BEUnZ3enhQem43dw?oc=5",
+   "time": "2026-12-01T02:27:33+00:00",
    "score": 7,
    "tags": [
-    "بحران بانکی",
-    "سیاست پولی انقباضی",
-    "بانک‌های مرکزی دیگر"
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت",
+    "جهش نفت/تورم"
    ],
    "dirs": [
     "+",
-    "-",
-    "?"
+    "+",
+    "?",
+    "+"
    ],
-   "id": "ea4909f00c",
-   "title_fa": "افزایش احتمالی نرخ بهره بانک مرکزی ژاپن و ورشکستگی بانک‌های ایالات متحده بر نقدینگی بیت‌کوین فشار وارد می‌کند"
+   "id": "0837af56df",
+   "title_fa": "با حمله تنگه هرمز نگرانی‌ها از اختلال در عرضه سوخت، نفت بالاتر می‌رود"
   },
   {
    "src": "GoogleNews·banks",
@@ -197,25 +199,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Oil Climbed After Hormuz Attacks Rekindled Supply Fears - Finimize",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPakFidWh0VEVKbFZ1Mm92bWVoUWEyaWZLSFptNnY2UXZHR3BTQ2Z4QWZ5N2UxbmdJZzFLc1hEbEVYcF9VSV8tMzJCNnBvWjB3VFFCeXdwd3VJbTV6cENCZTBSVEJ4RGItNXMwbmpkT295dWV3eW5tTldpUFhFOW15d1lyS0RMSGVYaWhnNg?oc=5",
-   "time": "2026-12-01T08:06:10+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "906c79533f",
-   "title_fa": "نفت پس از حملات هرمز افزایش یافت و نگرانی ها از عرضه دوباره افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iran’s Revolutionary Guard says 2 oil tankers hit sea mines, caught fire near Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdGpiXzVkY0tfcmx5YVFvckZjTmkxbmZuQnM1akd1UTBSNzY5LXlsN2Z3R2dQT1FNam9YS0dpcHZvWi1QUnFaV1dZUUdqaGh6SS1ZZFJGNFBCTVFzQkU2MmFYQUQ1MjNacnRhUTNGaTdCcXJrakNWbW5uR1NpMmRha0Z2V0JlcWVkaDlYaF9SdmFrelBuN1Q2Tm1PbWxnNWVjSUVWVVp0YTgwbGs4LUt5bUFuX0xfdWVoTkJmTUxkUElKcmxqdjJjTHNqVEpvOVF2a25TaQ?oc=5",
    "time": "2026-12-01T07:45:11+00:00",
@@ -236,8 +219,8 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Saudi gas station hit in Houthi attack as Yemen’s humanitarian crisis deepens - Free Press Kashmir",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmdYREtpVmU4Y1BROF9hOHh0eVRFbDV0WG1IaUxidzhkRUdDY1ZyeGIzZjljRW1Fc3E4aGdkU0pQcVVtNEZlbjVxelZYWlEzZEhRc1ZDT2RNVHV0cHk3Z1d5R3h0eVZLdVFJbXJVbGdGYlNGODhWUkdoanBqNTZKRnU0U3daci05TXpyM0xOQndTeHBlUlFza0RwS2pfenAzWmR0MlQ3SE54c0dKRjcyQmZJQlBDRE5qdkVzaXo1VdIBvwFBVV95cUxNcmdYREtpVmU4Y1BROF9hOHh0eVRFbDV0WG1IaUxidzhkRUdDY1ZyeGIzZjljRW1Fc3E4aGdkU0pQcVVtNEZlbjVxelZYWlEzZEhRc1ZDT2RNVHV0cHk3Z1d5R3h0eVZLdVFJbXJVbGdGYlNGODhWUkdoanBqNTZKRnU0U3daci05TXpyM0xOQndTeHBlUlFza0RwS2pfenAzWmR0MlQ3SE54c0dKRjcyQmZJQlBDRE5qdkVzaXo1VQ?oc=5",
-   "time": "2026-12-01T06:36:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFU5M1NVUEhBbmFTVGM1ZG0wWjdUSlJENTlodmdINnoxM0p2VV9TRWlhenIyb25aa19Pb2hyLXZkZXRETFExd0hSM01JTFZDUXV6VTJpT09pZkpPc19JTkxFMGd4dnY2VmdQUkZVODNXQmhrNVVSaTJFdllmZ0NhY1g0a0xxdFNIUDFWN2xvcU1OdXhxQzNybWZWcXY3ZVdIOWNLM0dzamJSTzRDc2NVWWFPZGZ6WnBUQmfSAb8BQVVfeXFMTXJnWERLaVZlOGNQUThfYTh4dHlURWw1dFhtSGlMYnc4ZEVHQ2NWcnhiM2Y5Y0VtRXNxOGhnZFNKUHFVbTRGZW41cXpWWFpRM2RIUXNWQ09kTVR1dHB5N2dXeUd4dHlWS3VRSW1yVWxnRmJTRjg4VlJHaGpwajU2SkZ1NFN3WnItOU16cjNMTkJ3U3hwZVJRc2tEcEtqX3pwM1pkdDJUN0hOeHNHSkY3MkJmSUJQQ0ROanZFc2l6NVU?oc=5",
+   "time": "2026-12-01T06:36:28+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -270,7 +253,7 @@
    "title_fa": "FDIC به کنگره هشدار می دهد: در صورت شکست یک بانک استیبل کوین چه کسی پرداخت می کند؟"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·gold",
    "title": "Gold, silver prices today: Crash or recovery? Fed rate hike fears trigger decline; what's next? Kitco shares targets - Livemint",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOWhGZ1d6RFg1dmlDZmo4aHRBeTZKRHpYY2x6WlFtUlFPSTl2dFJtRC1jQlpHdktzbzh3RjY5Q25RaXhLaWJmYmEtcm5jVHA4ZEhHLTNvTHEzbGFobFBWQlFJbGlHa0ZaQWNrMEN3MUR3TDBSSVpTSUlvNDV5OW55QjFsX0RnSF9zNzc2WjRqUFlQMzJ3cDJkZXB3QnlNTVk5cjdkTWFGSDlfVmpwdlk0TlVKMUxFcFBCc1U4c2JDUEdJZzdhRnY0RjFiVHR5d05hQzFOQVNYUDZKZWpySW5Hc2hGSXpaTlFjaGhHRGlaY0x6MEV0YW5sVFdHSGtGQzhjUmhGRtIBigJBVV95cUxPU0pLbHNIS0Fwa3lYMTFpLUVvUzM0QkVQeGw0TTdGM216RUYydDE0djg4R1pkdDA0d0V4dm1KbHBERGlqbW4ydXlDdjBvanRQSmVGdUREOXREMWxvWDF5QVNKNHdzMndnc1dTc2ZyWUEtaU42dmlYdGlwMi16aVJnSmRjOEZnRnlMdDV0SUpvQUxaRkNBaXZ0N2k4cjdyRHRHRDF3emJCbTJ5M2FLV2xOQzJCLVNBZDlWb2NyR2ViRm9RQll4c1dRaGtFZ29JbU1aVEJxdnBYTF94U1RpZDBIRnlTdVRjUHdTN3ZwWFRFWjhRNWVJV01rWjNOdEpwaS1keURDRFJyQTNQZw?oc=5",
    "time": "2026-12-01T06:07:57+00:00",
@@ -328,6 +311,25 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Crude oil prices rise on reports of attacks in Strait of Hormuz - BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc2ZqQS1ET0lkWnFHN3llOWNqWElnN283UVBDdklobkhYOTY0S3ltcmFyTTFnbVVfU0tPbjhiR252SzI3a2tSa1JLZHpJdkRjRDB3ZTdoUnlzRXJOeGc0Vm9jemJwdXd5MDYtLVpkZ21SSkViTTFydVlrcUFyWjcyZlBkakJUZTVWSnpCQklpTVZTNmxneWRmRnZoOHNXQ0ljWDZDVkdqSEFNNXp3NUJRTHZ2LWxLQWFfRjA3dWpISzR3ZDgwMW1NMWp6NmUzckZLN0gwQnEtT2s4ZndMSGk3MEhmZmRaTlg3aV9jRmctUHY0UdIB-AFBVV95cUxNdWp6alNxZ0I4NkFleF9iQS1uYXlOYlFhdmJwekxFNmlIQ25NeVo5MXRDZVFKSmI0LWZPYmJhYUFmd2FfXzJPdGRGd3RzdlMzT2xHUmRLTzlVREc0dXpOQ0tTRDJQaHdTT1RkcmlGSzZrZmRNdVlRTVlvWllPYVBYa1ZjODdoejNYY3NXb0RWaVgwWTdaMzlTdHJsTlp2Ti1INl9Wdjd3d0NCUlVrdTh3bnVtcGZEakp5cDZSNGNoX1gxejBDX0RmV2w4SjhaOUVCeEVGM1VGb3FRdHd3eE9FeVJSd0VZT1o2ZWsxeW9zMlFET0ZDMGlIdg?oc=5",
+   "time": "2026-12-01T04:20:05+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5a861dd3a0",
+   "title_fa": "قیمت نفت خام در پی گزارش‌هایی مبنی بر حملات در تنگه هرمز افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates - CNBC",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5",
    "time": "2026-12-01T04:06:00+00:00",
@@ -363,25 +365,6 @@
    ],
    "id": "22d7e25f0c",
    "title_fa": "تورم چسبنده و کاهش اعتبار، اقتصاد جهانی پس از جنگ ایران را تعریف خواهد کرد"
-  },
-  {
-   "src": "GoogleNews·central banks",
-   "title": "Fed's bigger move, January rate hike real risk for gold: Naveen Mathur - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaDNNX0d4eXdXYVJzOEN4ZnV2U2M5UVBFZGxKS3pTNElCLVlYMXBNaExFWldDWVN2YWt0bTNUbWh2RjNxaUNtWjlqTlBTT0hhZG5NTjkzRkhLajdwbkFNZUZKS1hTWFhIam15bGgxb1Q2RWp5QmdUdmo1Wkt1cTRlS2hHNmNpUW1NLXFvcjNGdFpYVzZaUGxNVmUxOUN1Y3dZUjNUZ0p6WUxZamhkeFVoTmhBN2ZEMEtTbDR6VDJ6YUJwZ0V2c2pzUy11eXY5WDZvZTlIV05FU2_SAd4BQVVfeXFMTXNaOEFoNHotakJPSUNSemwwbGN1MnZmcWlKTnlhR1AwTVdvUmo0LURDQmJ1dGt4Yzd1UmZzSjB0bng2eDVNOG9fY2c2djROdXlvRDZhc3lOYTliZzFRN0RwUFpBcVV4NmNQSzJ3ZFN5aHlNX2Y4QWdhbXRNNDZ6ODZlYm9LOGxxLVFRd0RWMy15S0hWaWh3Wm05RXZzS0JfTUlSZ2JaSXZZQlNPNnRBZy1ObHNfdGxad3lmVTFGZ0p0REYtRDRieFBySUtZdVpUUzF0LTVpaDBuZnRtOEVB?oc=5",
-   "time": "2026-12-01T02:24:00+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "f23be33f1b",
-   "title_fa": "حرکت بزرگتر فدرال رزرو، افزایش نرخ بهره در ژانویه ریسک واقعی طلا: نوین ماتور"
   },
   {
    "src": "GoogleNews·gold",
@@ -496,14 +479,14 @@
    "title_fa": "سقوط بانک یونایتد فیدلیتی: هفتمین شکست بانک در سال 2026"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran reports third oil tank hit mine on Strait of Hormuz - upi",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFhZN2U1M29zQUxKSFNKWkkzYTFHNGg0ZDBwUS1iQVhVV3p1QkRrTzlteUhHQWQ0VENvbElIQ01Bendodzk5TVRuX2xXTVhCSXpiQTltajZJS2ZBbEtjVVNyMW5VSmVwNXB0WW5keUh2Z09hd2Nub1JHZjk1aXM4Qk9YbGlFTlY3NHNrejhXcFpUeXM2bmpGdkdMTnB2ZEhraFpTSTN3VUFEZFN0Z0lyMUxUenZSZHF2OV9iWdIBwgFBVV95cUxPN3R1dE1aWjQwSklfbnpGaFFheWpOYUpybmswTHZfaGdLVF9rbFVuR1NZRlJuYUdUQ1k3OEU5V0RZRzYyZmd1MWhfVTJGdHNCRGJ1UkZ0M3VyUkVYWENDdG1yaVVxUFJxMFJCV3ZBeEt2bzNzVWtLWGdRTE1FUWo3Z1psWFZoV0haYkhJdFBJenJELUEzNExXWi12a2pkM2lKYjZtX1RiVnl1UWxMbVlIV0hTVTJHaURobVJ6YjJjYTByUQ?oc=5",
-   "time": "2026-11-30T16:16:20+00:00",
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5",
+   "time": "2026-11-30T15:32:36+00:00",
    "score": 6,
    "tags": [
+    "ژئوپلیتیک",
     "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
     "نفت"
    ],
    "dirs": [
@@ -511,8 +494,27 @@
     "+",
     "?"
    ],
-   "id": "bfde876442",
-   "title_fa": "ایران از برخورد سومین مخزن نفتی به مین در تنگه هرمز خبر داد"
+   "id": "a0f288f600",
+   "title_fa": "افزایش قیمت نفت پس از حملات کشتی ها، مذاکرات ایران و آمریکا به بن بست رسید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+   "time": "2026-11-30T15:29:31+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "52c138ff1d",
+   "title_fa": "قیمت نفت خام برنت پس از حمله به میدان پارس جنوبی ایران افزایش یافت"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -532,6 +534,65 @@
    ],
    "id": "acc052c093",
    "title_fa": "قدرت اسلامی هسته ای به مناقشه سعودی و حوثی می پیوندد: ایران گزینه ها را می سنجید"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Polish Inflation Slows on Price Cap, Easing Rate Hike Chance - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1RkelVPUFN1YnlaM2pTaTk0dF9VWkZPanAwR2NIZ25RcHFndGdyUWJRRFhzeUo0dHk5NUxqMVVhSTVNNFFvYUhxaDBnZzdnU2UxM2ZGMGtNV3J6dXFOOGYxcGdmVkEzMWVoVU5HVTMyZlZ6dnIzUEtEYUhMTmtaRU1TTTZsZlhvYTZLMm5VbHE0R0x1ZGZMSi1oZlJUazd5UEJ5bWFTS19zcmZMT3Nn?oc=5",
+   "time": "2026-11-30T11:21:42+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "d7df1a49cb",
+   "title_fa": "کاهش تورم لهستان در سقف قیمت، کاهش احتمال افزایش نرخ"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz? - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3I4MGp5b2Mzb1VkTlZrMWFCRnRiUzdGNHNjZmxOSWNSWWo4RUNjODVlZnZXbzFmcUc1TGtfbnhOMm1pZnpNRXFfUUs2Q0phdy1heW9RZHVUU09sX0hxeWptU2NlZFktekRTc1J6ZkJKd0paMS1ySzF0ek5SVFFHbHVoTkhoaE5udlUtR2JxTWd5aVJyYjF0YjNKbDRkTFZlRjl0UnhNMUdXWGZDTDJNemdWUdIBuAFBVV95cUxOX2k3ZFJveE5QdUM3bzg2dU5VMWV5bnVrSjNPaFVLN3ZkcFNVVENDcThGWEhQTkVzRFdmNjhUV01hY29wZVZWc2Uxc2toTnhsRlBhSnlpWDRYZlpNaXJoWEdsdXEzcC1fckxtc2JmU0JyRjlGdWcwN2J1bWE2Vlhfcmo5ZWxEeTlQbFc2bmRBY2NsblZDZlNLNHZFNkU3ZmZBQkR0eHVXVmU2U01GZFQ0bVlzQ3dxMG93?oc=5",
+   "time": "2026-11-30T10:57:34+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "1b4e21c4bc",
+   "title_fa": "آیا ایران به کشتی‌هایی که از هرمز می‌گذرند حملات دوباره انجام می‌دهد؟"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Trump Resurrects the Trade War Against China: A Tariff and Chip Offensive That Also Hits Its Asian Allies - El Mundo America",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyT2lFMDBZNGZZZS1memo2NE9TLUFYUTJrd3MwN2ZBdkJNd3U0LVhqVm9XRm9PN2VUVVIta0xoci1nUF9STzJHWmlNUzdyZWVpdWhtYVQ0T1pPeUlza2gzM0Y4T1VyS0NaRWtwSnNCVFp6YXM1RUJQN2hfRHc3T1E?oc=5",
+   "time": "2026-11-30T10:07:53+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "4360d36bdd",
+   "title_fa": "ترامپ جنگ تجاری علیه چین را احیا می کند: تهاجم تعرفه ای و تراشه ای که به متحدان آسیایی آن نیز ضربه می زند"
   },
   {
    "src": "GoogleNews·US data",
@@ -574,7 +635,7 @@
   {
    "src": "GoogleNews·US data",
    "title": "North Korea grapples with inflation, currency turmoil amid state-led wage hikes - The Korea Times",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUjZnX3VLWnQzT29WUVRnYkRDR3RIVHdzakNkN3l0cE0ycW5YWXFzOUVZLVNvek9Wd2xac1ExRHM3OGkwdUxSVGo0MXV0YWZlTDg3bDIwQW13cnRFMUZPbk5wanlXOUFVR0syckZ4Tng0VXJCc2V1MFA3S2lJb2I0UVNWUUtrU2NnSnh6NFJaY3RmYmkzYlRRLS1ydzg1cmtlUG4wTHR0bVB1elMwR0xBcm1oM3RlR2lVMkZWSjNSZ0k4R3BoYWt0OXd2UzBGYmljMUVzWFIweWhOWDA0S2FN0gHfAUFVX3lxTFBSNmdfdUtadDNPb1ZRVGdiRENHdEhUd3NqQ2Q3eXRwTTJxblhZcXM5RVktU296T1Z3bFpzUTFEczc4aTB1TFJUajQxdXRhZmVMODdsMjBBbXdydEUxRk9uTnBqeVc5QVVHSzJyRnhOeDRVckJzZXUwUDdLaUlvYjRRU1ZRS2tTY2dKeHo0UlpjdGZiaTNiVFEtLXJ3ODVya2VQbjBMdHRtUHV6UzBHTEFybWgzdGVHaVUyRlZKM1JnSThHcGhha3Q5d3ZTMEZiaWMxRXNYUjB5aE5YMDRLYU0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOW9BQ2loWlZpZDJpOGM2UHVsNlpIMmpzdXk4ZmJDUkNRYlhoZm80V0NvN1NWZ2hOenYtR1hNSjg3NFV4ZllLeEt4bFgzUkh2akRUd2g5cVJPd0Jjd2hZcnVubjd4SFgzODNXQ3Jtb1Z0RmlqVm5BVzdUa1ZDZk1WTTVVUWV3Q215ZnJnQjVWdGloQ2w3WWliQWZSMHY5ZlMtazJkRGpPaHFtdXVIQnJyeTJqZktIV3hwOUVhRlNhU1FsckJackU2VkRWbkdmWXhFZTlOZEM2THB0QdIB3wFBVV95cUxQUjZnX3VLWnQzT29WUVRnYkRDR3RIVHdzakNkN3l0cE0ycW5YWXFzOUVZLVNvek9Wd2xac1ExRHM3OGkwdUxSVGo0MXV0YWZlTDg3bDIwQW13cnRFMUZPbk5wanlXOUFVR0syckZ4Tng0VXJCc2V1MFA3S2lJb2I0UVNWUUtrU2NnSnh6NFJaY3RmYmkzYlRRLS1ydzg1cmtlUG4wTHR0bVB1elMwR0xBcm1oM3RlR2lVMkZWSjNSZ0k4R3BoYWt0OXd2UzBGYmljMUVzWFIweWhOWDA0S2FN?oc=5",
    "time": "2026-12-01T05:39:07+00:00",
    "score": 5,
    "tags": [
@@ -589,6 +650,44 @@
    ],
    "id": "248922a947",
    "title_fa": "کره شمالی با تورم و آشفتگی ارز در بحبوحه افزایش دستمزدها توسط دولت دست و پنجه نرم می کند"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "THE WORLD BRACES as Trump’s Canada Tariff Stand-Off Escalates: McGeever - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5",
+   "time": "2026-11-30T22:51:49+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c62dd89718",
+   "title_fa": "مک‌گیور: با تشدید تعرفه‌های ترامپ برای کانادا، جهان آماده می‌شود"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Ohio voters said 'no' to Trump's tariff war — and it cost his allies control of Congress - Cleveland.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON25qejhlTG9WV1pvWlNxTmVsTVR0V3VnOWZORzBfb1h2eUR0c0tsc1JaMmt2Q3o1ZmtERlpZcTNmNW01OHYyTGl0NDRMZFBFeWNSZkRadlBKSWxvSl95MFlreWxzc1dzTF9xSG52QUpCbDRUZmhUODNSVm54Y05IVHFRVVRXUkJHZkZFbmhram92NmpINGlueUVhUmRHMjUzSC1CVjE2TlhRakc3WHc?oc=5",
+   "time": "2026-11-30T22:01:00+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1c667480c0",
+   "title_fa": "رای دهندگان اوهایو به جنگ تعرفه ای ترامپ «نه» گفتند - و این به قیمت کنترل کنگره توسط متحدانش تمام شد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -627,6 +726,25 @@
    ],
    "id": "eb5402560a",
    "title_fa": "اگر ترامپ حملات خود را از سر بگیرد، ایران با بحران اقتصادی آمریکا مواجه می شود"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "The U.S. Dollar Index continued its upward trend, surging to approximately 104.60, as markets bet on further policy tightening by the Federal Reserve. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbWN5OGJOTmxVYWdOZXdLTDA0VWFYSnczNzBvQzJIbVBkNnVpZENJQXUxQ0kyajlNR3hRcDdXVlJQNHR6ak91Tk9uRXlJWDhRUElzczEza2FrNXRvRi1WVjFHdmgtUGJLcjB0OXhyTTEwLVdJakU2akVvMkRic3lYZlo4cFFDSEllM1pYbkRDaEdmaXRsNWZJSUtkZnQwa0oyWXc?oc=5",
+   "time": "2026-11-30T17:52:47+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "-"
+   ],
+   "id": "db6439ccc7",
+   "title_fa": "شاخص دلار آمریکا به روند صعودی خود ادامه داد و تا حدود 104.60 افزایش یافت، زیرا بازارها بر روی تشدید سیاست های بیشتر توسط فدرال رزرو شرط بندی کردند."
   },
   {
    "src": "GoogleNews·central banks",
@@ -703,21 +821,21 @@
    "title_fa": "طلا افت زودهنگام را از بین می‌برد زیرا معامله‌گران امیدی به حقوق و دستمزد ایالات متحده برای سرنخ نرخ ژانویه دارند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Mixed Amid Middle East Attacks, U.S. Inventory Build - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlFfb2ZwYzBlM1lBVThaMG55RTZDYXpNMnFidlZ6dWlydTF0d3RqZ1NWSDRXUmVJWDJMNFQzUnBWWHZnUWdjZ1NtTS1yOVE4WFpfeVBhVlFreHVPby0xczRIcFVReXh0X2hFUG9wZW5nbWtyWFpyV19ud0RtWlVYR2J5QWxlMXZ3SHZPX01SVmxuQ1lHdFE4YkY5dVBtcm85d1E?oc=5",
-   "time": "2026-12-01T08:56:01+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Houthi attack on Yemeni troops in Saudi Arabia kills 60, wounds more than 150 - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWZTVTNoVHhOSEs2Y3BDSU52ekQwOWdSMVlqdTF4MjRPTlJqaU8yVnUzUGhJZjl3Y1JqbldvNjZ4dmo3dzJ0bEdnU24wQk5MOHk3QVpfZjZDUG1EcG5LVDhweUNzVXJxdEs3SEdtRTVQVUJnMGRQTHNESXpzTXNud0dTVWpvUnE2M0VGRWdXWjE3Z0xnZFk2V0VDc1dLeTY4VGdlOGFiTWY?oc=5",
+   "time": "2026-12-01T09:00:51+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "نفت"
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
     "+",
-    "?"
+    "+"
    ],
-   "id": "3d36869835",
-   "title_fa": "مخلوط نفت در میان حملات خاورمیانه، ساخت انبارهای ایالات متحده"
+   "id": "e57445d296",
+   "title_fa": "حمله حوثی ها به نیروهای یمنی در عربستان 60 کشته و بیش از 150 زخمی برجای گذاشت."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -738,7 +856,7 @@
   },
   {
    "src": "GoogleNews·US data",
-   "title": "Top Economists See Bigger India Rate Hike on Growth, Inflation - Bloomberg.com",
+   "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUNTdHI2WTNkbzQyYVFSN2k4RV9XMDJUNWw2NGd5WlVoVXJiUDl1Z3NHRkJLWFMzZjNVVTVfN2lBQ2ZXajN0UlJkdWstcUt6dU9nR2llWEFiRnJfZ1FMc3UyYU1uTnZLUDFFT29CN1pBbW44cldhOGsxVUlUZXU4LUlsYlpncEJKVFBjc3NCTjJ3Y0pIeGpMcURpTHhEa1RSYXI1dk9RT1cwa0c3am9BQkxR?oc=5",
    "time": "2026-12-01T08:23:01+00:00",
    "score": 4,
@@ -750,8 +868,8 @@
     "-",
     "?"
    ],
-   "id": "8cf2c5259c",
-   "title_fa": "اقتصاددانان برتر شاهد افزایش بیشتر نرخ هند در رشد و تورم هستند"
+   "id": "e5a7d944c9",
+   "title_fa": "اقتصاددانان برتر شاهد افزایش بیشتر نرخ هند در تولید ناخالص داخلی و تورم هستند"
   },
   {
    "src": "GoogleNews·oil",
@@ -788,23 +906,6 @@
    "title_fa": "ریستاد هشدار داد که بازار نفت ممکن است در سال 2027 با 5 میلیون بشکه مازاد روزانه مواجه شود، میانگین برنت به 80 دلار کاهش یافته است."
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
-   "time": "2026-12-01T08:02:22+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "34094f908e",
-   "title_fa": "اوپک و متحدان بررسی تولید نفت را تا سال 2027 در میان اختلافات و عدم قطعیت جنگ تمدید کردند"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "CENTCOM Destroys IRGC Mine-Laying Sea Drone in Strait of Hormuz - The Presidential Prayer Team",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTY5NzFkVFVZWGdOV0txci1vZlFzNm5WR2NZNlVBTGFVQU51VkI2VlZSbWZ3WVhOYl90WjJuWDdTU1VneFlHX1JpTTU3aW5Hczc1ZGk4bzhPMC1KTzBpY0xJTll0MjB5TWZFXzBMWnljUDZoejRPb3Y2MHlMYlNiRDMwd3NmYkdEb0tfMHV5d2JYbkh5RklsNmFPM3Zha3ZMbV9KNFVjNXJCLVp5Q0duRVJ0a0I?oc=5",
@@ -820,6 +921,23 @@
    ],
    "id": "21b821c32d",
    "title_fa": "سنتکام پهپاد دریایی مین گذاری سپاه را در تنگه هرمز منهدم کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Direct Hit! Houthi Missile Strike Rocks Saudi Border Base, 30 Soldiers Reportedly Killed - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTDc3RWlKZ2hzRmtDbGtzY09wUmRUNGNYSldJTV9IVHl4U3V0MmpBWEI4V3dBSFJBYWlPWUstVGhkX2ZOZ2pGUHpMN0RSdENsOFJESHBIazlHdkhhZkhpemdmbnFrT1hxQkxyMUNzaGF5R0ZLcFRSTk4yLUd6SWdHbWF3NzROLTQwVWV1dklleHdGSHdDaXJyTVZ5aENTeVV1bGlCMUVjbGFaLUpUOU1iNXk2RDgzdkh2WWtlYU55UGRvdnQ3cDlCUHZyUXR5ZHhPY29wSGdaRUt6RUk4UUp3R3NjNjRsVW9YOTJkcEhGNk9IRjdYNkI1VWxsZ9IBgAJBVV95cUxPeEFiVktHel9YVnVQTU5aMHVqSjNHSTNvbHJBeE55NHhkN1lodjhGeVhZUlA4cWdET243YWlfRVlVS3dOcm9YbTh3aklGSnZwTzliN0VYblgtWlZwQy1MNVVHdEpucExLRzFENGlRMDhzSlNGWFRITjhVU2NwTjdIZWtRWVNKV2EwQW1Sc1RfLXdlUXY5UDJYRnFYd2k0SmNlUWI3Y0ppQ3NsMWsyQUxFeHprLXE4VVFycm1BRUprNTNBLUY2dTY4S1ZmQ0RRSVg0WU5kNHRic3pTVE9pRjYxQjNaZkpwVmtPU1hVVlJqV0FCTXc3VThRWHNPT3AyQkty?oc=5",
+   "time": "2026-12-01T08:00:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d3b98be4c1",
+   "title_fa": "ضربه مستقیم! حمله موشکی حوثی ها به پایگاه مرزی عربستان، کشته شدن 30 سرباز"
   },
   {
    "src": "GoogleNews·oil",
@@ -856,7 +974,7 @@
    "title_fa": "ائتلاف می گوید پدافند هوایی عربستان دو موشک کروز حوثی و شش پهپاد را رهگیری کرده است"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Crude Oil Strait of Hormuz, 1 Dec 2026: Prices Firm on Mine Threat - CMB News",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzBkRTBmZzRCRGJnMkFTaGNQUV8yNkdnRTFraE41dEdabWZuVDdjeGFSeDVFbzlIYkFFOWQ0dFNiV0gtU0I5eVdNa285b1dJVDZ3RUJ3eC1GelR4YVNIY0ZpbEFCeVk3cXFWYjVhWnBzemVLUWRzV0RGMDhnR2NWNUh2UG5EWlZsZ0s0aVZiWTNpNm1OSFhKMUJHYkEzOVVXcUU0WlBjXzE?oc=5",
    "time": "2026-12-01T07:47:04+00:00",
@@ -871,6 +989,23 @@
    ],
    "id": "7ab0805902",
    "title_fa": "تنگه نفت خام هرمز، 1 دسامبر 2026: قیمت ها در مورد تهدید مین ثابت است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border, Yemeni military sources say - L'Orient Today",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcGd1ZTRvZi1JM3JiRFIza2wzSTF0ZUhKZEpoNUV4YmwyMzVUaEtxRDVnNVRjY3U1Umg3RHh6Zld2eWkxQ1JZOWlPLUl3bWRNdjZfbG5CMmEtLTRETS1NdHdxQVZ4elJXTXZIcDFodi1uZlRmR3RUWDdQMmFLVk04OEFiZjZodkRRQ19LZkdZSlEzcDBjZHVpZjhyQ0Fyb0RvejEzdGw4dWRoMklmell4cVFLTlZraVdYNUhDU2xOOXgtenEzNUJxWDdfaVJDTWY4ZlFOYUhB?oc=5",
+   "time": "2026-12-01T07:42:44+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f611170e1a",
+   "title_fa": "منابع نظامی یمنی می گویند در حمله حوثی ها 60 سرباز یمنی در مرز عربستان کشته شدند"
   },
   {
    "src": "GoogleNews·oil",
@@ -990,6 +1125,25 @@
    "title_fa": "FDIC به دنبال اطلاعاتی در مورد تمرکز مجدد امتحانات IT بانک بر روی ریسک مواد است"
   },
   {
+   "src": "GoogleNews·trade",
+   "title": "Trump’s New Tariffs Face Global Backlash As China, India And Japan Protest - WE News English",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUIzSExZeHR5anpxV2NtZTR3S0lRUnpJNUhZNTAyTk9EbWIzeGNmRDRRWXpNRm8wQW1wX3hyZHA3TXJkU1IwcHZmN2tkM2ZmWHp4Z0RvV3A3ZVA0SjkyWHZyNkdLM2FzWWd0MW04dWhaeGxkT0xFdl9iUURxdTFZOA?oc=5",
+   "time": "2026-12-01T06:32:46+00:00",
+   "score": 4,
+   "tags": [
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "87d652559d",
+   "title_fa": "با اعتراض چین، هند و ژاپن، تعرفه های جدید ترامپ با واکنش جهانی مواجه شد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran targets tugboats in bid to tighten grip on Strait of Hormuz - Israel Hayom",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUZmNWZfZGJYM3M0ZGkyZDFxbGhHeUVsN1Y5TWdPMVRoZFdYc3F5QjExTVBFVEtQWnhFMUJqZE9XVDdkQTkzekN5ZnMxX05vY2pUUDFtVF8zU3ZUbjlTb0xHbExpZjh6OTQ2TlNndzVLb3FDSWtOMnZuaUotU0ZaNU1IUV90UmZSc1RyVmI0V0lkOFkyMVlHTEJ0amZMVWtRQkpqQ1o5TQ?oc=5",
@@ -1022,38 +1176,6 @@
    ],
    "id": "cb887113a0",
    "title_fa": "حمله پهپاد حوثی به پمپ بنزین در خمیس مشیط عربستان سعودی"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Unidentified Projectile Strikes Oil Tanker as it Exits the Strait of Hormuz - Yemen Online",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HRDA1VVp6TjZsTy1yajRpZy1BOHFlMG1OeVRJNHZzbVdRZjQxVmRPNlRuREdZbEh6aFFpN19GX0p6Zmg0ZXNIZTducFo4Tk5kOHc?oc=5",
-   "time": "2026-12-01T06:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "5a10472e87",
-   "title_fa": "پرتابه ناشناس به نفتکش هنگام خروج از تنگه هرمز حمله کرد"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Seeks GENIUS Act Changes for Failed Stablecoin Banks - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWZhSlN5ZDFlQXQ2TUx4aWJDVGY2UHJOcU9ZdGtaNTFGa3RMbk5STFpzdno3Q0dTTTVJWGJhdlg4LVZYVVBVcHNXa2g2RlJpZjZlME13SDJ0VVRLS0QzUXhKWjRSX1JyLUM0ekdyVjV4cXo0V014elc2TjE2eDZFSGRJcmR1N3BFekVFdlZUbzQzTlBESTJzbUpHZmQ?oc=5",
-   "time": "2026-12-01T05:56:01+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "bc8da078a8",
-   "title_fa": "FDIC به دنبال تغییرات قانون نابغه برای بانک های استیبل کوین شکست خورده است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1171,25 +1293,73 @@
     "+",
     "+"
    ],
-   "id": "a9aadfae79",
-   "title_fa": "رئیس روس اتم از آژانس بین‌المللی انرژی اتمی خواست از حقوق هسته‌ای ایران حمایت کند"
+   "id": "a9aadfae79"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "Inflation warming up - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmdfRnRXMTlrMzZPZHFobU9OTFJocXEtdXBCbEhBdFUwZVNMUEFsX21iOW15LVhIVVRURENsbHIzcmJzX3NDeE5oTGJpeW01V0EtN0JIYzl5bGNHSHh6TVB6a0tsRGF5N1l3Z1RBT2Q2UDE5a3Q1SzJhNjB2Z3NVMGFtTkRfNi1qU3BHbUVtMWxiczRPbHFRZlBxdXZocjRxMDZGdUtRakxreFI3bnc?oc=5",
-   "time": "2026-12-01T04:23:45+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Coalition intercepts 2 Houthi cruise missiles, 6 drones over Saudi Arabia - Kuwait Times",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDg5eFUwQWJ2MlJzUmVRdm9DNUpoTUhMNUowQm5WY1hlWDBvbWNWUFFVckc3SHlrTnd3TWxDRUtudEdhR2NTa0VCVVJwaWIwNThkQloyLVNOcmllbFFRNDVFc1NzdUhhNVFEY0o4MmRKYTJrMjh0Z1pXQnJleTN1VmxpUXdvVWVlc1BTSjlSUlUzMjJ4X2VNSE8tdU5jdzN6YTVTdV9lN2hUcl9IYTNUY0tIcmhTVHZf0gG8AUFVX3lxTE5QSkVOZmtrSjByMXdEVTZqOUY4dGc4d3ZoS3MyMklNLXE1YlFQckxCUVVUQWpIOU1GOFkxSkwzY1ZZNjNadDJZSHJPSVdyWHNLOHphdDZRWGZvbl8zaWRZaDBLQ1pSeDh5QWdENlc4MlU4WHI0bW9wOXZ3SHA4UHRtM05mdjJxMjdFbGIweVNwZEFxZmNNcjlqOVhXZ3gzWUZEUDlpM2w2R0RxWVM5elpfWTNKRWJtNTdaTmtH?oc=5",
+   "time": "2026-12-01T04:51:25+00:00",
    "score": 4,
    "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "ژئوپلیتیک"
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "0b72c8eab1"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Houthi rebels expand attacks on Saudi Arabia! Following an attack on natural gas facilities, cruise missiles and drones have been launched toward Riyadh. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXdEMl9YOVJ5emlVUmVFZVJkemVWUXM2VjlFREo5Zno1OF9vajd5a0ptZjJ2LTFHMEk2U3lUZGJOb0YyZ1ZCNmozbWZNV0lFbmlqZS1nelNwcXo4MF9veTRZV01rNWsxTnk1TWxGS2s5cVRqOWdYZktnVzJQM0NyS2RWV1ZxdFExcVFMbkZGeVpHdXlLU2Q0UkxRY0t1MURiNHZnU0lwOXVKWmc?oc=5",
+   "time": "2026-12-01T04:37:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "619c245e9e"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Houthi drone attack sparks fire at Saudi gas plant - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGc0UHEwSjZfVEVTa1N1Y3J5NG1LcmZJOXkyWmo3XzlfRjZFUmxHdm9EQS1vd1paUjhTcU9LQ2xSMWpwMlFXUHJ1TmhoTVh0ZnRVSE1hS1FENjBydmNSOEZmcXFQNFowa1NDMXZCTkdjRWZlRTVXeENxQ0FGbUNqZTJNZnFZWUtYM3F0OFExdDRsUGtVRzZidlpzakU?oc=5",
+   "time": "2026-12-01T04:27:42+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f32416d746"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "China and other partners hit back at Trump’s new tariff plans - 朝日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NRVg3STdkTHM1QXpzUzFHZVozb29CVzUzeTZ3R193YjVTeVBiajFPbTFkdXdlLS1xekdVOGVkMG1BMkhHalQtSXlZRkNuVHdHa2VhcHM5dGVLbnJPOGc?oc=5",
+   "time": "2026-12-01T04:16:49+00:00",
+   "score": 4,
+   "tags": [
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
    ],
    "dirs": [
     "?",
-    "+"
+    "+",
+    "?"
    ],
-   "id": "8099c51299",
-   "title_fa": "گرم شدن تورم"
+   "id": "d532110ca1"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1205,8 +1375,7 @@
     "+",
     "+"
    ],
-   "id": "845097a7af",
-   "title_fa": "ائتلاف تحت رهبری عربستان سعودی می گوید موشک ها و پهپادهای حوثی ها را رهگیری کرده است"
+   "id": "845097a7af"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1222,8 +1391,7 @@
     "+",
     "+"
    ],
-   "id": "58c80dad73",
-   "title_fa": "حملات اخیر در تنگه هرمز بازگشت به جنگ همه جانبه را تهدید می کند - ABC News & Headlines - Australian Broadcasting Corporation"
+   "id": "58c80dad73"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1239,8 +1407,7 @@
     "+",
     "+"
    ],
-   "id": "926b239069",
-   "title_fa": "ائتلاف تحت رهبری عربستان سعودی می گوید موشک ها و پهپادهای حوثی ها را رهگیری کرده است"
+   "id": "926b239069"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1258,8 +1425,7 @@
     "+",
     "?"
    ],
-   "id": "debbe95954",
-   "title_fa": "جنگ چین و ایران"
+   "id": "debbe95954"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1276,146 +1442,6 @@
     "+"
    ],
    "id": "db40cd98f7"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Is the Strait of Hormuz clear of naval mines? US and Iranian claims explained - The Mary Sue",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNY0lSc1dQUDgxSnFpMmtBNUptVENhU2Y1QWlnVVlkNTlVLWhPMG5sTS1URjVvempKNlVadWRqWUlETC01OTBSemJxb2ZuZWdDNXFvSmpjNWZLclpFT1dlTkhhaFFPaHE3Z0pwY1RWLUhsckF6ZGhUNk13UlcxT0Z1YkVmcFE1UHVucmtPZWtVeWxxZ2lySUNFYnlCN2ZIM0R3NnNNUGhBS0RTQnhvam1leVdBaERDQnBtVk1Sd2RfY0hNOGl3Um1SWFl0aUNrSVdwYS1UenlUWEwxdEdjUmQtRndVNG9Ja3FO?oc=5",
-   "time": "2026-12-01T03:30:00+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "32e5d80351"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Saudi-led coalition says it intercepted 2 Houthi cruise missiles, 6 drones - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVl83Y0JSV3MwanFWWWp4ZWg3VUpPRU1HOXlLb1U5VUhZMXVmcWRJRkhROEtoWkFkNGpycnlWN2RLU1hXX2NuRjhGTXZwOW9lWHhpTWloQXN4S0oydkt3S3ZCbnNCZTBGeXRlaU9adndYdWZVdTZUWjF5RGhESXBWSHRfT3NURVpqaGRtMEdGeDNpa3l6a3NNWXAxNXlsWUVpN1piY1FhNG9seGdrWERIYlFRZTJhNU1EV3c?oc=5",
-   "time": "2026-12-01T03:26:50+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "0724398f4c"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Eyes Potential Overhaul Of Bank IT Exam Practices - Law360",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUJHek8yTEdCbERCbXJ3VnlnSm1kdFJTLVgteXhGN3ZwQ2pzT3gtS202dHdoNTF6QmhTeEZud0g4MUotNUswME9adEwzLU9qdHp6VW8zWlVNM3Axb2JUU3lmc1MzMGxJQXJRX3RvRUY4aDFqWC1DMnFPMzc3Y1VQRnc3OWQ2eXd2VkRkanFKSG5FaGRka3BOel930gFWQVVfeXFMTzNVX1YwRG9qcjhLYkxnREVJSmRYeDc4YTlvWUgxXzF6dDB4WHJ0Ry1TTEFsY0hValQxMUE3WWYzVGZJOGdrb2NKeHdTa1Z1QlpGcVdtYXc?oc=5",
-   "time": "2026-12-01T03:12:51+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "997f625ce2"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90? - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUpFelk5RlBjcTZONTJjTjd6eHJ3TTk5eVoxZTFMS0t5a3ZPRHRUTkgyZUQzUmxSLV84RURNb01EOWpSSTN4TWRjWHlFUUpldGJwTlM0NktrQmh1TzNZZ1dlUWVXUnRqYlA1WkNQbkpXeEtsX2tQaXAzX2VGVHJtd2xDUDliNjhwRUFaNjlzbHNXTEdjcjltcGhzaFdYY0NteWdIb3BEZXVQVE1ZRXZMdEpwTkxXdw?oc=5",
-   "time": "2026-12-01T03:01:17+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "118dbd2a9b"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India - Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy?oc=5",
-   "time": "2026-12-01T03:00:38+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "6874fb273f"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Saudi-led coalition says it intercepts Houthi missiles, drones - Devdiscourse",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQkJvWDV5WW1zN0JCdGdhTVdPNmYwZU9PYkVBb0FzNFYxZlNlYTVTWEFPQTROR3I1SXY0WFo1X3BFbFVaWFJncnY5MzhCQVdKZkVld1hYeVdXQzUxNXVKWkl2bnJPSnRvSUdvWEk1eXM4MGlpYlpieDdZVlU3T2oxTlJYdTRJaUx5VW5VZ2JXNG1IT1I2TjNFYzVTamYzd0VPdXZVa0EyZnZtVGtJRVdqT21NY2Ztem5FSTdkaNIBwgFBVV95cUxON25kblNHVS0tcGtxby15TXIxaFRxaGpBWE90eWZfa3B0X0JRZkJic1pfT2xaX01EVEJzdWRyelg0dzB3VnNUdElDeWFlUGZFMW55QXozMXlFdHJFWjVjcGsxNjk3TDNac3V3QWh3VWsxa0tURVZmdXdPNlhtQmNhcjk3MlRRa3l1dGo0S05lbHRlekJTc0tVQjY2OVBGUU1SVHdjdVJyVjhKbWdrWHNObzdUNUtLV0dDV0U2MlZ6eF8ydw?oc=5",
-   "time": "2026-12-01T02:58:53+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d6a7369bd2"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Experts warn Fed mistakes may continue to put pressure on gold prices - Laodong.vn",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT3FVTERTb1F1ei1RUjgxcGRGU0pScmVwOXlHR1pwYTc2QTRsMHFrV01LNzRGTGJpSWVzWjNWWklXOENkOGxCMGZTamZwQzBKRkZKaUp1T0plZTRsVFdWRW44aHctcm5qQXJhR1RVUlBDa0EydGVPQ3lUOGxjWUdEMlVBZG9wd3oxWEVvX0Z6T0d6dmZoVmRJU1Z6ZmVlZ2FfMWhTOHotTndDM2dWQlhhTnMtV28waDUwWElsUnhCdGI?oc=5",
-   "time": "2026-12-01T02:15:19+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "c3de9e7692"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve Poised to Finalize Basel III Endgame, Large Bank Capital Requirements Seen Easing - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tWVNzaVVLNVBLNUJUR2Q1em1ZdGs0eVVmTzhGdmIyU2RaMFc1Q3lsLTNOSjRBUUlHSlZKUWNEU1A1MkNxTGhxcC15OFY3cVdrR1k1N2ViS1l3ejdjcVRVOHhBNEdGajA5NVJyREU4X2NiZ2ZfdGc?oc=5",
-   "time": "2026-12-01T02:05:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "b58fc21734"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Steady US Job Growth Keeps Fed's Focus on Inflation - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUldkeVJ4eV9sb2xBaXZiWkxhMTJKYlk0NU9SREF3Z3JhQ1IyVXdWWkRpUjMzVWVzUjZEWGFGa2ZuZkxvOVNJY2xPSmtQbElRSUg1SFJSdmxTNzE5TlhGZGNpWGItOWNiUC1KMXdISjhncFdXek94eGx6d0JlY0VaQnFLMTN4Q2xIWEVZbXlYVnlHQ1NpX1RHcDAwVHY?oc=5",
-   "time": "2026-12-01T01:58:28+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "afc94f7c3b"
   }
  ],
  "calendar": [
@@ -1640,14 +1666,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (100)",
-  "GoogleNews·geopolitics": "ok (23)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (83)",
-  "GoogleNews·trade": "HTTP 429 (0)",
-  "GoogleNews·central banks": "ok (87)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·trade": "ok (72)",
+  "GoogleNews·central banks": "ok (54)",
+  "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (1)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
