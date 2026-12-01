@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:28:03.725819+00:00",
+ "updated": "2026-12-01T02:37:15.430628+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -367,7 +367,7 @@
    "title_fa": "آیا ایران به کشتی‌هایی که از هرمز می‌گذرند حملات دوباره انجام می‌دهد؟"
   },
   {
-   "src": "GoogleNews·geopolitics",
+   "src": "GoogleNews·trade",
    "title": "Trump Resurrects the Trade War Against China: A Tariff and Chip Offensive That Also Hits Its Asian Allies - El Mundo America",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyT2lFMDBZNGZZZS1memo2NE9TLUFYUTJrd3MwN2ZBdkJNd3U0LVhqVm9XRm9PN2VUVVIta0xoci1nUF9STzJHWmlNUzdyZWVpdWhtYVQ0T1pPeUlza2gzM0Y4T1VyS0NaRWtwSnNCVFp6YXM1RUJQN2hfRHc3T1E?oc=5",
    "time": "2026-11-30T10:07:53+00:00",
@@ -500,6 +500,25 @@
    ],
    "id": "230bce9ff5",
    "title_fa": "زمان تست های تعرفه های ترامپ فدرال رزرو، کنگره تحمل تورم"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
+   "time": "2026-11-30T11:56:00+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+"
+   ],
+   "id": "a9e45fba49",
+   "title_fa": "تعرفه های جدید آتش بس تجاری آمریکا و چین را آزمایش می کند"
   },
   {
    "src": "CNBC·economy",
@@ -1014,23 +1033,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "U.S. Central Command says it destroyed Iranian mine-laying drone in Strait of Hormuz - Defence Industry Europe",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVRkbHppUHBXM3ZlMnpkT1VWRUY5NUF6RUFrSWt3Y0J6Sms5cUJOSGx2NFFRMGRxS2FZd2pyLV9rUlZSVk8zZDlQMy11NGxXbXNQdzh0d2pHZWJFTUdkVFRsdERHaWUwbFhrUEx2VXN5NV9seXJXV2tYZUZMUWx0NVlpc0cyVzdzR0ZheEZZWi1KNTVLY1FYX2JuUU1JWXlibURVVXFDanN6cU5Ja2VxU3Jn?oc=5",
-   "time": "2026-11-30T20:51:46+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7bf68f3be6",
-   "title_fa": "فرماندهی مرکزی آمریکا می گوید پهپاد مین گذار ایرانی را در تنگه هرمز منهدم کرده است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Houthi says proposal sent to Oman; int'l force to enter Gaza - The New Arab",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnVpU3RIcUhIMmFvZ1FCVDlybmZaMC1vVjFEWUc4YWNiS0hFelFJaEZSODREYzZ5bm1ZWkZCLVVta0tWOUdWanNBbDcwTDl2b3RCY2tUb1dBX3NOV0owVG14VWNzdmprTENEWklQZWEtWWZ1SVlhVjU4RXhPbmRUQ0ZwTkJoOERM0gGOAUFVX3lxTE5sa25CMDBPM2ZZSHFBVlBPN0EzLUVzTjlwd3F2S0swZjdFdWFWSDMtTWcwRl9seS0wczdVT3pGdlBpQTlnVFBWbWVfalU5R3RLclRGajVfQ1FqT0VNNEJJNjlKd0VvRGhVN21DNlE5TVVTeHdEaDhLUzkyMHBoY1pfTXpxdVJ1eGVUNXNmTXc?oc=5",
    "time": "2026-11-30T20:45:41+00:00",
@@ -1349,22 +1351,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "U.S. forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz - Florida’s Voice",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU1BNT05lWFdka2hETlhPc19VQzhyUTJOUFhSWldmVm5zVnZ3QlNCZ0l4YzJuQ0xUVFdPOTUzWjF1dEJNeUhjVGlZVU5KaURUT05zbXpNM2JVYU1ud0p4T0tIcE83SVJSa1FMaVo1WGNlbzViU0RQT0x2X3hBN2RYRWs0LTNieU5mMVJxeXpQakJzQlZ0NU1jOTVnVk9uWF9RZ2diOW1NQmE?oc=5",
-   "time": "2026-11-30T18:08:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "590c70c141"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Projectiles Strike Saudi VLCC Dorra and Tug in Strait of Hormuz - https://houseofsaud.com/",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Gb25UNHhXWG9adzdNRzRNUE5wUjRVWTJ0Uy13dk1lUkhtWHF4WjZSYmMwQ3NqZm9Qd2ZXVWYzd0VaS2FjbEV1UlVmdk5DeWRuZlE4NFl4STBmX3Ff?oc=5",
    "time": "2026-11-30T17:56:29+00:00",
@@ -1376,6 +1362,22 @@
     "+"
    ],
    "id": "abfa0f80c9"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US military aircraft destroys Revolutionary Guard sea drone attempting to lay mines in Strait of Hormuz - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVlN05CTTkzdUs3dVBXZTJRSE5XaUVsZTBVRnNzMHZfdEFZTnJ0clJ3TXlnRjBnMHA3WDI1d1RGYnhKSkRvUjdYTVNNM2lZSnN0NkZuVTBZN2xqZ0VOUGlUMGVQd05hVlNpYUhmVHBUVjJ4RzRyS3FqUDhDYjhGVFU4S29XbVBMa3ZlaDI3c0tfZy1zeUtvN9IBngFBVV95cUxQZ1RQN2l4M1VRY2h1bVItamRjLU5Fd0ZSS1BFU09lUk04Tk9Sb05BZl9leFZ6b1N0SWhoaG5wYlZEZkkyTC1DN05Pc3VQOHlxZk1pbm9fckl4Z0JEbkFrcnlGb1hBTHZaRkMyUUZMZWF4cDhobkdvY2JDQ1hLXzFBbFg4WDhyT3RiZ2ZfbEswZms0VjRxWEpXN3N4aWZBQQ?oc=5",
+   "time": "2026-11-30T17:49:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "da356bf5a9"
   }
  ],
  "calendar": [
@@ -1600,12 +1602,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (54)",
   "GoogleNews·banks": "ok (100)",
-  "GoogleNews·geopolitics": "ok (59)",
+  "GoogleNews·geopolitics": "ok (27)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (82)",
-  "GoogleNews·trade": "ok (71)",
+  "GoogleNews·trade": "ok (99)",
   "GoogleNews·central banks": "ok (52)",
   "GoogleNews·dollar": "ok (31)",
   "GoogleNews·فارسی": "ok (1)",
