@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-02T07:48:27.470368+00:00",
+ "updated": "2026-12-02T07:57:40.003903+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "Commodities Overview: Oil prices surge amid rising tanker attacks; nickel leads gains, gold falls, and rate hike expectations rise. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEJTOHpZdU15LVA5Vk5LT1dPWklrS244dTNRQmxseUNYUHVYQWtiV25BdDFCQTlqcHNqT2cwX0l3Y2dSeFlMM1drSzlhaXU5V3VFWjl2OXpBb2hqNGZ1bFMtc0RNeF9GT0p0dHI4SmlCNXhjWGFjQzNSQVdFdmYzZkpkZk9udFNKd1FJOEFqLXA2cGZ5c0p2NGVDVUwzODloeHhsZzZKZnRVZkdmSlhZS21wb3E?oc=5",
+   "time": "2026-12-02T02:19:59+00:00",
+   "score": 8,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "نفت",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "e28874781e",
+   "title_fa": "بررسی اجمالی کالاها: قیمت نفت در بحبوحه افزایش حملات نفتکش ها افزایش یافت. نیکل منجر به افزایش، طلا سقوط می‌کند و انتظارات برای افزایش نرخ بهره افزایش می‌یابد."
+  },
   {
    "src": "GoogleNews·dollar",
    "title": "Treasury Yields, Oil Surge on Iran Escalation - Wisevoter",
@@ -23,27 +44,6 @@
    ],
    "id": "cb88af4cb7",
    "title_fa": "بازدهی خزانه داری، جهش نفت در تشدید ایران"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Says Draft US Deal Includes Oil Sanctions Waiver, Nuclear Limits and Asset Release - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZzdKMnBXN2ppc2w4aGpPc01uZjBVY0cwRFl4MkoxOER3OGFjMTJEbFFWdUlzRGlVUTB0MUNEZWdYcUlEbG1zTW1BWEtjMFlXOE9vNjhVdlBETUdncUR2NWtYdGhuUENEa056QWtsLXJXSGg3WWhCVzQ2YnVnTXF3eHJqYXFLb2hfd1BhSVFkR1FiZUJEaGsyLUppQ0xNcF9iV1JpMDhpbHBoYjBvZjBBOG9sNWlCOWhf?oc=5",
-   "time": "2026-12-01T15:57:17+00:00",
-   "score": 8,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "تحریم",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "3b692602f2",
-   "title_fa": "ایران می گوید پیش نویس توافق آمریکا شامل معافیت از تحریم های نفتی، محدودیت های هسته ای و آزادسازی دارایی ها است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -369,25 +369,6 @@
    "title_fa": "افزایش قیمت نفت در حالی که حملات هرمز باعث کاهش عرضه شده است"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "Is Iran's out-of-control inflation leading to a nutrition crisis? - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUZ1aEFQQ2lKdlFsUUpudUloelJTdC1Ec2V2NkdMM0dYRFNlczV1ZjlwN2x5U0xRVGo2UE5fRHBhdDd2RVc0enM1QmpZRW9Ea0pzYUgwQWtjbGgxWTFzV1ctUTQzVlJpcXhHZEVIWUZUZmhiN2cxVkludHo2ZWgtUTBpOFBUNUNsUm1oSDM4ZzA4RGtMamctLW9HRWvSAZwBQVVfeXFMTTMzVVlEWUZKN25takktR0F0WUFEaDNtbXVraDg3b29hcXpjdExnZXhVd1JOUUpVYS1LdUJMZVJlbFdidTctOURTUkNZVVFaSWpwQzNhUlNQTlZjTnJjbS1KOHRXYWZPb09kRXNpMWZFdU50UDNTVjlqcDdwTEtqUkJZcEVoVmtJUC1uRkpPRVZGajJiSXpZNmRoMUJS?oc=5",
-   "time": "2026-12-01T22:36:19+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "ایران/خاورمیانه",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "+"
-   ],
-   "id": "167cdb45e2",
-   "title_fa": "آیا تورم خارج از کنترل ایران منجر به بحران تغذیه می شود؟"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "Oil shock leaves Federal Reserve facing growth and inflation dilemma - Oil & Gas 360",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdzFaNXdoNXBrckk0eGpIWHRMSjhscVZoV0VCRFVWQURPWkkxaFJnN3lzTl9tb2lnUFptZDdjbUlSUlBoSXdmblpnazB5MU9tbW1TbTVscVB0LTljTDdMOEVZU3otYVdWalRNNm5GVmx4Nl8yNEFrNEYyRFlTZUNEOWxwM1JaUG54VjJwcWQ2YTZwOEYxd0RUanAyUE1aTWc?oc=5",
@@ -447,26 +428,7 @@
    "title_fa": "پس از برخورد نفتکش به معدن در تنگه هرمز، نفت خام نیویورک برای اولین بار در سه جلسه افزایش یافت و ترس از عرضه را احیا کرد. طلا کاهش را افزایش می دهد"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5",
-   "time": "2026-12-01T22:05:46+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "a0f288f600",
-   "title_fa": "افزایش قیمت نفت پس از حملات کشتی ها، مذاکرات ایران و آمریکا به بن بست رسید"
-  },
-  {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Iran claims three oil tankers struck mines near Strait of Hormuz - upi",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNenFCcHphVG1SRTVTZmkwZXlnSVFWWEh2U2o3NDQ5RjFmVjBRSE0za0hiUlBJakN5aTlzazBMR3UwY2xmSC02RjQwdTdiUTZ1VUFQU0lMYWt6UE1kV3ZlUUNJaFFQek50VUdJV19DNUg3VE5abTBMNTdYSUZYMEI3THE4VFRpbnE5TzNrM1BwcXdYWFc4V2hyNER5YVlFMl8tLWE3StIBqgFBVV95cUxNUHpUc2p0Yi1kNnhjOFRsMTRiTXUxU0xnalBEd2dXN1hMdlFlREV1MjZmSG9oRkhTOHN2N0FCYlVVZmlENi13WXdtNy1lZndNd3F3dEJQQVV6ZWRYU04ya3pJNHlBNjF4aTFRV0F3c0hlQ0d4dGRXNmJ0NDQ1RDVtS2p0SnZxejlMdExLNXk3RTNIdy1LTmlXOXhtejFHTzhxbElHQmctLUhSUQ?oc=5",
    "time": "2026-12-01T20:28:02+00:00",
@@ -502,6 +464,46 @@
    ],
    "id": "834d224c38",
    "title_fa": "مدیران آکورد نسبت به تورم تک رقمی بالای سال 27 هشدار می دهند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "China, Russia Veto Iran Sanctions Monitoring Panel - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQkZJYkRSaUJyX09tbnNVYXNKd212eTlrd3YzWVpxemRodmFMNlpFTXpJVWhqSTl2ZThTRDQtR0g3MGJNSGNFdFM0ZWtIM3hmMnFNUjJQTFRwWEZ5RGUxWE9IdlJDazRYRWFhOElmLTh5QzdVUGh4cU5YQ251UzFmOS1Mcw?oc=5",
+   "time": "2026-12-01T16:35:10+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم",
+    "روسیه/اوکراین",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "f1fe43b80f",
+   "title_fa": "چین و روسیه هیئت نظارت بر تحریم های ایران را وتو می کنند"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Is Iran's out-of-control inflation leading to a nutrition crisis? - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUZ1aEFQQ2lKdlFsUUpudUloelJTdC1Ec2V2NkdMM0dYRFNlczV1ZjlwN2x5U0xRVGo2UE5fRHBhdDd2RVc0enM1QmpZRW9Ea0pzYUgwQWtjbGgxWTFzV1ctUTQzVlJpcXhHZEVIWUZUZmhiN2cxVkludHo2ZWgtUTBpOFBUNUNsUm1oSDM4ZzA4RGtMamctLW9HRWvSAZwBQVVfeXFMTTMzVVlEWUZKN25takktR0F0WUFEaDNtbXVraDg3b29hcXpjdExnZXhVd1JOUUpVYS1LdUJMZVJlbFdidTctOURTUkNZVVFaSWpwQzNhUlNQTlZjTnJjbS1KOHRXYWZPb09kRXNpMWZFdU50UDNTVjlqcDdwTEtqUkJZcEVoVmtJUC1uRkpPRVZGajJiSXpZNmRoMUJS?oc=5",
+   "time": "2026-12-01T15:50:10+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ایران/خاورمیانه",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "+"
+   ],
+   "id": "167cdb45e2",
+   "title_fa": "آیا تورم خارج از کنترل ایران منجر به بحران تغذیه می شود؟"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -599,6 +601,25 @@
    "title_fa": "سهام آسیایی با افزایش ارزش دلار در شرط‌بندی فدرال رزرو هاوکیش، دوباره به حالت اول برگشتند"
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "Commerce group head downplays threat of trade war from latest Trump tariffs, World News - AsiaOne.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRUZNRkxpajFCNnhQdVg3NkRjQ1ZOS29QTUJ4NDlQa1lUTFFoM3lQRzlrUjdOLVFxZFdRcEd4T1J6N1kyTVhPRmV2OGMyMG1ucGd5bG0zMVVUUlk1el9ySjFXcHJhV2pCSzVlNU14NExEOS12RE5wNHZBejVURzJEaDgwYTZwSWlBV0ItbnZMajBSLTNjNlRlSF9kN2dZUQ?oc=5",
+   "time": "2026-12-02T02:45:53+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c3c1acf366",
+   "title_fa": "ورلد نیوز، رئیس گروه بازرگانی تهدید جنگ تجاری ناشی از آخرین تعرفه های ترامپ را کم اهمیت می داند"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "Expectations of a Federal Reserve rate hike surge! The yield on the 10-year U.S. Treasury note climbs back above 5% - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcENWTUJoR194bUJ5Qi1PdnVLMVdCNXVOSW9Ob3BLaWJiMFNsV3pPM1E2UnJpdFN4WG1zOV9wVTE5N1VSbFZLN29NQjAyOWQ1bFpQcGt0c2RheHM0aExrYnBsY3BPLVJEckoyekpkZ3pQeE5XQUpZaU8ybmY0cWVsa0JFMlZMbWg2YzB0N240aW9aZlVQUlFnTElCVW5heW4tUzBSU0tR?oc=5",
@@ -635,25 +656,6 @@
    ],
    "id": "ee12a487eb",
    "title_fa": "ایران دما را در تنگه هرمز افزایش داد و استراتژی ترامپ را آزمایش کرد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkR0ZE9hVnBiYTNfR2VkOTlRSFJmWGp1Tmx4UU9FamJSZks1NFpzRFE5VjEzRkJpb0lEZGx4NU44RTFjc3RONXcwMmdqY0d6aWlaelhSNGxsbTFqLWdBYkN3Wi02eG9YbXVNeENyTW1SNm1jSy1RQy15MXkySjc0cUdLQlZaeURp?oc=5",
-   "time": "2026-12-01T19:17:02+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "3bc8a3e704",
-   "title_fa": "قیمت نفت 5 درصد افزایش یافت زیرا ترامپ چشم انداز دیگری از توافق با ایران را متوقف کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -789,23 +791,21 @@
    "title_fa": "معاملات طلا با افزایش بازدهی خزانه داری و کاهش انتظارات نرخ فدرال رزرو، کاهش یافت."
   },
   {
-   "src": "GoogleNews·trade",
-   "title": "Europe Tonight: Trump unveils new tariffs amid Russian nuclear space threat - Yahoo News Singapore",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSzg0bU5nYldlemRFWGhyRzIyTlAzNEZZVUhEWTBoSkU5YW55ajYxVjJDQjZIbW95cWxleVNob2xzLVQyM2ZUZDZMQWwxU0JrY1ViamFFMTlIaG9tTjI5dVNTY002VDlxRDVpWHdEQl9OVU41ODFkaDZNMERMTlk2b2xHUQ?oc=5",
-   "time": "2026-12-01T08:08:40+00:00",
-   "score": 5,
+   "src": "GoogleNews·oil",
+   "title": "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOGtWakd5MXJudGsxRzlBMDNWeGM4VmE0X1Y5S0FaV0tybmQwNjIzV192SldLWlVONkVwU1FNRWNETTg1dUZjcndHWFl4V1NHTDBXMDlMYmJpZS1qdnFjWXc2T3ZrZnkyd09MOXJSOVdnUkJPckRHeG85Y2llMmZLTVBzUlBDYmEyT3hOX0NmTjNXRU5wQ2Y0ZEVNdjNKM1lWamZJeHFYek5QSk1HX2hpUHBCM0hHUkh4cUdRWkRycllqcWZ4RlN4QUl2Q2R0Rmg1enVfb1pSYw?oc=5",
+   "time": "2026-12-02T07:53:44+00:00",
+   "score": 4,
    "tags": [
-    "پروندهٔ هسته‌ای",
-    "جنگ تجاری",
-    "ترامپ"
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
    ],
    "dirs": [
     "+",
-    "+",
     "?"
    ],
-   "id": "a404b40299",
-   "title_fa": "اروپا امشب: ترامپ در بحبوحه تهدید فضای هسته ای روسیه از تعرفه های جدید رونمایی کرد"
+   "id": "62143dc33f",
+   "title_fa": "ژاپن قانونی را برای کمک به شرکت ها برای تامین امنیت نفت خام از طریق مسیرهایی غیر از تنگه هرمز وضع می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1660,16 +1660,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (80)",
-  "GoogleNews·banks": "ok (69)",
+  "GoogleNews·Fed": "ok (79)",
+  "GoogleNews·banks": "ok (72)",
   "GoogleNews·geopolitics": "ok (18)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (73)",
-  "GoogleNews·trade": "ok (98)",
-  "GoogleNews·central banks": "ok (55)",
-  "GoogleNews·dollar": "ok (64)",
+  "GoogleNews·Iran nuclear": "ok (84)",
+  "GoogleNews·trade": "ok (70)",
+  "GoogleNews·central banks": "ok (93)",
+  "GoogleNews·dollar": "ok (65)",
   "GoogleNews·فارسی": "ok (1)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
