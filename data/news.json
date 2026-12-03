@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:39:28.912463+00:00",
+ "updated": "2026-12-03T02:48:48.743176+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -46,6 +46,27 @@
    "title_fa": "ایران می گوید پیش نویس توافق آمریکا شامل معافیت از تحریم های نفتی، محدودیت های هسته ای و آزادسازی دارایی ها است."
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Global crude oil prices rise more than 5% as Trump pulls out of Iran peace deal - DD News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXBmaUVLRzBTRmp3S2VuMUNyeEhJZjVXaElTaU9FMWdndWhCVVJnR19vYldWR2xUXzNreHJmUzM1NThhR2gtdVFkSUhQZC1WUk8yaGFvSjUybFdqNUNTdFp0NmR6VExDbmdTd0ZHODB1MmdzTkg3MEhKRWd6YmljU0NGTnVOSTVfWU81SU8tWHE5ekd0NU1sLTNoay11SkpKYjgta29Haw?oc=5",
+   "time": "2026-12-02T19:17:18+00:00",
+   "score": 7,
+   "tags": [
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "91e1437b2c",
+   "title_fa": "با خروج ترامپ از توافق صلح با ایران، قیمت جهانی نفت خام بیش از 5 درصد افزایش یافت"
+  },
+  {
    "src": "GoogleNews·dollar",
    "title": "Oil Rises as Hormuz Attacks Keep Supply Risks Elevated, US Treasury Yields Climb Ahead of Jobs Data - Tekedia",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOajBQYXhLbzFxZS1kdGVaUzdrN2NydDduUU9PQmxvYU1YOVluM0l1bmtueXdhMDVMbEd3ejV2Z3FQVGNHMW1mSUxGdXpCLVNtSlBOSEJOWmRSRTBwOUxGZ2hjR0ZkeUdGQkxBVjlwM0FLZW02TGdBTFJEaXo5dWxNa0hsZ2R4cUdfZDF4RVY0Y1RIMFRiOUM4aGpIMWsyTXgtb2d4aFhidlp2Njc2alAtdFhvZmpqamw0MFY4cThwVnE?oc=5",
@@ -69,7 +90,7 @@
   {
    "src": "GoogleNews·oil",
    "title": "Oil prices hold near $95 per barrel as Iran attacks tankers, threatens Middle East supplies - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNd3RUQi0yNmRQYllnWDFxSWptLUtaUWFjZkJsWjVuV3pSb1U4dkxOMElBVFQ2aFBWcTFpb1cxT2ZXOXoybGNpUGs0YWNqZFpZem9ZMF9HeGhtMmF3S0xYOUNGWUhPRVZtNE1nTXBZb0stQkRlbXliaWktR292OWdmVnlKYVFCNjI2VDVhblJHYzVheEpZaUR6alNGa25BNG1QVmZFeFQzZ2tpQkRrbHVsRlRQUW1hSHNvU1pOVU9BZnhtby1xbzNBb3NjWktTZ2JaRVFwcGVSVjIwd3BSNzdXVmJNOU90ZVhwcWFfT0ZxcGVkR2dRdVlOU2hEWnF6UXFVajVCNTA3MkJuM25JZkc0WNIBlgJBVV95cUxOVjhvUlVVdlQ0S09RVzF1OWhWX1IyNmgzNUZ0QjQ4NVVyM05iNFNSM2lnb2JNRXhTZHJTUmJfMzIwdV9ySEExeG8wTWRsV0diOGMzMEN1dHFjTFZ2MlJUdTIxYlBOazhyX3dyZlQwbkpIV0t1X3BMM1Z2aHNFN1V0TlRMSkdVOUJ3cXkxRnZKNU5laHR3UUsyLVR4aWo2NjdLZ28tbVR2aEpQbVZGR01kNEdmY1ktYVdxejRNVTFWR2tBd0VuS3NtUEVSYUFpN1ZSdThIRWFZR2Z6enUyVFJjZDRSbFRDUWNqSEd6Zl9MR0JEX1VNWUFEa3NCTjJfbzhIVENZenQwTzRKVnc0YllzdmJ3R0ROZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNd3RUQi0yNmRQYllnWDFxSWptLUtaUWFjZkJsWjVuV3pSb1U4dkxOMElBVFQ2aFBWcTFpb1cxT2ZXOXoybGNpUGs0YWNqZFpZem9ZMF9HeGhtMmF3S0xYOUNGWUhPRVZtNE1nTXBZb0stQkRlbXliaWktR292OWdmVnlKYVFCNjI2VDVhblJHYzVheEpZaUR6alNGa25BNG1QVmZFeFQzZ2tpQkRrbHVsRlRQUW1hSHNvU1pOVU9BZnhtby1xbzNBb3NjWktTZ2JaRVFwcGVSVjIwd3BSNzdXVmJNOU90ZVhwcWFfT0ZxcGVkR2dRdVlOU2hEWnF6UXFVajVCNTA3MkJuM25JZkc0WA?oc=5",
    "time": "2026-12-03T02:21:00+00:00",
    "score": 6,
    "tags": [
@@ -158,6 +179,25 @@
    ],
    "id": "e683746164",
    "title_fa": "قیمت طلا به بالای 3650 دلار رسید، زیرا داده های ADP ضعیف ایالات متحده شرط بندی های افزایش نرخ را افزایش می دهد."
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+   "time": "2026-12-02T22:59:26+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "52c138ff1d",
+   "title_fa": "قیمت نفت خام برنت پس از حمله به میدان پارس جنوبی ایران افزایش یافت"
   },
   {
    "src": "Investing·commodities",
@@ -272,25 +312,6 @@
    ],
    "id": "b75bd304d1",
    "title_fa": "ایران به دنبال گسترش دامنه حملات خود به تنگه هرمز است"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Bill Ackman, economists warn Fed against December rate hike as US recession fears grow | Hindustan Times - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSk42RUY3NzJPNmdYbGtiS0t4X0Z6V3c2QlI4ZXc3c3ZmazMzbWh5dmo1MlBtMTN6YWVIMS1wWmNENHpOWDB4Z0N4MU1qVmt5Vm1sUWhuS0J1QnNMS25KdHU5c1V4aXltald4aHoteVMyc0VoamVSV0tvekg3STRRcjRqYkpKTUNkM0R5MWk0bEk3dU1xZUFCdGxlazlFZC1RaktLb3AwLVAtSGJOMmRUcHhMRmhoRTJrVHE2YThsS1l0Vy1FN3Y3aDdTREFTRUJMMDF6dndfek94d3JEWS1CMkt4ODlKNmgwV3JVWtIB8gFBVV95cUxQZHFqQ016ZUxOQWxLUkRBTXZ2Ym5QejhwQ3Q0X3NNMmY3QTZHdFJINUR0Q1ZXdG52N0FpcmxWSUljY3REWnc2Wi1nR0xlZUZuWnJ2TmlhWnBqWW9KckV0LVBhclh1bUxvOV9DLS1LTkxVbmlwSkFpWnB4aGttSmltMk1rYWF4TE1BUFE0WTd6dVRtdld5WWpYVUZoNlBrQ0Y1czI0bEg4Unk1Ui1CSllPMzVsTnZIMGU0MENSM2t2UmpvQldicHhyYjR0OXVRQUZwZlB6NnZJcmd4a0wzcTVuUm5nQTJkd01zVk15ci10UHFyUQ?oc=5",
-   "time": "2026-12-02T18:29:40+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "+"
-   ],
-   "id": "2cb69b267b",
-   "title_fa": "بیل آکمن، اقتصاددانان به فدرال رزرو در مورد افزایش نرخ بهره در ماه دسامبر با افزایش ترس از رکود آمریکا هشدار دادند | هندوستان تایمز"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -466,24 +487,26 @@
    "title_fa": "پس از حملات نفتکش‌های جدید در تنگه هرمز، نفت خام دوباره افزایش یافت"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Chairman Travis Hill Warns GENIUS Act Leaves Uninsured Stablecoin Bank Resolution Costs Unfunded Seven Weeks Before January 2027 - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNU5iYnZlbUV1WWRrZHV5Q1Nfc2xHbmxzSG9yb3o1Y0hud0dkcFRoaW5qMjRoNHA4cFFEQnp3SlFicTl5Smk3anNuOWIwOG1uWUtwV3pOMGxNMFh5UC1iemstcG9mckw5OGkxdnRRQlJQdjZCZ0t3STlWczRmR3hwajBvT0NLU3dfQjA1TTVRRmFER1gyZ1dnajVhdkdybHZNMUE1R1FjcUpzMnpvRXM1Qy11Ymd3VFBSV1VJT3FVU2wxYmpSVnBHRFdxLXFuZFRBTnYyc2RNVkZaNDlpT2ZfQ2xBRlRra1NPTFBPcXFTdFRadw?oc=5",
-   "time": "2026-12-02T11:24:25+00:00",
+   "src": "GoogleNews·trade",
+   "title": "Tariffs, Oil and Interest Rates: What Has to Give for Inflation to Cool - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRUo1NXdsNUxUYlA5U3ZGUWpaMEZZVmswUjlIN2F3aS1tN0lPRGo3bHhLd2xOYW92OWxSRWY5ZEtScVluODNrMHdLcXlvdk9Yd3RxcFotcXc5Y0tlay1Gam10Sjd3OGdNOGR2QkY2ZWNYeEliLUFhV010QWZ5dWlUR1gzVmtEb3M?oc=5",
+   "time": "2026-12-02T12:00:29+00:00",
    "score": 6,
    "tags": [
-    "بحران بانکی",
-    "ژئوپلیتیک"
+    "دادهٔ اقتصادی آمریکا",
+    "نفت",
+    "جنگ تجاری"
    ],
    "dirs": [
-    "+",
+    "?",
+    "?",
     "+"
    ],
-   "id": "05da7d8a30",
-   "title_fa": "تراویس هیل، رئیس FDIC هشدار می دهد که قانون GENIUS هزینه های حل و فصل بانک استیبل کوین بیمه نشده را هفت هفته قبل از ژانویه 2027 بدون بودجه می گذارد."
+   "id": "6cfec492c2",
+   "title_fa": "تعرفه‌ها، نفت و نرخ‌های بهره: آنچه برای خنک شدن تورم باید ارائه شود"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil continues to rise amid attacks on vessels in the Strait of Hormuz - Українські Національні Новини (УНН)",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbE5yQzZwenREYWJWbExuT2tfbXFBX2xuVlEydmhhV2haQ3dSNDRnRXE3d2VnMzVPMW82RVdSZk53bnpEM2FWOE1HdEw2LW9LM28xajRwc1V4cGtaazdpTmZqOHpYNHQtUGhHaV9LVkVIZ0dxNVlYMG5KbVQ4RUpwRGtQZFAxX2Y3bkdqelQxZ0lHaUNMU2Fn0gGWAUFVX3lxTE1DZmpGWWhmT2JGZ1RZakswMUxaSkZWTXlUbVNxNWliOGdLWVk4RC11ZHY0X0JFUWZ2ek12ajVkOU9Bc1FqaXlTTUpWWXVBbGdwTkR5ZFhySFFxc0lkS1BxQlRlN3VPZndJUTdQaEllSk9TVXJ2Zk5ZOWdJUFhaMjhJcm5jNkFqWUl6NkhvZGxGUDljTzYxUQ?oc=5",
    "time": "2026-12-02T11:21:15+00:00",
@@ -599,7 +622,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeXJxS1F3UkdLakNQZWlvN3VVdDJLR2N0UmRQOW1Nb2V5VzMwbTBEWngyNGtIUmUwZDNyTFVDaGU2eHMtTUwxQlVmSTVoUVZpbDhNeDNQXzRVWDFmVHdtWE1ZNTNPMEJ2RmVpdmc4NmQ1NTNWYjRRaF9JRFRuc3RxMlNmbUI4QUg1bjZaX2FuRFgyRjNlSkZoUy16andNVkpjU2ZaMjN1T21TRlhLTGtDZVptUTl5cnlTWG9ZeEMtYUFaTEZj0gHEAUFVX3lxTE9LRW53VVI1QUNwc2JWSE1uS0NGWXFMMkpNa2NIX3V5ZzBMdTVkbWdKRmdVN3JrbVRQQmZnTXVjWkt1TVM0T2JUd20zVHJBS3o4Qk03VjBWbmZPY182M3lNdFMxLU5nWkJnc011eG9FcXU5ckJ5NF9vZ1BQdFF1SWprSXBDWHZwOUxia2FDSDAxZmNDOC1LOHlrVHpnOElsVmdwcVpUeVlTVHdodTMxdFpPTE5sSFI0U0w4SWpfYzd1M0g0Y1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeXJxS1F3UkdLakNQZWlvN3VVdDJLR2N0UmRQOW1Nb2V5VzMwbTBEWngyNGtIUmUwZDNyTFVDaGU2eHMtTUwxQlVmSTVoUVZpbDhNeDNQXzRVWDFmVHdtWE1ZNTNPMEJ2RmVpdmc4NmQ1NTNWYjRRaF9JRFRuc3RxMlNmbUI4QUg1bjZaX2FuRFgyRjNlSkZoUy16andNVkpjU2ZaMjN1T21TRlhLTGtDZVptUTl5cnlTWG9ZeEMtYUFaTEZj?oc=5",
    "time": "2026-12-03T02:26:10+00:00",
    "score": 5,
    "tags": [
@@ -616,23 +639,42 @@
    "title_fa": "برج اداری ریاض در آخرین حمله موشکی حوثی ها آسیب دید و 4 نفر زخمی شدند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "US oil prices rise above $87.50 as Trump ends Iran deal pursuit - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX2tCMTRXS2FFSXhWVTAxbUdpY0RFbVRVNU94TEV1S3FCUEYtMlltVkNDTE81WXJtem50WDV3Q3F6LUhkamEwVDlIVFFjSkZmaHNwMVBxNjI3a19ZVWlSVXo0MFlUTGw4Q3BBTFc3alF2VUI5NU1kYUJ6MjNUQ0kwdllJdDByeHV4VnpzSlp4NlFJaXc?oc=5",
-   "time": "2026-12-02T11:50:49+00:00",
+   "src": "GoogleNews·trade",
+   "title": "Trump trumpets tariffs as key to economic boom, ‘War and Peace’ - World Tribune",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd0RMMU1DQ0FnLXd5dkdBMlVYNmFtRTJscXVZdmp4d0hZdmI0Q0pGQXNZakVma0d4U0R5c0laZ3JFaFZLMXhQekY0UTRqbW4zRjliSzBjcEtCYmZzQ0FlbkhvcU9oZVRZaU1xRFVwVzdrR25ldFp2dktDSnpQM0prdVBIam5CVDIwT0g2T2RLNA?oc=5",
+   "time": "2026-12-03T00:32:39+00:00",
    "score": 5,
    "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
+    "ژئوپلیتیک",
+    "جنگ تجاری",
     "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c26bd33654",
+   "title_fa": "ترامپ تعرفه‌ها را کلید رونق اقتصادی، «جنگ و صلح» می‌داند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0QyeFJoMWpFbW1aenlMWE1GX0lfNlZRTDAwc3RiZHlETl8tOVNaQmtUOFFBVnRGcVI1amhFUGZGNzBOQTRyRlhjVTFaTVFUN21yREs1SFFWRzRJal92Z0E3aXJCbGlFZUNycXJZdERXeXVUa3B4YlRsbmFpS214elRYWjVnM0xqeU9yQzJ4Wl96UXZLTjA5Y3RjcERuanBOWEV0TkVWSDFXSUtVN0c3VzVQUENVZ0ZuYl9JZUVaWjY4aXBs0gHKAUFVX3lxTE9NUnUzemJNQTNTV1ZlQ3NxVHB0Z2xZMTFraFBVa0JCR0d4UEp0bmpScmNZaEg1RmliZFR6dFoxV1Nlc1JmM0xWcWxwamRaMEs0OHBRcXA3bkdMelF1S3JaVUdfMUxCejIxeGVHcndiSi1GWjNrMXQ4c0hhSEg0VXI3WklHSDVSbktCMExOb09vNTl4eUNJZU9VNVJwSGNWd3A4c0Q0RXZ2ZWJLRnFPSHd4NXRnWWdIdGNXblpWZllBZWliaDZxMVo0a3c?oc=5",
+   "time": "2026-12-02T22:00:00+00:00",
+   "score": 5,
+   "tags": [
+    "پروندهٔ هسته‌ای",
+    "نفت",
+    "چین/شرق آسیا"
    ],
    "dirs": [
     "+",
     "?",
     "?"
    ],
-   "id": "97f5aba50c",
-   "title_fa": "با پایان دادن به توافق ترامپ با ایران، قیمت نفت آمریکا به بالای 87.50 دلار رسید"
+   "id": "40179b9612",
+   "title_fa": "پلتفرم سه بعدی جدید می تواند خط لوله سریع هسته ای چین را سریعتر کند"
   },
   {
    "src": "GoogleNews·trade",
@@ -690,6 +732,25 @@
    ],
    "id": "08553746d6",
    "title_fa": "بانک مرکزی انگلستان با تداوم تورم، افزایش نرخ بهره در ماه دسامبر را روی میز نگه می دارد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude oil extends gains amid prolonged Middle East tensions as Trump rules out a deal with Iran - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZWliT1JCNlVTRElEenpaM0I2X08tN3d0dkdCMTQwN1JpZTZDWGUwZ2RyWnhDbVdGVl9pSzJ4RzFUTTRsUFV4d3hOVVdtcDRiSzE2SlloRkt4eVk5QnRVSDVrV25QSGk2MG1UNW5pd1k2bmFCMV9Oa05rQ1pBcXVKVnRoaUVZVlF3WDhKYUpUUFBUeW56ejFzNFBGWlNDbTlKRzliRUtjclFjMjdMWURYOXlxRUI4SjYzNDFjempVQ0JZNk1GNVQ4dVNIbnd0amM?oc=5",
+   "time": "2026-12-02T10:33:19+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "9adf6a4356",
+   "title_fa": "نفت خام در بحبوحه تنش های طولانی خاورمیانه افزایش یافته است زیرا ترامپ توافق با ایران را رد می کند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -766,25 +827,6 @@
    ],
    "id": "0f6c1fd5d0",
    "title_fa": "چاد باون: جنگ تجاری با خروج ترامپ از دفتر پایان نمی‌یابد."
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "US Treasury Yields Rise as Growth Data and Oil Prices Lift Inflation Concerns - kalkine.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSDRKSGhSZFdFU21WckM1VUI0Vkt2SkVuOHBibnYxQ0x2QmwxVXI1LU42cy1SNkVGWEpFLU9VZHAxQkFJaGEwNEtUeDVjdm5iQkkwTG1EZ1BCeXhtN2kxWmh3WjBOa0JzOS0tUzkzanNzcTVPOHoxcXVydlRtVWlHdl8tNFVOV2ZLYnFFcjlWZUdld1dCUWZ5a0UycHJaSEVGdEhIcVM2ZzF3SG4zejNMbHJHYmxvSC1F?oc=5",
-   "time": "2026-12-02T04:00:00+00:00",
-   "score": 5,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "نفت",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "ed744c1f52",
-   "title_fa": "افزایش بازدهی خزانه داری آمریکا در حالی که داده های رشد و قیمت نفت نگرانی های تورم را افزایش می دهد"
   },
   {
    "src": "GoogleNews·trade",
@@ -1027,21 +1069,6 @@
    "title_fa": "اقدامات آمریکا برای قطع دسترسی به دلار برای شعب UBL پاکستان در امارات متحده عربی به دلیل ادعای دور زدن تحریم‌های ایران"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Pushes GENIUS Act Changes To Shield $163.5B Insurance Fund - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yaDZPR3NVWlhrd05UU2hFLXJ0US1RNHQtZjB5cUVLalFrTUEzUFhyMldCb3pkdHk3X2NISGV4Q0J6eUgxX0xVcFBNVnpGZnNEOVk2al9iLXA4Tlc5aEtUSDFFcTF6SFZpUTBNNFVVNFFMNF9PaF9rTVpKSzQ?oc=5",
-   "time": "2026-12-03T01:05:39+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "565d8e8625",
-   "title_fa": "FDIC تغییرات قانون GENIUS را برای محافظت از صندوق بیمه 163.5 میلیارد دلاری اعمال می کند"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "US accuses Pakistani bank of helping Iran evade sanctions: Blocks its UAE branches; probes transactions wor... - Bhaskar English",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXR1eHBNN2JEZUxTSFI1YnQ0cXNzSzdwY0piSjg3TkFWRFd3bkctZmxOS21HVGZUVXBxTU02M3RZajI4N2NyZmNXQU1FeUR4ZTZqTVRCTWUyYVlhSFo1SjFlQ3pCblp4aGhtQ1pGNlBGUm5aWE1mQlhmaFE1dFBnU2xGcFlZOHBscHJHZ25EQVotbU1EUUs2bTdTaHgxRDBhUk1WZEhjY2x2NmtjZkZZMEhOdk1RY1ZjZlNRWmxtbWFCd9IBxwFBVV95cUxONDlEcVdjcWg1cy11UjJ4Q1FaVXJzYXIxa1pPLTVxRHhhSzFGNjhOOFFaRlNqakEtX18wM01hSjRKa29mdHdxWi1xYlEzdVJDSk44amVFNUdiVHJhYVI4ZG93cUlJZC1wUzhpb1liUGI4Y3B0QlNtblYzNVZhNGdka2haemU1bVJZWE5PXzRhenRkdzVLSjg1X1lrZzlzQjY2XzhqSFgwS2VXY3dLVDdDcDJwMWR3YVdMalpWbG83YmFXSkRMZEMw?oc=5",
@@ -1210,21 +1237,6 @@
    "title_fa": "شکایت بیمارستان از FDIC بیش از 1.9 میلیون دلار در Failed Bank"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Rural Hospital Sues FDIC Over $1.9 Million Tied To Failed Bank - CUToday",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxJcVFTYU1BUjZBLWJ6M1VqZEd6N1JRdkRVY2dpX0ZGaV84UTh0OWN0QjVKTHVRWGx1SXRZc3pVVnZGRVhUNFkxQTJQY254N2lqaEJyU0JYZ1VMYzNuRWpEUWdiRjhTQ0JOeXQwR2hwdWpVb1FRRGlHOXpMeE9NaWJsVnoxNGdackQxLTRIQTlMUDZVcHVMbkhDdTg1cGQ2N2dLYjVB?oc=5",
-   "time": "2026-12-03T00:16:29+00:00",
-   "score": 4,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "7dd7d70c23",
-   "title_fa": "بیمارستان روستایی از FDIC بیش از 1.9 میلیون دلار در ارتباط با بانک شکست خورده شکایت کرد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Saudi coalition intercepts Houthi missile targeting Riyadh - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNakN3clVIbmNUc19mU2Yzb2I0eHU3Vk5ER3FJdW1hUDBJQ0sxMkNPMjdkc0VBU3VHU3hKNHd1SHJzUDFqWnB2eDdWTElCdXZhbmtxZFpQQk1EdVBadFk2VG0wa1QzU092N3l6dnl1UmpuWFNQdjBQRXNHVGFBbUswX2NCLU9GWEpsZUUxUHZmaGhHUQ?oc=5",
@@ -1290,6 +1302,20 @@
     "+"
    ],
    "id": "7ee9852a44"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Rural Hospital Sues FDIC Over $1.9 Million Tied To Failed Bank - CUToday",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVBDVnM2dVgyNGZjQzU3ODhJZTMtM2p3T0g5ejdjNnFrRXFUUm5kUlFSbnpGMjFqS25IS1NsLUJwNHZ3c3E0Tl91bWhKMlprckNJaGY4Ry05b3NnNmctY2c0VzBrZ1hGc0JyVjk0amtCLWZtRDZpeGZFTFgxMTZoZVduYWNSX05wN3BYel93TTJsZkM2d3JwVkpoLUh0ZHc?oc=5",
+   "time": "2026-12-02T23:45:55+00:00",
+   "score": 4,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "7dd7d70c23"
   },
   {
    "src": "GoogleNews·US data",
@@ -1414,22 +1440,6 @@
     "+"
    ],
    "id": "85ad0126da"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold gains $54, silver jumps over 3% despite rising yields, hawkish Fed expectations - Kitco PM Report - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWERqSDhRU2Q3QW1ObnRGN3BKR2pWOTBQZFlWRnR0NG1ZN1dhWF9lVFBDclZ6RDYzUlNTR0laaFBHTlByXzV4T19pMWxxTEtrbkVPQjBZc3JTS2FKX0RrOGVVUnRHcWVUOXBEdkJHNlpRMnUtdUFFeEVnWXFiaVJGS0JLS1FRSXNxTFZJYWRJdVZCaWl0VTFkN1B2V3J4NmhjOENHNnNIUnNsa3Vyd0JzS2lzOA?oc=5",
-   "time": "2026-12-02T22:54:05+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "74e175b325"
   }
  ],
  "calendar": [
@@ -1653,14 +1663,14 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (94)",
-  "GoogleNews·geopolitics": "ok (53)",
+  "GoogleNews·banks": "ok (58)",
+  "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (90)",
-  "GoogleNews·trade": "ok (81)",
-  "GoogleNews·central banks": "ok (60)",
+  "GoogleNews·trade": "ok (100)",
+  "GoogleNews·central banks": "ok (98)",
   "GoogleNews·dollar": "ok (62)",
   "GoogleNews·فارسی": "ok (0)",
   "ForexLive": "ok (25)",
