@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:21:50.156709+00:00",
+ "updated": "2026-12-04T21:30:55.175440+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -308,6 +308,25 @@
    ],
    "id": "155c1a5218",
    "title_fa": "سپاه پاسداران ایران از اصابت سه نفت‌کش به مین‌های دریایی در تنگه هرمز خبر داد."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran’s IRGC says three oil tankers hit naval mines in Strait of Hormuz - Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZHNNMEJUYVVtV3dZcEFyc2tsa1dOSkRuMzZIdmVpRVl4bExRYXZTc1dOTmRpSHZHOE14NklsRjJtbmQ0OVpQSm1aTjdDLUpNLWs2eDRRckJrYWdzTklRM2RzU2o3R3FDUHRxb0d1cEZTckpKOWx3b19CcUVMREc2ZEhqYWhpUy1PNkc0X2JiYTBUb1pabHZVYlM0UzBlNUNsNzI1Wk14cEtIUU5UVGs0aG10M0s1bFR0STBzOU5yRXpuV2wtY0lCS3lOT2zSAcwBQVVfeXFMTWRzTTBCVGFVbVd3WXBBcnNrbGtXTkpEbjM2SHZlaUVZeGxMUWF2U3NXTk5kaUh2RzhNeDZJbEYybW5kNDlaUEptWk43Qy1KTS1rNng0UXJCa2Fnc05JUTNkc1NqN0dxQ1B0cW9HdXBGU3JKSjlsd29fQnFFTERHNmRIamFoaVMtTzZHNF9iYmEwVG9aWmx2VWJTNFMwZTVDbDcyNVpNeHBLSFFOVFRrNGhtdDNLNWxUdEkwczlOckV6bldsLWNJQkt5Tk9s?oc=5",
+   "time": "2026-12-04T09:19:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "fe2188e490",
+   "title_fa": "سپاه ایران می گوید سه نفتکش با مین های دریایی در تنگه هرمز برخورد کردند"
   },
   {
    "src": "GoogleNews·gold",
@@ -627,7 +646,7 @@
    "title_fa": "استانداردهای داوطلبانه FDIC و CSBS برای ارائه دهندگان خدمات بانکی"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·Fed",
    "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
    "time": "2026-12-04T20:25:38+00:00",
@@ -659,23 +678,6 @@
    ],
    "id": "fd4ca87be4",
    "title_fa": "سپاه پاسداران ایران می گوید که یک نفتکش در نزدیکی تنگه هرمز با حمله آمریکا به پهپاد ایرانی منفجر شد"
-  },
-  {
-   "src": "GoogleNews·central banks",
-   "title": "Global FX Market Summary - Nonfarm Payrolls Whiplash, Central Bank Rate Hikes, and Middle East Tensions Shake FX and Gold- 4 December 2026 - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQkVwQVl3VFltSlJ0bzQtQy1UM1ZxZV9wWlRBbVFWQ2V4cjNuOEVfWjdCMy1vQThvZWo4aUNwcG4xQXNoVmR0Tm1MQmdzbVFYMWl2cFo0WWs5MHFPb3RndFNINk5VbkdSNVY0U2RjN0diNXhIUWNUUXF0UloyS3dmYUVpX2FWV3A3UTVBc0ZaMTA2cHhFVGFkSEdFcXdfZWIxbHRJOHNGSk80SVJrcFJtMHNac2FFTzFhWm5fOFNxdlZxZS1GeVpfM2xScE9XUXEyYWVLOHhKVmxSMmdmeWxtcnB6SU56ZmVpRkhkM2wxLXA?oc=5",
-   "time": "2026-12-04T19:58:12+00:00",
-   "score": 4,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "9e0071fd64",
-   "title_fa": "خلاصه بازار جهانی FX - ضربات حقوق و دستمزد غیرکشاورزی، افزایش نرخ بانک مرکزی، و تنش‌های خاورمیانه، FX و طلا را تکان می‌دهند - 4 دسامبر 2026"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -710,6 +712,23 @@
    ],
    "id": "69bc9d4fb7",
    "title_fa": "بانک مرکزی زیمبابوه با داشتن ذخایر ZiG نزدیک به 2 میلیارد دلار از هدف طلای 5 تنی خود بالاتر است"
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Global FX Market Summary – Nonfarm Payrolls Whiplash, Central Bank Rate Hikes, and Middle East Tensions Shake FX and Gold - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3RjZVdjQVdodWxHZW1ZbE42c0tfZlMyZWdKSThtTE54eXBRSGowUW40NVJJVnpsMlFJc3RmeDh0Q1pFeUM4bm04WVdCN0VlTUNsT2J2LUVMYVFab1NDRS1Ud2V6MUR0U1UtajRiWFhQTWNseHJ3RlRKZWtjVGdBM3BtM19Xd194RDhuMTVBWlVQOXZGb1h30gGcAUFVX3lxTE1zdUx2anJLdUJJVlpIVVozUFotR09qYm9aNlBMLUl4NXRidFIyanBIM1V3WjVTdzQ5c0ZBbjk2eWl5Qk9xUldlVEVsenBsR1F5anNnS3lzejhVdVJGT2Z4TkFIc1RxNFpkb3FqbXNmVFdKb1lkUHJfWGdpbzFnZkdGSEJKQ3hOemRKZlIzUlNibVVfMEdySlhuNXkxbg?oc=5",
+   "time": "2026-12-04T19:44:00+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "9e0071fd64",
+   "title_fa": "خلاصه بازار جهانی ارز - ضربه حقوق و دستمزد غیرکشاورزی، افزایش نرخ بهره بانک مرکزی و تنش‌های خاورمیانه، FX و طلا را تکان می‌دهند."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1048,6 +1067,25 @@
    "title_fa": "گزارش مشاغل ضعیف و سهام فناوری Selloff نرخ وام مسکن را کاهش می دهد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump: New Israeli strikes on Iran could make sense ᐉ News from Fakti.bg - World - Fakti.bg",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclhjTFNCX3k5YWFZdUlucFNDcFVqMzhWUmNnc2pnTEdWdFJNTExLU2VIdmd4Z1BYYjNrdkhfMGZuYkdacEpWRjhSc0Y4REl1bDZYaXdvVnB1V1ZfSzNQdWk1dTVTbW1DSUluYUh3RmxWVldTT0p5VE5xcXA5VjBiM3VGVmZRSXZzZWoxWTFyTUZrUQ?oc=5",
+   "time": "2026-12-04T17:13:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "46717caa0d",
+   "title_fa": "ترامپ: حملات جدید اسرائیل به ایران می تواند منطقی باشد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Extends Decline as Glut Outweighs Renewed Mideast Attacks - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1pVeHJOdF91ZHNxYmNtNTkxbm1TckozNndGTVBuSWtsOTNiYWowLXJ5cE9OMlJRV0JTNEJHQWJ6a0c1eWhpaHZtUzZsYlAzU3d4MGtoN3FleFQ0aU9QbWZpdHFiUHpWZHJiOHhuR0hEcm96SGFZV3FRZ29QOW5JSWZFWm13U0ZaQWRYNkpJT0IyQUFHUjBTdHM4R0Q?oc=5",
@@ -1151,8 +1189,8 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Henry Herald",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMExJUGo0VFJWbmNBcEFsX2UxUnF6RTRJcWNmWXF4bTVxNjhYSGtMOFY0V2hBMkFTWmNkQ0V4VWdXb2ZvZEl0Z1VmYlhiYnl6NlcyVlZDWUhtS25yN2FuaF9sUEY5OHpvdndSbGpONkRORFlmRktoWUU0WVdXV0dFVzZROS1DTExrdVctbFdITVlpdDA1eGNmQUg3V3J1RFVaallKaDk5MXR6bWVtdnZfZWtKTURvZ0tTUjhCRV85dXpyV3B2TndOV3ZDRHpuNjJSVTVDRGUyTWJKbjNJVUdNSGNhOUhDSGtQVVo5ZDFzR3dDdEpvb0d3aVczRWgzNjVHWEsya2tTSGZvU3g0UGdTanFNV0FUUVFmbWN3?oc=5",
+   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Bozeman Daily Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOajlacklLLTR4NndmRVptcHZTTHp0Qy1NcVpCeVM3RV9GcnZpb1BaenB6X05sX1ZYMTZsS2JmRTJmVkdIMWJTZ0xNWGFHNmFWaVZ0dU5XVE00SzJGeXBfLVZBMW9IM0NBOWxMUjdVQzNrNjdrendJVU5RaHg4UkppbkI5RUxBbVYxOTZZLWJ3ajJfdEFqWE9QWVRQc1k2Nmx0UWpQUUFwbnZaLWRzd3dSWHpJMldPRXdMMVZBekpwcjRhVWROdTVINFN0MkZoU0xXMDFsSmtYTlltLVppRWZEa0UwbHRsR3Y5eEh0cEttQzNCeXlaUkNxbVFSczdDaktWeXZMRGY5R0VJMzBEeTZqeEx2dE91SUpWOUFUdl9tWkM5dTA?oc=5",
    "time": "2026-12-04T16:28:28+00:00",
    "score": 4,
    "tags": [
@@ -1229,8 +1267,7 @@
    "dirs": [
     "+"
    ],
-   "id": "f3ed6ca624",
-   "title_fa": "استانداردهای داوطلبانه FDIC و CSBS برای ارائه دهندگان خدمات بانکی"
+   "id": "f3ed6ca624"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1246,8 +1283,7 @@
     "+",
     "+"
    ],
-   "id": "210186306f",
-   "title_fa": "ایران می گوید 3 نفتکش در تنگه هرمز با مین برخورد کردند"
+   "id": "210186306f"
   },
   {
    "src": "GoogleNews·central banks",
@@ -1284,6 +1320,22 @@
     "?"
    ],
    "id": "f1488ebdea"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Jobs report November impact on Fed Interest Rate hike: What does unexpected payrolls slash mean for US Fed - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSWdPUjRPckVZNkgtaVFOdU95Z3RQN1Rxb2VQYUNaWXdSWXdvaVdESzZObTNzNHU5dG5acDI1d3BlNXdCaUtGQ2I0ZWpNYlRBQmhmODd0V0JKek9nMEFHRllKYWJ6OVFtWHdnNjIwSlFpc2d3SllsazNmalc2MUZyLVJXaXp5Z1NYa0xGek96UldTOG0tMW9ObzlJV1hRdVc4MVJ3LTJjYnlpd2N1Z05FQTdxTFRWUlFtNVdRTEs1VUJoaDZxbGRLMFFSUjQxaWdNeG1rUmRHSmJGUGRNMWxWYmRoRlotQTdrNWl2bnFJVVBvczg4QVBRUGVIZkhNZ2Y2ZjJ4cjBGLTVSa1dDSkxzR0cyZ3lvMGlCZmZIT1B4ZjDSAaYCQVVfeXFMUDByQ0w1ZUNId2lfeERmQ0lHQmlOelNCd01xYng5UXNKQ0VyUFlVYnFJOUJpSnc5X1lxWHVwcVJpWjdkdU9wdzlULUpmT0IzQmVIRTVBaTZOcDVQbDY3UW9Meml2SS1mWmk4RlRCeE00dTZzb3JtMEJvdk1ONlM0cWtKQ2tCUkJMWWlDLVd5bE1JNW1DZ3prYW5RNkpRQ0NOY2lpZlVPMGRFRHlfSzVIV0NJUU52Wl90S3laQkRrRWxWTFZ6cG1HazBOSjdmQmJRVmNRb0MzRjRwRm5ORmlWZldqeFZkRDNsY2FYUUFIeDJHM2lZWTBLQVdSUmhhVVFjT1BVc0huOWtPRmo2MGtIckxIcThHRWhzRUtMUFUxa3Nlck8wZnN3?oc=5",
+   "time": "2026-12-04T15:40:41+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "2f311049ef"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1364,54 +1416,6 @@
     "+"
    ],
    "id": "fdf3a832d1"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Roger Ferguson: Weak November jobs report won't deter the Fed from tightening - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkgzU05oUXlNMmNnODgtMmxFaC1XVk5CRXFwcTlnWW8zRmNKbGY2QVVUX0xRbThLWFA2MS00eWw0M09RWkRjd2gzNWJWRVhJOXVjTVhtSGFZdUNzbDNZeGpSRnRQV1JWN1gwOEtBYnpwZzRCenY5QURxRDFwVXFIV2t6WU1yM2lObFN5Y2ZDN1pKeDQtQnRNUUNoQV9HQ0xuUmdFYWVxOGFERmVOeVJrQ3BBYXVDRmx0eXc?oc=5",
-   "time": "2026-12-04T14:40:39+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "4ca4a15e2f"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObGN0Q2pvREU5c01OSUt3MkJhUnRub3dCUEY4Mk1xbGh1LWhRTXN0aEpDSUlnZDVYWDhaa0RMU2h2aVd2NzRJci1XWFhwZlhzZjBFajFKbGczbTZLR2JaTi1pNjFHUTNyalhySlNicEZoc0xCQS1Mdm8tdlIwb0V1YUJCNUNoSXpZamxrNHpGYVl4QUV5cFNaeTluR0R0cWpBRUFiTmVsRmJTczVGS1lEYWE2N2d0aWF4dHNxQlBYdW03MThfMFJTcnROQTFzbjVDUWpRRHpmLUMyNzY1ZnY1SExqNXI0LWhoU0M4eTBoeXJFSE92NTFTZFFncw?oc=5",
-   "time": "2026-12-04T14:35:00+00:00",
-   "score": 4,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "64ed7a938e"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "US November Nonfarm Payrolls Unexpectedly Contract; Unemployment Rate Falls to 4%, Clouding Federal Reserve's Rate Path - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xLW5aOWhFYmZFNnF2UmlrVW5NUVY4NFluLTVnRTZHSW93S0pvSlF5bDloRHFGN2dUWVdlRG9Uc1U3SHR2TWYyX1hOLXpIUTh5TG1yVHpuX2c3T3oySFZnVHFtaXdfaWhhMGJBZHhZRVZBTzF6SFE?oc=5",
-   "time": "2026-12-04T14:25:00+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "435a21c6a5"
   }
  ],
  "calendar": [
@@ -1636,14 +1640,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (46)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (81)",
+  "GoogleNews·Iran nuclear": "ok (80)",
   "GoogleNews·trade": "ok (67)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·dollar": "ok (54)",
   "GoogleNews·فارسی": "ok (1)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
