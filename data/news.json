@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:11:18.483518+00:00",
+ "updated": "2026-12-05T19:20:39.645801+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -394,6 +394,25 @@
    "title_fa": "تعطیلی دولت ممکن است در 11 دسامبر رخ دهد، همان هفته ای که تصمیم فدرال رزرو و CPI"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "UN Official Goes Against Trump As He Suggests Path to Peace in Iran That Could Reopen Strait of Hormuz - Mediaite",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlVkcTdfV3g0eUoxcHBsaks1ejdhVjlnVlFpeWtHR0hDVE5KWWJtUWxmY21lNW4tWW54eFRZS2UwektIMGU3TWJ6dUR0WV9aSE9mVk9FZ1pMcm1TX0RRWXluajlyS0dteE1UbkE2TnVYY3Z4dUx6UHMwckthak9aX3FUYTM1UXhfbWpodGdWS3lTenVFa2FQamQteUFDeWdHWGIxS2NCSlJYQk9YLVV0ZjJFNV9Tb05NR21Zd3Zkdk9lREFReVFKWHpsYUk1VjRCeFdsMi1xcV9OaXc?oc=5",
+   "time": "2026-12-05T14:05:00+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "9c601cf56e",
+   "title_fa": "یک مقام سازمان ملل در حالی که ترامپ راه صلح در ایران را پیشنهاد می کند که می تواند تنگه هرمز را بازگشایی کند، مخالفت می کند."
+  },
+  {
    "src": "GoogleNews·dollar",
    "title": "U.S. Dollar Index Hits 21-Month High as Traders Anticipate a More Hawkish Federal Reserve - Hokanews",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTTBrall2NkNrV0R5cDBqVFR3b181b0c2SENVN0liY3VkdEE0U0kxbkFSV2dLYnZDVVFFOUhMOXMzRTJ4dXJDTGRBaU55T2hGLURhb0gxT2F3LWRBeHR4bkV6NkRuMXRYR1FTQ2t3bXpFV3M3S1ExYk9HcWc2ZkZsSw?oc=5",
@@ -449,25 +468,6 @@
    ],
    "id": "c62dd89718",
    "title_fa": "مک‌گیور: با تشدید تعرفه‌های ترامپ برای کانادا، جهان آماده می‌شود"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US Military F-16 goes down near Strait of Hormuz, Trump confirms pilot rescued - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFFuWTd3VGRqVUt0S292RERmTzNXOUp5VFJTcm5TWlhseEY3NWY5VHJkNjFJX0tOR0VlVjgwVGdrTVlpalY1S3NYQTA2NDBHQ1Zmc2xGUXVtU0FPMngxVkVtbUJXYldZa3V1MkpVYnRRZE9heXRQdTB1NFlFY3lBQm5HYnB0MXN0dkRsMtIBjAFBVV95cUxPcVBNVEFPNnliZHloWTNXd1pabGtZb2w0ZWRPdGRwV1g3emRyWkVCS1htdHd0YV94NV9QNnZoYmlWTWgxYU4tUkY5RlZRNnFxaktkSExrX0hoQWJPaW85ekl6Rm1ralpFb3BlbkRUVjA4WGNFa3ROc2NQS0F3M2dYWjU4TjA2TnJPM2x4aw?oc=5",
-   "time": "2026-12-05T09:35:28+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "d0d999c670",
-   "title_fa": "هواپیمای اف 16 نظامی آمریکا در نزدیکی تنگه هرمز سقوط کرد، ترامپ نجات خلبان را تایید کرد"
   },
   {
    "src": "GoogleNews·trade",
@@ -604,6 +604,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "US Military F-16 goes down near Strait of Hormuz, Trump confirms pilot rescued - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFFuWTd3VGRqVUt0S292RERmTzNXOUp5VFJTcm5TWlhseEY3NWY5VHJkNjFJX0tOR0VlVjgwVGdrTVlpalY1S3NYQTA2NDBHQ1Zmc2xGUXVtU0FPMngxVkVtbUJXYldZa3V1MkpVYnRRZE9heXRQdTB1NFlFY3lBQm5HYnB0MXN0dkRsMtIBjAFBVV95cUxPcVBNVEFPNnliZHloWTNXd1pabGtZb2w0ZWRPdGRwV1g3emRyWkVCS1htdHd0YV94NV9QNnZoYmlWTWgxYU4tUkY5RlZRNnFxaktkSExrX0hoQWJPaW85ekl6Rm1ralpFb3BlbkRUVjA4WGNFa3ROc2NQS0F3M2dYWjU4TjA2TnJPM2x4aw?oc=5",
+   "time": "2026-12-05T01:06:17+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "d0d999c670",
+   "title_fa": "هواپیمای اف 16 نظامی آمریکا در نزدیکی تنگه هرمز سقوط کرد، ترامپ نجات خلبان را تایید کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "US fighter jet crashes over Strait of Hormuz, drone boat helps pilot - South China Morning Post",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXpPSGtSb0dvNWRJSGhyaENFbjItQ2Ffdk1hWWFyUDBOQ3FUXzJzbktETXM5YmlBSGR0eFdNRS1YZWJyQkdTYmJTNHQ3Q2RveUk2S0pSMGVMajN1a3lxb0Rma2JlVHQ2TVJVVGJlaTZ6T05jTWtCTjZXaWJvZHlLbzIzTEE3OXBXakVpMGNuaVp2MUFfSGlHYkVHN3djREpoRjhJTmVDR3JEN1RlbEkwelpYMHk2T1kxaVYzZ1JidDBnQVJoUFRRWlVYTDd4TklE0gHQAUFVX3lxTE1ldE91Z3NwNkZObGV3LUJYQU80REFpY2k3VzI2dTFtV1pKZ25OeEhNaE52VW0yS1BPV1VWOFd4VjRCWkRxbEFtWldEN1dyQlo3UjItWkZwY3hLLU0yS01Sem9IVnpsQkJtUTJtUWlhYlM2RkdhM24xcVE2Yy1iUGdyZ19nMGlkMUtLbW5jdXhvUXEtUlVtcXQ4TkZxdmN3MDkzMzdnWWt2bGZUQ0JQcVJiYzFKM3V3UmVDY2F2M2NpRkZ4V091US10WGhHWkxWLUw?oc=5",
    "time": "2026-12-05T00:46:02+00:00",
@@ -658,6 +677,40 @@
    ],
    "id": "33da0d836b",
    "title_fa": "ترامپ در اقدامی برای فروش نفتکش توقیف شده در تحریم ها شکست خورد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Strait of Hormuz swimmer describes the toll of war on marine life - Fox News",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xcUs4OXdka25Lc2dLejNfWGZJZTRyNWtTUWFSbUo0a1FWSGlXc1BNdVVmZk1yLTd6VV9GMmFWd0V4eDNLMDZJdW9vWHVRUjRIbXZLdkVn?oc=5",
+   "time": "2026-12-05T19:09:20+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "41745afd74",
+   "title_fa": "شناگر تنگه هرمز از تلفات جنگ بر جانوران دریایی می گوید"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Unmanned drone boat rescues US F-16 pilot in Strait of Hormuz - Fox News",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yclJSYkpwTUdBNWpnd2tKUkVOV0s3RFBJSUFsWE5ia3NEVnBuWU1IRHh0RjNCOGxEdldHc2UyVmlHRHgwVmZERG9HSHFVdzVqcm5EMzlR?oc=5",
+   "time": "2026-12-05T19:05:58+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "8bc1eb6006",
+   "title_fa": "قایق پهپاد بدون سرنشین خلبان F-16 آمریکایی را در تنگه هرمز نجات داد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -766,8 +819,8 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Houthi missile alert interrupts Assala concert in Riyadh - The New Arab",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVotbGZJcE41MVhKSURVdFVNdnk3c21peTlvRXIxT1dxYkM4cmlTYU1PVWxoLTdJRG1fSDJjQTJYcUZJQVdqbzRtSW9Wd3M0eVFKNjVSVDIzNmRpVzBJaHo3UG5DOXgyUUdUbVcxUXVoc1I5MXNQTWVSYWZsQlRWbmpVRTEybVJremfSAY8BQVVfeXFMTi1PSTF0TlFLMGxKclg5UlJ0N0dsVGxjY1dUTGNZZDdmVkJodTlyWWFsRS1YTnBjTHpWR196c0hEMVpxYl8tMFNMVHpnRDhGenZ5ajNzVlBqZm90WlpQQjluUE43alY5TDR2WlVNQ3Jqa0RBM3RfV3pZWDNpLUJvbG00XzdIbW1PekZmdElNdkE?oc=5",
-   "time": "2026-12-05T18:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLU9JMXROUUswbEpyWDlSUnQ3R2xUbGNjV1RMY1lkN2ZWQmh1OXJZYWxFLVhOcGNMelZHX3pzSEQxWnFiXy0wU0xUemdEOEZ6dnlqM3NWUGpmb3RaWlBCOW5QTjdqVjlMNHZaVU1DcmprREEzdF9XellYM2ktQm9sbTRfN0htbU96RmZ0SU12QdIBjwFBVV95cUxOLU9JMXROUUswbEpyWDlSUnQ3R2xUbGNjV1RMY1lkN2ZWQmh1OXJZYWxFLVhOcGNMelZHX3pzSEQxWnFiXy0wU0xUemdEOEZ6dnlqM3NWUGpmb3RaWlBCOW5QTjdqVjlMNHZaVU1DcmprREEzdF9XellYM2ktQm9sbTRfN0htbU96RmZ0SU12QQ?oc=5",
+   "time": "2026-12-05T17:59:10+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -813,6 +866,23 @@
    ],
    "id": "ea4c9168ac",
    "title_fa": "🇮🇷 وزیر امور خارجه ایران می‌گوید عضویت در پیمان منع گسترش سلاح‌های هسته‌ای هیچ کمکی به حفاظت از برنامه این کشور نکرد. عباس عراقچی خاطرنشان کرد که باقی ماندن در NPT، مذاکره برای JCPOA و همکاری با بازرسان همچنان سایت‌های هسته‌ای ایران را در معرض بمباران قرار می‌دهد - X"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Araghchi: Lasting end to war requires diplomacy, regional cooperation - Tehran Times",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFpSTkNua01PaGZwczVoUGtBQ3NuSGNRRWwzT20xWGY3S3Zmd1hCQkNDSzJoMkt6NTc4TU5CcFJjdW15RTNmWmVxU2dEdjhZRzNpS0VxR2VwZVd3MUpyaTNTN1ZES01uQVFwNkEzdDVVNVBHQVRmazJNUHAwMEl2N0RveWkyLVZPNTBYOTcyRFJGUGF2aDNtSkNLdWtGNWlNV2hXZGlGVXFhLU0?oc=5",
+   "time": "2026-12-05T17:43:14+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f4e83b8b9d",
+   "title_fa": "عراقچی: پایان پایدار جنگ نیازمند دیپلماسی و همکاری منطقه ای است"
   },
   {
    "src": "GoogleNews·Fed",
@@ -864,6 +934,23 @@
    ],
    "id": "db588e2412",
    "title_fa": "زنده - وزیر امور خارجه ایران از حملات به کشورهای عربی دفاع می‌کند و تهدید به سرکوب مجدد در داخل کشور می‌کند"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Video | US-Iran War | 'Iran Ready For Talks If US Meets Tehran's Conditions': FM Abbas Araqchi - NDTV",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWS1NVjRBTnRCUGJldUprUEJNTFVnREVtNFFiSS1IOVF0RkpUQVZHRUk3Y3VHZFc2UTNTMVhRcmI4WHNRN0hRLTJsV09mcUtJMzZRSTNoZFBXOVFpR3VLQl9rR3VPZFJMeUkyS1JRaE40aXNDQU9KUTREaTI1MVYzTU5HWDZBeGJhUnpBSTczbkhuWmllVmN6a3dyMTlpdmZqUURsVncxTDQ5R2lTb19vd09sSHZvSG8?oc=5",
+   "time": "2026-12-05T17:19:14+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6da58588f5",
+   "title_fa": "ویدیو | جنگ ایران و آمریکا | عباس عراقچی، وزیر امور خارجه: ایران آماده مذاکره در صورت تحقق شرایط تهران است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -918,8 +1005,8 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Sondland highlights bipartisan resolve to prevent a nuclear-armed Iran - Fox News",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9laThIeWc1bEJWa3lIT1J6ckVWdjlOSUFvVWU5b3drTnlVeEQyTllseWZvM2ZGS1dBMFJRM2wzQWpKNFVhSnNlV2o3bE1OWWVrTHB6cUxn?oc=5",
+   "title": "Sondland highlights bipartisan resolve to prevent a nuclear-armed Iran - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM1lHQ3Q5R3JwTFdjSkRkVXJpbmxkdTFmbXdCVFFXVXRuNGl0Y214ZEh5emxJLWlvNDA5eFFPVFQxak5lQzRuRmhQYXBYNVJFV2ZCdEJJUUtYQ1VQM0p2OEdlcURPeEMxU185Q0NEM1ZoRzJXN19rbVBjcUNaYnU5QkIwZTB5aDJ3MlJUZ3E2V0Fmckp3c29ETWRPcw?oc=5",
    "time": "2026-12-05T16:46:03+00:00",
    "score": 4,
    "tags": [
@@ -1055,23 +1142,6 @@
    "title_fa": "اتحادیه جهانی مسلمان حمله حوثی ها به بندر فراسان عربستان سعودی را محکوم کرد"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "F-16 pilot rescued by unmanned drone boat near Strait of Hormuz - Fox News",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQV1E0S1M5bmg0Qk5hNEdCY3g2ZjRNWnN3emlCT20yNEZGUk55TGRyT0t6cFY1RC1qRUlydXdBOXJGVFdUNXlQR1dja2VobnNOOTVTWnN3?oc=5",
-   "time": "2026-12-05T16:13:55+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "56b65522d7",
-   "title_fa": "خلبان F-16 توسط یک قایق بدون سرنشین در نزدیکی تنگه هرمز نجات یافت"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - AP News",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
@@ -1123,6 +1193,23 @@
    "title_fa": "اول آمریکا تاکید کرد: ترامپ می گوید ایران هرگز سلاح هسته ای نخواهد داشت"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran's foreign minister says US failed to achieve war goals, urges talks - Türkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzhqb3NacmJzUWg3NlRyOGlVYllyZW5Dd1NMblNKWThVU1Z3OTlIWDJFTGU0cl9PNFoxQnBxU3JTNy14eUg5dnhDeUtJNzluUUthc2ozYzRUcFVVblU5S0tsZXNlY0pqajhocHB6QTVTbTh5VDJlQUkwN0FkeHhrVlpOUTRCWVJQdTFkV3BLZGhfWUFxYWpPWXc0YVhWQTh2NVlwcmk2dDdhYjhrRjhLRks2SWE?oc=5",
+   "time": "2026-12-05T15:40:02+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "61c26fa3ae",
+   "title_fa": "وزیر امور خارجه ایران می گوید آمریکا در دستیابی به اهداف جنگی شکست خورده است، خواستار مذاکره شد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Houthi group claims strike on financial center in Saudi capital - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWNvUU1UVXNiUUpNcm5sU28zbjdhMjUybmZMR2R4bEtZMjFxWHBMS1dodVBDQXNzbUpyRmFTbDNzTTJnOU54bkR6Z295aVdwU2FmS1ZSUW1Na01mSHRBSjZGbDlDVjZ4OXJCbjBOUUFXM2lfbTVlMlREMGtIam1jUEFZWElNb0V3VW1XaU9vMkdGdFZrSFhkR2h3U2VrT3JCdjNQY25Rcw?oc=5",
@@ -1157,6 +1244,23 @@
    "title_fa": "عراقچی ایران می‌گوید اهداف جنگی آمریکا شکست خورده است، خواستار راه‌حل مذاکره است"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Missiles, not mines: Why more and more ships are being attacked in the Strait of Hormuz - Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMVJEQ3FmWmRlLWpVQ0tyVWhRdG1FYTgtY2MxVVVlQThSbGx3UktHSDF3RDdYY3loS2tHTndqZnZKZ0x3NkZHRXdmUFJfV1NidDlRbDhQOEEzZm5EQjc3LXZNcDRCOXBfWnR6dTFlWjJSRHZ5bmwyeXZ4RWc2UUJrU0pMcC12Q2dkQ1VIemZJVXF5Y1VwWmdUWmt2SWp1bjlmLUxuNzVSSTg1MldZTkl6UUpJUGlDWl9VTGxETnI2aUdVUUwtZS1hZ0g2NWhrWGpSakVmU2ZrdWFmRlUzWGNGSE9ld1dqdUkzYTFUOTB1WXI?oc=5",
+   "time": "2026-12-05T15:30:34+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "7ea9a24b59",
+   "title_fa": "موشک، نه مین: چرا تعداد کشتی‌هایی که در تنگه هرمز مورد حمله قرار می‌گیرند، بیشتر و بیشتر می‌شود؟"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran’s foreign minister says nuclear doctrine is being debated — The National - UA.NEWS",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmlXVFVNa1d4OHlMS3IzeTJneUhsdmx0TVNkY2dGUGRYZ0ZGV2EtdFFmdUExQ3E4LUl4alhvQzBzcmRhU1FaTXdfOHBRWjNDekQzdDZyNGpNTlJlWjJBQm42SGZpd3dScmwzS0YzVmNmU1d5NldSd0d6cUxKYTJ0cUlVaEstTTB0Qzc5WWY0WlUzX0otNkFjUHo0cnhfWjkwSWZXcEtpS1pzY1E?oc=5",
@@ -1187,8 +1291,7 @@
     "+",
     "+"
    ],
-   "id": "4278be6fa0",
-   "title_fa": "نیویورک تایمز گزارش می دهد که جنگ ایران از فوریه 69 پهپاد نظامی آمریکا را به همراه داشته است"
+   "id": "4278be6fa0"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1204,8 +1307,7 @@
     "+",
     "+"
    ],
-   "id": "7428267895",
-   "title_fa": "ایران می گوید جنگنده سقوط کرده در تنگه هرمز توسط یک اف 16 دیگر آمریکایی سرنگون شده است."
+   "id": "7428267895"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1221,8 +1323,7 @@
     "+",
     "+"
    ],
-   "id": "6c06785917",
-   "title_fa": "ایران می گوید جنگنده آمریکایی با آتش دوستانه در نزدیکی تنگه هرمز سرنگون شد - ABC News & Headlines - شرکت پخش استرالیایی"
+   "id": "6c06785917"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1238,8 +1339,7 @@
     "+",
     "+"
    ],
-   "id": "123c340269",
-   "title_fa": "ایران لحن خود را در مورد هواپیمای اف-16 سرنگون شده آمریکایی در نزدیکی تنگه هرمز تغییر می دهد - اکنون مدعی آتش دوستانه آمریکایی ها است"
+   "id": "123c340269"
   },
   {
    "src": "GoogleNews·trade",
@@ -1257,8 +1357,7 @@
     "+",
     "?"
    ],
-   "id": "7253ffbeb3",
-   "title_fa": "چین و شرکای تجاری آمریکا به طرح‌های تعرفه‌ای جدید ترامپ واکنش نشان دادند"
+   "id": "7253ffbeb3"
   },
   {
    "src": "Investing·economy",
@@ -1274,8 +1373,7 @@
     "+",
     "+"
    ],
-   "id": "924382a6ad",
-   "title_fa": "ایران می گوید که ایالات متحده به هیچ یک از اهداف جنگی خود دست نیافته است، ادعا می کند F-16 توسط خود ساقط شده است"
+   "id": "924382a6ad"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1340,102 +1438,6 @@
     "+"
    ],
    "id": "d5d75ff005"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Saudi coalition says Houthi missile targeted Red Sea port - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU19TZWRnQm55bDYtaUM4ejVpWFNvdjRIalNYME1zS3dtUnhHM2N1QW9hVHZnYk1iY3JpSF9ZRlBwa1dMMHRBdktvMXJFbGNRSE9BVzlmX1ZaclhiUmc2b2pvNzdtNkYxbmhGTHVMVUdnbWxhXzd4RHQxNTdGRFc5NGszNlVMaEJoWGtMd3BGRUJ6eFJxS0F0bXFWSGxzOUhXRXRSeEg3UjZTeG9ab2hrSEhyUmE3a1dNclBocDZR0gHEAUFVX3lxTE5sQklpeGdrYzIzZHJkLU9mX0ZCbUZTX1MzNHdrbFp2ZW92X1pGaHBKT3oxR05fUEVlOU1idmpUbEdsb2k5THk4VTBUR2Nsb0xpSS04WXR0WmRseDJGYjUzcXdZcDN6YTlTVVRWZ2g3LUV3eHhpNXBrdFB2cTYwTUlfdmpSLWsxUl9XNzJyQlBGMDY1cHlBLW82V2E0cEtXNDF6N0E1b18zWE9ZWDJqYk9CcTVVNjBOOU83V0g1TzlkVUpPTFg?oc=5",
-   "time": "2026-12-05T13:56:09+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "8e374ff90f"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Iran Avoids War While Downed F-16 Remains Unexplained - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQmpBdmxsWkdtYk1nUDZuMmNSTVJGOVlaaktRc1BiQmIzWE1yUjNyQnQ4OHc3aVdJT2puMFVjdk5Md3NSNHUtcm15NmZMMlhUam9jZER0VnRxaEpQZG10cTRudTBCMEFPdVdTYnA0Y0UzbGNVTFRvaEFDOWd3MVU0VXh6di1WQUx2RHd0SFpxUQ?oc=5",
-   "time": "2026-12-05T13:53:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "27a9ecad21"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "If Iran pursues nuclear weapons again, we will act | THE WEEK India - news - Magzter",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2wzVU0wMGdWSFhuRXRQU0RQclZuM0R0NDhMMWtCaklVZHR1QzhXMHQxajFReFlLeS15TVp0aWQ5aHF2cUllS3pXUXpmNVV2UVYwTUlPaW14QXBNUXVPbHhzUU5abExldUhnM29rdDNDVk5nSS1PSE9RekdGQWFaTTUzOUFHTkJnX3BQbURpVW9kMHpGaU5XdzFjdEFVN1RnbUVr?oc=5",
-   "time": "2026-12-05T13:42:57+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "2fb18bd0a8"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC Navy Captures US Autonomous Drone Boat in Strait of Hormuz - WANA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeURPbTRTdVZwLWhBVEdsZzJJZnlLSWgwWW1MUkNjdUpHMmQ0UEF6ZHJoU2VUanJZUzB0NUhwM1RHY1ljSy1CeXRLWmhKZi1SZ09XaHVsSmNXYzJxUmFDMHROMGtDQ1Jlb3JkcVdkcGRMVW5LV0Z3a2hWY1ZBUy0zUm5KRFI4U1VTQVQ0?oc=5",
-   "time": "2026-12-05T13:29:46+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "5481e218f8"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz: US media report say na drone boat rescue di pilot. - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwOHNVX2hQXzVPa2p2UEZJRzZ0bXF2REExOFp2VXcwZmpLOTI2Y1BNNXB3SDRUbkZPeFZPVkdJZ1ViZ1EyMHlfbGFwOTNqLW1URVFjU3RicGVOM2U2Y0HSAWNBVV95cUxQZUdJMHBBcXRwejZ4M3JxaDFfSEQ2NGs2RU16ZWM0NVdkUjlhT3VtNEhEdFJvZF9FZzNuZ2RJXzkwY1ZBVWZwTVphckNNd3NKM2hGVVg0X1JsZ2FyY1lJVVFWS28?oc=5",
-   "time": "2026-12-05T12:41:52+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "03600215ff"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "What’s behind Israel’s warning about chemical weapons in Iran? - Dhaka Tribune",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZW8xTzBzN3lXV1lVRk9Ua2pVMnQ2Nnl0ZW1OUXc2N0lMZGx5ckJDNmJkSzVZbnpVWHdJUWZxeHR5Qm1GZzQzZlkzY0tMWU1IYlo0SW9PeVRHVGJ6MjM0OFJOU0NnTE9uWTVFcE43RjV4c1dzQm9CUDdaR0pRT3I2R3dBb0ZOSldYck5DLWdQMlJ2TVlhODhfa1B1ZEtjQUJ6b0RlOF9sQ29QNXA2aFFTYUg1UnRiVHVrMTNV0gG7AUFVX3lxTFBlbzFPMHM3eVdXWVVGT1RralUydDY2eXRlbU5RdzY3SUxkbHlyQkM2YmRLNVluelVYd0lRZnF4dHlCbUZnNDNmWTNjS0xZTUhiWjRJb095VEdUYnoyMzQ4Uk5TQ2dMT25ZNUVwTjdGNXhzV3NCb0JQN1pHSlFPcjZHd0FvRk5KV1hyTkMtZ1AyUnZNWWE4OF9rUHVkS2NBQnpvRGU4X2xDb1A1cDZoUVNhSDVSdGJUdWsxM1U?oc=5",
-   "time": "2026-12-05T12:33:53+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "60603ee5bc"
   }
  ],
  "calendar": [
@@ -1659,7 +1661,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (66)",
-  "GoogleNews·banks": "ok (42)",
+  "GoogleNews·banks": "ok (41)",
   "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1667,8 +1669,8 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (57)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (43)",
-  "GoogleNews·فارسی": "HTTP 429 (0)",
+  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·فارسی": "ok (2)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
