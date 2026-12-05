@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:47:55.945235+00:00",
+ "updated": "2026-12-05T03:57:39.561193+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -87,6 +87,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran says oil tanker explodes east of Strait of Hormuz - 巴士的報",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX1JKazZOaFN4aTRSYl9yU1Z5RzQ4SHhtVi1jYlRKSmxHLVdDRTN2MEdVSWR3MDBlb3F1OXRhbEJneUVELVVSalJYenJKcVlsbUhaelVJNzBRcDAwSlBMeW9KSVNXTnlSQkg0M3hqT0RMbDQ4SDJBVWhCV2xONVkwTHFPdnpXVFltaG1fUVVOM1lGM2NUS3RtNjdzal9ZVzlBNDd0eTB2dnhuUQ?oc=5",
+   "time": "2026-12-05T03:37:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "a1d0c8ff3f",
+   "title_fa": "ایران می گوید نفتکش در شرق تنگه هرمز منفجر شد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtKQzJDWjEzSTJPTFdxVU9kdXhzSzZnZlFPNXdfVk1pQ0xxVFZ4cF9FNm5wbE94WmFEd3Bna2k1MnNmSEw4YW5zUVpadXZuU3lEZWwzQW1uUkJCc1VJTG90VGhNdjhVdkZRZ2xieUdSbHY0ZTFYQWNHZEN5TlpkQzM4WnB5RFRObGNLM21mejB0bEhMQjNiVjRRaTVrMnN6c0Rsc0VlMHBZb18yWWFjMXZqTlI4djhRd0E4aV930gHDAUFVX3lxTFBYNjNkM0dOb2ZDRTNxZkVTQ2dvcnczWlp0NmI4MVlWWU9nNEpQUlEya3UydmlLd3lsYlg3ejl3UUxYNjV1TktnLUhvdktrc2pCTThHQlhmMTlpWUdRM2lvbENBeXNtYlhNbm9rQWdMekg1WHF1ZXdLRlM3VkI5cVo0UnhWZThrVkJaU1RoNnN1VGFJLVZyYUItTkZ0aWtFRzRaQWxDMGx2V1NHTV83RndfUmtYZm44MldGQ0E2ZS1EVDRxbw?oc=5",
    "time": "2026-12-05T01:41:36+00:00",
@@ -105,23 +124,23 @@
    "title_fa": "سقوط F-16 آمریکا در نزدیکی تنگه هرمز پنتاگون گفته است که مظنون است که ایران آن را با موشک ساقط کرده است"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQlpEZHdVXzVuR1VEeUg1aGtwa0cxeUx2ejU0V21hekNXNlBPbnJZeTJndEUtekp2VGhQZ00zalpQZS1SY1FxOUkyQ2xXT1pnWE1hSTRDbFdCWVRiQ1A3d2ozQ2RiUXQzN3NmYnFteFd6U1lJVHF5VGhJbjZNR1dSOTJjWFdESlcxWDFXQjVKN2hGOS0yLXNKeTJRUzc4ZHAyWGd4bXE0RGpYcmNmWEh0OGs3aEpJQm1JQWdfbmZCMWN0akM3bGw0?oc=5",
-   "time": "2026-12-04T20:52:03+00:00",
+   "src": "GoogleNews·gold",
+   "title": "Gold rallies as US payrolls shrink, Fed hawkish bets unchanged - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNakV5VjdZOXFfeWlLMElJUjdpeEZKakI5XzRhWFNoUmVPRTVqVEJTREIyLTNzUUdRaGFMSlRCOUJZdnlpbEZ5OE1ZeG9HYWFpaE53T3V5ZHotVGctZGF0dEtuMkRpamFITUFzSUU3SG5BSjFGMXhTTHJfbERHdnpMNWZuZ004SDZESFB1Tzg5YXd0WUlubVJURS1TNWVjaUcxM25HMWg4M2ZnTENILURiY05NMEI1WVpkLUFPRHdSMHZpdmZscUE?oc=5",
+   "time": "2026-12-04T18:13:52+00:00",
    "score": 6,
    "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "طلا"
    ],
    "dirs": [
-    "+",
-    "+",
+    "-",
+    "?",
     "?"
    ],
-   "id": "6d70087631",
-   "title_fa": "سپاه پاسداران ایران از انفجار یک نفتکش در شرق تنگه هرمز خبر داد"
+   "id": "b9e4c18718",
+   "title_fa": "در حالی که حقوق و دستمزد ایالات متحده کاهش می‌یابد، و شرط‌های جنگ‌طلب فدرال رزرو بدون تغییر باقی ماندند، طلا افزایش یافت"
   },
   {
    "src": "GoogleNews·gold",
@@ -181,6 +200,25 @@
    "title_fa": "ایران مدعی است که سه نفتکش دیگر در هرمز به مین برخورد کرده اند"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran nuclear row: could UN sanctions return? - Yeni Şafak English",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm1fSU41S0RrSVU5S01BNUdGejNJNG1nYUloU25tMkNOUlAyYm5Da0w1NTZCMGQycDYyRDdyZnJKTjUwX2g4VUxNaWkyeGd3QTNyeUtMdXFUY19lSFo2OVlZY2hwWGdnVTlwbDBMWEVaZ2RtOXBOOVlTUExxZDBRejBGdU5jaVZR?oc=5",
+   "time": "2026-12-04T14:11:20+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "5ab476a69f",
+   "title_fa": "مناقشه هسته ای ایران: آیا تحریم های سازمان ملل ممکن است بازگردد؟"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited - investingLive",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPakhOQVpTYWtsdGhmUU1Lbkl2ZmJwZmJneDVZSlVBNFNKUklnTlg1aU1HbmhiQ2FQcUd4ZnI0ZDdhN3c2bTR4cjZ4cm9LdUtyd1B6QjRYcHV0X0U1NWlDYkpGclpjZFRFUlpiemthdTBWREdYa1ZhaDdBWFZoemY0TXlKTmlWVGdxQjZZemRRN1A2Q2FLT1dmb3E5NkFOdTFZeEVvUTlkcG16M0x4NHkyQ1hzWDJ6QjdmRXREQVpQTHplX1ZXcFBtUEhZZzl1eDAwdGVVRFNSOVA3cDVL?oc=5",
@@ -238,23 +276,23 @@
    "title_fa": "نقشه برداری 150 حمله کشتی در تنگه هرمز و فراتر از آن در بحبوحه جنگ ایران و آمریکا"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "US military F-16 goes down near Strait of Hormuz; Trump says pilot rescued - Dukagjini - Lajmet e fundit",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWc5cjgzWmVYNlJJTDBCV1hpTlhtampwSEpkTFd6TmJoNk9leEpWNGZ4bk5BSGNKMkJwMGUtZWJBandyYm9uaDdZY1duWnFJYXFocVFpWlNmLXd3SVlKZmU5X2lQY0tacjRFNURDY0JDU2czOEtUNlp4VG9PX1l1UFQ2YTZ6cXJ5QXhMQjVCeGhPdllF?oc=5",
-   "time": "2026-12-05T02:15:29+00:00",
+   "src": "GoogleNews·trade",
+   "title": "Trump Tariffs 2027: Inflation, Fed Rates & Stock Risks - www.equiti.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3RQTHA1azE5Uk1LWmJtYnpmRlQ0eEJEWnBsS1lYazl2THRsSFdtTVJtT2tGWER6VElya1JFRVhtc0JfZUZhY2VhMUNYaXllTDFEd1gtdkFLWU93X2pqTVM1Wi1BWEltdlY4N1M0ZEoxYzBuTmgtaWp5c3FVZEhnRGM1dEJiNmdLcU9lYjYwRVR2TWpLTFUwQWpZRUp0elJD?oc=5",
+   "time": "2026-12-05T01:57:39+00:00",
    "score": 5,
    "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
+    "دادهٔ اقتصادی آمریکا",
+    "جنگ تجاری",
     "ترامپ"
    ],
    "dirs": [
-    "+",
+    "?",
     "+",
     "?"
    ],
-   "id": "41f2814cc6",
-   "title_fa": "اف-16 ارتش آمریکا در نزدیکی تنگه هرمز سقوط کرد. ترامپ می گوید خلبان نجات یافت - دوکاجینی"
+   "id": "0d0edff613",
+   "title_fa": "تعرفه های ترامپ 2027: تورم، نرخ های فدرال رزرو و ریسک سهام"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -274,25 +312,6 @@
    ],
    "id": "abc8d4e2c9",
    "title_fa": "\"نمی دانم چه اتفاقی افتاده\": ترامپ در مورد سقوط جت F-16 آمریکا بر فراز هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Trump: US fighter jet pilot rescued after crash near Strait of Hormuz - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmNPNE1QS2pfOElBODhxWEhvb19XaGJpS0ZkRV9CRmh6UG9LNjZzck5Yd3NSdUg5NTBDWG1sdFcyekJHOExwaVZwU3NBV1BxcDZCaTRBX1FrS1FTUWJBSEtaV3ZESnZnRUNZRjZtaTdQUGlqbVZZX2JWakstMWNqbjFiNjRXNzQ?oc=5",
-   "time": "2026-12-05T01:18:00+00:00",
-   "score": 5,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "ترامپ",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "04fb970f43",
-   "title_fa": "ترامپ: خلبان جنگنده آمریکایی پس از سقوط در نزدیکی تنگه هرمز نجات یافت"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -466,6 +485,23 @@
    "title_fa": "ویدئو: ترامپ می گوید که رئیس فدرال رزرو قبل از گزارش جابز با او تماس گرفته است"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Gold futures rally for 3rd session as November payrolls fall. - CME Group",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGw1MjBsdERsMUlXcjVWMDBjd25qV2tQakc1MlM4V0JZZi0tXy1WZmNQbFdVUzBXSF9na2s1aVhsNWJBRFNJMjJwb2JQTU5HdG44TXprWnptTkRreXJLS0Y0ZTBjRTZqWFloM3lBVDI2MDZLM1RwdGVDNGxjdGtJRExiczJPZXZSdmhqZU9kdUFBOTdERE1wNTQxb2REU2l0ejFpQW5qT0ZFdno5RTJtQw?oc=5",
+   "time": "2026-12-05T03:47:58+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "93a0ac45f6",
+   "title_fa": "با کاهش حقوق و دستمزدهای نوامبر، معاملات آتی طلا برای سومین جلسه افزایش یافت."
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "US F-16 jet goes down in Strait of Hormuz and pilot rescued by drone boat - The National",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1lsRW5BZVRFNFZTeUl0UVJzdW1SblN3dzFaUVd4RHM3a2dFRENjSkFZdzZ3U25Yb2FhalRBdlRZcHR1TXpoMGVpclJ5TjJrdGNGVlF2eDZ3bHctNkloTW1jMGVUaDJuN2l5dG9adlVSeDJRT0ZOQTNxVElWaXVLQ3BWNE5MUjA?oc=5",
@@ -481,6 +517,23 @@
    ],
    "id": "c089cea1a2",
    "title_fa": "سقوط هواپیمای اف 16 آمریکا در تنگه هرمز و نجات خلبان با قایق پهپاد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US F-16 Jet Crashes Near Strait of Hormuz; Drone Boat Helps Rescue Pilot - Gujarat Samachar",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeWd4NkZwYnoxNlEzdDBnRVBORzlOZUNta1dGUF9NdEQzQVBpVkJGZ25obEtOaDFTcUZGY0N1RDVWRzM2eVI4RHVKVTJVMFpYcTYxNTVSVjdDLXNhN0x6RktlYmwzcFdsek40Q2VCXzI1LURfU3FvYVBNa1M1ZFNreW1jRGpieDduVnRLUko1Z2Nac3ZaX3BuTlJNOG55Qmw0azhBNTlqMHVuSi05M1FJaFp6ZWJWYS02bE1DdEYxZjZRMkJQaEhRZ2xobVRzbkxFVXpoNg?oc=5",
+   "time": "2026-12-05T03:30:31+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e34b004e69",
+   "title_fa": "سقوط جت F-16 آمریکا در نزدیکی تنگه هرمز قایق بدون سرنشین به خلبان نجات کمک می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -555,25 +608,6 @@
    ],
    "id": "aad7296ec0",
    "title_fa": "«ایران هرگز سلاح هسته‌ای نخواهد داشت»: ترامپ مجدداً به تهران هشدار داد و به گذشته آمریکا حمله کرد..."
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump touts tariffs at TSMC Arizona expansion as Taiwan firm invests additional $100 billion - Lokmat Times",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaUQ4TE1pMlVkYWlkanRuSC1oTUk1dVJjUlN6M3RuWDZlQ0h4QUFEU04tejVWN1hkRmpPYkRnRy15TDFGWVBGZE9qRUJYWHR6aFNKTjdlV3R6ZW0wa3Frc0x3ODdPb3lUWmVJdHVNR004MXpXNkxhTkNyeTl5MmtzOG9xd3EyZzhNMDk3ZXkxSC1TXzRrTFFUMG1EQXFwNHFVcVlNU1VKN3BBbFgyUklsZU5oYXBLNnYyNjJuMmJ0TXhqXzNLa3E4U2JkX3RiYU9HS1UyNlJZU0d6RzZyNXotetIB4AFBVV95cUxPaUQ4TE1pMlVkYWlkanRuSC1oTUk1dVJjUlN6M3RuWDZlQ0h4QUFEU04tejVWN1hkRmpPYkRnRy15TDFGWVBGZE9qRUJYWHR6aFNKTjdlV3R6ZW0wa3Frc0x3ODdPb3lUWmVJdHVNR004MXpXNkxhTkNyeTl5MmtzOG9xd3EyZzhNMDk3ZXkxSC1TXzRrTFFUMG1EQXFwNHFVcVlNU1VKN3BBbFgyUklsZU5oYXBLNnYyNjJuMmJ0TXhqXzNLa3E4U2JkX3RiYU9HS1UyNlJZU0d6RzZyNXoteg?oc=5",
-   "time": "2026-12-05T02:03:32+00:00",
-   "score": 4,
-   "tags": [
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "513ef78400",
-   "title_fa": "ترامپ از تعرفه‌ها برای توسعه TSMC آریزونا با سرمایه‌گذاری 100 میلیارد دلاری شرکت تایوانی سخن می‌گوید."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -710,23 +744,6 @@
    ],
    "id": "452e8b6e77",
    "title_fa": "نفتکش حامل نفت خام در هرمز منفجر شد."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot - KPAX News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaTRsSVM1WE9YeXFPVnF5a3FSWnVnVFJuYkxaYWxtM0JzYVBTWU1TakxjMjduQm9EekdpcmVKWGtwdnEwcDdKZlBPcERZZVN4Y3BjYUQ0UmsxczcyMklELUZsd0JNbTBkbzVveGZmbXdwWHpzV25rS0VMVENxc0JCT1ZadVhpdUZzUFg0S0VtWFJMX0twbEJKaUx4aGdnUkJXTDhfMWk2R2w3eXZo?oc=5",
-   "time": "2026-12-05T00:30:53+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "9e71ba31a6",
-   "title_fa": "F-16 بر فراز تنگه هرمز سقوط کرد، قایق پهپادی به نجات خلبان کمک کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1064,6 +1081,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Pilot rescued after US fighter jet went down near Strait of Hormuz, US military says - CNN",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmdjcjRibEtvNURSaEFUQVkzenNqQjJ2cVdGekxyVDJ6YmNaZHhrTFlTVExmdmdPbExGeXhIVG56ZDNwVzVCLTVlT0EtMGxUb1ZSbjUwQ3lCZENiRm5FZ2J3NHFrQ1UtS0U2ODJqLVU1dW45amtEa0YteDBkV1FHdzF5V3hBMHVWS1p4RDdXdw?oc=5",
+   "time": "2026-12-04T23:05:55+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "a135b1ec67",
+   "title_fa": "ارتش آمریکا می گوید خلبان پس از سقوط جنگنده آمریکایی در نزدیکی تنگه هرمز نجات یافت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Strait of Hormuz Watch: Diplomacy Stalls, Vessel Attacks Continue - IndustryWeek",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzdGVkRCRkxtektNWVpJYUlyU2dMRFBSeVNxOVNsaHlDblpiblVTQ2d1SWotMmhUSk52YlNoalZKaGJkV1N4LUdjbXFFLVN4dk9JX1dYYnhZbHU1anY4QjBMNFF4N1JpVHNHNGUxcjk0YzRfSHFjWExic3NLTFFiVUhRVVhZaW1iZEt4eldXVFBfMnlaSmw0T1BMMnhfOGM2WmpROTF0OTZuc2t1Z1llRklEaVRwQ3FPT0tPdGo4Z052c3ZvQTMyVnRrVk9xM1JKRGJsUjhVMA?oc=5",
    "time": "2026-12-04T22:52:07+00:00",
@@ -1227,8 +1261,7 @@
     "-",
     "?"
    ],
-   "id": "71a8ccd2c1",
-   "title_fa": "بانک مرکزی هند با افزایش تورم، نرخ بهره را 50 واحد افزایش می دهد"
+   "id": "71a8ccd2c1"
   },
   {
    "src": "GoogleNews·gold",
@@ -1244,8 +1277,7 @@
     "?",
     "+"
    ],
-   "id": "3993d9c9cd",
-   "title_fa": "فروش سهام نوامبر وضعیت پناهگاه امن طلا را آزمایش می کند"
+   "id": "3993d9c9cd"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1276,22 +1308,6 @@
     "+"
    ],
    "id": "aa4e20b80a"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM - The National Desk",
-   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPeTJaTjVnMk16MlJJLVdvS3VINnl6TnphMXBxSnJkQlR6bEZVSHJVLVp4Tm1QRkZoWi1VZ2xCYmhlRFNsajNJdENOcHp4UmhWSVNPdTBZVVEtYUpuTFZRSjVxWjg1WWJOMXd0SGRHN3BsOGZrQlpMVlhRYjRjUE0xb0l1OGNiX05KR0c1eFJPd1lFa2VocjRsY2FVVWxWZXl4a0NjTWR4dDdpQTVSS281MDV1UDVfalcxNkpJTVYtUU5HNklUWFhZb19NT0V3cS15b05XOW9UQUhYREE4UVNDRWVGaTdrc0pKUjBZa3pQcHBUOHpGLXlWcnAtQzM1YTI2Y2JkdDRuVG53N1FjQjgzb2JXR3ZBSnJPVlpwakNWcGpHVDBEbU5OdVJqXzRwNkc3a09vMFA4djBLSGJXVks2QU5lZDhZc1FWa1NtWWVVY1hHSDNVYVFNTC1HaHViTjhPVy1rZExGTkJpS1F0RVYwelVR?oc=5",
-   "time": "2026-12-04T18:38:05+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b0e84a2736"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1342,6 +1358,22 @@
    "id": "842bd6bcc5"
   },
   {
+   "src": "GoogleNews·central banks",
+   "title": "Poland's Central Bank Signals Further Gold Purchases! Proposes Reaching 1,000 Tonnes in Gold Reserves by End-2027 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEd1Nm81WmVoQ0lXS2pic3czdjVsSmJ6RE5veHVycUdILV80MTFsVElUcDlOa3N3WjJpUlJBWkVnYWI1OWdTX3FGY3VzczNXY1UyWFdWUEYxZVVhdUFMNjNUY0JNUXRrcHk5MF9mZFJhX0l1TEhmSHhVU3NPeU9CVE9lcHItWXNKUzJMMHdtdGl2YjhUV3ZGM2U2bU1QTmFQYWNlLVluWmFXZkpod3kyb2JZREQ?oc=5",
+   "time": "2026-12-04T18:12:30+00:00",
+   "score": 4,
+   "tags": [
+    "خرید بانک‌های مرکزی",
+    "طلا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "8dfd4f486c"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports - The Press Democrat",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0UtQlJuMXRHVEJNbmxTU0RSSmQ2R3RNMUN3OEVSeklaYjJkdnpMb0ZmZEJjR3hqSEp5RjRaUmVQMHMwaURGdGpYWms0U09ERF8xSXVEZmZxcGlRbnFqZWJvajR3YnIxbkdMNGpwLW4yWWU3Q0c2aVRncXRZc21QZldVVmIxbmZWYXFN?oc=5",
@@ -1372,40 +1404,6 @@
     "+"
    ],
    "id": "a8d7c0a6fb"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Weak Jobs Report and Tech Stock Selloff Send Mortgage Rates Lower - The Truth About Mortgage",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSTJXVkRfVnJlTkp4QjA1Z3FiaEJqNnZjaDNaZ2FZNkEyTHQ0Rlc5U0ZPa2NvTnowNG9SMDRfYXZ5SWJtX0NueFlzRUZOR0JGMlp2a3RrY0o5U3pqUWFoQncya1NpMFpUWHNnY1IwWmNQbDJPdFp0dG5XWTRXcVIteTkzMC11ODUzcXdvVndKU0g1bVEzb2FXcGpNMFNqdnZzeWlqQ1k1VQ?oc=5",
-   "time": "2026-12-04T17:27:52+00:00",
-   "score": 4,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "75f7225a64"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump: New Israeli strikes on Iran could make sense ᐉ News from Fakti.bg - World - Fakti.bg",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclhjTFNCX3k5YWFZdUlucFNDcFVqMzhWUmNnc2pnTEdWdFJNTExLU2VIdmd4Z1BYYjNrdkhfMGZuYkdacEpWRjhSc0Y4REl1bDZYaXdvVnB1V1ZfSzNQdWk1dTVTbW1DSUluYUh3RmxWVldTT0p5VE5xcXA5VjBiM3VGVmZRSXZzZWoxWTFyTUZrUQ?oc=5",
-   "time": "2026-12-04T17:13:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "46717caa0d"
   }
  ],
  "calendar": [
@@ -1629,15 +1627,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (39)",
-  "GoogleNews·geopolitics": "ok (58)",
+  "GoogleNews·banks": "ok (40)",
+  "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (84)",
   "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (2)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
