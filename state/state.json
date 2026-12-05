@@ -17,7 +17,7 @@
   "geram18_short": "متمایل به صعود"
  },
  "move_pct": 1.5,
- "t_periodic": 1796502940.778008,
+ "t_periodic": 1796503498.523961,
  "chart_sent": [
   "2026-11-27:شکست سقف دیروز",
   "2026-11-29:شکست سقف دیروز",
@@ -37,6 +37,8 @@
   "2026-12-04:شکست سقف دیروز"
  ],
  "news_sent": [
+  "1a30920968",
+  "9efd29c49d",
   "49fc9f0887",
   "b522ac7e48",
   "0a3afb155d",
@@ -91,6 +93,7 @@
   "fc63bf4efe",
   "326eb27f46",
   "de13036393",
+  "3ab4d9af2c",
   "ffba61c079",
   "2493d7f42c",
   "b4f173e10f",
@@ -169,6 +172,7 @@
   "e55e3dae8a",
   "64453adcac",
   "3466958799",
+  "dd424d3a0e",
   "1e6df51270",
   "792533485e",
   "2a039f5bcc",
@@ -185,6 +189,7 @@
   "7e3d9a24ed",
   "000c6562a5",
   "cae6af5d07",
+  "a1b4a2d23b",
   "48f2ef98fd",
   "dc97b952fa",
   "579d48095d",
@@ -218,7 +223,6 @@
   "647beee40c",
   "e732fdddb5",
   "001d6d56e5",
-  "c4c8cabb81",
   "b06abecbdb",
   "db56f4058f",
   "01fac62225",
@@ -282,10 +286,6 @@
   "08b5d65ac1",
   "89a9a453ee",
   "1cbbee0f6a",
-  "23c98a191c",
-  "822839344f",
-  "4a02b05371",
-  "386e3eb52e",
   "8d7acaafde",
   "fec2b51afe",
   "98c744c6df",
@@ -423,6 +423,7 @@
   "797b977af7",
   "b94e6d5c5d",
   "1e37cda9e0",
+  "2ecb24192f",
   "51bd47fa81",
   "1cbf8b13d1",
   "65107094e3",
@@ -435,31 +436,15 @@
   "c944c11ec2",
   "ea0ce61f65",
   "0785d842b8",
-  "0f1a58c655",
-  "f3c54b3d76"
+  "0f1a58c655"
  ],
- "t_ai": 1796502860.8517497,
+ "t_ai": 1796503420.2387912,
  "mkt_open": false,
  "pending": {},
  "names": {
   "108115017": "Hamed Kalhor"
  },
  "sent_titles": [
-  [
-   "korea",
-   "south",
-   "china",
-   "factory",
-   "japan",
-   "trump",
-   "without",
-   "warning",
-   "reissues",
-   "aimed",
-   "biggo",
-   "finance",
-   "tariffs"
-  ],
   [
    "free",
    "tariff",
@@ -1227,6 +1212,16 @@
    "world",
    "rkiye",
    "talks"
+  ],
+  [
+   "channel",
+   "from",
+   "crash",
+   "after",
+   "rescued",
+   "pilot",
+   "strait",
+   "hormuz"
   ]
  ],
  "t_digest": 1796418184.2484152,
