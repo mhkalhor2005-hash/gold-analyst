@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:39:52.757960+00:00",
+ "updated": "2026-12-05T13:49:02.457280+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -263,23 +263,23 @@
    "title_fa": "قیمت نفت برنت با افت 4 درصدی به 91.39 دلار در پی حمله 3.3 میلیون بشکه ای موجودی انبارهای آمریکا به هرمز."
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQlpEZHdVXzVuR1VEeUg1aGtwa0cxeUx2ejU0V21hekNXNlBPbnJZeTJndEUtekp2VGhQZ00zalpQZS1SY1FxOUkyQ2xXT1pnWE1hSTRDbFdCWVRiQ1A3d2ozQ2RiUXQzN3NmYnFteFd6U1lJVHF5VGhJbjZNR1dSOTJjWFdESlcxWDFXQjVKN2hGOS0yLXNKeTJRUzc4ZHAyWGd4bXE0RGpYcmNmWEh0OGs3aEpJQm1JQWdfbmZCMWN0akM3bGw0?oc=5",
-   "time": "2026-12-04T20:52:03+00:00",
+   "src": "GoogleNews·gold",
+   "title": "Oil price volatility takes gold for a ride as focus turns to US CPI next. What to watch? - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGxpRkJvOHJfVmFIOXYtb1NrUEdwWGFONkFhYVFadzFoNVFoUHpQSVZOUWhObzVNWWl1M3NtVnhGYmdHYWc2YTBuR1pTeG9ZOUZkNGhpN05oSURNUy1CRUlGZEZuSjUxU1k5UVFPWDZKUU1ORXdrZ3Fqc182UnlqN196d1BVLTRtRnVHTV95ZTFOeUwzVmo5R3dSVXhBYktkZ0l6TFpuNXNLWXcwb01WdU5kcHlqZ3BfR2o4SjN1S0VjNlk?oc=5",
+   "time": "2026-12-04T23:54:08+00:00",
    "score": 6,
    "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
+    "دادهٔ اقتصادی آمریکا",
+    "نفت",
+    "طلا"
    ],
    "dirs": [
-    "+",
-    "+",
+    "?",
+    "?",
     "?"
    ],
-   "id": "6d70087631",
-   "title_fa": "سپاه پاسداران ایران از انفجار یک نفتکش در شرق تنگه هرمز خبر داد"
+   "id": "9c43bb41b8",
+   "title_fa": "نوسانات قیمت نفت باعث می شود تا طلا به سمت قیمت پایین بیاید زیرا در مرحله بعدی تمرکز بر CPI ایالات متحده است. چه چیزی را تماشا کنیم؟"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -794,6 +794,25 @@
    "title_fa": "ائتلاف: حمله حوثی ها به بندر فراسان با موشک بالستیک"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Egypt FM discusses regional de-escalation, US-Iran talks with Iranian, Qatari, Pakistani counterparts - Ahram Online",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSW54WXRXNXM4RWNxcXlBd2xUWUl5NEVWeXRQbkpINjFEWTdXWXhCdXFSMWI2bGxadDR0UUhOa2Rfd3dkd2VVVGt1Ykgtb2ZRZ1JxYWJ6WEZBai02V01FYnBwUDVodXE3T1RFV19TMUpkbTJScktCMUw3YWtVQkk3TVU3R2xLNU5qbUpEd1VEUEN2OHJtSHBSWGN1SjNFQlJCc0FqMWpMN3c5cGVGM1lRTzln?oc=5",
+   "time": "2026-12-05T12:13:54+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "کاهش تنش",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "+"
+   ],
+   "id": "ec9501af85",
+   "title_fa": "وزیر امور خارجه مصر با همتایان ایرانی، قطری و پاکستانی خود درباره کاهش تنش‌های منطقه‌ای و مذاکرات آمریکا و ایران گفتگو کرد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "New details on crash of F-16 fighter jet over the Strait of Hormuz - JC Post",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YOUt4bjRmQVdIT2E0TkdQYVA2alA0R3FjRjZCQ25mTEMxTzgxYmtYeWxBOURnTmFDOGx2dnZqUi04NVJHVWRlR215cWJLYXU4Y3VfY0J2TUI3WGt6RC1VQ1FzX1hoUFRuUkY0ZVFR?oc=5",
@@ -832,7 +851,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Saudi coalition says Houthi missile targeted Red Sea port - Dhaka Tribune",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRDhEaGpDNmtseEdIZ3F5LWlIZHRwRUhGY2VkelZHb3RubTJaOUNweWxjODUyajl5NjlUVjZNU1poYjZZTnhhYmN1MHJxeUlRU3JnVEtoaGk2dkNDYkZLQ3Y0WEZHbzlySEZTSXp6MlVKdnVCbURYamdNbXBHYkh4OUI0NFgzSjZhdWhMZG1MSHZlTmR3VVFHTkR6ZVFXdXltS056VtIBqgFBVV95cUxNQzJLVWNKUUZ4Y2xlM0R2Q0VibUV4R21uMTBLQVhfSC04cTdqUXk3dTZKTGpfWUMtMGZ4TXhNX3hzWnpNR2NYei1qOFhsZFRMaVZUczBBcjNKclVlMGJGQV8xdUFKNkp1NFB2cmR6OEo4NnV5NHJoSW9scV9QcWUxOENLSUlYOC03UGVpaGoyOUU3eTY0Vm1QUHVTRTdkb1o5OTIyQVZ0Vl83UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzJLVWNKUUZ4Y2xlM0R2Q0VibUV4R21uMTBLQVhfSC04cTdqUXk3dTZKTGpfWUMtMGZ4TXhNX3hzWnpNR2NYei1qOFhsZFRMaVZUczBBcjNKclVlMGJGQV8xdUFKNkp1NFB2cmR6OEo4NnV5NHJoSW9scV9QcWUxOENLSUlYOC03UGVpaGoyOUU3eTY0Vm1QUHVTRTdkb1o5OTIyQVZ0Vl83UdIBqgFBVV95cUxNQzJLVWNKUUZ4Y2xlM0R2Q0VibUV4R21uMTBLQVhfSC04cTdqUXk3dTZKTGpfWUMtMGZ4TXhNX3hzWnpNR2NYei1qOFhsZFRMaVZUczBBcjNKclVlMGJGQV8xdUFKNkp1NFB2cmR6OEo4NnV5NHJoSW9scV9QcWUxOENLSUlYOC03UGVpaGoyOUU3eTY0Vm1QUHVTRTdkb1o5OTIyQVZ0Vl83UQ?oc=5",
    "time": "2026-12-05T11:47:02+00:00",
    "score": 4,
    "tags": [
@@ -1081,6 +1100,23 @@
    "title_fa": "ایالات متحده بزرگترین ورشکستگی بانک خود را در 2 سال گذشته تجربه کرد -- سهامی را که به تازگی آن را از دریافت FDIC خریداری کرده است بخرید"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "US trade deal, lower oil prices will aid CAD: Guv - Ahmedabad Mirror",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeWlGMlNpaTJtSFltS3FMSjA1c21XOU9kc014bHEycm1VR0tINlBPTU1xRnQ3ZG5GVXduNnF2QmxXYUNPZnJxeDBlNnprcl9xVi1PZXltUm5tR0hBWFV1S2FmRnRvMld2UHVrbndtUG5lYXRXZEx4OVh3T2Njb29DdEs4VWlUVUNCX0REVEhwdEQ5aE44NFl4eHNUZw?oc=5",
+   "time": "2026-12-05T10:24:04+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "db5b45d7cf",
+   "title_fa": "بانک مرکزی کانادا: توافق تجاری با ایالات متحده و کاهش قیمت نفت به دلار کانادا کمک خواهد کرد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "US F-16 Crashes Near Strait of Hormuz, Pentagon Suspects Iranian Missile - Kyiv Post",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LYlVrRW85SUx5eHhtUTNnLTg4VEJYWm16Ml9wcGNqcXNjMzM2UHNsSjcyaXdHd1JVLVB4akxySzVKblFuSzdKZ3liVQ?oc=5",
@@ -1170,6 +1206,23 @@
    "title_fa": "ائتلاف به رهبری عربستان سعودی پس از اصابت موشک بالستیک حوثی به بندر فراسان قول پاسخ داد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Market reactions after the Federal Reserve's steady interest rates amidst ongoing US-Iran conflict - Cape Argus",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRVl5RHlOdlYxLWtpMUpxSVRPZUU1NGlWd3g1a0YzN2hudFc1NENYblhISy1hWGpiT2RwRnZNVHd4aEpIdXBTbTl2aGNHSWRnTEdmSE9hU1lxUG1HVHplRnpqTXVjMjRaX29rTXRiV2NHWTdjR0NwU19pcFZzbTZFSmpQS3VORmkxM2R6UGRQY1F6MzNneks3OGNSM2JIT3lrdDBhQWRvQ1NZVl9leVEwMjluQVdXZHVuaXc0LXoxc2kyZ0dOMXJEWThCaU0wR3RvalVzZVBjY0d5eGJJRVJkdG5SR3ZicFFncW52OENB?oc=5",
+   "time": "2026-12-05T09:17:34+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "1c092540bb",
+   "title_fa": "واکنش‌های بازار پس از ثابت نگه داشتن نرخ بهره توسط فدرال رزرو در بحبوحه درگیری مداوم ایالات متحده و ایران"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "US F-16 Lost Near the Strait of Hormuz: A Drone Boat Reached the Pilot First - MiGFlug",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmZRVkN4S2F6WDNHZ1kyRVRTcnBBSnFrbTNjRWJsR0p2UGgwdVRNMC1lZkVWVmVtMGs0bXJqakVyeUpZNHJMa1A1OVc0NmlzdU0wV3JPbjBvZHFZdTNxQjFjdFZuSXl1MlB6R0dMTjdHSTlQMjVaSVRQcXRkOUFKR3ZhTGVDUzFRVzdJeUFCR3V1aFZlM1I2Mkp5TmQ3VVNidl9WSUtEVVNjNDhyeG1Ba3RyaXNPY1gzZHZWV213?oc=5",
@@ -1234,8 +1287,7 @@
     "+",
     "+"
    ],
-   "id": "be7ae12424",
-   "title_fa": "ایران مدعی است که کشتی بدون سرنشین آمریکایی را در جریان ماموریت خود در تنگه هرمز توقیف کرده است"
+   "id": "be7ae12424"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1251,8 +1303,7 @@
     "+",
     "+"
    ],
-   "id": "419e642dbc",
-   "title_fa": "ایران مدعی است که کشتی بدون سرنشین آمریکایی را در تنگه هرمز توقیف کرده است"
+   "id": "419e642dbc"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1268,8 +1319,7 @@
     "+",
     "+"
    ],
-   "id": "c659fa6743",
-   "title_fa": "سقوط F-16 آمریکایی در نزدیکی تنگه هرمز ممکن است توسط ایران ساقط شده باشد"
+   "id": "c659fa6743"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1384,56 +1434,6 @@
     "?"
    ],
    "id": "6770c12952"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Iran rejects Pakistan's bid to revive Islamabad talks as Trump wants to make peace after war 'loss'? | Videos - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRW5LeG94Y0hYR1BDNURfS20xZndaYWEtRGpuajVMZUh5YndCLWRwVlRCV0xacWl5cG4tQTVnT3dTSTM0ZHJKQ0tBX3dGVUtyVHo5Ny0tbWRFbXY3aDFhcTQtS2lYNzZEUHk0TVo5LVR0Um5sUG5STUVxMEhmMTEtY1JMb1RlYUpiUl80Qkd3bzBzUm1FNVplTmV5ZGdHM0FjTk9KT2VPbDlwVlU1T1FqYjd4Y3p1bmNNZTJmQXk2UzU0bVlhMzFINDVQVXFRcWF2VGUxVWl2bzlXVldvc09hSS03VlVqV1VkZF9BWTIwQVrSAfABQVVfeXFMUEVuS3hveGNIWEdQQzVEX0ttMWZ3WmFhLURqbmo1TGVIeWJ3Qi1kcFZUQldMWnFpeXBuLUE1Z093U0kzNGRySkNLQV93RlVLclR6OTctLW1kRW12N2gxYXE0LUtpWDc2RFB5NE1aOS1UdFJubFBuUk1FcTBIZjExLWNSTG9UZWFKYlJfNEJHd28wc1JtRTVaZU5leWRnRzNBY05PSk9lT2w5cFZVNU9RamI3eGN6dW5jTWUyZkF5NlM1NG1ZYTMxSDQ1UFVxUXFhdlRlMVVpdm85V1ZXb3NPYUktN1ZValdVZGRfQVkyMEFa?oc=5",
-   "time": "2026-12-05T05:35:02+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "dc39c8d90c"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Houthi drone fired towards Riyadh intercepted over Riyadh, coalition says - Middle East Eye",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTVnUFZ1enRPYlhQbkthakgweHFJZVhRNmk0VWY0UVV2RjBaRlh2ZTViLXpIemNiVGlLZ3Z6YkZkMHdxdjRXSlJpT2dxOXZLS3psaEhzTjhjT2lkWWhMRXFGeTU3RGs3d1JWTTZqS2Zaczdac0RMZ24yZ0N4Vll3OWxaN3FzWl91QlloT0NVR05Pa2F0c2FCM2dIYnpqczJEWDR3eGtMYzk4WURHd0FTLVBGMXhRNWszRGtDb0ZINHRlRFdFcExUaQ?oc=5",
-   "time": "2026-12-05T05:34:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "83c8d1ec5d"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Inflation Erodes Peruvian Paychecks as BBVA Warns Prices Could Top 7% in Early 2027 - Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcjNzUGlhLWRndE0wVVRhNF9LOXM1Y3VibkhtcUN2SWw4MmEySi1KR1N4OTlvY3BUdEUxMEtzLXMxOXlYcVZkbnNYQnE5QkItbkpVSGszeTJfQVlVdm05bEU0bmQ0R05kWDkxRzduZkFkNm9WeU9WdXFGcHdhaWJycENEZGlvZjY5clo0UVpB?oc=5",
-   "time": "2026-12-05T05:15:13+00:00",
-   "score": 4,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "9e86e0386a"
   }
  ],
  "calendar": [
@@ -1658,14 +1658,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (43)",
-  "GoogleNews·geopolitics": "ok (57)",
+  "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (93)",
-  "GoogleNews·trade": "ok (57)",
+  "GoogleNews·Iran nuclear": "ok (96)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (39)",
+  "GoogleNews·dollar": "ok (38)",
   "GoogleNews·فارسی": "ok (2)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
