@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:53:02.321670+00:00",
+ "updated": "2026-12-05T03:01:49.910248+00:00",
  "items": [
   {
    "src": "CNBC·economy",
@@ -34,23 +34,6 @@
    ],
    "id": "c93a714ed6",
    "title_fa": "چگونه یک یارو قاچاقچی عمانی به خط مقدم جنگ ایران در کشتیرانی تبدیل شد"
-  },
-  {
-   "src": "ForexLive",
-   "title": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
-   "link": "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/",
-   "time": "2026-12-04T02:58:12+00:00",
-   "score": 4,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "70805a634d",
-   "title_fa": "با رشد بی قراری بازارها در آستانه گزارش مشاغل ایالات متحده، سهام و طلا سقوط می کنند"
   },
   {
    "src": "Investing·commodities",
@@ -802,18 +785,18 @@
   }
  ],
  "status": {
-  "GoogleNews·gold": "HTTP 503 (0)",
+  "GoogleNews·gold": "HTTP 429 (0)",
   "GoogleNews·Fed": "HTTP 503 (0)",
   "GoogleNews·banks": "HTTP 503 (0)",
   "GoogleNews·geopolitics": "HTTP 503 (0)",
-  "GoogleNews·US data": "HTTP 503 (0)",
+  "GoogleNews·US data": "HTTP 429 (0)",
   "GoogleNews·oil": "HTTP 503 (0)",
   "GoogleNews·Hormuz": "HTTP 503 (0)",
-  "GoogleNews·Iran nuclear": "HTTP 503 (0)",
+  "GoogleNews·Iran nuclear": "HTTP 429 (0)",
   "GoogleNews·trade": "HTTP 503 (0)",
   "GoogleNews·central banks": "HTTP 503 (0)",
-  "GoogleNews·dollar": "HTTP 503 (0)",
-  "GoogleNews·فارسی": "HTTP 503 (0)",
+  "GoogleNews·dollar": "HTTP 429 (0)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
