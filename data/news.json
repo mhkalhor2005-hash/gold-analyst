@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:00:35.845685+00:00",
+ "updated": "2026-12-05T22:09:57.603168+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -66,6 +66,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran claims 5 oil tankers have exploded trying to transit Strait of Hormuz - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR1Jlbm5YNVhtbm9iZzFZTDRTRGpxT2kyVmJrTnc1eWdBWEcyMHZDM0FrX1BNbV9mNVJjWjRWclNZUFZaaXpvbHZoWXg0RnR1NFNXd1k3YnVlZ3gtZ3ZiY3UzOTVlZ0UwQmRoZzQ4TUNSeENObEQ2SFVOWm80RzRfVlR0dDZodE1Ra1FUa3RDZlZuOVVoNS1SWjBMX3VBdVRYWlIwZkwyQ0JLTVc3SnY3UUYwWTNMeUVPaFRBLQ?oc=5",
+   "time": "2026-12-05T21:32:14+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "f2c24039b2",
+   "title_fa": "ایران مدعی است 5 نفتکش در تلاش برای عبور از تنگه هرمز منفجر شده اند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Iran claims 5 oil tankers exploded while trying to transit the Strait of Hormuz - WRTV",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGtwLWV5T1FCbUw2VnV0WDJlbEFPenI4R09mUzNPdHhVMkJuaUt2eGVnZnozbUd4cVZZZDdETEZLdndqNEg0SWtUSjFDdlJVT2laeW5Uc2RKRXN3M20tNVlXT0lKb3FvLWRudDJ6YmRxUW14YVdKOW56Y1hFSHhXNnJxOXBKcVk4TGNQalFQckJldU1XRjRxdVNfWWlJZkk?oc=5",
    "time": "2026-12-05T20:45:00+00:00",
@@ -103,7 +122,7 @@
    "title_fa": "شناگر آمار تلفات جنگ ایران را پس از شنای 9 مایلی در تنگه هرمز اعلام کرد"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWFxR1RFNHRtY1hDd1VLRVA1UldaVW9zbXA2emZIS1pHc3pvWWNDcDNJd3pod3JtSjFDXzdOQ2JqbU5rdVE3U2IxcUFqemhnbXRBZExjYWg0LTJQSVhEZ0Q1cnpwbUVQQzNER3NVdkVmX3d3V1hGYXdjQXNaVUluczhZZ0hNZ1Z4dTExT1Z4bTk0OHV2cjFqd2s0Ykl6NEc1SERvS1I3QXFMNXZWQ2hQWDFNWVdnY0E?oc=5",
    "time": "2026-12-05T19:19:22+00:00",
@@ -1276,8 +1295,7 @@
     "+",
     "+"
    ],
-   "id": "a4ed87d24b",
-   "title_fa": "عراقچی: دکترین هسته ای ایران تغییر نکرده است پایگاه های ایالات متحده در صورت حمله مورد هدف قرار می گیرند"
+   "id": "a4ed87d24b"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1424,22 +1442,6 @@
     "+"
    ],
    "id": "7ea9a24b59"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s foreign minister says nuclear doctrine is being debated — The National - UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmlXVFVNa1d4OHlMS3IzeTJneUhsdmx0TVNkY2dGUGRYZ0ZGV2EtdFFmdUExQ3E4LUl4alhvQzBzcmRhU1FaTXdfOHBRWjNDekQzdDZyNGpNTlJlWjJBQm42SGZpd3dScmwzS0YzVmNmU1d5NldSd0d6cUxKYTJ0cUlVaEstTTB0Qzc5WWY0WlUzX0otNkFjUHo0cnhfWjkwSWZXcEtpS1pzY1E?oc=5",
-   "time": "2026-12-05T15:30:27+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "731833df61"
   }
  ],
  "calendar": [
@@ -1663,7 +1665,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (60)",
-  "GoogleNews·banks": "ok (41)",
+  "GoogleNews·banks": "ok (40)",
   "GoogleNews·geopolitics": "ok (48)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1671,7 +1673,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (58)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (38)",
+  "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (2)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
