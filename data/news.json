@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:45:06.902224+00:00",
+ "updated": "2026-12-05T09:54:24.185721+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -219,25 +219,6 @@
    ],
    "id": "640f4beaae",
    "title_fa": "سقوط F-16 آمریکا در نزدیکی تنگه هرمز، خلبان با قایق پهپاد نجات یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQlpEZHdVXzVuR1VEeUg1aGtwa0cxeUx2ejU0V21hekNXNlBPbnJZeTJndEUtekp2VGhQZ00zalpQZS1SY1FxOUkyQ2xXT1pnWE1hSTRDbFdCWVRiQ1A3d2ozQ2RiUXQzN3NmYnFteFd6U1lJVHF5VGhJbjZNR1dSOTJjWFdESlcxWDFXQjVKN2hGOS0yLXNKeTJRUzc4ZHAyWGd4bXE0RGpYcmNmWEh0OGs3aEpJQm1JQWdfbmZCMWN0akM3bGw0?oc=5",
-   "time": "2026-12-04T20:52:03+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "6d70087631",
-   "title_fa": "سپاه پاسداران ایران از انفجار یک نفتکش در شرق تنگه هرمز خبر داد"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -963,6 +944,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Yet another tanker explodes in east Hormuz as smuggling oil - Mehr News Agency",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUTZuMjVYSFpOZDBxZGNDYS1ncnozNTJEUmlVTEJlc1c1ZmVOYlhEV25KSjRId3NNQWUwYVd5alNIc2ZtUV92czBhVWxoQkJiX2ZLSk1XQld5NTdzeXFjUURtN2Vlc0NPUmxLci12WmxZWHBlN1BWVUs2M3NkbE9id1Q1UXpBNEJKMm0wRzNRMDB3amM1alFhSW1pWQ?oc=5",
+   "time": "2026-12-05T05:00:00+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "68e009dec1",
+   "title_fa": "یک نفتکش دیگر در شرق هرمز به عنوان قاچاق نفت منفجر می شود"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "American pilot rescued near Strait of Hormuz by drone boat - CBS News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWlQRjhEcWlfNXJJd1pSSXgweVI4aXhsWGdhWTk1RXZDczMtQ2RjYjRWdVg0SXdYRGI0N1hSQlIyRHlySDlDMmtJUC1mX0x6NF9OVkpURzREQlNBcE1zM25FamRCYk5rSzZjQ1VTcUpuTmJfSUR2QVcxWWNaS2Y5T3puaTBDSmdfUzd5eVVmeWZzX2N0VEVZTGdndjk?oc=5",
    "time": "2026-12-05T04:59:00+00:00",
@@ -1665,9 +1663,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (87)",
-  "GoogleNews·trade": "ok (52)",
+  "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (2)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
