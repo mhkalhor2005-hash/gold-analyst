@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:46:27.196659+00:00",
+ "updated": "2026-12-05T06:56:03.613982+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -143,6 +143,25 @@
    ],
    "id": "870bf288d9",
    "title_fa": "سقوط F-16 آمریکا در نزدیکی تنگه هرمز پنتاگون گفته است که مظنون است که ایران آن را با موشک ساقط کرده است"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Brent Crude Falls 4% to $91.39 as 3.3 Million Barrel US Inventory Build Counters Hormuz Attacks - HDFC Sky",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONEhtaXlNSjZtOEd6QkwtZWZKNFNfVUVWUFJjREdKQ3lzX1dKX0pESlJua2EyX1J5UTEwWFFJTWFiZUc2WVNXdUFUSFlMaUJqaHVKVVZ0U3plU29NSmlZcy1tcjJMZTU2T0RtMWh6d2s0VVFmSHRtR2VDUFpRT2FZUGx6RXp6Vkg5dzV2MkpFNk1ITHpLSFhVY1AwTFd3UjlCcFhqZFRoRzBFSVo1cmx4QUtFU01oMkNNS0txaUduVm1PTDA?oc=5",
+   "time": "2026-12-05T04:20:03+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "3ff881efa9",
+   "title_fa": "قیمت نفت برنت با افت 4 درصدی به 91.39 دلار در پی حمله 3.3 میلیون بشکه ای موجودی انبارهای آمریکا به هرمز."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -297,44 +316,6 @@
    "title_fa": "ایران مدعی است که سه نفتکش دیگر در هرمز به مین برخورد کرده اند"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran nuclear row: could UN sanctions return? - Yeni Şafak English",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm1fSU41S0RrSVU5S01BNUdGejNJNG1nYUloU25tMkNOUlAyYm5Da0w1NTZCMGQycDYyRDdyZnJKTjUwX2g4VUxNaWkyeGd3QTNyeUtMdXFUY19lSFo2OVlZY2hwWGdnVTlwbDBMWEVaZ2RtOXBOOVlTUExxZDBRejBGdU5jaVZR?oc=5",
-   "time": "2026-12-04T14:11:20+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "5ab476a69f",
-   "title_fa": "مناقشه هسته ای ایران: آیا تحریم های سازمان ملل ممکن است بازگردد؟"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPakhOQVpTYWtsdGhmUU1Lbkl2ZmJwZmJneDVZSlVBNFNKUklnTlg1aU1HbmhiQ2FQcUd4ZnI0ZDdhN3c2bTR4cjZ4cm9LdUtyd1B6QjRYcHV0X0U1NWlDYkpGclpjZFRFUlpiemthdTBWREdYa1ZhaDdBWFZoemY0TXlKTmlWVGdxQjZZemRRN1A2Q2FLT1dmb3E5NkFOdTFZeEVvUTlkcG16M0x4NHkyQ1hzWDJ6QjdmRXREQVpQTHplX1ZXcFBtUEhZZzl1eDAwdGVVRFNSOVA3cDVL?oc=5",
-   "time": "2026-12-04T09:47:34+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "-"
-   ],
-   "id": "c49148226a",
-   "title_fa": "نفت خام با سیگنال‌های جزئی کاهش تنش، کاهش را افزایش می‌دهد، اما ریسک‌های مداوم می‌تواند روند نزولی را محدود نگه دارد."
-  },
-  {
    "src": "GoogleNews·gold",
    "title": "Gold's strange inflation problem: $100 Oil can pressure a safe haven - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmRITVpSZHJBeUt4aTc2NnRQQWoyNnZYMmNoWEw3QTlHWGIwSm50X2VONHJGLUl1Z0F0ZjdwNWYtY3dQcDdrNVJFWmN4dUp4bDVCbm82TnJyUy1xMTRWb0JONnluUlpFeXVlc3h2R0d5LWdVZ2tvTnFrd3hjZWh2dVFFQnc0WkJmSUZINGc2RF8wSk93TnEteEhac0Y1cUJfaWlqZXVibkxkR1hQNThyc2lB?oc=5",
@@ -374,22 +355,22 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump Tariffs 2027: Inflation, Fed Rates & Stock Risks - www.equiti.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3RQTHA1azE5Uk1LWmJtYnpmRlQ0eEJEWnBsS1lYazl2THRsSFdtTVJtT2tGWER6VElya1JFRVhtc0JfZUZhY2VhMUNYaXllTDFEd1gtdkFLWU93X2pqTVM1Wi1BWEltdlY4N1M0ZEoxYzBuTmgtaWp5c3FVZEhnRGM1dEJiNmdLcU9lYjYwRVR2TWpLTFUwQWpZRUp0elJD?oc=5",
-   "time": "2026-12-05T05:51:00+00:00",
+   "title": "Trump again takes credit for India-Pakistan ceasefire, cites 300% tariff threat - The Pioneer",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmwtTTZRVEF5V3cxdDR1WXZOeGpyQUNxN3B3UG85bXFVXy15TVVFdktNeEVIRm8xQW5aUmF4TWxjT2hWM2F6cEhjZ2hqWDVXeHVETGtjTmhjdHpaV2plT0c3dkRHa01ZUThlN3B1S0VZUXpVZnZvWDh3WHhVdjNlbDA5Z18zMmhqcE9lcFhCUndBRjJFZ05oSkdWb3dONlpTMnkyc0c4elI2eVl60gG6AUFVX3lxTE80OHZNWWxZODcxbE1mUjJMNVFpcVc5WmNUNWpyMGFSS081dWhvYkNaczlBVW1GeHFFdjNrajdxV0RyeWFqUkNHRXppQ0pzNm0tQ3F3S3AzanR0YTVDTmlXcDhYZGNOVGFxRUk1aTMtRjJPMlJPbWlNUk9OaDdLdFM0NUViUUxobm11VmJKUHBQeXFIWTdHNnpHQTlCOTBsUHVjaF9PZkdjQk9wS2xlTlM0QmlkU2hFam1OUQ?oc=5",
+   "time": "2026-12-05T06:29:10+00:00",
    "score": 5,
    "tags": [
-    "دادهٔ اقتصادی آمریکا",
+    "کاهش تنش",
     "جنگ تجاری",
     "ترامپ"
    ],
    "dirs": [
-    "?",
+    "-",
     "+",
     "?"
    ],
-   "id": "0d0edff613",
-   "title_fa": "تعرفه های ترامپ 2027: تورم، نرخ های فدرال رزرو و ریسک سهام"
+   "id": "f4d58a543d",
+   "title_fa": "ترامپ بار دیگر اعتبار آتش‌بس هند و پاکستان را برعهده گرفت و به تهدید تعرفه‌های 300 درصدی اشاره کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -428,6 +409,25 @@
    ],
    "id": "375cd0b120",
    "title_fa": "ترامپ در اخطار تعرفه‌ها کره جنوبی را جدا می‌کند: «در آمریکا کارخانه بسازید یا با تعرفه‌های 300 درصدی مواجه شوید»."
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump Tariffs 2027: Inflation, Fed Rates & Stock Risks - www.equiti.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3RQTHA1azE5Uk1LWmJtYnpmRlQ0eEJEWnBsS1lYazl2THRsSFdtTVJtT2tGWER6VElya1JFRVhtc0JfZUZhY2VhMUNYaXllTDFEd1gtdkFLWU93X2pqTVM1Wi1BWEltdlY4N1M0ZEoxYzBuTmgtaWp5c3FVZEhnRGM1dEJiNmdLcU9lYjYwRVR2TWpLTFUwQWpZRUp0elJD?oc=5",
+   "time": "2026-12-05T04:52:39+00:00",
+   "score": 5,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "0d0edff613",
+   "title_fa": "تعرفه های ترامپ 2027: تورم، نرخ های فدرال رزرو و ریسک سهام"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -602,7 +602,7 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the central bank’s policy meeting next week, at which officials are expected to raise interest rates. Read - Facebook",
+   "title": "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the central bank’s policy meeting next week, at which officials are expected to raise interest rates.\n\nRead more: https://nyti.ms/4zZLfRS - Facebook",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDNrdFQxZUgxSmpuV3FiYzdUYXFvc1pmNTY0ckpjRlEwM0RCOTIxX0tOd3E2ck9xS0w0ZWxoeVgzaFVMdU1nTndTY09mUlZTQk5oRmxQNHhCQmRidERtdzJYSUJ4MFUwRkZxTTdIRElFSUttRWxNbjhjNWlWRzc3X090YlpCNmFYazRHdi1HM2RwTjA5YU1ILWdIb2twcTdVX2RfZnFKeEJLd1Z6aEpJQkVHd3l0Vnh2WmdVMVhJbk1mV0lJUlBleG1XcFFudXJCNHJkSQ?oc=5",
    "time": "2026-12-04T12:15:04+00:00",
    "score": 5,
@@ -617,7 +617,7 @@
     "?"
    ],
    "id": "ee873054a7",
-   "title_fa": "نیویورک تایمز. . پرزیدنت ترامپ گفت که کوین ام. وارش، رئیس فدرال رزرو، از او خواست تا پیش از نشست سیاست گذاری بانک مرکزی در هفته آینده، که در آن مقامات انتظار می رود نرخ بهره را افزایش دهند، از قدرت اقتصاد تمجید کند. بخوانید"
+   "title_fa": "نیویورک تایمز. . پرزیدنت ترامپ گفت که کوین ام. وارش، رئیس فدرال رزرو، از او خواست تا پیش از نشست سیاست گذاری بانک مرکزی در هفته آینده، که در آن مقامات انتظار می رود نرخ بهره را افزایش دهند، از قدرت اقتصاد تمجید کند.\n\nبیشتر بخوانید: https://nyti.ms/4zZLfRS"
   },
   {
    "src": "GoogleNews·trade",
@@ -658,6 +658,40 @@
    "title_fa": "ترامپ می گوید وارش، رئیس فدرال رزرو برای تمجید از رشد اقتصادی - ABC News"
   },
   {
+   "src": "GoogleNews·gold",
+   "title": "Gold price over ₹1.30 lakh: How RBI's interest rate hike impacts gold cost; check other factors affecting precious metal - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSGdGZS1LRmx1eUNQRFJ0cllaYXZ0VEc0dWc1M2t0akplOGpBX0xtR3h2cXM3YmZZcy1Sd0xYSlVldVNLN1JLN29FcjFnWTFLV3FZNHNiNWM5T3lWZUo0NWRUMEJiUFkxUWJ2LW51ZGtkOWY4VEk3UlJYS2hHTms0dXhWb21OX3JteHZ4Y2VZaVNSa2FGdkk3LVlVdG55dDJCVkxxZG1sdzZoLWp2RUdLeHQydWVmQVpGQkZpTXdTU3Y2aHNMalVEckVJOHBNajFldFppVDhtZ2RtdHdOVk1NSnpfV0R2V1NiLUFlcnpGa2p5ZXhBQUZtcVo4ckxhWm5Z0gGGAkFVX3lxTE9PY19sbjVEZGZDOFpPU182NnJvTmtHak1qM1h3a1ZfQVhuTG1udWc1ZUVuODlYbU5Caldqdk5ieDdmeWJHVmxaSmJsOWhZR04wYUFfekZCVkRfWTI4R0RPaXlhZkR0amdUOEFfTUZINXYzal9Pbm5QMVZlR2lyU0I0SUNNV2ZNWXctQ3dwSko3MmhmZjVKOVVtTENKTkJZODVHck9yTWtDMDlhNGtHdVYyOWdqMkgxWklaN094aGNRQ2tTdnMyZEY4eF9aQWM2eGVBYUJlTjhaS1dzaGZOMUpWZlljelFvcjFuNVRhamlRbmlOb3dLWkhWa3RULXdLQjFzQnQ5UHc?oc=5",
+   "time": "2026-12-05T06:45:43+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "535d556155",
+   "title_fa": "قیمت طلا بیش از 1.30 روپیه: چگونه افزایش نرخ بهره RBI بر قیمت طلا تأثیر می گذارد. سایر عوامل موثر بر فلز گرانبها را بررسی کنید"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+   "time": "2026-12-05T06:00:09+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "eec38fb2e5",
+   "title_fa": "ارتش آمریکا می گوید که وضعیت خلبان اف 16 آمریکا پس از سرنگونی جنگنده در نزدیکی ایران خوب است"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Houthi drone fired towards Riyadh intercepted over Riyadh, coalition says - Middle East Eye",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTVnUFZ1enRPYlhQbkthakgweHFJZVhRNmk0VWY0UVV2RjBaRlh2ZTViLXpIemNiVGlLZ3Z6YkZkMHdxdjRXSlJpT2dxOXZLS3psaEhzTjhjT2lkWWhMRXFGeTU3RGs3d1JWTTZqS2Zaczdac0RMZ24yZ0N4Vll3OWxaN3FzWl91QlloT0NVR05Pa2F0c2FCM2dIYnpqczJEWDR3eGtMYzk4WURHd0FTLVBGMXhRNWszRGtDb0ZINHRlRFdFcExUaQ?oc=5",
@@ -673,6 +707,25 @@
    ],
    "id": "83c8d1ec5d",
    "title_fa": "ائتلاف می‌گوید هواپیمای بدون سرنشین حوثی به سمت ریاض شلیک کرد، بر فراز ریاض رهگیری شد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Why Trump Is Still Defending The Iran War After A Brutal Midterm Election - ИФЗ РАН",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2k1eUR6bmYwUG44clZmVFg0UE1HcW42UXJwNmlyWDdwM0xBTWtDY0VvSGNBOEhOLW1PTGNQRkFNekdNVW9ubE5XOE50OS14bzdnaUprTk1DRDVrWl9peVFiMDI4UUFlSUNHc0gxVGxrLU82akN0M0dNRkg5eVpFNlJoOHN0UQ?oc=5",
+   "time": "2026-12-05T05:33:32+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "bcec72bf99",
+   "title_fa": "چرا ترامپ پس از یک انتخابات میان دوره ای بی رحمانه همچنان از جنگ ایران دفاع می کند؟"
   },
   {
    "src": "GoogleNews·US data",
@@ -693,23 +746,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-   "time": "2026-12-05T05:02:06+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "eec38fb2e5",
-   "title_fa": "ارتش آمریکا می گوید که وضعیت خلبان اف 16 آمریکا پس از سرنگونی جنگنده در نزدیکی ایران خوب است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "American pilot rescued near Strait of Hormuz by drone boat - CBS News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWlQRjhEcWlfNXJJd1pSSXgweVI4aXhsWGdhWTk1RXZDczMtQ2RjYjRWdVg0SXdYRGI0N1hSQlIyRHlySDlDMmtJUC1mX0x6NF9OVkpURzREQlNBcE1zM25FamRCYk5rSzZjQ1VTcUpuTmJfSUR2QVcxWWNaS2Y5T3puaTBDSmdfUzd5eVVmeWZzX2N0VEVZTGdndjk?oc=5",
    "time": "2026-12-05T04:59:00+00:00",
@@ -726,7 +762,7 @@
    "title_fa": "خلبان آمریکایی در نزدیکی تنگه هرمز با قایق پهپاد نجات یافت"
   },
   {
-   "src": "GoogleNews·central banks",
+   "src": "GoogleNews·gold",
    "title": "Gold prices today, December 5th, are 'plunging'; are bullish speculators waiting for an opportunity? Inconsistent actions by the central banks of Russia, China, and Poland. - Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVWNZdGJDZTdMTGRTOGxXWmtEcU0wWkdBelozT1ZJT0hJSjVYOTB3ZFhMMWx4QkF5VWRtek5UNERWYWRQeDhmNXBxWUdnS1U5aXB0aWpIM2dsaUViaDlNakhwbmlIVUU4ZDdBWkpIMWJGUUhwNTQtQXlxRjJzeW1BY2p0LVBKcnp6ZWQwaDBvRXhFeGlYNkxvZnEtTkF6NEU5SDhMTjNQSGczRllILW5STFV2Y2pGU1p1RUh1X0xOQ1NZcUZoWW1ZN1VVcVZTRVVBLUlYZXZyX1ItcXgxTjhYYnBlZ0FsNlVmVjltbGNuYnF1eFFzRko3SDVuM2JEM00?oc=5",
    "time": "2026-12-05T04:41:11+00:00",
@@ -764,7 +800,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran, US trade accusations over mine threats in Strait of Hormuz - CGTN",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2ttS0otdWhxWnB1czFwYm9hdkMyaFpKUnJPLWo1bzAxc2pDOS1uSU5OYUFoLVQwYnpIb0VOYTJqeW83SWZqdUNkZFk0dEJmZUN5UmFnVWltWWlsQzZjSklZZV9jTDJ1OGdLazNVbjZzc3RyeUUzZWN6NmMxYU5taFpIR1BINk1vSXVfREdsdGQ5amZOeEJaZzZqVUFrUllvS3JsTVlvTWd2YWphX3NRUGdkOUUxOGRENGhxRE1ZYUVXVlNNMzVz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZk0yUnM0Sl9JNWNqc3BUeC1HcmI0eEpVOU8yX21GQWtSdXhQMWV1WkdDU0h5Tk5lakNlR1VDZEo2bzFWNlpEbEpMQWw2OHF3T3ZCTnFPLXpmSjA1dDZZTGdMQTRpVk1RRXhUNGFQQU4teW1MQ29Bc25KMml3OHB2TDEtYWZfb0N2ck95TWVxdVYxUUhDZTljdGpIMElMS3c2QUE5b3BNSkNwMEtCenlybUVvXzU4ZGhBcFRmUg?oc=5",
    "time": "2026-12-05T03:58:40+00:00",
    "score": 4,
    "tags": [
@@ -814,6 +850,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot - WPLG Local 10",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWVJFcllMaHUwSkRrd1kxcjVlM051WmZRYW5CbDU3cFJJRldITE0yT2todmpqd3BNVDJqaDcwNWljTW9aWEJ2SWtVQ2ptcjdUR1YzekZfU3RhRUFPQ1RGY3d2RHZYcnRRbEdlOHZ3YUxTX0gwZ1RETzZnR0lnU192TUJwOGttTVI5M1NVVEFXbWFSc212aTJ5NTA3TDNzY3VkTnpyWVJVbGRfVkxsOThSelA5ZkJrY1dQSzMtSGg3QXZJVThTczJqWjdULVQwcjFwTU15X0pB?oc=5",
+   "time": "2026-12-05T03:25:31+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "00483e1415",
+   "title_fa": "سقوط جنگنده اف 16 بر فراز تنگه هرمز و یک قایق پهپاد به نجات خلبان کمک می کند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Saudi-led coalition says Houthi missile fired towards Riyadh intercepted - Middle East Eye",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcmNVZlRNNVNNRmxUdlFTQktIM2d6Z1ZBbG1RRmY1S3JVTDJ6THEtei11SnE1d1VpT0dTNWFoSGJYdnVvVHF0bjllV3lJNWNrZDc1NHB4d3NzYWlNUjVPTjRlRTZJY05XMHd6TEdGa29kenRWT0VaME1BT25sbjNqcWtkNnVOakFzSTYzUjVOdnNiVHpyaXlMa25vUGZpc1IzSWppb2IzNFQxcWc0dGYtTkM5Q3R0NXZaYzVR?oc=5",
    "time": "2026-12-05T03:20:00+00:00",
@@ -847,23 +900,6 @@
    ],
    "id": "a8cf4ee77e",
    "title_fa": "ترامپ از جنگ ایران با سقوط F-16 دفاع می کند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat - chinadailyhk",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VWGFyTk5xWEppbjFjZUxWWVdkTXEtbDdObG5wVVR4VkplYVFndUl0UVhZSzdGcjlTYXQ4bXc4NTFjZUFibmNpbDZUMGlsQ0U4ZjNoT1BFNmc?oc=5",
-   "time": "2026-12-05T03:11:15+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "01f44edc8d",
-   "title_fa": "سقوط F-16 آمریکا در نزدیکی تنگه هرمز، خلبان با قایق پهپاد نجات یافت"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -923,6 +959,23 @@
    ],
    "id": "513ef78400",
    "title_fa": "ترامپ از تعرفه‌ها برای توسعه TSMC آریزونا با سرمایه‌گذاری 100 میلیارد دلاری شرکت تایوانی سخن می‌گوید."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "U.S. F-16 Crashes Near Strait of Hormuz, Possibly Shot Down by Iran - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3psRVYxSUYwV3VsQXQ4elgwcXZTVkxjdHdQcmd1b28yVEdlUHVYNENYUEhQLW9tTHd4NDl3LW8wcVlfY3hMaS1uNUJzVkNzTUVFdUVhV1BLU1lKNjRVSlRfd3NrcF9hdmI2UC02bHN3dkRJV3BxMlluWXVqNGxTb3hDUTI?oc=5",
+   "time": "2026-12-05T01:29:36+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c6232e5c4f",
+   "title_fa": "سقوط هواپیمای اف 16 آمریکا در نزدیکی تنگه هرمز و احتمالاً توسط ایران سرنگون شده است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1213,23 +1266,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot - WSLS",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRzRsMFhxakVLWW90SVBaTGMyTzRKM051dzVORFFJcVNEdWtHbVdaWjNoSkg5QzBDTnFuSHRmRTFNMjFfd29KSkRxTG92NklYWkhIdjhiRktOV2lzMG1XbTRfQlNnX3UwTmxmS0ZuelNqOXd4RHphaFM2R292TnZTVnlFMkwxZGZHRlBIemRHcFdjUl9fb2YzNFNMS3Y5RWczYy1CWTlndkhzdTdUOXdOcVUwWDVGck5maGRld2Jpb29HUktIWmhTejFUR29OQlZabzUzRw?oc=5",
-   "time": "2026-12-04T23:41:58+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "00483e1415",
-   "title_fa": "سقوط جنگنده اف 16 بر فراز تنگه هرمز و یک قایق پهپاد به نجات خلبان کمک می کند."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "F-16 went down in Strait of Hormuz, pilot rescued by drone boat: Sources - ABC7 Bay Area",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHJYUVlXTnJiWTdXVEJkYWJMYWZkb2N3QkpCZ05HNW5Gck94ME53dmFialZUZ1p6ZVltX0ZSOWoyNmoxNUxWdlRWb1BkRHRkT2VFd0pUWWdDQjdvcXRmWHZnb1RkazNUajdSamhMWW1FQ3laYm42ZHZpcGtEMWkwR2ZKWlFsUGFDenY3TlBRQVR0bUowemkwQW95N1g?oc=5",
    "time": "2026-12-04T23:39:19+00:00",
@@ -1259,8 +1295,7 @@
     "+",
     "+"
    ],
-   "id": "f37ee0a445",
-   "title_fa": "سقوط هواپیمای اف 16 آمریکا بر فراز تنگه هرمز با نجات خلبان توسط قایق پهپاد"
+   "id": "f37ee0a445"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1276,8 +1311,7 @@
     "+",
     "+"
    ],
-   "id": "913790310e",
-   "title_fa": "صدای انفجار مهیبی در ریاض شنیده شد که ائتلاف تحت رهبری عربستان موشک حوثی ها را رهگیری کرد"
+   "id": "913790310e"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1402,38 +1436,6 @@
     "+"
    ],
    "id": "0698feba10"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
-   "time": "2026-12-04T20:25:38+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "f114ce5ccd"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Extends Decline as Glut Outweighs Renewed Mideast Attacks - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1pVeHJOdF91ZHNxYmNtNTkxbm1TckozNndGTVBuSWtsOTNiYWowLXJ5cE9OMlJRV0JTNEJHQWJ6a0c1eWhpaHZtUzZsYlAzU3d4MGtoN3FleFQ0aU9QbWZpdHFiUHpWZHJiOHhuR0hEcm96SGFZV3FRZ29QOW5JSWZFWm13U0ZaQWRYNkpJT0IyQUFHUjBTdHM4R0Q?oc=5",
-   "time": "2026-12-04T20:15:41+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "3e720fb848"
   }
  ],
  "calendar": [
@@ -1658,14 +1660,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (40)",
-  "GoogleNews·geopolitics": "ok (57)",
+  "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (88)",
-  "GoogleNews·trade": "ok (60)",
+  "GoogleNews·Iran nuclear": "ok (84)",
+  "GoogleNews·trade": "ok (63)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (2)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
