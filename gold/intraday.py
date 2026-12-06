@@ -131,7 +131,8 @@ def backtest() -> dict:
                               "gap_filled_3h": round(float(((np.sign(f) == -np.sign(g)) & (np.abs(f) >= np.abs(g))).mean() * 100), 1),
                               "continued_3h": round(float((np.sign(f) == np.sign(g)).mean() * 100), 1)}
     # ---- US jobs-report hour (first Friday, 13:00 UTC bar) vs the same hour on other Fridays
-    fr = X[(X.index.weekday == 4) & (X.index.hour == 13)]
+    ny = X.index.tz_convert("America/New_York")
+    fr = X[(ny.weekday == 4) & (ny.hour == 8)]  # the 08:00-09:00 New York bar contains the 08:30 release
     first = fr[fr.index.day <= 7]; other = fr[fr.index.day > 7]
     if len(first) >= 8 and len(other) >= 8:
         out["nfp_mult"] = round(float(first["ret1"].abs().mean() / other["ret1"].abs().mean()), 2)
