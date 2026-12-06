@@ -36,11 +36,12 @@ def save_state(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-KEYBOARD = {"keyboard": [[{"text": "/now"}, {"text": "/why"}, {"text": "/price"}],
+KEYBOARD = {"keyboard": [[{"text": "/next"}, {"text": "/now"}, {"text": "/why"}, {"text": "/price"}],
                          [{"text": "/news"}, {"text": "/calendar"}, {"text": "/signal"}],
                          [{"text": "/chart"}, {"text": "/ai"}, {"text": "/help"}]],
             "resize_keyboard": True, "is_persistent": True}
-COMMANDS = [("now", "تحلیل لحظه‌ای انس: چرا حرکت کرد، سطوح، بازهٔ ۱ ساعت و فردا"),
+COMMANDS = [("next", "۳ ساعت آینده: بازه، رویدادها، جهت آزموده؛ اگر بازار بسته است: پیش‌بینی گپ بازگشایی"),
+            ("now", "تحلیل لحظه‌ای انس: چرا حرکت کرد، سطوح، بازهٔ ۱ ساعت و فردا"),
             ("why", "چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب)"),
             ("price", "قیمت‌ها، ارزش ذاتی و حباب"),
             ("news", "اخبار مؤثر بر طلا با ترجمه"),
@@ -60,12 +61,26 @@ def setup_commands():
         pass
 
 
-def send(st, text, chat=None, keyboard=False):
+def send(st, text, chat=None, keyboard=False, silent=None):
     if not TOKEN:
         print("[no token]", text); return
+    if silent is None:  # broadcasts between midnight and 07:00 Tehran arrive without sound
+        silent = chat is None and datetime.now(TEHRAN).hour < 7
+    if len(text) > 3900:  # Telegram limit 4096: split on paragraph boundaries
+        parts, cur = [], ""
+        for para in text.split("\n\n"):
+            if cur and len(cur) + len(para) + 2 > 3900:
+                parts.append(cur); cur = para
+            else:
+                cur = cur + "\n\n" + para if cur else para
+        parts.append(cur)
+        for p_ in parts:
+            send(st, p_[:4000], chat, keyboard, silent)
+        return
     for cid in ([chat] if chat else st["chat_ids"]):
         try:
-            body = {"chat_id": cid, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+            body = {"chat_id": cid, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True,
+                    "disable_notification": bool(silent)}
             if keyboard: body["reply_markup"] = KEYBOARD
             requests.post(f"{API}/sendMessage", json=body, timeout=20)
         except requests.RequestException as e:
@@ -255,18 +270,26 @@ def translate(text):
     return _t(text)
 
 
-def news_item_text(i):
+def news_item_text(i, market_open=True):
+    from . import impact
+    from .news import channel, net_dir
     title = re.sub(r"\s+-\s+[^-]{2,40}$", "", i["title"])  # drop " - Publisher"
     pub = i["title"][len(title) + 3:] if len(i["title"]) > len(title) else i["src"]
-    d = next((x for x in i["dirs"] if x in "+-"), None)
-    verdict = {"+": "🟢 احتمالاً مثبت برای طلا", "-": "🔴 احتمالاً منفی برای طلا"}.get(d, "⚪️ اثر بستگی به جزئیات دارد")
+    d = net_dir(i); ch = channel(i)
+    sc = i.get("score", 0)
+    power = "قوی" if sc >= 8 else "متوسط" if sc >= 6 else "ضعیف"
+    icon = {"+": "🟢", "-": "🔴"}.get(d, "⚪️") if sc >= 6 else "⚪️"
+    dtxt = {"+": "اگر بازار جدی بگیرد ← <b>به نفع طلا</b>", "-": "اگر بازار جدی بگیرد ← <b>به ضرر طلا</b>"}.get(d, "جهت اثر به جزئیات بستگی دارد")
     tags = list(dict.fromkeys(i["tags"]))
     main = next((t for t, x in zip(i["tags"], i["dirs"]) if x == d), tags[0] if tags else None)
     reason = REASON.get(main, "")
+    rx = impact.reaction(i, 60) if market_open else None
     return (f"🕒 {fa_time(i.get('time'))}\n"
             f"📰 <b>{html_escape(i.get('title_fa') or translate(title))}</b>\n"
             f"<i>{html_escape(title[:160])}</i>\n"
-            f"{verdict}" + (f" — {reason}" if reason else "") + "\n"
+            f"{icon} مسیر اثر: <b>{ch}</b> · قدرت احتمالی: <b>{power}</b>\n{dtxt}" + (f" — {reason}" if reason else "") + "\n"
+            f"{impact.label(rx, market_open)}\n"
+            f"{impact.history_line(ch)}\n"
             f"🔗 <a href='{i['link']}'>متن اصلی ({html_escape(pub.strip() or i['src'])})</a>")
 
 
@@ -340,6 +363,30 @@ def now_text(snap, a=None):
         return chart_text(a, snap.get("market_open", True) if snap else True, recent_news_fa())
 
 
+def next_open_dt():
+    from zoneinfo import ZoneInfo
+    from datetime import timedelta as td
+    ny = datetime.now(ZoneInfo("America/New_York"))
+    wd, hm = ny.weekday(), ny.hour + ny.minute / 60
+    nxt = ny.replace(hour=18, minute=0, second=0, microsecond=0)
+    if wd == 4 and hm >= 17: nxt += td(days=2)
+    elif wd == 5: nxt += td(days=1)
+    elif hm >= 18: nxt += td(days=1)
+    return nxt.astimezone(TEHRAN)
+
+
+def next_text(snap, a=None):
+    from . import intraday
+    a = a or load_json("chart.json"); nj = load_json("news.json")
+    op = bool(snap and snap.get("market_open"))
+    try:
+        return intraday.outlook3h(snap.get("ons") if snap else None, snap, a, nj.get("items", []), nj.get("calendar", []),
+                                  event_effect, translate, op, snap.get("market_note", "") if snap else "")
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        return now_text(snap, a)
+
+
 def recent_news_fa(minutes=90, n=2):
     """Persian titles of important news from the last N minutes (for 'why did it move')."""
     from datetime import datetime as dt, timezone as tz
@@ -397,13 +444,13 @@ def news_numbers(snap, d):
     return "\n".join(L)
 
 
-def news_item_ai(i, ctx):
+def news_item_ai(i, ctx, market_open=True):
     from .llm import analyze_news
     d = analyze_news(i, ctx)
     if not d:
-        return news_item_text(i)
+        return news_item_text(i, market_open)
     if d.get("is_old") is True:
-        return news_item_text(i) + "\n<i>⚠️ این خبر مرور رویدادی قدیمی‌تر است.</i>"
+        return news_item_text(i, market_open) + "\n<i>⚠️ این خبر مرور رویدادی قدیمی‌تر است.</i>"
     icon = {"مثبت": "🟢", "منفی": "🔴"}.get(d.get("impact"), "⚪️")
     pub = i["title"].rsplit(" - ", 1)[-1] if " - " in i["title"] else i["src"]
     return (f"🕒 {fa_time(i.get('time'))}\n"
@@ -416,10 +463,13 @@ def news_item_ai(i, ctx):
             + ("" if d.get("has_body") else " · <i>تحلیل فقط بر اساس تیتر</i>"))
 
 
-def news_text(nj, n=8, min_score=2):
-    items = [i for i in nj.get("items", []) if i["score"] >= min_score][:n]
-    if not items: return "خبر مهمی در ۲۴ ساعت اخیر پیدا نشد."
-    return "<b>📰 اخبار مؤثر بر طلا (۲۴ ساعت اخیر)</b>\n\n" + "\n\n".join(news_item_text(i) for i in items)
+def news_text(nj, n=6, min_score=4):
+    from . import intraday
+    cl = intraday.cluster_news(nj.get("items", []), datetime.now(timezone.utc) - timedelta(hours=24), min_score, n)
+    if not cl: return "خبر مهمی در ۲۴ ساعت اخیر پیدا نشد."
+    op = bool(load_json("latest.json").get("market_open"))
+    return ("<b>📰 خبرهای مستقل و مهم ۲۴ ساعت اخیر</b> (تکراری‌ها ادغام شده؛ اخبار حاشیه‌ای مثل درگیری‌های منطقه‌ای کم‌اثر حذف شده)\n\n"
+            + "\n\n".join(f"<b>{k + 1}.</b> ({c['n']} منبع) " + news_item_text(c["item"], op) for k, c in enumerate(cl)))
 
 
 def calendar_text(nj, today_only=False):
@@ -527,11 +577,32 @@ def periodic(st, snap, sig):
                     send(st, f"📈 <b>انس: {ev}</b>\n\n" + chart.chart_text(a, snap.get("market_open", True), recent_news_fa()))
             was = st.get("mkt_open")
             st["mkt_open"] = bool(snap.get("market_open"))
+            if st["mkt_open"] and snap.get("ons"):
+                st["last_open_px"] = snap["ons"]
             if was is False and st["mkt_open"]:
-                send(st, "🔔 <b>بازار جهانی انس باز شد</b>\n\n" + chart.chart_text(a, True, recent_news_fa()) + "\n\n" + news_text(load_json("news.json"), 4, 3))
+                gap = ""
+                if st.get("close_px") and snap.get("ons"):
+                    g = snap["ons"] - st["close_px"]
+                    wg = load_json("intraday_calib.json").get("weekend_gap", {})
+                    size = ("کوچک" if abs(g) / st["close_px"] * 100 < wg.get("abs_p50", 0.3) else
+                            "معمولی" if abs(g) / st["close_px"] * 100 < wg.get("abs_p90", 1) else "بزرگ (از ۹۰٪ آخر هفته‌ها بزرگ‌تر)")
+                    gap = f"گپ بازگشایی: <b>{g:+.1f}$</b> ({g / st['close_px'] * 100:+.2f}%) نسبت به بسته شدن قبلی — {size}\n\n"
+                send(st, "🔔 <b>بازار جهانی انس باز شد</b>\n" + gap + next_text(snap, a))
+            if was and not st["mkt_open"]:
+                st["close_px"] = st.get("last_open_px")
+            if not st["mkt_open"] and not st.get("close_px") and snap.get("ons"):
+                st["close_px"] = snap["ons"]  # closed-market price = last close
+            # pre-open briefing ~4h before the weekly open (Sunday night Tehran)
+            if not st["mkt_open"]:
+                from datetime import datetime as _dt
+                no = next_open_dt(); left = (no - _dt.now(TEHRAN)).total_seconds() / 3600
+                key = no.isoformat()
+                if 0 < left <= 4.2 and no.weekday() in (0, 6) and st.get("preopen_sent") != key:
+                    st["preopen_sent"] = key
+                    send(st, next_text(snap, a))
             if st["mkt_open"] and now - st.get("t_digest", 0) >= 3600:
                 st["t_digest"] = now
-                send(st, "⏱ <b>گزارش ساعتی</b>\n\n" + now_text(snap, a))
+                send(st, "⏱ <b>گزارش ساعتی</b>\n\n" + next_text(snap, a))
             # sharp move in the last 15 minutes → instant explanation
             m15 = a.get("chg_15m")
             if st["mkt_open"] and m15 is not None and abs(m15) >= 0.5 and now - st.get("t_sharp", 0) >= 1800:
@@ -543,7 +614,12 @@ def periodic(st, snap, sig):
             items, cal, _ = news.refresh()
             from datetime import datetime as dt, timezone as tz
             sent = st.setdefault("news_sent", [])
-            fresh = [i for i in items if i["score"] >= 4 and i["id"] not in sent and i["time"]
+            try:
+                from . import impact
+                impact.update(items, news.channel, news.net_dir)
+            except Exception as e:
+                print("impact error", e)
+            fresh = [i for i in items if i["score"] >= 6 and i["id"] not in sent and i["time"]
                      and (dt.now(tz.utc) - dt.fromisoformat(i["time"])).total_seconds() < 7200]
             fresh = [i for i in fresh[:6] if news.is_fresh(i, 2)]
             # semantic de-dup: skip if it shares most key words with a story already sent in the last 24h
@@ -561,7 +637,7 @@ def periodic(st, snap, sig):
             for i in fresh[:3]:
                 if not first_run:
                     d = next((x for x in i["dirs"] if x in "+-"), None)
-                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_ai(i, market_ctx(snap, sig)) + "\n\n" + chart_line(snap)
+                    send(st, "🚨 <b>خبر مهم</b>\n" + news_item_ai(i, market_ctx(snap, sig), bool(snap.get("market_open"))) + "\n\n" + chart_line(snap)
                          + "\n" + news_numbers(snap, d))
             st["news_sent"] = (sent + [i["id"] for i in items])[-400:]
         except Exception as e:
@@ -599,6 +675,7 @@ HELP = """<b>🤖 دستیار طلا</b>
 /price — قیمت‌ها، ارزش ذاتی و حباب
 /signal — ارزان یا گران؟ + آمار ۱۲ ساله
 /report — گزارش کامل
+/next — ۳ ساعت آینده: بازه، رویدادها، جهت آزموده (اگر بازار بسته: پیش‌بینی گپ بازگشایی)
 /now — تحلیل کامل لحظه‌ای انس: چرا حرکت کرد، ساختار، سطوح، بازهٔ ۱ ساعت و تا فردا
 /chart — تحلیل نمودار انس و دلیل حرکتش
 /why — چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب از دیروز)
@@ -687,12 +764,14 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
         elif text.startswith("/claude"):
             send(st, "برای تحلیل Claude، در اپ Claude داخل پروژهٔ «طلا» بپرس. تحلیل فوری خود ربات:", cid)
             send(st, now_text(snap), cid)
+        elif text.startswith("/next") or text.startswith("/بعد") or text.startswith("/آینده"):
+            send(st, next_text(snap), cid)
         elif text.startswith("/now") or text.startswith("/الان"):
             send(st, now_text(snap), cid)
         elif text.startswith("/why") or text.startswith("/چرا"):
             arg = text.split()[1] if len(text.split()) > 1 else ""
             send(st, why_iran(snap, int(arg) if arg.isdigit() else None), cid)
-        elif text.startswith("/news"): send(st, news_text(load_json("news.json"), 10), cid)
+        elif text.startswith("/news"): send(st, news_text(load_json("news.json")), cid)
         elif text.startswith("/calendar"): send(st, calendar_text(load_json("news.json")), cid)
         elif text.startswith("/ai"):
             a = load_json("ai_report.json"); send(st, a.get("text", "هنوز تحلیلی ثبت نشده."), cid)

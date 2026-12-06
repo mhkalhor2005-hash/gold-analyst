@@ -7,6 +7,7 @@ now_report() builds the live Persian report used by /now, the hourly digest and 
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timezone, timedelta
 
 import numpy as np
@@ -102,6 +103,38 @@ def backtest() -> dict:
     out["cov1h"] = {"68": round(float((X.fwd1[mm].abs() <= Z68 * nxt_sig[mm]).mean() * 100), 1),
                     "90": round(float((X.fwd1[mm].abs() <= Z90 * nxt_sig[mm]).mean() * 100), 1), "n": int(mm.sum())}
     out["regime_now"] = float(norm.iloc[-1]) if norm.notna().any() else 1.0
+    # ---- 3-hour band: seasonal sigma of the next 3 hours combined, times the regime; coverage measured
+    c = h["Close"]
+    fwd3 = np.log(c.shift(-3) / c).reindex(X.index)
+    hs = rec.groupby("hour")["ret1"].std()
+    s3 = np.sqrt(sum(((X.index + pd.Timedelta(hours=k)).hour.map(hs).values) ** 2 for k in (1, 2, 3)))
+    s3 = pd.Series(s3, index=X.index) * norm.clip(0.5, 3)
+    m3 = test & s3.notna() & fwd3.notna()
+    out["cov3h"] = {"68": round(float((fwd3[m3].abs() <= Z68 * s3[m3]).mean() * 100), 1),
+                    "90": round(float((fwd3[m3].abs() <= Z90 * s3[m3]).mean() * 100), 1), "n": int(m3.sum())}
+    # ---- weekend gap: last bar before a >30h break vs first bar after it, and the first 3 hours after the open
+    gaps = []
+    idx = h.index
+    for k in range(1, len(idx)):
+        if (idx[k] - idx[k - 1]) > pd.Timedelta(hours=30):
+            g = float(np.log(h.Open.iloc[k] / h.Close.iloc[k - 1]))
+            f3 = float(np.log(h.Close.iloc[min(k + 2, len(h) - 1)] / h.Open.iloc[k]))
+            gaps.append((g, f3))
+    if gaps:
+        g = np.array([x[0] for x in gaps]); f = np.array([x[1] for x in gaps])
+        out["weekend_gap"] = {"n": len(g), "abs_p50": round(float(np.percentile(np.abs(g), 50) * 100), 3),
+                              "abs_p80": round(float(np.percentile(np.abs(g), 80) * 100), 3),
+                              "abs_p90": round(float(np.percentile(np.abs(g), 90) * 100), 3),
+                              "up_share": round(float((g > 0).mean() * 100), 1),
+                              "first3h_abs_p50": round(float(np.percentile(np.abs(f), 50) * 100), 3),
+                              "first3h_abs_p90": round(float(np.percentile(np.abs(f), 90) * 100), 3),
+                              "gap_filled_3h": round(float(((np.sign(f) == -np.sign(g)) & (np.abs(f) >= np.abs(g))).mean() * 100), 1),
+                              "continued_3h": round(float((np.sign(f) == np.sign(g)).mean() * 100), 1)}
+    # ---- US jobs-report hour (first Friday, 13:00 UTC bar) vs the same hour on other Fridays
+    fr = X[(X.index.weekday == 4) & (X.index.hour == 13)]
+    first = fr[fr.index.day <= 7]; other = fr[fr.index.day > 7]
+    if len(first) >= 8 and len(other) >= 8:
+        out["nfp_mult"] = round(float(first["ret1"].abs().mean() / other["ret1"].abs().mean()), 2)
     # ---- directional cues: tested on next 1h and next 4h, vs base rate
     cues = {
         "روند ۱ساعته و ۴ساعته هم‌جهت صعودی": (X.tr1h > 0) & (X.tr4h > 0),
@@ -277,4 +310,195 @@ def now_report(spot: float | None, snap: dict | None, chart: dict, news_items: l
             soon.append(f"{day} {t:%H:%M} {e.get('title')}")
     if soon:
         L += ["", "⏰ <b>رویدادهای ۲۴ ساعت آینده:</b> " + " · ".join(soon[:5])]
+    return "\n".join(L)
+
+
+# ------------------------------------------------------------------ 2-3 hour outlook
+STOP = {"says", "said", "report", "reports", "reported", "strait", "iran", "irans", "iranian", "oil", "over", "after", "with", "from",
+        "amid", "into", "that", "this", "will", "news", "update", "live", "says", "claims", "claim", "near", "east", "west", "their", "the", "and", "for", "are", "has", "its", "was", "how", "why", "what"}
+
+
+def _keys(title):
+    title = re.sub(r"\s+-\s+[^-]{2,60}$", "", title)  # publisher names are noise
+    w = {x[:-1] if x.endswith("s") and len(x) > 4 else x for x in re.findall(r"[a-z0-9]{3,}", title.lower())}
+    w |= {"five"} if re.search(r"\b(5|five)\b", title.lower()) else set()
+    return w - STOP
+
+
+def cluster_news(items, since_utc, min_score=5, k=4):
+    """Independent stories since a time: near-duplicate headlines (same channel, shared key words) collapsed,
+    with how many outlets carried each."""
+    from .news import channel
+    out = []
+    for i in sorted(items, key=lambda x: x.get("time") or ""):
+        if i.get("score", 0) < min_score or not i.get("time"): continue
+        if datetime.fromisoformat(i["time"]) < since_utc: continue
+        w, ch = _keys(i["title"]), channel(i)
+        for c in out:
+            ov = len(w & c["w"])
+            if (c["ch"] == ch and ov >= max(2, 0.34 * min(len(w), len(c["w"])))) or ov >= max(3, 0.5 * min(len(w), len(c["w"]))):
+                c["n"] += 1; c["w"] |= w
+                if (i["score"], i["time"]) > (c["item"]["score"], c["item"]["time"]): c["item"] = i
+                break
+        else:
+            out.append({"item": i, "n": 1, "w": w, "ch": ch})
+    out.sort(key=lambda c: (c["item"]["score"], c["n"]), reverse=True)
+    return out[:k]
+
+
+def _toman_per_10(snap):
+    return 10 * snap["dollar"] / 31.1035 * 0.75 / 10 if snap and snap.get("dollar") else None
+
+
+def outlook3h(spot, snap, chart, news_items, calendar, event_effect, translate=lambda x: x, market_open=True,
+              next_open_note="") -> str:
+    from . import impact
+    from .news import channel, net_dir
+    cal = json.loads(CALIB.read_text(encoding="utf-8")) if CALIB.exists() else {}
+    now_utc = pd.Timestamp.now(tz="UTC")
+    tnow = datetime.now(TEHRAN)
+    last = float(spot or chart.get("last") or 0)
+    per10 = _toman_per_10(snap)
+    st_all = impact.stats()
+
+    def news_lines(clusters, closed):
+        L = []
+        sp = impact._spot()
+        for c in clusters:
+            i = c["item"]; d = net_dir(i); ch = channel(i)
+            t = re.sub(r"\s+-\s+[^-]{2,40}$", "", i["title"])
+            fa = i.get("title_fa") or translate(t)
+            dtxt = {"+": "اگر اثر کند: به نفع طلا", "-": "اگر اثر کند: به ضرر طلا"}.get(d, "جهت اثر نامشخص")
+            ln = f"• {fa[:110]} <i>({c['n']} منبع · {ch} · {dtxt})</i>"
+            rx = None if closed else impact.reaction(i, 60, sp)
+            if rx and rx["z"] is not None:
+                ln += f"\n   ↳ واکنش واقعی: {rx['usd']:+.0f}$ ({abs(rx['z']):.1f}× نوسان عادی{' — بی‌اهمیت از نظر بازار' if abs(rx['z']) < 1 else ''})"
+            d0 = st_all.get(ch)
+            if d0 and d0["n"] >= 6:
+                ln += f"\n   ↳ سابقهٔ این نوع خبر: میانگین {d0['az']:.1f}× نوسان عادی ({d0['n']} مورد)"
+            L.append(ln)
+        return L
+
+    if not market_open:
+        wg = cal.get("weekend_gap", {})
+        L = [f"🔭 <b>پیش‌بینی بازگشایی انس</b> · {tnow:%H:%M} تهران",
+             f"آخرین قیمت (پایان جمعه): <b>${last:,.1f}</b>",
+             f"بازار {next_open_note}" if next_open_note else ""]
+        if wg:
+            L += ["", f"<b>📏 گپ بازگشایی در ۲ سال گذشته</b> ({wg['n']} آخر هفته):",
+                  f"• نصف آخر هفته‌ها گپ کمتر از ±${last * wg['abs_p50'] / 100:,.0f} بوده؛ ۹۰٪ کمتر از ±${last * wg['abs_p90'] / 100:,.0f}",
+                  f"• {wg['up_share']:.0f}% گپ‌ها رو به بالا بوده (یعنی جهت گپ تقریباً شیر یا خط است)",
+                  f"• ۳ ساعت اول بعد از بازگشایی: حرکت معمول ±${last * wg['first3h_abs_p50'] / 100:,.0f}، در ۹۰٪ موارد کمتر از ±${last * wg['first3h_abs_p90'] / 100:,.0f}",
+                  f"• بعد از گپ، در {wg['continued_3h']:.0f}% موارد قیمت در ۳ ساعت اول در جهت گپ ادامه داده و در {wg['gap_filled_3h']:.0f}% موارد کل گپ را پس داده"]
+        since = datetime.now(timezone.utc) - timedelta(hours=60)
+        cl = cluster_news(news_items, since, 6, 5)
+        if cl:
+            ups = sum(1 for c in cl if net_dir(c["item"]) == "+"); dns = sum(1 for c in cl if net_dir(c["item"]) == "-")
+            L += ["", "<b>📰 اخبار مهم آخر هفته که می‌تواند گپ بسازد:</b>"] + news_lines(cl, True)
+            L.append(f"<i>جمع اخبار: {ups} مورد به نفع طلا، {dns} مورد به ضرر طلا. "
+                     "این که اخبار آخر هفته جهت گپ را درست پیش‌بینی کند هنوز آزموده نشده؛ ربات از این هفته واکنش‌ها را ثبت می‌کند.</i>")
+        else:
+            L += ["", "📰 خبر مهم و مستقلی در آخر هفته نبوده ← احتمال گپ بزرگ کمتر از معمول."]
+        soon = []
+        for e in calendar:
+            try: t = datetime.fromisoformat(e["date"]).astimezone(TEHRAN)
+            except Exception: continue
+            eff = event_effect(e)
+            if eff and timedelta(0) < t - tnow <= timedelta(hours=48):
+                soon.append(f"• {'امروز' if t.date() == tnow.date() else 'فردا' if (t.date() - tnow.date()).days == 1 else 'پس‌فردا'} {t:%H:%M} — {e.get('title')}: {eff.split('.')[0]}")
+        if soon:
+            L += ["", "<b>⏰ رویدادهای مهم بعد از بازگشایی:</b>"] + soon[:5]
+        if per10:
+            L += ["", f"🇮🇷 هر ۱۰ دلار تغییر انس ≈ {per10:,.0f} تومان در هر گرم طلای ۱۸؛ "
+                      f"یعنی گپ معمول (±${last * wg.get('abs_p50', 0.3) / 100:,.0f}) ≈ ±{per10 * last * wg.get('abs_p50', 0.3) / 1000:,.0f} تومان در هر گرم."]
+        return "\n".join(x for x in L if x is not None)
+
+    # ---------- market open: next 3 hours
+    h1 = [(now_utc + pd.Timedelta(hours=k)).hour for k in (1, 2, 3)]
+    sbh = cal.get("sigma_by_hour", {})
+    sig = [float(sbh.get(str(x)) or sbh.get(x) or 0) for x in h1]
+    med = float(np.median([float(v) for v in sbh.values()])) if sbh else 0
+    reg = max(0.5, min(3, cal.get("regime_now", 1.0)))
+    s3 = float(np.sqrt(sum(x * x for x in sig))) * reg
+    end = tnow + timedelta(hours=3)
+    L = [f"🔭 <b>۳ ساعت آینده انس</b> ({tnow:%H:%M} تا {end:%H:%M} تهران)",
+         f"الان: <b>${last:,.1f}</b>" + (f" · ۱ ساعت اخیر {chart['chg_1h']:+.2f}%" if chart.get("chg_1h") is not None else "")
+         + f" · امروز {chart.get('chg_day', 0):+.2f}%"]
+    # what is coming: sessions + volatility of each hour
+    opens = {7: "شروع لندن", 12: "شروع هم‌پوشانی لندن و نیویورک", 13: "زمان انتشار بیشتر داده‌های آمریکا", 14: "باز شدن بورس نیویورک", 21: "پایان نیویورک"}
+    hrs = []
+    for k, (hh, sg_) in enumerate(zip(h1, sig)):
+        tt = (now_utc + pd.Timedelta(hours=k)).tz_convert(TEHRAN)
+        tag = "پرنوسان" if med and sg_ > 1.3 * med else "آرام" if med and sg_ < 0.8 * med else "عادی"
+        ev = opens.get((now_utc + pd.Timedelta(hours=k)).hour)
+        hrs.append(f"{tt:%H}:00 {tag}" + (f" ({ev})" if ev else ""))
+    L += ["", "<b>⏳ ساعت‌های پیش رو:</b> " + " ← ".join(hrs)]
+    evs, strong = [], False
+    for e in calendar:
+        try: t = datetime.fromisoformat(e["date"]).astimezone(TEHRAN)
+        except Exception: continue
+        eff = event_effect(e)
+        if eff and timedelta(0) < t - tnow <= timedelta(hours=3):
+            strong |= eff.startswith("🔴")
+            evs.append(f"• {t:%H:%M} {e.get('title')}" + (f" (پیش‌بینی {e.get('forecast')}، قبلی {e.get('previous')})" if e.get("forecast") else "") + f"\n   {eff}")
+    if evs:
+        L += ["<b>⏰ رویداد در این ۳ ساعت:</b>"] + evs
+        if strong:
+            m = cal.get("nfp_mult")
+            L.append(f"<i>⚠️ در ساعت انتشار داده‌های مهم، حرکت انس چند برابر حالت عادی می‌شود"
+                     + (f" (مثلاً ساعت گزارش اشتغال در ۲ سال اخیر به‌طور میانگین {m}× ساعت مشابه روزهای دیگر)" if m else "")
+                     + "؛ بازهٔ زیر را حداقل در نظر بگیر و تا انتشار عدد، تصمیم عجولانه نگیر.</i>")
+    else:
+        L.append("• رویداد اقتصادی مهمی در این ۳ ساعت نیست.")
+    # range
+    c3 = cal.get("cov3h", {})
+    L += ["", "<b>📏 بازهٔ محتمل ۳ ساعت آینده:</b>",
+          f"• ۶۸٪ احتمال: ${last * np.exp(-Z68 * s3):,.0f} تا ${last * np.exp(Z68 * s3):,.0f} (±${last * Z68 * s3:,.0f})",
+          f"• ۹۰٪ احتمال: ${last * np.exp(-Z90 * s3):,.0f} تا ${last * np.exp(Z90 * s3):,.0f}"
+          + (f" — دقت آزموده در یک سال: {c3.get('90')}% داخل بازه" if c3 else "")]
+    if per10:
+        L.append(f"🇮🇷 یعنی طلای ۱۸ از این بابت حدود ±{per10 * last * Z68 * s3 / 10:,.0f} تومان در هر گرم (۶۸٪)، با فرض دلار ثابت")
+    # levels inside / near the band
+    lv = [chart.get(k) for k in ("S2", "S1", "pivot", "R1", "R2", "prev_high", "prev_low", "today_high", "today_low")]
+    lv += [round(last / 25) * 25 + k * 25 for k in (-2, -1, 1, 2)]
+    lv = sorted({round(float(x), 0) for x in lv if x})
+    up = [x for x in lv if last * 1.0008 < x <= last * np.exp(Z90 * s3) * 1.002][:2]
+    dn = [x for x in lv if last * np.exp(-Z90 * s3) * 0.998 <= x < last * 0.9992][::-1][:2]
+    if up or dn:
+        L.append("🎯 سطوح داخل این بازه: " + " · ".join([f"مقاومت ${x:,.0f}" for x in up] + [f"حمایت ${x:,.0f}" for x in dn]))
+    # direction: drivers, news, tested cues
+    from .chart import why_text
+    L += ["", why_text(chart, [])]
+    cl = cluster_news(news_items, datetime.now(timezone.utc) - timedelta(hours=4), 5, 3)
+    if cl:
+        L += ["<b>📰 اخبار مؤثر ۴ ساعت اخیر و واکنش واقعی بازار به آن‌ها:</b>"] + news_lines(cl, False)
+    h = _hist("30d", "1h")
+    basis = chart.get("basis", 0.0) or 0.0
+    h[["Open", "High", "Low", "Close"]] = h[["Open", "High", "Low", "Close"]] - basis
+    h.iloc[-1, h.columns.get_loc("Close")] = last
+    xr = _features(h).iloc[-1]
+    vw = float(xr.vwap) if pd.notna(xr.vwap) else None
+    sess = session_of(now_utc)
+    now_cues = {"روند ۱ساعته و ۴ساعته هم‌جهت صعودی": xr.tr1h > 0 and xr.tr4h > 0,
+                "روند ۱ساعته و ۴ساعته هم‌جهت نزولی": xr.tr1h < 0 and xr.tr4h < 0,
+                "بالای VWAP روز": vw is not None and last > vw, "زیر VWAP روز": vw is not None and last < vw,
+                "شکست سقف رنج آسیا": sess != "asia" and pd.notna(xr.asia_hi) and last > xr.asia_hi,
+                "شکست کف رنج آسیا": sess != "asia" and pd.notna(xr.asia_lo) and last < xr.asia_lo,
+                "RSI یک‌ساعته بالای ۷۰": xr.rsi1h > 70, "RSI یک‌ساعته زیر ۳۰": xr.rsi1h < 30,
+                "رشد ۳ ساعت اخیر بیش از ۰٫۵٪": xr.mom3 > 0.005, "افت ۳ ساعت اخیر بیش از ۰٫۵٪": xr.mom3 < -0.005}
+    edges = []
+    for name, on in now_cues.items():
+        r = cal.get("cues", {}).get(name, {}).get("fwd4") if on else None
+        if r and r["stable"]: edges.append((name, r))
+    L += ["", "<b>🧭 جهت ۳ ساعت آینده:</b>"]
+    if edges:
+        for name, r in edges:
+            L.append(f"• {name}: در ۲ سال گذشته {r['up']}% مواقع ۴ ساعت بعد بالاتر بوده (حالت عادی {r['base']}%)")
+        net = sum(r["edge"] for _, r in edges)
+        p_up = 50 + net
+        L.append(f"👈 <b>احتمال آماری بالاتر بودن قیمت تا ۳-۴ ساعت دیگر: حدود {p_up:.0f}%</b> (مزیت کوچک ولی آزموده)")
+    else:
+        L.append("👈 <b>هیچ الگوی آزموده‌ای الان فعال نیست ← احتمال بالا یا پایین رفتن ~۵۰/۵۰.</b> "
+                 "در این حالت تنها چیز قابل اتکا بازه و سطوح بالاست، نه جهت.")
+    L.append("<i>احتمال است نه قطعیت؛ تصمیم با خودتان.</i>")
     return "\n".join(L)

@@ -29,6 +29,7 @@ FEEDS = {
     "GoogleNews·central banks": GN + "%22central+bank%22+gold+OR+BRICS+OR+dedollarization+OR+PBOC+gold+when:3d",
     "GoogleNews·dollar": GN + "%22dollar+index%22+OR+%22Treasury+yields%22+OR+%22US+debt%22+when:1d",
     "GoogleNews·فارسی": GNFA + "%D8%B7%D9%84%D8%A7+OR+%D8%AF%D9%84%D8%A7%D8%B1+OR+%D8%B3%DA%A9%D9%87+OR+%D8%A8%D8%A7%D9%86%DA%A9+%D9%85%D8%B1%DA%A9%D8%B2%DB%8C+when:1d",
+    "GoogleNews·gold desks": GN + "gold+OR+XAU+site:kitco.com+OR+site:fxstreet.com+OR+site:reuters.com+OR+site:bloomberg.com+when:1d",
     "ForexLive": "https://www.forexlive.com/feed/news",
     "Investing·commodities": "https://www.investing.com/rss/news_11.rss",
     "Investing·economy": "https://www.investing.com/rss/news_14.rss",
@@ -45,11 +46,11 @@ RULES = [
     (r"\b(rate cut|cuts rates|dovish|easing|pause)\b", 2, "+", "سیاست پولی انبساطی"),
     (r"\b(rate hike|raises rates|hawkish|tightening)\b", 2, "-", "سیاست پولی انقباضی"),
     (r"\b(powell|fomc|federal reserve|fed (chair|minutes|decision|governor)|fed's)\b", 2, "?", "فدرال رزرو"),
-    (r"\b(cpi\b(?! \|)|inflation|pce|nonfarm|payrolls|jobs report|unemployment|gdp|retail sales|jobless claims)\b", 2, "?", "دادهٔ اقتصادی آمریکا"),
+    (r"\b(nonfarm|non-farm|payrolls|jobs report|jobless claims|pce|u\.?s\.? (cpi|inflation|gdp|retail sales|unemployment)|(cpi|inflation|gdp|retail sales|unemployment)\b.{0,40}\b(u\.?s\.?|america|fed))\b", 2, "?", "دادهٔ اقتصادی آمریکا"),
     (r"\b(war|missile|airstrike|strikes? on|attack|invasion|escalat|drone|bombing|troops|military)\w*", 2, "+", "ژئوپلیتیک"),
     (r"\b(ceasefire|peace (deal|talks|agreement)|truce|de-escalat)\w*", 2, "-", "کاهش تنش"),
     (r"\b(iran|israel|tehran|gaza|lebanon|hezbollah)\b", 2, "+", "ایران/خاورمیانه"),
-    (r"\b(hormuz|red sea|houthi|persian gulf|gulf of oman|bab el-mandeb)\w*", 2, "+", "تنگهٔ هرمز/کشتیرانی"),
+    (r"\b(hormuz|persian gulf|gulf of oman|bab el-mandeb|red sea shipping)\w*", 2, "+", "تنگهٔ هرمز/کشتیرانی"),
     (r"\b(nuclear|iaea|enrichment|snapback)\b", 2, "+", "پروندهٔ هسته‌ای"),
     (r"\b(sanction)\w*", 2, "+", "تحریم"),
     (r"\b(oil|crude|brent|wti|opec)\b", 2, "?", "نفت"),
@@ -63,7 +64,7 @@ RULES = [
     (r"\b(dollar (rall|surge|jump|strength|gains)|dxy|dollar index)\w*", 1, "-", "دلار جهانی"),
     (r"\b(dollar (slump|falls|weak|drops|slides))\w*", 1, "+", "ضعف دلار"),
     (r"\b(treasury yields?|bond yields?|10-year|real yields?)\b", 1, "?", "بازده اوراق"),
-    (r"\b(gold|bullion|xau|precious metals?|safe[- ]haven)\b", 2, "?", "طلا"),
+    (r"\b(gold|bullion|xau|precious metals?|safe[- ]haven)\b", 1, "?", "طلا"),
     (r"\b(gold etf|spdr|gld)\b", 1, "?", "صندوق‌های طلا"),
     (r"\b(recession|default|crisis|crash|selloff|sell-off|panic|turmoil)\b", 2, "+", "ریسک بحران"),
     (r"\b(shutdown|debt ceiling|downgrade|deficit)\b", 1, "+", "ریسک مالی/سیاسی آمریکا"),
@@ -133,7 +134,56 @@ def score(title):
         s = max(s, 4)  # Iran war/peace/sanctions move both the ounce and Tehran's dollar
     if re.search(r"\b(poll|survey|opinion|op-ed|explainer|podcast|how to|what to know|quiz|horoscope)\b", t):
         s -= 2
+    # ---- v2 relevance: boosts for direct shocks first, then caps (caps always win)
+    core_ship = re.search(r"\b(hormuz|tankers?|shipping|oil (field|facilit|terminal|export|infrastructure)|aramco|abqaiq|refiner)\w*", t)
+    direct = re.search(r"\b(iran\w*|tehran|irgc|u\.?s\.? (strike|military|navy|forces)|pentagon)\b", t)
+    if "تنگهٔ هرمز/کشتیرانی" in tags and re.search(r"\b(clos(ed|ure|es)|block|mine[sd]?|seiz|explo|sink|struck|hit|attack|halt)\w*", t):
+        s = max(s, 6)
+    if "تنگهٔ هرمز/کشتیرانی" in tags and re.search(r"\b(reopen|resum|transits? (rise|resume)|deal)\w*", t):
+        s = max(s, 6)
+    if re.search(r"\b(fed|fomc|powell|warsh|federal reserve)\b.{0,40}\b(cut|cuts|raised|raises|hiked|hikes|holds|held|keeps|kept|leaves|left)\b.{0,20}\b(rates?|interest)", t):
+        s = max(s, 6)
+    if re.search(r"\b(payrolls|nonfarm|jobs report|cpi|pce)\b.{0,40}\b(beat|miss|surge|jump|slow|cool|hot|rise[sn]?|rose|fell|fall|unexpected)\w*", t):
+        s = max(s, 6)
+    if "بحران بانکی" in tags:
+        s = max(s, 7)
+    if re.search(r"\b(houthis?|yemen\w*|saudi|riyadh|gaza|hamas|hezbollah|lebanon|syria|sudan|somalia|libya)\b", t) and not core_ship and not direct:
+        s = min(s, 2); tags.append("درگیری منطقه‌ای (کم‌اثر بر انس)"); dirs.append("?")
+    if re.search(r"(₹|\brs\.? ?\d|\b(india|indian|rbi|sitharaman|rupee|lakh|crore|dalal|sensex|nifty|fii|pakistan|nigeria|philippines?|malaysia|kerala|mumbai|vietnam|sri lanka)\b)", t):
+        s = min(s, 2)  # other countries' local markets say nothing about the ounce
+    if re.search(r"\b(crypto|bitcoin|binance)\b", t):
+        s = min(s, 2)
+    if re.search(r"\b(week ahead|this week|preview|what to watch|what to expect|key (events|factors)|outlook|explained|analysis|forecast|prediction|expected to|could|may)\b", t):
+        s = min(s, 3)  # previews and speculation: the calendar covers the event itself
+    if re.search(r"\biran\w*\b.*\b(inflation|food|prices|rial|economy|economic crisis|protest|wages|poverty)\b", t) and not core_ship:
+        s = min(s, 3); tags.append("اقتصاد داخلی ایران"); dirs.append("?")
+    if set(tags) <= {"طلا", "صندوق‌های طلا", "ریسک بحران", "ترامپ", "چین/شرق آسیا", "روسیه/اوکراین"}:
+        s = min(s, 3)  # 'gold rose/fell' reports describe a move, they don't cause it
     return s, tags, dirs
+
+
+# channel = the economic route by which a story can move the ounce (used for learning measured reactions)
+CHANNELS = [("بحران بانکی", "بحران بانکی"), ("سیاست پولی انقباضی", "فدرال رزرو و نرخ بهره"), ("سیاست پولی انبساطی", "فدرال رزرو و نرخ بهره"),
+            ("فدرال رزرو", "فدرال رزرو و نرخ بهره"), ("دادهٔ اقتصادی آمریکا", "دادهٔ اقتصادی آمریکا"),
+            ("تنگهٔ هرمز/کشتیرانی", "هرمز و عرضهٔ نفت"), ("کاهش تنش", "جنگ/صلح ایران و آمریکا"), ("ایران/خاورمیانه", "جنگ/صلح ایران و آمریکا"),
+            ("پروندهٔ هسته‌ای", "جنگ/صلح ایران و آمریکا"), ("خرید بانک‌های مرکزی", "خرید بانک‌های مرکزی"),
+            ("جنگ تجاری", "تعرفه و جنگ تجاری"), ("نفت", "قیمت نفت"), ("دلار جهانی", "دلار و بازده اوراق"), ("ضعف دلار", "دلار و بازده اوراق"),
+            ("بازده اوراق", "دلار و بازده اوراق"), ("روسیه/اوکراین", "روسیه و اوکراین"), ("درگیری منطقه‌ای (کم‌اثر بر انس)", "درگیری منطقه‌ای"),
+            ("بازار داخلی ایران", "بازار داخلی ایران"), ("اقتصاد داخلی ایران", "بازار داخلی ایران")]
+
+
+def channel(item):
+    tg = item.get("tags", [])
+    for tag, ch in CHANNELS:
+        if tag in tg: return ch
+    return "سایر"
+
+
+def net_dir(item):
+    d = [x for x in item.get("dirs", []) if x in "+-"]
+    if not d: return None
+    k = d.count("+") - d.count("-")
+    return "+" if k > 0 else "-" if k < 0 else None
 
 
 def collect(max_age_h=24):
