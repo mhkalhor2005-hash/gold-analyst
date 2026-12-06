@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:10:47.901721+00:00",
+ "updated": "2026-12-06T16:20:26.789139+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -78,7 +78,7 @@
    "title_fa": "ارتش آمریکا در حال بررسی آتش دوستانه احتمالی در سقوط F-16 در نزدیکی تنگه هرمز است"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
+   "src": "GoogleNews·Hormuz",
    "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz - The National",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRklsTVpDNFNBWDZ3bDFqeVZBVXV2M1NkRi1vcWRKRUQ5VFlyOEgyekxyeWdWLTN3TDdmZDJ1ZktqZC1RYzQ1RDhqUUJzNHJNRGdXRXp5aWY5TWlFWDRSejJKQkhWUHVMb0xsc0NkYlNscUFxMkpVeTE1NlkxTTVrdzBMNzdjeW14dEk0UWIwMjg?oc=5",
    "time": "2026-12-06T15:20:39+00:00",
@@ -342,40 +342,6 @@
    "title_fa": "ارتش ایران از اصابت تانکر به مین شرق هرمز خبر داد - الشرق الاوسط فارسی"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Iran says five tankers burned in Hormuz. The CIA says its oil money runs out this month - astig.ph",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcWNlS2d0SVB2aHZYX3F2bnpHS2EwVXJmZTlZSE95c1h5aU40TUVEQ081MjBneFh3Qnd5UjVzYzN2MDB2QXAwSjJuMExjMnBTaDlIYmpndkp1WXY4ZkQzbFdRSVlocUlHMzA5T1FkMzJNSHZkaDJOT2FLM3hlSWJnbg?oc=5",
-   "time": "2026-12-06T10:10:56+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "d6fba965f0",
-   "title_fa": "ایران می گوید پنج نفتکش در هرمز سوختند. سیا می گوید پول نفتش در این ماه تمام می شود"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iranian army says tanker hits mine east of Hormuz, ISNA - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ015dlZ6Zy11bFpMNTNzVkV0cmFWOHFRVGlEcXlDdnRfYWRyZ1JVUnVNblNWVFp1NkxWOU9sM0dwaDUteGEzRHJtMkJwVm56emN6VHlsNTlSRjMzZ0NtM2h3dUZIX05aQVloYU1KZDV5bDZwdEJ1bVBhV1JvQkE4UnBZdnlibThuaUhPbkYyRFo5RFlodWNRTkdZS2poY1R1VmNaNmxqYVdaVlk?oc=5",
-   "time": "2026-12-06T10:02:17+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "04fa5e9b32",
-   "title_fa": "ارتش ایران می گوید نفتکش با مین در شرق هرمز برخورد کرد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says five oil tankers struck mines in Strait of Hormuz - AzerNews",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTEt5YXJJV2NUT2piZEdnNTBiSUFRSkVDOVNpN19oV0hvaG5WZHJLbzlfdkVVVGFxRmdybEhPMFQ2MXRNVEdvWWJucEpudzYxS3oxOQ?oc=5",
@@ -444,6 +410,25 @@
    ],
    "id": "06c0ce8ede",
    "title_fa": "5 نفتکش در تنگه هرمز در پی انفجارهای مرموز آتش گرفتند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Iran claims five oil tankers exploded while transferring crude oil near Strait of Hormuz - Mid-Day",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONDYwZjVNVlBLNDdoMjJ0eW0zdmtOTXpieHZvTk0xdFpHcTkxYzlVWUxrc3FMa1hkbUNwN2MyMV9fME02Yk9ra1pUQl9DVHBRRkQyMVh1SDVxTWZVNDY4ZnBGdFRHWWo0TVk2aHRBU2gwdFN6SWRtNjFELW14ckEtRW8xUkxIVW9MMjlmWS1hX1hYLVF6cUkzMFNQNFBTTWFlSmZaYjNGRk5YU0FMbTVWb2ZvcFFxMFY0MFpGSExRYUpaQ2tDR0RwdnpWOWw1UTlCVFlMV0l5NjdJdnRDTVRVdQ?oc=5",
+   "time": "2026-12-06T05:23:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c84dbc29dc",
+   "title_fa": "ایران مدعی شد پنج تانکر نفت در حین انتقال نفت خام در نزدیکی تنگه هرمز منفجر شده اند - اواسط روز"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -613,6 +598,23 @@
    "title_fa": "ایران می گوید انفجار و آتش سوزی در 5 نفتکش در تنگه هرمز گزارش شده است."
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Five Oil Tankers Explode and Catch Fire in Eastern Strait of Hormuz - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkRsV1NLLTAxOGVWUzhzMUpkS1RDelVBc0dMQkEtVmxVTGV4ZEpnVWxJQzFuZlhaZDFqZmVkM2tEZ1dGbTNYMmJxaHZrX3I4blhLTnMwODUxb0FtZFlvM0E5dDAxdGJ0V0pSVGhEUktIVXRWcmJaY3ZFdFg0clg1QWlhU0YzWUllQ2VneXBFMEE?oc=5",
+   "time": "2026-12-05T18:59:49+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "8260d5bfe1",
+   "title_fa": "پنج نفتکش در تنگه شرقی هرمز منفجر و آتش گرفتند"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran outlines Hormuz reopening in nuclear rights framework - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDdtUUs3SjBaZWEzVTNfampxeHVISXFoTzlzdlVOdEhxZERVSWtrOEJxMHlramxXQ0h5Q0s2Y0JZWTRwRmdkTll4bkFKYXh1YTRXRTNqenFuXy13RGx1VlhLbFZRdVlpaHpCT3kxQ3dsZFIyX3hNb1g0V1hqdGJVRFg5NzV3dDBRZWtHcHRVdUFFOWI0V1NrWVpjOHV5Umc?oc=5",
@@ -687,6 +689,23 @@
    "title_fa": "مک‌گیور: با تشدید تعرفه‌های ترامپ برای کانادا، جهان آماده می‌شود"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "December FOMC Meeting 2026: Dec. 8-9 Rate Hike, 25 or 50 Bps? - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTi1KRFhkdjYzQmNxTjhWMjkxMzVLaW54RURuTUtGSWlfbll0eUZyMXVsdXg4d1NVWmRLOFFlbDZBWXRkWnNLT1VhMVh0aW8xTmVQcVdmakpTTkdhR0IzQjJjc3U3S0dxSDNEbEtROEhueDM2aXpFellYbzBtNDNKM3Y5bDltNFRSdzdXZGNiWUR4cDh5Vlk4OTk0endvcTNfbV9xaU5RWXNkNXZTa2VRVnhNdl92NHdWeXc?oc=5",
+   "time": "2026-12-06T14:57:06+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "478a8c20d3",
+   "title_fa": "نشست دسامبر FOMC 2026: 8 تا 9 دسامبر افزایش نرخ، 25 یا 50 Bps؟"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Escalates Hostilities and Its Rhetoric - Middle East Forum",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXhKbzlfOEU3ZWtncTFJODByU2hjN2xQQVFKNzdmRjNzZG9Ya2xxNEFOTlN2RHdmVGxWRGJsOE5tbGMyU2hEMlBrbjJxY0dXUncyazE2MnlGR3dEWndrdS1SZWtMdjdkYXFWSkNoQWVzTU9sVVRUYlB0ZnRESy1JYkVZek1leFk?oc=5",
@@ -702,23 +721,6 @@
    ],
    "id": "b0fb4fcec4",
    "title_fa": "تشدید خصومت ها و لفاظی های آن توسط ایران"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Why Iran Oil Revenue Claims Need A Serious Reality Check - ИФЗ РАН",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYURJeUVKZ2pLTjU0VkJBVHRkMkQ4MF9SMUpyUDlOb0FOd0VDVml2X0ZyLTNsNFp2RDRsUDRROGpBODNiaDlid2ZKQkN6SHFIblhzQ01nT3YxRHVoVzViU2w4V0EzVHA4ZFVVSW9wWXcwUWxxd09kb2g5WGtjNFFaTQ?oc=5",
-   "time": "2026-12-06T11:55:17+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6df5062049",
-   "title_fa": "چرا ادعاهای درآمد نفت ایران نیاز به بررسی واقعیت دارد؟"
   },
   {
    "src": "GoogleNews·trade",
@@ -979,23 +981,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Ratcliffe Says Iran Will Lose Oil Revenue as IRGC Tightens Control - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6TEF6UVJodlFLNEY4R3JwV1d3UWllRmk0OUJ3MmRraVVlR0w0bjI2ZmxqRkE4UHF6eG1OeGc1OUJOMFltb0JDTHMzVnhGem5rSmZlZ0ZULXNneU4xYm9fUGF2M2plRWtHSUJmSmNPVkZ4TmNI?oc=5",
-   "time": "2026-12-06T05:54:19+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "13b8842e8c",
-   "title_fa": "رتکلیف می گوید ایران درآمد نفتی خود را با تشدید کنترل سپاه پاسداران از دست خواهد داد"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "What Five Burning Tankers In Hormuz Really Mean For Oil Mark - ИФЗ РАН",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUTlnRmp4OE9LcFdHSmtpYTJydXlOZGE3NXdZQWp6UGNod3k3bFlLenhSLUdjQXFyQm9neXZ1UzlrbkVvWTBpWkcwNENWQVBmVnpwNTI1M3laQTlEcThvemxNbXVPRFBRcm4wR2gzUWZ6YUN3djBQckxBX2NFVjJVU3p3?oc=5",
    "time": "2026-12-06T05:24:27+00:00",
@@ -1241,7 +1226,8 @@
     "+",
     "+"
    ],
-   "id": "e37c473226"
+   "id": "e37c473226",
+   "title_fa": "ایران درباره درگیری جدید هشدار داد: «تمام مذاکرات با آمریکا به جنگ ختم شده است»."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1396,6 +1382,22 @@
     "?"
    ],
    "id": "705b5d5995"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Israel's Involvement Complicates Efforts to Resolve US-Iran Nuclear Dispute, Turkish Foreign Minister Says - US Muslims",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRHRseEVrS3NTUVc1VzMtNkFsUlBhdE9zREZyd29qbGc0eTFMWml0Qk1idWFNYTBMZS02cDRFNjE3MG1CNWpXajdiOHdYeVpnUF9qUC1XeTRRektjTkR4VmRJMVphZnl2NkRQd1lmY3ZNbHJpYVhBdnRUaFJOcFZBaVNWNHhnZHN5ZlFfQUdQNDc0U09vVGc5RmxhUXFXLWdXU3dWenpOdm9IZEtPVHFaMVlvcC11LWR2MHJDY3ROalhxbm5qNUw0NnJ3aVfSAcwBQVVfeXFMUER0bHhFa0tzU1FXNVczLTZBbFJQYXRPc0RGcndvamxnNHkxTFppdEJNYnVhTWEwTGUtNnA0RTYxNzBtQjVqV2o3Yjh3WHlaZ1BfalAtV3k0UXpLY05EeFZkSTFaYWZ5djZEUHdZZmN2TWxyaWFYQXZ0VGhSTnBWQWlTVjR4Z2RzeWZRX0FHUDQ3NFNPb1RnOUZsYVFxVy1nV1N3Vnp6TnZvSGRLT1RxWjFZb3AtdS1kdjByQ2N0TmpYcW5uajVMNDZyd2lX?oc=5",
+   "time": "2026-12-05T19:24:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "2ab6723137"
   }
  ],
  "calendar": [
@@ -1667,15 +1669,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (53)",
+  "GoogleNews·banks": "ok (44)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (53)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (35)",
+  "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
