@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-06T05:59:54.021741+00:00",
+ "updated": "2026-12-06T06:09:06.948431+00:00",
  "items": [
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Explosions Reported Aboard Five Oil Tankers in Strait of Hormuz as US-Iran Tensions Escalate - Open Magazine",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2hmeEVEWlYxdDlPa3ZrMXUzZHlBTjVFV3FKLWlhWmNxNFJXb0I4S2NLVTZlX2l6WEZnZGEtZzdTeXNxOGtaNDJBRjF1SGkwM1BVQVY5ZFd0UU90TzNyWmlMWTVMclFNV1hheFZTbmV2dmhBN0JvWFF5amNJd2JKa3YyaWxCdDhRUE1GT3FwaklaMmJac2JBQjhySHhQdjNZLWlmOE1TajBoWUNxNmF1QkhzWU1jTHpyYTVIbjg3WHRCalRf?oc=5",
+   "time": "2026-12-06T06:05:48+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "aba7c0bda9",
+   "title_fa": "انفجار در پنج نفتکش در تنگه هرمز با تشدید تنش بین ایران و آمریکا گزارش شد."
+  },
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz - France 24",
@@ -1258,8 +1279,7 @@
     "+",
     "+"
    ],
-   "id": "123c340269",
-   "title_fa": "ایران لحن خود را در مورد هواپیمای اف-16 سرنگون شده آمریکایی در نزدیکی تنگه هرمز تغییر می دهد - اکنون مدعی آتش دوستانه آمریکایی ها است"
+   "id": "123c340269"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1410,26 +1430,6 @@
     "+"
    ],
    "id": "2ab6723137"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "On Cam: Araghchi's Final Nuclear Warning To Trump; Iran FM Drops Khamenei's Nuke Fatwa Bombshell - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNGowOFBZRVpDNFY3TTJVUFFPMjhBWkRZUWtvVlg1TTY4ZE1GUS11V1I5Vnh5ZHFPcUN3aGV5Wmdka09KYWgwVEhqUWR0X0NlMUN3MU9PY1ZBSjBQRllwMHFZQkwzZ2hpM2lHdXZXTUJTUVgzRUVwS0NDeXBQUmdBc01iOXJlaldNUEpIVFhiXzJsZ21FMmxiSEJXRHgtTUVOQ01xNDdzSGo1bWJWZG1vMlgxNXBfVjQ1OFpUUXY0aHBJcTc5U0g5UmNxQUd1Vmk5QkNRUlFFOHYzWUgzdGM3NmJUU2lDcktfbV9oR1V4THdFdU1fbUhNaGlSa05hclJoS0cw0gGIAkFVX3lxTE9jcERFNE9oRXBpZU95YkJRaDVvWlNfbGs1UXdVb1AxZ3UwNlpsdVE0aE1UbzBnbkM2amVBbGJxQXFsRzlNSGkyS2twbG9PYk5sOUVGTnUzbWxtUTZzc0xtX3RuSEYyUFNJUFVDQ1B3SjhBRXh5aFlMckxNakR0cHp6d21wTENPVnNRdU55YlRuQUxRZVdhOEZFZkVUN0dOTGVKSUtHcF9veFNaNWZOOGpsOE04V0ZwcHRERUkydi05cWdJRFZvbjVMSGVQOTZJUmVrNnp4UlBtUTZyamNPb1dIbjFtVHE1LW5EV2RIMUZXWUVNQ2NXc01uUHdEb203XzVtaXNldkhRUA?oc=5",
-   "time": "2026-12-05T19:18:02+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "b1d80efbb3"
   }
  ],
  "calendar": [
@@ -1700,14 +1700,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (65)",
-  "GoogleNews·banks": "ok (44)",
-  "GoogleNews·geopolitics": "ok (44)",
+  "GoogleNews·Fed": "ok (70)",
+  "GoogleNews·banks": "ok (45)",
+  "GoogleNews·geopolitics": "ok (41)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·trade": "ok (53)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
