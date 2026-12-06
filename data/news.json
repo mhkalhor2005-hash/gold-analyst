@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:35:47.965806+00:00",
+ "updated": "2026-12-06T09:45:23.547749+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -101,6 +101,25 @@
    "title_fa": "ایران مدعی شد که پنج نفتکش در هرمز در پی سقوط هواپیمای اف-16 آمریکا منفجر شده است"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Iran claims five oil tankers exploded while transferring crude oil near Strait of Hormuz - Mid-Day",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONDYwZjVNVlBLNDdoMjJ0eW0zdmtOTXpieHZvTk0xdFpHcTkxYzlVWUxrc3FMa1hkbUNwN2MyMV9fME02Yk9ra1pUQl9DVHBRRkQyMVh1SDVxTWZVNDY4ZnBGdFRHWWo0TVk2aHRBU2gwdFN6SWRtNjFELW14ckEtRW8xUkxIVW9MMjlmWS1hX1hYLVF6cUkzMFNQNFBTTWFlSmZaYjNGRk5YU0FMbTVWb2ZvcFFxMFY0MFpGSExRYUpaQ2tDR0RwdnpWOWw1UTlCVFlMV0l5NjdJdnRDTVRVdQ?oc=5",
+   "time": "2026-12-06T05:23:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c84dbc29dc",
+   "title_fa": "ایران مدعی شد پنج تانکر نفت در حین انتقال نفت خام در نزدیکی تنگه هرمز منفجر شده اند - اواسط روز"
+  },
+  {
    "src": "GoogleNews·geopolitics",
    "title": "Video | US Iran War | US F-16 Crashes Near Strait Of Hormuz, Pilot Rescued As Iran Tensions Escalate - NDTV",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1IxblRyVXFNWHRYTTRIVVQ1MHc4NFdiMjByVUZoa1dDOFIybkVzaXcyX1YtTUQ1eDIwemgycnR3eERMR1I5U0FtZjZtWFgzYWJubWZPbU9KS0Fucm1RSUJnS3BJTmdNTlRiZFVoQlNycGZYNU9pOUd1Wm9xSElOX3NBT0JxdU1jdXFBYXB2ck5WUWFaMWpldEtYaWRqWlFfYWRubmRTR0hmZmY3M0FSS2pxRGhjUUhuckNwR3doZllaZw?oc=5",
@@ -118,25 +137,6 @@
    ],
    "id": "02da20535e",
    "title_fa": "ویدیو | جنگ ایران آمریکا | سقوط F-16 آمریکا در نزدیکی تنگه هرمز، خلبان با تشدید تنش در ایران نجات یافت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "What happened in the Strait of Hormuz? Iran says five oil tankers exploded and caught fire - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWUd2ZUFDeThxTHZsZEZFa3hRczY1SEJUUTRpX2Q1dVNCTGFFQUlxVWlQbzZWRndNZzZQVnFQOXdDUmNXVi1kZVFXQnFfUGFNTWpVY3RHWnVzSUxvejcxYlEzcUZfZENYYURjUUNXMVRSbTBKaWUxMXNOMXg5cDk0Zi00V3AtM3M3YmNsck9wWDhnb3dEd3lqQmhpSkV4c1o0SjFjY1c3ZEVIWkVSLXZ2ZGtTYXBxbzg?oc=5",
-   "time": "2026-12-06T04:28:31+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "cbd095025a",
-   "title_fa": "در تنگه هرمز چه گذشت؟ ایران می گوید پنج تانکر نفت منفجر و آتش گرفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -424,25 +424,6 @@
    "title_fa": "ایران مدعی است که جت نظامی آمریکا در نزدیکی تنگه هرمز با آتش دوستانه سرنگون شده است"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "Iran’s Contradictory Inflation Figures Conceal a Deepening Economic Crisis - Iran News Update",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLVVVdC1EOFJFZTh2NmRKdlBCbVJLaDZOdTlTUkx1aEQzRnJva2Z4QlBPMXN2XzVfZ2NLaGxsclU4Nm53aVVSSmNhYW43SmQ4eENTNC1POTdYNmlQZHdlc3kycnhHX0R1Z01FWjhwclhVcjZfVzQ5QnJ2UDJpV2RCbGNKVm9WeHp2WWMyR3J6eXAtQkpyZzg2ZmtjdHlZcFFWb1BTRHM0cF9wbVl0LU5qeUJ6ODPSAbQBQVVfeXFMTi1VVXQtRDhSRWU4djZkSnZQQm1SS2g2TnU5U1JMdWhEM0Zyb2tmeEJQTzFzdl81X2djS2hsbHJVODZud2lVUkpjYWFuN0pkOHhDUzQtTzk3WDZpUGR3ZXN5MnJ4R19EdWdNRVo4cHJYVXI2X1c0OUJydlAyaVdkQmxjSlZvVnh6dlljMkdyenlwLUJKcmc4NmZrY3R5WXBRVm9QU0RzNHBfcG1ZdC1OanlCejgz?oc=5",
-   "time": "2026-12-05T16:00:54+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "ایران/خاورمیانه",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "+"
-   ],
-   "id": "d7bdf6e75c",
-   "title_fa": "ارقام متناقض تورم ایران عمیق‌تر شدن بحران اقتصادی را پنهان می‌کند"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "Fed December Preview: Warsh-Led FOMC Weighs Rate Hike After Soft Jobs Data - kalkine.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZGM1NUtMcUcxWVV2MHNnTGFNRzZWQjZzM1A4NmlfanJ0TThvZXREd3lYWGJNTFg3UDVZazZMdWI3dXhyaG9BbVRBWS1NUmRGSHdNdzNzeGtXaVo1b3JoQl8xWWluT0lKUGkzMlotYS1uWV9Xd2VkTU5oVkhoWlFGNER4bjQ1ek1ha0pJRFd3RlM3WlVMTDhHck1ETHpvNHlraXdISU42aUhNTS02MkRPVQ?oc=5",
@@ -615,6 +596,23 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMDMzejJWeUxpRm5KaElpR3BZM1lFclcwNHhrTFg2NTB3WVhmTUlVbmhtX3E5QmFRMDRudTlualpnZm5ldExGWWZkVlNIWmk3emszTDhySGFQNi10M3lFdVNXS1lLNEFRQkZNZTl0bVY4S0pOcnl6aUYzdldBUEI4ZERheVI0T2hpOTZZTVdrMTBOT21URVVQc1VBa0FfemIzLXo3NGYwd3NaenpaeU5rb3VJLXdtVzFTYy1vVk5STzBHSVlsYmNGODJQUVdBMzBSSWRfX2x4UnltbE0xRGswRGZR0gHnAUFVX3lxTE4yWmFVWklFSk5pRTF0aFZ1N1R1RkpyTUloMmZOX1NwSE13bHNnaFBzVEh5OUE0U2V3dzkzVktPYjE5WlZYSXVDQlhiNUJ0ZkpIazJyZFdJdGFKUjFSaU9MLTlzOFF1VGhvYjFHd3Nsc0ZueE85YjdDNWtoSGRmS2FWQUVJQzRReFFyY3RySWZoWFowRnp6NzVNdi1hZnQzZmE5RUFLeU5YOUNIRTc2ckY2ZG9ka055MWh4dnpuNmxsRE1fS3A3aFpqLTZvNGk0M1AzVkNpSUZVOFdickJSYUwtS2RCMzZrbw?oc=5",
+   "time": "2026-12-06T09:36:57+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "نفت"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "f493348e61",
+   "title_fa": "هفته پیش رو خیابان دلال: نشست FOMC ایالات متحده، قیمت نفت خام از جمله 10 عامل کلیدی برای تماشا"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "US Fed Decision, Oil, FIIs to Drive Indian Markets This Week - Rediff MoneyWiz",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW9jOXJmNVhMWUNaRzhtZFhxTDNOdV8tMzlrekZNSWpQekx4Mm9oZ1Vkck0xVFM4U3Y5a1llWkM4dmpPdFJ1Y1J2NTlkSWQ4SjZoNmxMWXFjeGctV3RYd05uRUx3dlBsdUhkZzZZMmhwQnRONFBPS2VEdEl2X3dzbWtwcUZGUjE0NGdUeF9WTGVPNWxIbUVpOEgyejBPbEkyVWdFUDV2SUV1bG9UN0tR0gG0AUFVX3lxTE44T2Nkd0licU5WLXBjRzNWc1N4MU1lUmtHVjk0MEZpdE4wSmdJd0k3RTB2VVVaSGZZSmgxemtCeTI1bWR4bE9XUkZtbGcyd01rYUh3VW5tWWJicHA4cXlRdzZFVVRxb1huS3Fxaml3eFRHZHF3NWFRVFV5MnFUQmYxLWZRSjZBNWFwWE1XZHNZLVhzTkxRZFpYb0NlUWVDN3lzb3lnYmxuX2JsVUc4bzJYbzdzMA?oc=5",
    "time": "2026-12-06T08:52:35+00:00",
@@ -629,6 +627,23 @@
    ],
    "id": "930c07c8bb",
    "title_fa": "تصمیم فدرال رزرو ایالات متحده، نفت و FII ها برای هدایت بازارهای هند در این هفته"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "US Federal Reserve expected to raise rates as inflation bites - Investify",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDZ5Qnl0UU01aHl1UWp5RWhmQU8zek43b3NObGVVdGhTXzViVGMwNUQxWXNvX0FkZ2Z3Y2NkZmkyNWw5cEtVQ0l1dFJ5aXZvNWNaVXJGbHNraVU0elJUZUh3cmJ4Zm1tZVR6SVd2eEJFaWRXNE9aTm02cWZQMkRObmItaE5xdTRuaEJxMXMyYWwtWVdLbmN2ZlBFTGQ5YVJPcVdQd2FKSQ?oc=5",
+   "time": "2026-12-06T08:51:06+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "1bc9cb151d",
+   "title_fa": "انتظار می رود فدرال رزرو آمریکا به دلیل کاهش تورم، نرخ ها را افزایش دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -734,8 +749,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "S. Arabia claims it downed third Houthi drone in hours - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0Nad3dNMEhuRnlsbFh3ZW1jc0lMQ1dGWXFGbmhqVWZncm9pRC1WeEVBU1E1cHJwUVZhaUhEcUd3Q3hnWkdPZzZPenEtZnJua3V3eU9zaUFqdUpnWS1wdGZia0dFRGl3dHE2OFVxQzFGTGc5Uy15dC15NXZla3U2eWtGZmRZS1VMREFjeU9laGZqR1FtS3l1UlAwck1wM20x?oc=5",
+   "time": "2026-12-06T08:13:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ce5498a338",
+   "title_fa": "عربستان سعودی مدعی است که سومین پهپاد حوثی را ظرف چند ساعت سرنگون کرده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Saudi air defenses intercept three Houthi drones launched toward Riyadh region - Al Arabiya English",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFpzMF92T2Y3Z21OVnRzNWJRM1I5NUNna1EzNzhUcDBrRFVZLU95UmRMS21IX2JkRUV2WS12U0RsZndzQzJNSFlOQlBnMjk5dmNiLXpLYi0yVkc2VHFWR2NDOUsxYXhsSEFqdXBKdV9LWGg5UGc4ZEZIYTZSVFdWTjBZQTZmdHQtR3JYYTYyQkk1aFhUVDNWdjJ1OU1Pd1VGeGdFTTVkQWFJSnRRdzRpOS1jN18tRTA4N2VaMG1WM2pGQmxGX1VCbDdzZHMtck1xVnJPMzVtNNIB1wFBVV95cUxNOFpzMF92T2Y3Z21OVnRzNWJRM1I5NUNna1EzNzhUcDBrRFVZLU95UmRMS21IX2JkRUV2WS12U0RsZndzQzJNSFlOQlBnMjk5dmNiLXpLYi0yVkc2VHFWR2NDOUsxYXhsSEFqdXBKdV9LWGg5UGc4ZEZIYTZSVFdWTjBZQTZmdHQtR3JYYTYyQkk1aFhUVDNWdjJ1OU1Pd1VGeGdFTTVkQWFJSnRRdzRpOS1jN18tRTA4N2VaMG1WM2pGQmxGX1VCbDdzZHMtck1xVnJPMzVtNA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONUxvVTEzQklNd2NhUGVYRzZKSU5mZ1VVQUZpMmo1dVM1NldKRVZYZGFRY2lGVy1Hb3lnV2RLZVNKXzFLdTZEUWtNbXBtN3RMWTBtbU5RYjBBUFUxYzB4M1VxWm9HSDlWR1p4bUVEMFBsbGh3THp4ZHlXMUZIU2ozalR3Wmw3bFhZYmZ0UUwzM1FRdWItWkdhSFRfdEtlY1Y5YUNiTGRpbkVRNEVGQWJhWkFINzBDYjZ1TW5ua0ZDNk0yNHhtTmJ0eDN5WXJNSndXNFHSAdcBQVVfeXFMTThaczBfdk9mN2dtTlZ0czViUTNSOTVDZ2tRMzc4VHAwa0RVWS1PeVJkTEttSF9iZEVFdlktdlNEbGZ3c0MyTUhZTkJQZzI5OXZjYi16S2ItMlZHNlRxVkdjQzlLMWF4bEhBanVwSnVfS1hoOVBnOGRGSGE2UlRXVk4wWUE2ZnR0LUdyWGE2MkJJNWhYVFQzVnYydTlNT3dVRnhnRU01ZEFhSUp0UXc0aTktYzdfLUUwODdlWjBtVjNqRkJsRl9VQmw3c2RzLXJNcVZyTzM1bTQ?oc=5",
    "time": "2026-12-06T08:11:00+00:00",
    "score": 4,
    "tags": [
@@ -833,23 +865,6 @@
    ],
    "id": "62d5fd3748",
    "title_fa": "قیمت طلا در هفته بیش از 6 درصد بهبود یافت، تصمیم فدرال رزرو بازار را جهت‌دهی خواهد کرد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "CIA chief says Iran’s oil revenue will dry up by year-end - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YOW9PanBuNWFhY3VZVG96OVRDdDBBQjZZY0FDd3ZZWE1DWTlCaUFpRWZkWWczVzQyMGdqcGZUcFNhSlJhZlNLZEtaRkptOHd2QkE?oc=5",
-   "time": "2026-12-06T07:38:34+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "07baf80238",
-   "title_fa": "رئیس سیا می گوید درآمد نفتی ایران تا پایان سال کاهش می یابد"
   },
   {
    "src": "GoogleNews·gold",
@@ -1156,23 +1171,6 @@
    "title_fa": "انفجار و آتش سوزی به پنج نفتکش در تنگه هرمز در بحبوحه افزایش تنش در خلیج فارس"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Ratcliffe Says Iran Will Lose Oil Revenue as IRGC Tightens Control - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6TEF6UVJodlFLNEY4R3JwV1d3UWllRmk0OUJ3MmRraVVlR0w0bjI2ZmxqRkE4UHF6eG1OeGc1OUJOMFltb0JDTHMzVnhGem5rSmZlZ0ZULXNneU4xYm9fUGF2M2plRWtHSUJmSmNPVkZ4TmNI?oc=5",
-   "time": "2026-12-06T05:54:19+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "13b8842e8c",
-   "title_fa": "رتکلیف می گوید ایران درآمد نفتی خود را با تشدید کنترل سپاه پاسداران از دست خواهد داد"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "CIA Chief Says Iran Will Lose Oil Revenue by Month End - Demokratis.co.id",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZcDJlZE1vWnU5TS03VmZuYWlaUVdkQ1NKNmoyektYYWFpLVVURkVLd2RidlZSVWNMQnZjOWxGMENFV0J2SDlhRzVkVnB1dzhUVUpQYkVTbnhCUXlDQTdmTlVLbHFQclhD?oc=5",
@@ -1188,6 +1186,23 @@
    ],
    "id": "c3a5e67fd7",
    "title_fa": "رئیس سیا می گوید ایران تا پایان ماه درآمد نفتی خود را از دست خواهد داد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3BEcjZlVDExaGJxWUdzWDRmdDZiN21iTXdVZXQxcjNVZUlrWXBTR2RpVHB3UW5wZFhDNC1ZTjdEQld6b094MkJ2aGFDbUZEZnd3VTBKNWt0cTFBbVlyWWU0emxZVUpFVTctXzZuQ0RhekdDZzYtRkw5NThvcC1ROHIxajdySDdXYkQzUkRFYlB3MEdJbG53ZjBNYXA3NFI5UV9yNXJOaVctUQ?oc=5",
+   "time": "2026-12-06T05:44:06+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "fca2b1e8da",
+   "title_fa": "نفت ایران از طریق محاصره هرمز توسط آمریکا در حال چکیدن است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1256,8 +1271,7 @@
     "+",
     "+"
    ],
-   "id": "dd69d6a276",
-   "title_fa": "آمریکا دومین پهپاد دریایی مین گذاری ایران را در تنگه هرمز منهدم کرد"
+   "id": "dd69d6a276"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1402,26 +1416,6 @@
     "+"
    ],
    "id": "4e720a736b"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Russia won't end Ukraine war, says CIA chief, backs Trump's Iran stance - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWGVseUd5R21lMFpwNnU4VldjLVY5dzJFWnZhRjNKSTl5ZEpLZUlWTWdDbVJVcHd5blRYYkduUDdlMTNkUTBQWWxGTUFLNE1JbzRLWHd1dzFXcWxFcVFoS3AwQWphRHlWNGZwQlVaWG1sQlQxOWItT0Z6ajVSSkgzMFF5N3JsczJJdFBocTBxRC14MHJQSl9IbkZ4ZG1tU0VxSmFZWG5IR1l4bDVEX0t6NVp5SHh3QW00OEJuanhleTk4aG9PT0ZpWGVlbGxpLUHSAdQBQVVfeXFMTVBmdXFqbFVyRUVvSHQtcG1pdnlMYi14dF92U3RrakNhbVZkdFMtTExOYXhhU09kSmtHdUlaaVd5NG5oU0t0LVRSZF9VOThQeTZpUk1ua0IwQTIzVTlxV1o3UGJOZjMyaU9HSzJRRlpMTUlWQTFlMG16Y0JWUTdxNGtvZmRYajlER3ZldXE1eUpON0Nmc3VuZ1JqemFpZ1VfMjYtbEM4WW9oUlpmWTdxX2VoMU82ZGRySjl4dTl3STFlOV9kNVRyX0lkbTRRNkJUMnk1TVg?oc=5",
-   "time": "2026-12-06T04:03:03+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "روسیه/اوکراین",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "4e8611751e"
   }
  ],
  "calendar": [
@@ -1692,16 +1686,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (80)",
+  "GoogleNews·Fed": "ok (85)",
   "GoogleNews·banks": "ok (45)",
   "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·trade": "ok (53)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (1)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
