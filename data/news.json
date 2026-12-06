@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:49:55.562062+00:00",
+ "updated": "2026-12-06T00:59:16.216773+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -156,6 +156,25 @@
    ],
    "id": "dd9b841928",
    "title_fa": "انفجار و آتش سوزی در 5 نفتکش در تنگه هرمز: ایران گزارش شد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Explosions and Fires Reported Aboard 5 Oil Tankers in Strait of Hormuz, Iran Says - US Muslims",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR19ra1M2M2ZYMzRZWF81VGFXRDkyVjluWG5oZEJQVnYwU2xiRURuNEtxc1N3ZjhlbHZ1S2lmclU0Tmd3TDdxMVI4ZE15aUZreHlrUWNtTlVZZXY4eUlQWW9OT3RHOWxobmpwUU1xSnVXSDdrWTk5UmlUckl4LXBuSFVxTFg4NGFSVk9TbC1QejkyOWllSkhwVlBTa1dEcnpPb0VJdV9vdXZGS0lRTWk1dG5nSXJRaTNYTnfSAcoBQVVfeXFMT2JPSmdEZWZBaHk2bEN6V3FyanBVWndpcGlJczdtZ2tKZnFteDBBam1TdXBaLVNnVFMyRE5HWG90T3lscVgwdzZrNmNZZFBFUmRTQk95ZmxVSEV3WC1QQTJyVnoyOUg3R2JCVGNZZEdVQkhqQ0xiLTVHcFM4WW1wYTE4eExRcXRpdEhHWFNqU08zdnJ1ZXJZTzctVWRvLXBIbGg3dm15N1hyRjdhM0pSb0xfb0tLcVAxNUtyVkV2UGc0TV9zN1BkaDE3UQ?oc=5",
+   "time": "2026-12-05T19:10:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "4b67430c4a",
+   "title_fa": "ایران می گوید انفجار و آتش سوزی در 5 نفتکش در تنگه هرمز گزارش شده است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1270,8 +1289,7 @@
     "-",
     "?"
    ],
-   "id": "a7e2e64822",
-   "title_fa": "فدرال رزرو: افزایش نرخ بهره در ماه دسامبر تقریباً قطعی به نظر می‌رسد. در اینجا نحوه سرمایه‌گذاری من در این شرایط را بیان می‌کنم."
+   "id": "a7e2e64822"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1418,24 +1436,6 @@
     "+"
    ],
    "id": "73aff8bf6b"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Araghchi: Iran’s Nuclear Doctrine Has Not Changed; US Bases Would Be Targeted in Case of Attack - ISNA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDQtYzFwZHZZTlcxSE9aR1FKbWR3aFlXUGRoMVNJalI1OXB0SDR6ekxZcDF4TjFwYzBiV1N0cDdISk1NbHRfRVZzOGNmTDNPQ2RZQnJzYklPRC1XcnB4UmkyRWRhYTcwdGt1bGF0LXRWQWZUVDV1bC1ncjFKa3dEQWZFbF9kTGlGWk8wMWZuWnNYd1BSQlE4MjBrakdBbm5GNDJV0gFOQVVfeXFMUGN0b1A3ZFE0WXF1M0htV1BRY1F4N2dUbWl3ZzVLeG92NjZvN0Zmd041TzRQeFY5c3BFcU5TTjY2QUg0U1dHSGQ3SWNmeHpB?oc=5",
-   "time": "2026-12-05T16:21:29+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "a4ed87d24b"
   }
  ],
  "calendar": [
@@ -1660,7 +1660,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (63)",
   "GoogleNews·banks": "ok (40)",
-  "GoogleNews·geopolitics": "ok (47)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
