@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:11:16.399545+00:00",
+ "updated": "2026-12-06T19:20:41.484637+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -280,7 +280,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Says Tanker Hit Mine East Of Hormuz - Kurdistan24",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdm95RGFWMVA1cVotVWNKTlB6ejllQ0RSU2pKdjdZZHdtNU91VDhiQ3I3dFFhdDJiVDRNMFcxREpkNWo2cTVPbWRxeDU3cE9Cd2JHNld0QUltMjNHZUhaX2xuM0l0VTRXOWtnMldSbVZzQ2VFRWpkSzUwVmxocW1rTTlCb1plMEQ4Vy1ycA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NZFRic3VUemQ0TkM1MGtoMkZpa0VnNjVkYVRmQW5TLXkwbktZOEJ0dEc3Z0Y4RnR5MlRjZUxxaFFfLVFPc3VUUnJSNFZKdHp3R2p5VENB?oc=5",
    "time": "2026-12-06T12:12:26+00:00",
    "score": 6,
    "tags": [
@@ -592,25 +592,6 @@
    ],
    "id": "3188d5fd7b",
    "title_fa": "آیا جنگ ایران مشتریان نفت و گاز خلیج فارس را به آمریکا تحویل می دهد؟"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWFxR1RFNHRtY1hDd1VLRVA1UldaVW9zbXA2emZIS1pHc3pvWWNDcDNJd3pod3JtSjFDXzdOQ2JqbU5rdVE3U2IxcUFqemhnbXRBZExjYWg0LTJQSVhEZ0Q1cnpwbUVQQzNER3NVdkVmX3d3V1hGYXdjQXNaVUluczhZZ0hNZ1Z4dTExT1Z4bTk0OHV2cjFqd2s0Ykl6NEc1SERvS1I3QXFMNXZWQ2hQWDFNWVdnY0E?oc=5",
-   "time": "2026-12-05T19:19:22+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "dd9b841928",
-   "title_fa": "انفجار و آتش سوزی در 5 نفتکش در تنگه هرمز: ایران گزارش شد"
   },
   {
    "src": "GoogleNews·US data",
@@ -1235,7 +1216,8 @@
     "+",
     "+"
    ],
-   "id": "d1fd265ddc"
+   "id": "d1fd265ddc",
+   "title_fa": "ایران می‌گوید دیپلماسی همچنان امکان‌پذیر است، اما به آمریکا درباره طولانی شدن جنگ هشدار می‌دهد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1390,6 +1372,22 @@
     "?"
    ],
    "id": "1a7ddcc369"
+  },
+  {
+   "src": "GoogleNews·gold desks",
+   "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdjMnF3VnJhdXFHeXRfNUV4VElSdVFkcl9vMmZFbE1SVWhJZHZuWjNhRkQ4YUJ3Rm1hODhXbzZaSnF4elZoNFFHYXdfZmRiVlhEQnRseXFkTjFnUmRHQjBRa1FLa3hOM0VSc254dXA4YVc4VUF1NGlIcFEtS2l5QlM5eHJaeEprOFg3Q3J3RzJPbVNNU05Eb0E0TGlhR0hxdi1fNmdMSUhVeHZ0cWc?oc=5",
+   "time": "2026-12-06T00:13:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "154e91196b"
   }
  ],
  "calendar": [
@@ -1662,7 +1660,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (49)",
+  "GoogleNews·geopolitics": "ok (50)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
