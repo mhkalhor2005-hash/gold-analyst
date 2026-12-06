@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-06T20:55:29.035099+00:00",
+ "updated": "2026-12-06T21:04:48.266028+00:00",
  "items": [
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Guterres links reopening of Hormuz to Iran’s nuclear programme - Crisis Monitor",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2dMVm9TMTJaZlhRNi1FM0JDU05NZ2N0dnhPcjI1VXZiYUZmM3psdjE0SVp4c0RxRlhkQkw4TzZqMVJ5VFkyRkpyX3NOcUZHVjJHRXZDQnBqMXZ3cjVhekdjUlhUaGthNUZKWjVhRWRzbVdKbzQ0Q0k1YVpIaDY0dkZfRC1fMkZwZ0lZYUhYS0std09acUNra016c2pmUQ?oc=5",
-   "time": "2026-12-06T16:53:23+00:00",
-   "score": 8,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "پروندهٔ هسته‌ای",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "+",
-    "+"
-   ],
-   "id": "019ce3a748",
-   "title_fa": "گوترش بازگشایی هرمز را به برنامه هسته‌ای ایران مرتبط می‌داند"
-  },
   {
    "src": "GoogleNews·geopolitics",
    "title": "Oil tanker strikes naval mine after ignoring warnings, catches fire in Hormuz: Iran - The Economic Times",
@@ -42,6 +21,27 @@
    ],
    "id": "7c2ba8b45e",
    "title_fa": "نفتکش با بی توجهی به هشدارها به معدن نیروی دریایی حمله کرد و در هرمز آتش گرفت"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "oil prices rise after Iran military warnings Hormuz - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYy1kUlJWQU4xdkxmZXgwWEVpdHNXdGEydEJ2dWhuaElGV3ZCTDFCUTRPQ3BUOUd4ZmdncnVxalpjd2RYemRTSk5TNlZCX01mWlpJbUU4amxEWlZLZUtDaWdUREE2V3k4djlfVzVNb1Ryb2E5R2VJcnVHdzdTY24tSGhWRlhvbE5QM0tV?oc=5",
+   "time": "2026-12-06T08:26:10+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "06e015444d",
+   "title_fa": "قیمت نفت پس از هشدار ارتش ایران به هرمز افزایش یافت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -270,9 +270,9 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Oil tanker catches fire after striking sea mine near Strait of Hormuz - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUdaR3dJa1lObEZLYlZMOEJTbU9QWnNxcDFHRDFxU2R1OGR1OXlGQ0hGTVo4bzctZEg5bW9vRDFHUGkwVXdXMVRLRC1xNXZfdWpmTTdMZlp3dXNuWE0zbUhxajgxUzN2S19yRXgwTFhrNW1vTjVtSHJMNlUyNzgwT0xR?oc=5",
-   "time": "2026-12-06T14:52:28+00:00",
+   "title": "Oil tanker catches fire after striking sea mine near Strait of Hormuz - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmRodGZEWW5EVXR3Y2hYaGJYTllHZlh4Mkd1ZlQxMkdvU1FXb21uN2czRy1HQ0thTnAyNlduMjl3bHk5d2FZZktoeGxpOHJNYUxGaHlaVlE0R21DRFpEa3EtV0tNeUl2b04wcDVJa1Bzb09IUDk3RWFtS1FUdmRGVUlQdVlubzlpbS1PRm9LOXQzdjA?oc=5",
+   "time": "2026-12-06T14:52:23+00:00",
    "score": 6,
    "tags": [
     "تنگهٔ هرمز/کشتیرانی",
@@ -626,6 +626,25 @@
    "title_fa": "سپاه پاسداران ایران می گوید 5 نفتکش را در تنگه هرمز هدف قرار داده است"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Trump Calls for \"Substantial Rate Cut\" Ahead of December FOMC - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWWZOQWRCc3hTQnU0VWx1eFlycXlUM3ZPLWdhVElOQ3BUUlZnbVRHNUFPWTNBZElnVS12ZkFBeGNwRnl0d3lkbVR0ODFFOU1GV0M1ZjVDMHJBX1dmZFM0MUlORzE?oc=5",
+   "time": "2026-12-06T19:26:12+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "فدرال رزرو",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "b8ca37e32b",
+   "title_fa": "ترامپ خواستار \"کاهش قابل توجه نرخ\" قبل از دسامبر FOMC شد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "U.S. investigates F-16 crash near Strait of Hormuz as possible friendly fire — CNN - The New Voice of Ukraine",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFpVOEs4RTljcjFqYmU0NXo4SWcwRk4xTGRuM1N2TXcyVjktLXpaMHJVaEhxSmdjUnZuTmUydThReFRsUGdnVk9nYXJHb194T2VuVXJUVVF1V3I5UU0zTE9nUk94VldBLU95eVlpVG5jdTVhcEFuajJCZU5BbS1ESmNpemFXeXRoTjFFdGlCZmJtdFUtbmlHZDhKOGFQVFMwRVpxLUdHazVlb01tOUVSdk9lX2tuS2l2amFmeE5WSdIBuwFBVV95cUxOeWs5WVY0enVTN0hVbmI1ZUJ4aVhQbld0Y0pSQUNsR0RKR0RpWG5BbzRPNXkwcmFZNFgzTzRmZW5YclNqNmx3alE2NTRhd2s5ZU1la2lma2hOeWhka2VCSGRRU2tXS21JTjlhSzZMRlpncmtKU29BUUt4YzZkSUV1dnVnS1l6UDY2VG0wY0t2MVgtTVVKY3FlcXp5aUhuNGRvTXpVcVNpRHVLUXZqNDBKbFJwN2Zqb3NHRVJ3?oc=5",
@@ -722,6 +741,57 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iranian army says it downed US drone near Strait of Hormuz - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmczLUhqR0cxdkNKenBYNmNKaXBWWEM0WVpVZ3AxNHY4cXdBbEdpTldwc1FJVi1ocktqajM3MGZ1UUdqemZnLUVNT2ZiejRQc3Jtd2ZCZjJZX0ZkeWYzUDJWaUJ0LWx3SVphY09CdTFmT1pxcTlsdDE0eWFfb3Q3MzRtTFRoeFk4U3Z6OTFWRXFhOWVOOE9PN3k0SWxBelQwZ0pqVQ?oc=5",
+   "time": "2026-12-06T20:58:07+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "8eaa8fd8cf",
+   "title_fa": "ارتش ایران می گوید پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says - www.stripes.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMnNKdGI2RVJNZ2FzVEE0eHdQdlRJX0Z1Wjc4aVFfYnkteXpVMGdnbXVzTm5pY3ZsZFNPcVp3NW9vQlE4c3B2TFZncVNsMVY2UElpN3JwUzFnRnlnamhENGhxVDNOazBFVkNxTHI3bHNBY0M5Q1ZSS2Q2V0RDNjVXbTNsejdLTm1vWXdFQXE3QjNqT2FPMG5ranQwRmFQZHFwUVB0emVZeUVYTmpR?oc=5",
+   "time": "2026-12-06T20:54:22+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d960a76653",
+   "title_fa": "سنتکام می‌گوید هواپیمای نظامی آمریکا یک نفتکش را در خلیج عمان از کار انداخت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Commercial tanker in Gulf of Oman disabled by US military - Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT0g1YzZ0RDIyRnZYM0JCdDhIRm5WRWpWUENHZGlscS1BMElETW9pbUJxRVRRZW54ZUNlRlRaOHdIaHY4bHpFeUxXY1lFTVBoOGR3ZlpIcEN5YUsyOHJpdXhmZUhyNURJUzA4MEYtSFdXOEJGbm1wbjFMd0pxQ3lrYlpiczFOUVBHdEV3Z1hlZXpoQWZfenZ4cFNuTlF0cTE2anFJNmI1U1BHVEdyd2JjTzFoX0pfZ9IBuwFBVV95cUxPaVVNTHFPVEdubVlqM2hZaTFPYy1LTFROSVRlSFJDc0lrVVAwaHNuTktxdE9nUFdTZTdWVmE3dGVydUpCRWFWNUZXZ2pqNGZWUnYtdk9PY2pmdmRwSFlobi1BMFM4bXJNSFZYc1ZudUhBTkZFcXVxaHVfV1lWM0ZmdnZ5YzdZc3NycTM5MENEOUFYejVTcEIwLUlxUGFvN0o0NjRXbEthejBnd3pRNHZuNzJwUGdtNmNqaW53?oc=5",
+   "time": "2026-12-06T20:45:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "12149bfeaa",
+   "title_fa": "نفتکش تجاری در خلیج عمان توسط ارتش آمریکا از کار افتاد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "US strikes vessel in Caribbean, killing two; disables commercial tanker in Gulf of Oman - Deccan Herald",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOEdyYVVkckZ0dldJc1NwR2Y3a2tZQnBzNnQtTlZVOGhPa1RVQ0w2Q09BVThyTGFVekFhV3RkeG81UWVSNFp6MUtmakJya0N3aW5la2JNLW9LOUZNOWFKeFdUVDl0dm5TNnZ0QmVKVFJXOFpvdnlNbElrcXpKUEE4S3pHZDNqZ1BZMm1FTERsa0pCLWNSUW91SVoyM3Z5Mkd3UjdvaWxnNmdQY0dubkJTbncyQ0o5eXJWUWgwUEkzM3Z0OHprcWljbHg4SQ?oc=5",
    "time": "2026-12-06T20:40:12+00:00",
@@ -802,6 +872,23 @@
    ],
    "id": "90a08c2e67",
    "title_fa": "در حالی که هواپیمای بدون سرنشین حوثی به برج ریاض برخورد می کند، نماینده عربستان سعودی در مجمع دوحه با ایران مقابله می کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "BP Stock And Other Oil Majors Facing A New Strait Of Hormuz Supply Test - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMVJGYnpLVjVkY0lvb2NsUXFHZkJHZy1wcWppb3h4eno5ZUIzdzVBRjE3RnZUdnJqSl9aZElqVEZwY01IUnJFcmE4N0JORk9aUHdHS2wtWnlTRXhtZTNxQVI1VW5BT015RGwzTklqVGdkangxYkR6ODlYbUJPM0xuY2hoRVFzaVJWNVE?oc=5",
+   "time": "2026-12-06T19:06:04+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "f5286612b1",
+   "title_fa": "سهام شرکت بریتیش پترولیوم و سایر شرکت‌های بزرگ نفتی در معرض آزمایش جدید عرضه تنگه هرمز"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -958,23 +1045,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Five oil tankers catch fire in Strait of Hormuz - Tabnak",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcE9aUTFSeUhGMWhGYjFzTmdKVDhLdnFBWG5PSkVFR0ttdGhlVmFJbjBaTnRfNTNKcHFmVUpPeFltakp0a082NE05eUM1d0k5OEY0bGFsZUppZHVHUWw0cWxEZWRtRjRobzRXSHJQbHNWaXBOdzM3aHFZdFJYSVNXT05rUzQzbGpq?oc=5",
-   "time": "2026-12-06T14:42:34+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "66b02e27b1",
-   "title_fa": "پنج نفتکش در تنگه هرمز آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Why Iran Oil Revenue Claims Need A Serious Reality Check - ИФЗ РАН",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYURJeUVKZ2pLTjU0VkJBVHRkMkQ4MF9SMUpyUDlOb0FOd0VDVml2X0ZyLTNsNFp2RDRsUDRROGpBODNiaDlid2ZKQkN6SHFIblhzQ01nT3YxRHVoVzViU2w4V0EzVHA4ZFVVSW9wWXcwUWxxd09kb2g5WGtjNFFaTQ?oc=5",
    "time": "2026-12-06T14:29:58+00:00",
@@ -1047,6 +1117,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "CIA's Ratcliffe: Iran to Lose Oil Revenue by Month's End - JFeed",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sMjBpWVVkYjVudGd2WS1lcmRXdHVpRFZpeHp4amx5c2VKMXNQT2hYMWpmMURKRWpmOTRZMnA1c2VKdkoxZGd2UTB1eVZMTnlpVF9wLXdrdzN1OWpXM3JXbDZCSlhpMVZvT19ULW9xNER0ZXAzZVpaUmVRUGE?oc=5",
+   "time": "2026-12-06T09:55:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ed44f18a13",
+   "title_fa": "راتکلیف سیا: ایران تا پایان ماه درآمد نفتی خود را از دست خواهد داد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Araghchi: Iran Will Not Accept a Neither War Nor Peace Situation; Iran Has Defeated Major Powers on the Battlefield and in Diplomacy - خبرگزاری صدای افغان(آوا)",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbHptWTJlUHFGX0ZlYUNxMUhZcXJFVnJXREdxTWxMMDVLYjI0dkgxSzNoaDBxbG5FeEsxbzV6WG1TSjBYY19wNTB1WWlFNmhUMkJaT0Nob2lnQjRvZGhYWUZ6MXVyNGNKUzdKWGI3ejZkN0hxYmJHMkRGNUxqVzNldGRZbWR6VE9CRG1ja2FnN2toUklybG9BZmlySENUdlRDRVJ1NUlzbERFNXVKQVRrenRBaG9qZzB6MmlNWDBMQkFzRUVockRqM3ZkTVpzZkxkbHVOWWhTZW5XMlI0d2RWZEpXRXFkaUp4NUVqQ0tTOXVCcXRYTGl5dg?oc=5",
    "time": "2026-12-06T09:38:59+00:00",
@@ -1098,6 +1185,40 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Ratcliffe Says US Blockade Will End Iran Oil Exports - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XZmk5NDhndWxfQ2ZObEhFT19SNUlUTmpxZlpVcFdqemhZN1ZLMjlKYVpNTW1HTks0ZnkycHVmSlVuTjNrWDBCVXJwalY0cE0xWGhJb3BjWl9KWDdKcjJaWkpVUFJiUQ?oc=5",
+   "time": "2026-12-06T08:03:03+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ae45ee53cc",
+   "title_fa": "راتکلیف می گوید محاصره آمریکا به صادرات نفت ایران پایان می دهد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Israel's involvement complicates US-Iran nuclear dispute, Turkish FM says - Türkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUVTQm8wal9Rd2RDT3RoUnpwX0lWSXpnUl8yRDVBTDR4VjVjNDBObUhWUnFOWERHNGJINFV0YVRiZXFLUVlBR3dxVzVjN25mWjVOSTQzSEl0VTd5alhDQnJaX2pOSnljTkhUOVJ3STladkFfN290MXZaWDJsMmZyT3lWSTZmNjlsYlkzV3ZRb1E3WFlMdUxMM0dkS2hSc19yOHJjNU1NTnR4MmZwVmpLaTNvMG5wdw?oc=5",
+   "time": "2026-12-06T07:57:21+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6c6f7adf2b",
+   "title_fa": "وزیر امور خارجه ترکیه می گوید دخالت اسرائیل اختلافات هسته ای ایران و آمریکا را پیچیده می کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "CIA chief predicts Iran will run out of oil revenue this month - The Arab Weekly",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTdVa0dOMkR5QnBrSkVZdkJ1QzhXaUZjeXFYRmFtdTM2cTUzbzR4bWY0UWdQTThEQVd4RWx4dTByZzlIcW02N281ZGljNzA4VzFsNnloWGxKcVpaemVDV3hCSmw5eDM0aWpFVmZMWGlsVUlpUE13YVVKN2JTbHVvZTN3cmJybms?oc=5",
    "time": "2026-12-06T07:54:38+00:00",
@@ -1110,8 +1231,7 @@
     "+",
     "?"
    ],
-   "id": "bec0f34974",
-   "title_fa": "رئیس سیا پیش بینی کرد که درآمد نفتی ایران در این ماه تمام خواهد شد"
+   "id": "bec0f34974"
   },
   {
    "src": "GoogleNews·oil",
@@ -1127,8 +1247,7 @@
     "+",
     "?"
    ],
-   "id": "07baf80238",
-   "title_fa": "رئیس سیا می گوید درآمد نفتی ایران تا پایان سال کاهش می یابد"
+   "id": "07baf80238"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1144,8 +1263,7 @@
     "-",
     "+"
    ],
-   "id": "bc2cd8de37",
-   "title_fa": "[هفته نامه دونگ یئویدو] کوین وارش در حالی که اقتصاددانان انتظار افزایش نرخ بهره در نشست نهایی فدرال رزرو سال را دارند، در کانون توجه قرار گرفته است."
+   "id": "bc2cd8de37"
   },
   {
    "src": "GoogleNews·oil",
@@ -1161,8 +1279,7 @@
     "+",
     "+"
    ],
-   "id": "f1782e1249",
-   "title_fa": "با تشدید حملات ایران به نفتکش ها، قیمت گاز عمده فروشی 10 تا 11 سنت در هر گالن افزایش یافت."
+   "id": "f1782e1249"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1178,8 +1295,7 @@
     "+",
     "+"
    ],
-   "id": "c2d6aaa4af",
-   "title_fa": "صید 1.5 میلیون دلاری ایران در تنگه هرمز"
+   "id": "c2d6aaa4af"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1195,8 +1311,7 @@
     "+",
     "+"
    ],
-   "id": "86bf29a261",
-   "title_fa": "فیدان: اسرائیل تلاش های مناقشه هسته ای ایران و آمریکا را پیچیده می کند | اخبار خاورمیانه"
+   "id": "86bf29a261"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1212,8 +1327,7 @@
     "+",
     "+"
    ],
-   "id": "f23051aa83",
-   "title_fa": "وزیر امور خارجه بر حق ایران بر انرژی صلح آمیز هسته ای تاکید کرد"
+   "id": "f23051aa83"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1230,22 +1344,6 @@
     "?"
    ],
    "id": "4da9609e45"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Ratcliffe Says Iran Will Lose Oil Revenue as IRGC Tightens Control - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6TEF6UVJodlFLNEY4R3JwV1d3UWllRmk0OUJ3MmRraVVlR0w0bjI2ZmxqRkE4UHF6eG1OeGc1OUJOMFltb0JDTHMzVnhGem5rSmZlZ0ZULXNneU4xYm9fUGF2M2plRWtHSUJmSmNPVkZ4TmNI?oc=5",
-   "time": "2026-12-06T05:54:19+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "13b8842e8c"
   },
   {
    "src": "GoogleNews·oil",
@@ -1280,108 +1378,6 @@
     "+"
    ],
    "id": "19d6b1b8db"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Pete Hegseth says US operations will ensure Iran never gets nuclear weapons, warns of further military act - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUm9kMWFLQUYtcjF0SGVGVi1CTWFvcjBUdm5ucDc0akxCTTVtODYzSGV6bm1PTWRmNmFUM28yTm9mVFpzSXlvaFhkQnF1R0lFY1ZoNlluN1JuRVdoOG1JSVhHTEQ4THNnZ29CR3dYR2lvNnN4TXBkb1F3TXRUMVBtUWUycGQ1T3U1UFctQ0p4eHJtdnJTblgtZEJwX1NQZVR3dHAzX2c2NjJJTVJRVlYtYXduakVDVEVRNXptM1hSWEFFcTFVX2tXRkR4OHhldUMxcmZldFR2RjR2Y19VUF83VFdNRUFETHB1b1NmU2pKcEZSdDZuQnFQQnlsVl9JRU41Zy0xSW1XV2RrblQxblJiYy1IWmNOeEFuN1d3X9IBogJBVV95cUxOeDFidHFhdlRDbmlnNU1yeDVDZkxDc2h2aFhlbjJCVTg3c05XbTdpYW1JZnMzODJMQkYwekMtRXRDU2xzSFJheXhIc0VtemhtdUJTdmFtbDlSTjkzUnV6cHplZHB6Zndyazlub3JaZk4wXzhFOTgzOFFHMmN1YzQ2cm1qakR5MlRRdlNjVWhYQWdiY3dVQ3FDaE1oaWduS0FaUnlQYlJvNzlFcGpTc2wtTFBiS0NmanBjcUYyWERSVllFLVlsT3NkUmlhbFBYVVlUWGdiZC1ZUE9IYUtSbk15LUhTWHFhb2pudjc3SXhtam5GMTlFUGU3dUV5SjNOSnlucjhLenlaVmlsdjh0MVM1eUlOZHJGQ0RBOUtnNXFvZDhoUQ?oc=5",
-   "time": "2026-12-06T05:02:23+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "89ff5d6f91"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "CIA Chief: Iran To Lose All Oil Revenue By Year-End - Kurdistan24",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lRmxDdjlpNGFSdl9zZG0wSVNDRTJ3M2ZLOFVSbzhvdWpjNWhsTHk0WEpNRWpxYXB1RTVXRHlQSGtmQnZLcFFQYmVHeHRkcjllS0pmdHln?oc=5",
-   "time": "2026-12-06T04:38:44+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "3017c12f5d"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "\"US operations in Iran guarantee it will never have nuclear weapon\": Pete Hegseth - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdUZJNS01alYxb2RhSDEyLURJNTJDV3FReEZpLXVVanhIZl91SnBUdEZFOEpaSzJBZml2MzdBMW9CT3NCRzJGZDRlMGJYTTRqdGJTa2RTME5nRFhudnZsUXRfUi1qNFFJZTF2R0d1ZzZPSHlvNlhJSHNjMmpVQ0JJV1FUc0xUQWVqbDFxZWhQZXZ6emxNa2duNGlXb2pWU0ZySWhsR2xXQ01XdmxGSy1lWTJrSmdRbGZNNC0xa0JQTnQ0RGNUOTEwYg?oc=5",
-   "time": "2026-12-06T04:29:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "4f9cd1b937"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran says diplomacy remains possible but warns US against prolonging war - The Week",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV042cEg5S0ZWblBqYVFuTGM5RVlyVmhqNlNNQWhEOE51VFJWdGpEQ3M5TC1MeUtqZXl4MjFxLXFzT0c4YkRLRlRHS2YxZWc3Qks3NmVzanNZbTYwUGRTMUxkTFlEMkRMUmVjOTFDeU44WjFwZ0NnXzF2RHBZRUZWZWk0YUdpcWR1UTRZNnREaFg4c2x6bmZreVAxbk9yYlJOLU15cmstcWYyMkN6SjlaQ09BSnRIdF9MTkZ5RGNhbmxxeFcyNkJv0gHMAUFVX3lxTE1wbzRRUlgwMXRQdlZlRnBaS1EwanRxOGcwSlhvUXZ5RUhCaWRpVld2UjhQRzdsbjJtMWdUN21HdTVid2pyWllEQi1BSlNwUGZiakdYSEY1dWp5OHo1NnlWWmxOcmtXNEF4NXJmbHhGbTB3VnVFb3dVTEp2UEdHUm5UcTZZV182dW41azE2OVQ0M1A2MWRXYkhjWHNFUFg3dUZsWnZqNlRITzZ0RktMWm1zTHJxcy13MzlZM2hnMERkUGMyMGFBNzJjQmtQWA?oc=5",
-   "time": "2026-12-06T04:28:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d1fd265ddc"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Russia won't end Ukraine war, says CIA chief, backs Trump's Iran stance - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWGVseUd5R21lMFpwNnU4VldjLVY5dzJFWnZhRjNKSTl5ZEpLZUlWTWdDbVJVcHd5blRYYkduUDdlMTNkUTBQWWxGTUFLNE1JbzRLWHd1dzFXcWxFcVFoS3AwQWphRHlWNGZwQlVaWG1sQlQxOWItT0Z6ajVSSkgzMFF5N3JsczJJdFBocTBxRC14MHJQSl9IbkZ4ZG1tU0VxSmFZWG5IR1l4bDVEX0t6NVp5SHh3QW00OEJuanhleTk4aG9PT0ZpWGVlbGxpLUHSAdQBQVVfeXFMTVBmdXFqbFVyRUVvSHQtcG1pdnlMYi14dF92U3RrakNhbVZkdFMtTExOYXhhU09kSmtHdUlaaVd5NG5oU0t0LVRSZF9VOThQeTZpUk1ua0IwQTIzVTlxV1o3UGJOZjMyaU9HSzJRRlpMTUlWQTFlMG16Y0JWUTdxNGtvZmRYajlER3ZldXE1eUpON0Nmc3VuZ1JqemFpZ1VfMjYtbEM4WW9oUlpmWTdxX2VoMU82ZGRySjl4dTl3STFlOV9kNVRyX0lkbTRRNkJUMnk1TVg?oc=5",
-   "time": "2026-12-06T04:03:03+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "روسیه/اوکراین",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "4e8611751e"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran's Guards say five tankers catch fire in Hormuz Strait - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFJ1N0pDcmc2SFJHT19jSUJISnFvV2xsSnMyR2RueDdZcC01UU56SjMzNFVKclAxMXcyWF9aNHJta0l4SFlDVWpTU3JUeFR6OGRkbWFxUWJhTDdXRENxbVl1encwR3V0TzA0VXNCUzdzbnFEc2FEa3VaZDdZZkFSVWtqRGM5aXFEN0Z5UnhwZDdLeldfeXZpWXZhNWlPQl8zWnhj0gG2AUFVX3lxTE1SbTkyRVBLNkNQSy1teHdOaVVVcUxsbFhmZC01dlYxMWZIaFlEUFNZaVNFZlNvQnRnRk9QMGJmdDZUYU1xakRBaEpCbDRWcE5qTm1XckhJMVY3bDZPQ3EyMTNPRmNBUEw0N1p6UFBORVFDanFTT25TaklLaGNxNVd0LTVFbW0zSTg5ZW4wNmU5clVRRnllbDlTMXlmZnNRQnk1c2s0WVNGTjVnbXNhVTlpUG1sblNn?oc=5",
-   "time": "2026-12-06T03:25:21+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "4d92d4f03b"
   }
  ],
  "calendar": [
@@ -1653,13 +1649,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·banks": "ok (46)",
+  "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (49)",
+  "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (1)",
