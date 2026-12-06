@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-06T20:18:04.534468+00:00",
+ "updated": "2026-12-06T20:27:25.603167+00:00",
  "items": [
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Guterres links reopening of Hormuz to Iran’s nuclear programme - Crisis Monitor",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2dMVm9TMTJaZlhRNi1FM0JDU05NZ2N0dnhPcjI1VXZiYUZmM3psdjE0SVp4c0RxRlhkQkw4TzZqMVJ5VFkyRkpyX3NOcUZHVjJHRXZDQnBqMXZ3cjVhekdjUlhUaGthNUZKWjVhRWRzbVdKbzQ0Q0k1YVpIaDY0dkZfRC1fMkZwZ0lZYUhYS0std09acUNra016c2pmUQ?oc=5",
-   "time": "2026-12-06T16:53:23+00:00",
-   "score": 8,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "پروندهٔ هسته‌ای",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "+",
-    "+"
-   ],
-   "id": "019ce3a748",
-   "title_fa": "گوترش بازگشایی هرمز را به برنامه هسته‌ای ایران مرتبط می‌داند"
-  },
   {
    "src": "GoogleNews·geopolitics",
    "title": "Oil tanker strikes naval mine after ignoring warnings, catches fire in Hormuz: Iran - The Economic Times",
@@ -99,6 +78,21 @@
    ],
    "id": "1590c519ee",
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US disables tanker in Gulf of Oman after crew tried to 'violate' naval blockade: CENTCOM - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNczdOZmpmdmZScE1pNmppcUczQ0Q0MjQ4NmpuOURnd3JUVjFEZjV3X1AyT1EwTXRIdHNwTjh3Zkl3OF9PNVAzRWYzSWJ6V1pHM0hoS1UzWEJ1b0l6T3lQSVoxZ1ZhNEVtYncwaVNQRGtsaXpaMi1WNGhJUkZCb0VpUlgxVVdNRnNrN3RZMDdRVkE3c1FjRG1uNHBDbC04Z2NscGQ0Q1NVT0FiUW9uVkNUWVZQeEMtUkt1V2hfZzV4VVNzOW5KaXc?oc=5",
+   "time": "2026-12-06T20:17:11+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "20aa6ad1c1",
+   "title_fa": "US disables tanker in Gulf of Oman after crew tried to 'violate' naval blockade: CENTCOM"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -390,21 +384,6 @@
    "title_fa": "ارتش ایران می گوید نفتکش با مین در شرق تنگه هرمز برخورد کرد"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "US Payrolls Unexpectedly Fall by 6,000 in November - Mena FN",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3VmQlF6RkhROGZZQmxWUk12dXBudWp6WWM0eUM0OVp2NWNpV3JpVFluWlFHMThfd1JqcHRpZUdjMnpqNmEtRzd3UTFoZnFQbVc5b2J0cmw5bk5WUmRzY29IQTBlem9TRmNyY2FOdXpqQUlXLXpCbUFVWWgwc0JMUVMyV25jUQ?oc=5",
-   "time": "2026-12-06T11:52:43+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "ed6995ea22",
-   "title_fa": "حقوق و دستمزد ایالات متحده به طور غیرمنتظره ای در ماه نوامبر 6000 کاهش یافت"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Shafaq News..Oil tanker strikes mine east of Hormuz, Iran says - شفق نيوز",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR05pMGRJY1hRNl9SbzlBMWxURGF6TTEzeWlhbFdKMFY5bHpDMjNrMU9KWHdaeGVWTVhocS1PSHlBZkVQY08zTjE5d3dHellMblVuYjh4bC1BdlpTMGpqUGRsX3dKSUtWTEFqZW1GTllCbVpacEhnNm9oYXk5ZmRMMV9VNW5WQWNuVlE?oc=5",
@@ -475,7 +454,7 @@
    "title_fa": "ایران می گوید پنج نفتکش در هرمز سوختند. سیا می گوید پول نفتش در این ماه تمام می شود"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·dollar",
    "title": "Markets keep December Fed hike priced in after US payrolls fall 6,000 - JournalArta",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0xReEtMYktwNDJwbEFqOUxBdFlUQk5ZZWtwaEJHQnNNaGM5QTc5d19ReURVTjJWYlNZMzBCQ0QzRXRIR1IzSHhTYlc5RnQ2b21wenJrV2dLYkRPWmdLdXZhS2NCTDc1QTBFaDRCSHVpUWRwSGsxRldZUlhWQjBIaXZ1UXE1VURjMVZ0anNFTlJmZnNpUXphSWxiVzB2TzM5Mm1abTBrOElJRlE?oc=5",
    "time": "2026-12-06T09:29:10+00:00",
@@ -503,25 +482,6 @@
    ],
    "id": "4096f0244b",
    "title_fa": "آخرین خبر خاورمیانه: سپاه پاسداران انقلاب اسلامی مدعی شد که پنج نفتکش در نزدیکی تنگه هرمز منفجر و آتش گرفته است."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says five oil tankers struck mines in Strait of Hormuz - AzerNews",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTEt5YXJJV2NUT2piZEdnNTBiSUFRSkVDOVNpN19oV0hvaG5WZHJLbzlfdkVVVGFxRmdybEhPMFQ2MXRNVEdvWWJucEpudzYxS3oxOQ?oc=5",
-   "time": "2026-12-06T06:55:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "98a43e9d44",
-   "title_fa": "ایران می گوید پنج نفتکش با مین های تنگه هرمز برخورد کردند"
   },
   {
    "src": "GoogleNews·US data",
@@ -558,25 +518,6 @@
    "title_fa": "ایران مدعی شد که پنج نفتکش در هرمز در پی سقوط هواپیمای اف-16 آمریکا منفجر شده است"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Iran claims five oil tankers exploded while transferring crude oil near Strait of Hormuz - Mid-Day",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONDYwZjVNVlBLNDdoMjJ0eW0zdmtOTXpieHZvTk0xdFpHcTkxYzlVWUxrc3FMa1hkbUNwN2MyMV9fME02Yk9ra1pUQl9DVHBRRkQyMVh1SDVxTWZVNDY4ZnBGdFRHWWo0TVk2aHRBU2gwdFN6SWRtNjFELW14ckEtRW8xUkxIVW9MMjlmWS1hX1hYLVF6cUkzMFNQNFBTTWFlSmZaYjNGRk5YU0FMbTVWb2ZvcFFxMFY0MFpGSExRYUpaQ2tDR0RwdnpWOWw1UTlCVFlMV0l5NjdJdnRDTVRVdQ?oc=5",
-   "time": "2026-12-06T05:23:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "c84dbc29dc",
-   "title_fa": "ایران مدعی شد پنج تانکر نفت در حین انتقال نفت خام در نزدیکی تنگه هرمز منفجر شده اند - اواسط روز"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "US Destroys Second Iranian Mine-Laying Sea Drone in Strait of Hormuz - The Defense Post",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2xTakdGeDUzRmRZbTBBQmtJbjBET19UbEtHRjc4SGxvMDRzQjE4T3dXSUV5c1o3eUZzdjhpV2NBVXVFTVRRWjB1aUJoRWliRGpYNWVRZG80Q0cxaWpkQU9NNGhkekVVOE5USVhrRGdWQ3lCVzM0T2E1enE2OXp3cXRLcGZncUktXzFwYWhwaXdxbkI1SENnVUo2YnpPQ0d3X0dEZkNjalZwbzjSAbABQVVfeXFMTXZtTmF6MGt1UEN0Ml9aZ0JFb3dXb2hIRmdyNXk3N1ctWDRKd2Vjai05MlZMRk4yMmk3SEU3TDhRdDRIaW1nMkdiU3puckd3SE81R1p0dlBoQU1CbGdVU2lrTXV5N2FZdlQ3aHdKWkJVaFkxcF8tb0FMZEwzUXQ2bnI0c21Fc0k4UUl4WDdESnlNV192dmpzV1dKVngzZm1DdUh1R05OU3pqNE8zd213TnY?oc=5",
@@ -611,6 +552,23 @@
    ],
    "id": "02da20535e",
    "title_fa": "ویدیو | جنگ ایران آمریکا | سقوط F-16 آمریکا در نزدیکی تنگه هرمز، خلبان با تشدید تنش در ایران نجات یافت"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Five Violating Oil Tankers Explode Near Strait of Hormuz - The Avenue Mail",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyU1lZTXVTc2poRXZBQ2JkMTVuSlhjUVc4UW1XT2tqRkN5TVoxNzg3YXVCTUhfTWs0T05MYU1Yb01LVlNaM3NraWxyXzQ5Y2gzY0xQU1JzVzZLdC1tOF9xdEtWdzhJNzZETDJjYzNhOVhtVmpiZkktVk1yek9PZWc?oc=5",
+   "time": "2026-12-06T04:24:10+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "9f8355185c",
+   "title_fa": "پنج نفتکش متخلف در نزدیکی تنگه هرمز منفجر شدند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -691,7 +649,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "U.S. investigates F-16 crash near Strait of Hormuz as possible friendly fire — CNN - The New Voice of Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFpVOEs4RTljcjFqYmU0NXo4SWcwRk4xTGRuM1N2TXcyVjktLXpaMHJVaEhxSmdjUnZuTmUydThReFRsUGdnVk9nYXJHb194T2VuVXJUVVF1V3I5UU0zTE9nUk94VldBLU95eVlpVG5jdTVhcEFuajJCZU5BbS1ESmNpemFXeXRoTjFFdGlCZmJtdFUtbmlHZDhKOGFQVFMwRVpxLUdHazVlb01tOUVSdk9lX2tuS2l2amFmeE5WSdIBuwFBVV95cUxOeWs5WVY0enVTN0hVbmI1ZUJ4aVhQbld0Y0pSQUNsR0RKR0RpWG5BbzRPNXkwcmFZNFgzTzRmZW5YclNqNmx3alE2NTRhd2s5ZU1la2lma2hOeWhka2VCSGRRU2tXS21JTjlhSzZMRlpncmtKU29BUUt4YzZkSUV1dnVnS1l6UDY2VG0wY0t2MVgtTVVKY3FlcXp5aUhuNGRvTXpVcVNpRHVLUXZqNDBKbFJwN2Zqb3NHRVJ3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeWs5WVY0enVTN0hVbmI1ZUJ4aVhQbld0Y0pSQUNsR0RKR0RpWG5BbzRPNXkwcmFZNFgzTzRmZW5YclNqNmx3alE2NTRhd2s5ZU1la2lma2hOeWhka2VCSGRRU2tXS21JTjlhSzZMRlpncmtKU29BUUt4YzZkSUV1dnVnS1l6UDY2VG0wY0t2MVgtTVVKY3FlcXp5aUhuNGRvTXpVcVNpRHVLUXZqNDBKbFJwN2Zqb3NHRVJ30gG7AUFVX3lxTE55azlZVjR6dVM3SFVuYjVlQnhpWFBuV3RjSlJBQ2xHREpHRGlYbkFvNE81eTByYVk0WDNPNGZlblhyU2o2bHdqUTY1NGF3azllTWVraWZraE55aGRrZUJIZFFTa1dLbUlOOWFLNkxGWmdya0pTb0FRS3hjNmRJRXV2dWdLWXpQNjZUbTBjS3YxWC1NVUpjcWVxenlpSG40ZG9NelVxU2lEdUtRdmo0MEpsUnA3Zmpvc0dFUnc?oc=5",
    "time": "2026-12-06T19:01:00+00:00",
    "score": 5,
    "tags": [
@@ -706,6 +664,25 @@
    ],
    "id": "4c24d1710e",
    "title_fa": "ایالات متحده سقوط F-16 در نزدیکی تنگه هرمز را به عنوان آتش دوستانه احتمالی بررسی می کند - CNN"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Cooling euro area inflation and firm US data set up dollar strength ahead of Fed decision - VT Markets",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdGtkSFk0NU1rY1FxUGtZbzk3enVQdW1UZ2ljRkNvamdFa3pOZG1aaFRabDlKQnhfUUQtZUFvYlFQWTBrb0ttWnVFcFlZdmV1V1F0VGJkX2pZek5CNXBBX0t5Ym14X3o5Z3dTaHBkUjlkVlo3Z0xhbXNBN3kwOWdkTjh1U1UxMk81dy0xQzhTa2I4OHZTZzVuMTlTWkxrbnU1XzFEb0d1ckNLWVl5dVhGaTZhRDg1UDRpOHoxeHo3LXZmc01sd1BrYkpPeWZrR3ZB?oc=5",
+   "time": "2026-12-06T17:48:33+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "-"
+   ],
+   "id": "a694b423cd",
+   "title_fa": "سرد شدن تورم منطقه یورو و داده‌های قوی ایالات متحده باعث تقویت دلار قبل از تصمیم فدرال رزرو شد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -725,25 +702,6 @@
    ],
    "id": "68a3fbccf0",
    "title_fa": "ترامپ پیش از نشست دسامبر بر فدرال رزرو فشار می آورد: «ما به کاهش کمی نرخ بهره نیاز نداریم، به یک غول بزرگ نیاز داریم»"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Cooling euro area inflation and firm US data set up dollar strength ahead of Fed decision - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUkRrMHhSM2Nid2dhOXJEeXo0S2JxLXY2cldYUUlHY2p3WnRDRHcxejE3U2JoaHJBSzgxVVVHdENBWDIweWZmOXdFU3l6VFktX1NSZU5zWWlZSTNmRlRqTF83dVVhdVlmenhpTERTQXpPazR1SjJGWTFUSFFmaE14czVGRDRnR00xUGhpWDIza2czZE5IMFB0dXZMa25kLU1NYW5lSDhrSXF1dTNiN2V1NURRemlERVJEc1g2c2NvbVh4cTc4dXVMS3BoSTVNWmZa?oc=5",
-   "time": "2026-12-06T16:57:26+00:00",
-   "score": 5,
-   "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا",
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "-"
-   ],
-   "id": "a694b423cd",
-   "title_fa": "سرد شدن تورم منطقه یورو و داده‌های قوی ایالات متحده باعث تقویت دلار قبل از تصمیم فدرال رزرو شد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -782,6 +740,23 @@
    ],
    "id": "dd50989593",
    "title_fa": "حملات جنگ تجاری ترامپ به کریسمس"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Commercial tanker in Gulf of Oman disabled by US military - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczE5MGFVTmtkVzRYY29JUFozdC1DejdHTUhaZUpEcllpU2VHMDZSQXBFQXEzbkxKR1VBeFp2aUNYNlNMWWo3bGFNd2RGbWZDOVN0bDl0aXBqNWFLLVBsVlhCQzRITGo1QmZEeGJSVmRIT21YazFlb3VIYXlVR1NVbzFkTE9KelQ1S0NockpOYmNPUFFWSHRFUlJSVmlCQ1JMc0FWcQ?oc=5",
+   "time": "2026-12-06T20:24:49+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "2278ee92b9",
+   "title_fa": "Commercial tanker in Gulf of Oman disabled by US military"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -901,6 +876,23 @@
    ],
    "id": "cf3b6970de",
    "title_fa": "یک آسمان خراش در پایتخت عربستان سعودی هدف حمله حوثی های مورد حمایت ایران قرار گرفت."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Hegseth Affirms US Operations Aim To Stop Iran Nuclear Capabilities - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXpHSzZYSnNWQkFWcjBKekhuUEFsMHNwY05FUWpRWm0zd0R4emdHX2Q5cjVOOXNTZzVNQ3lJcUNINU5zNWRyTTBFbzUwVnNMTE1OcVc5aDhIRFRvNmhmNkRNYnpwOTgzSmRWRUs5MVFFall2YXB4em5SaU13bUNEbjM2bEJhNkFfWWk4a2VweVJ0MjEwWlBGZENyYjRaZw?oc=5",
+   "time": "2026-12-06T17:15:22+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6087e4bb01",
+   "title_fa": "هگزث تاکید می کند که هدف عملیات ایالات متحده متوقف کردن قابلیت های هسته ای ایران است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1044,6 +1036,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "CIA's Ratcliffe: Iran to Lose Oil Revenue by Month's End - JFeed",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sMjBpWVVkYjVudGd2WS1lcmRXdHVpRFZpeHp4amx5c2VKMXNQT2hYMWpmMURKRWpmOTRZMnA1c2VKdkoxZGd2UTB1eVZMTnlpVF9wLXdrdzN1OWpXM3JXbDZCSlhpMVZvT19ULW9xNER0ZXAzZVpaUmVRUGE?oc=5",
+   "time": "2026-12-06T09:55:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ed44f18a13",
+   "title_fa": "راتکلیف سیا: ایران تا پایان ماه درآمد نفتی خود را از دست خواهد داد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Araghchi: Iran Will Not Accept a Neither War Nor Peace Situation; Iran Has Defeated Major Powers on the Battlefield and in Diplomacy - خبرگزاری صدای افغان(آوا)",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbHptWTJlUHFGX0ZlYUNxMUhZcXJFVnJXREdxTWxMMDVLYjI0dkgxSzNoaDBxbG5FeEsxbzV6WG1TSjBYY19wNTB1WWlFNmhUMkJaT0Nob2lnQjRvZGhYWUZ6MXVyNGNKUzdKWGI3ejZkN0hxYmJHMkRGNUxqVzNldGRZbWR6VE9CRG1ja2FnN2toUklybG9BZmlySENUdlRDRVJ1NUlzbERFNXVKQVRrenRBaG9qZzB6MmlNWDBMQkFzRUVockRqM3ZkTVpzZkxkbHVOWWhTZW5XMlI0d2RWZEpXRXFkaUp4NUVqQ0tTOXVCcXRYTGl5dg?oc=5",
    "time": "2026-12-06T09:38:59+00:00",
@@ -1092,6 +1101,40 @@
    ],
    "id": "e523b1fc20",
    "title_fa": "وزیر خارجه: تغییری در دکترین هسته‌ای ایران وجود ندارد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Ratcliffe Says US Blockade Will End Iran Oil Exports - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XZmk5NDhndWxfQ2ZObEhFT19SNUlUTmpxZlpVcFdqemhZN1ZLMjlKYVpNTW1HTks0ZnkycHVmSlVuTjNrWDBCVXJwalY0cE0xWGhJb3BjWl9KWDdKcjJaWkpVUFJiUQ?oc=5",
+   "time": "2026-12-06T08:03:03+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ae45ee53cc",
+   "title_fa": "راتکلیف می گوید محاصره آمریکا به صادرات نفت ایران پایان می دهد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Israel's involvement complicates US-Iran nuclear dispute, Turkish FM says - Türkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUVTQm8wal9Rd2RDT3RoUnpwX0lWSXpnUl8yRDVBTDR4VjVjNDBObUhWUnFOWERHNGJINFV0YVRiZXFLUVlBR3dxVzVjN25mWjVOSTQzSEl0VTd5alhDQnJaX2pOSnljTkhUOVJ3STladkFfN290MXZaWDJsMmZyT3lWSTZmNjlsYlkzV3ZRb1E3WFlMdUxMM0dkS2hSc19yOHJjNU1NTnR4MmZwVmpLaTNvMG5wdw?oc=5",
+   "time": "2026-12-06T07:57:21+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6c6f7adf2b",
+   "title_fa": "وزیر امور خارجه ترکیه می گوید دخالت اسرائیل اختلافات هسته ای ایران و آمریکا را پیچیده می کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1192,8 +1235,7 @@
     "+",
     "+"
    ],
-   "id": "86bf29a261",
-   "title_fa": "فیدان: اسرائیل تلاش های مناقشه هسته ای ایران و آمریکا را پیچیده می کند | اخبار خاورمیانه"
+   "id": "86bf29a261"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1209,8 +1251,7 @@
     "+",
     "+"
    ],
-   "id": "f23051aa83",
-   "title_fa": "وزیر امور خارجه بر حق ایران بر انرژی صلح آمیز هسته ای تاکید کرد"
+   "id": "f23051aa83"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1226,24 +1267,23 @@
     "+",
     "?"
    ],
-   "id": "4da9609e45",
-   "title_fa": "رئیس سیا می گوید ایران تا دسامبر درآمد نفتی خود را از دست خواهد داد"
+   "id": "4da9609e45"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Ratcliffe Says Iran Will Lose Oil Revenue as IRGC Tightens Control - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6TEF6UVJodlFLNEY4R3JwV1d3UWllRmk0OUJ3MmRraVVlR0w0bjI2ZmxqRkE4UHF6eG1OeGc1OUJOMFltb0JDTHMzVnhGem5rSmZlZ0ZULXNneU4xYm9fUGF2M2plRWtHSUJmSmNPVkZ4TmNI?oc=5",
-   "time": "2026-12-06T05:54:19+00:00",
+   "src": "GoogleNews·oil",
+   "title": "What Five Burning Tankers In Hormuz Really Mean For Oil Mark - ИФЗ РАН",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUTlnRmp4OE9LcFdHSmtpYTJydXlOZGE3NXdZQWp6UGNod3k3bFlLenhSLUdjQXFyQm9neXZ1UzlrbkVvWTBpWkcwNENWQVBmVnpwNTI1M3laQTlEcThvemxNbXVPRFBRcm4wR2gzUWZ6YUN3djBQckxBX2NFVjJVU3p3?oc=5",
+   "time": "2026-12-06T05:24:27+00:00",
    "score": 4,
    "tags": [
-    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
     "نفت"
    ],
    "dirs": [
     "+",
     "?"
    ],
-   "id": "13b8842e8c"
+   "id": "bc61f779f2"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1348,58 +1388,6 @@
     "?"
    ],
    "id": "4e8611751e"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran's Guards say five tankers catch fire in Hormuz Strait - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFJ1N0pDcmc2SFJHT19jSUJISnFvV2xsSnMyR2RueDdZcC01UU56SjMzNFVKclAxMXcyWF9aNHJta0l4SFlDVWpTU3JUeFR6OGRkbWFxUWJhTDdXRENxbVl1encwR3V0TzA0VXNCUzdzbnFEc2FEa3VaZDdZZkFSVWtqRGM5aXFEN0Z5UnhwZDdLeldfeXZpWXZhNWlPQl8zWnhj0gG2AUFVX3lxTE1SbTkyRVBLNkNQSy1teHdOaVVVcUxsbFhmZC01dlYxMWZIaFlEUFNZaVNFZlNvQnRnRk9QMGJmdDZUYU1xakRBaEpCbDRWcE5qTm1XckhJMVY3bDZPQ3EyMTNPRmNBUEw0N1p6UFBORVFDanFTT25TaklLaGNxNVd0LTVFbW0zSTg5ZW4wNmU5clVRRnllbDlTMXlmZnNRQnk1c2s0WVNGTjVnbXNhVTlpUG1sblNn?oc=5",
-   "time": "2026-12-06T03:25:21+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "4d92d4f03b"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "CIA chief says Russia won't end Ukraine war this winter touts Trump's ‘strategic patience' on Iran - The Week",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSHY3eExaSHVqZkNtdF9HdjdZc09kdlprd3RjZkpnWXFnRDlkMV9jUDJtN2t4WnVlTGI3VmZDWW4tVFhKQ1h0UTAtQlppSmVNVEw2eGRHdmpfR2Y3YzZRMVhaMUpvQlRSS2MxM29YVVg0bjJORUpsYlJEZmhVSjhNYzFuZ1dDLVNfcmM3b3NHVE1HUlg2WWlWS3lpdzVSM08wVGViVW1ORFR6RHhhOTA4OF8yODRfTV82bzRmUUlrSk0yeGFqUXpjVmlpeTM0OWN2NHpSVXBFUGZpcEREd1R2RVZTQm1SV0RUZGdBX1Jzczd0STJnMWJUUUt30gH6AUFVX3lxTE5Idjd4TFpIdWpmQ210X0d2N1lzT2R2Wmt3dGNmSmdZcWdEOWQxX2NQMm03a3hadWVMYjdWZkNZbi1UWEpDWHRRMC1CWmlKZU1UTDZ4ZEd2al9HZjdjNlExWFoxSm9CVFJLYzEzb1hVWDRuMk5FSmxiUkRmaFVKOE1jMW5nV0MtU19yYzdvc0dUTUdSWDZZaVZLeWl3NVIzTzBUZWJVbU5EVHpEeGE5MDg4XzI4NF9NXzZvNGZRSWtKTTJ4YWpRemNWaWl5MzQ5Y3Y0elJVcEVQZmlwRER3VHZFVlNCbVJXRFRkZ0FfUnNzN3RJMmcxYlRRS3c?oc=5",
-   "time": "2026-12-06T02:43:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "روسیه/اوکراین",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "80ffaa080d"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "‘If Iran pursues nuclear weapons again, we will act’: Reuven Azar - The Week",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWXVrLUpUZS1Dbnc0WmdhT3dMUWZNS2JaU3pzTnlTeFNPcG1LUk5UdHl1UUhIQU9CYlVwUXFGczk4Z0NxTE10NHd1RHlNUF8xNkJfczlpSE9waDF3LW00VlhyYlE2azUxQVJSeGtCd0FuVkRhMFJja0tQYk0tQkgwU1ExTXYxbHU1T1hodzNZQzF5YnRsMU9IVExsd0FuSWZXb1dkMG05Z0liMWFTMWRtNEVmMTJPTHFvNThvbkxVVdIBxAFBVV95cUxOeXFydkQtYXpFLXJPcnhRaElyeXEtQmU2YkdwTk1NR254UXRRVzNZd0RYN21uUzBSdkM4cUQ4OGNwbEZ1NUJ1ek5Cdk45TkU5bHYtcHVoM0xOVHBUakZHWHBxOGw5TnItMHBFeWEtc3BRaFNtRF8xOENKMTFSNTg3eEhucE5jbWRUTXNiOFBlOEZUMmV3VWZLelJrR2F2aXBSTWNfRzNQTW5hXzBuN3dNdEJhN3dGVGcwYmZRVTFsN1ZXSXNq?oc=5",
-   "time": "2026-12-06T02:35:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "a379763739"
   }
  ],
  "calendar": [
@@ -1671,13 +1659,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·banks": "ok (44)",
+  "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (49)",
+  "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (36)",
   "GoogleNews·فارسی": "ok (1)",
