@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:52:09.995584+00:00",
+ "updated": "2026-12-06T03:01:29.029862+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -40,25 +40,6 @@
    ],
    "id": "b71907938d",
    "title_fa": "ایران مدعی است که 5 نفتکش هنگام عبور از هرمز در دیدار عراقچی با وزیر خارجه عربستان منفجر شدند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US military said to be probing 'friendly fire' in F-16 crash as Iran gives conflicting accounts - TRT World",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpNWZHWjhMWk5Cdm02SU9lRGNSZWVQSnBjbC1FZk9vMFdmandZOHVzdXZHUG9CVFZKRnZZdlpEU3V4VDc5V0pNTnp0S25SanZPQ0ZUQ0NKNmM?oc=5",
-   "time": "2026-12-06T00:48:36+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "b2a5bef055",
-   "title_fa": "گفته می شود که ارتش آمریکا در حال بررسی «آتش دوستانه» در سقوط F-16 است زیرا ایران گزارش های متناقضی ارائه می دهد."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -914,23 +895,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine - The National",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1dDcC1oT1hscGtUZFZhNGhOTTZfS2VjUXotV25OZk56NjBKM09XRk1kWk9zSnAySVE4aU54LVdiNzBSMkRGMU9jb1lEaXJKcVZjcWt6QnM1NUV4Q0REblhJWnJYMEJvRlZZSFUyX3dhekNNVjRaVEh3bk5KdGlxYzdyWjdZa3UzYnRweUc2Wnc3OEh2Zlo3NkFGbHJ1Y0hYSGxNS09BMjFWSDg3aDZ1WC1iTVI?oc=5",
-   "time": "2026-12-06T00:52:18+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "f75d088b20",
-   "title_fa": "آخرین اخبار خاورمیانه: عراقچی ایران به تغییر احتمالی دکترین هسته ای اشاره کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "F-16 downed near Strait of Hormuz may have been hit by friendly fire - The Times",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdlF1R3VyLTIwaXBUMzNLVmRCMmZXdmNJMHRxRUJlRmRZVjZNN0FyOEZhSFNNNm9wTEFrc3J0WUxDa1lLSGdlYnA5Ny00Ujk2VmJ1YWNDd1pPQmZzZHlnZFk5bXAtRzZBZUg4MW9UdG1oeHVra0hkc1NLWFhkSm9KM3dWMmU5blYwcklrNmlFejJWMjctdWpoc3d0MHVLMFB0cXV2a3BOeFZreXc?oc=5",
    "time": "2026-12-06T00:40:00+00:00",
@@ -960,6 +924,23 @@
    ],
    "id": "4d10fe097a",
    "title_fa": "سپاه پاسداران ایران می گوید 5 نفتکش را در تنگه هرمز هدف قرار داده است"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "The Fed’s U-turn: tightening returns as inflation broadens - Qatar Tribune",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcnVlY3NvZVBWYWxiSERQNEt1R2o3QXhTekRidjF1R1lmQVpvOUN3S1dNU05qdnZOdWFMcDJSQ2d3XzNDemstSEVFOUNIQUxxV0trekVfd0cwZVB0T0xNWE9LYldnU21fWTgwNGRRNUM5MmtoS0lxSGxheUhncmhidkZtU0FvVWVvZmhuNF9rQ0JvZENWclM2LUZ3bk1Za29kSG5uZDdnRXRySW5rMUpz?oc=5",
+   "time": "2026-12-06T00:23:15+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "5c3e31f51c",
+   "title_fa": "چرخش فدرال رزرو: با افزایش تورم، بازدهی سفت‌تر می‌شود"
   },
   {
    "src": "GoogleNews·gold",
@@ -1289,7 +1270,8 @@
     "+",
     "+"
    ],
-   "id": "2ab6723137"
+   "id": "2ab6723137",
+   "title_fa": "وزیر خارجه ترکیه می گوید دخالت اسرائیل تلاش ها برای حل مناقشه هسته ای ایران و آمریکا را پیچیده می کند."
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1438,6 +1420,22 @@
     "+"
    ],
    "id": "7e120002f2"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US F-16 Crashes Near Strait of Hormuz; Possible Missile Strike Under Investigation - The Media Line",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTNBWnRnYTYtWGRJZmtpTmU5bDBybzMtangzQUdmSTd1NFI0cnhoLXJ0blNqelhMb0gyZE9tVm5Md1BNb3VPX3BrUEg1QXhxM1hta0hJaVhqaDZwX3dBcTNzSkJZYkkyZmZLSUxqMGpaOTdmazlHT1BrZ200eURQODFpcDhVWUZscXF4S2x1UzNTMi05aUNhQ2VEQl9KdTkxYVBJeWdhUE95dlpQOVVWc3htVTVSSVNr?oc=5",
+   "time": "2026-12-05T17:56:07+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "931d58b870"
   }
  ],
  "calendar": [
@@ -1660,7 +1658,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (64)",
+  "GoogleNews·Fed": "ok (63)",
   "GoogleNews·banks": "ok (43)",
   "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
@@ -1670,7 +1668,7 @@
   "GoogleNews·trade": "ok (56)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (44)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
