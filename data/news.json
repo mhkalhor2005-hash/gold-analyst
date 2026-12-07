@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:24:24.484347+00:00",
+ "updated": "2026-12-07T19:33:44.780252+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -186,19 +186,21 @@
    "title_fa": "ایران مدعی است که قایق پهپاد آمریکایی را که خلبان اف 16 را در نزدیکی تنگه هرمز نجات داده بود، دستگیر کرده است."
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "I’m Buying AI While Payrolls Fall By 6,000 (NASDAQ:SMH) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXF6c3pxRTMxSGo0aVlVZk83Sm44VlJ6akNjbkd2eUJrQzdmX211M1BVQnFvZWR1R2FMLWtabnVCa3p3TFNvUkdwdXhuQXNxdUpxU1J3OXRqSVV6RTJUZlEyZGgtd3BqVlRTOWM1RTZORkdieERpS084NkpEeV9sUEN5VUkzbnZD?oc=5",
-   "time": "2026-12-07T19:01:55+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Three oil tankers EXPLODED in the Strait of Hormuz within an hour - TodayPress.tv",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0VmTjJkYlJZTlJKZEdOSDFZX2c1SXZqYWh3STlkU1VDcnNNTVdibEZtN0ZpemxzcjVEWnh3b3ozTVAzVVFxTDItTHNLb3ZnYUkyTlJKNkFORjAxSnQzN01UTG84MkZLUmpjVXpjYjVMSldNaU04WU1wRXp0S1dCYzN2b01IZmJxRGVnOWk2RVdDRk9nVGdraWdJTWs?oc=5",
+   "time": "2026-12-07T19:00:00+00:00",
    "score": 6,
    "tags": [
-    "دادهٔ اقتصادی آمریکا"
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
    ],
    "dirs": [
+    "+",
     "?"
    ],
-   "id": "825d52b83a",
-   "title_fa": "من هوش مصنوعی می خرم در حالی که حقوق و دستمزد 6000 کاهش می یابد (NASDAQ:SMH)"
+   "id": "90bf2fcf65",
+   "title_fa": "سه نفتکش ظرف یک ساعت در تنگه هرمز منفجر شدند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -218,6 +220,25 @@
    ],
    "id": "4e7dff8212",
    "title_fa": "ایران می گوید چهار نفتکش در تنگه هرمز به مین برخورد کرده و آتش گرفته است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran's Fars News Agency reports that an oil tanker caught fire in the eastern Strait of Hormuz after hitting a sea mine - صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSi01UXV0WWNNTXNpQ1plaUJITWUzQVFkRW5pWjYxRVZsd0tNX2FURHRZUGRNWWxpVWpPdnZxQ3dNcGxGSFQxUFRmZ2FBZzd6cWlqLUEtODQwZlZMREVWWDR2S3A4V3VscExqYUFZY0FyaS03WWdkQTlhVm9vNU8xSGNpSGd3clFUUHVyREpHSWlTMlYxeElRdmV6STYwdFplZGloYzQ0V2R5TlpKeTRGQllrVUZyTVE2UVdTemo3TGJYRDk4VTY1ekozWUx6ejRrR3ZnN2d2YTY0b2ZSVnRsZWlhR2NFOFRIUzJ6cHdJTFlxdmtKandFdFVRbkp1R2c?oc=5",
+   "time": "2026-12-07T18:44:39+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "84853d014d",
+   "title_fa": "خبرگزاری فارس از آتش گرفتن یک نفتکش در شرق تنگه هرمز بر اثر برخورد با مین دریایی خبر داد."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -310,23 +331,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran’s Revolutionary Guards Say Five Tankers Caught Fire After Hitting Mines in Strait of Hormuz: 8 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTmctamRaLWZSSXV0Si1VY1hJbTE0UzRKOTJaQ29TaVYzR1J3Qlk4RFBvMXp5NWYwVGtrUjdhSG4zWUlrOXFIM19PXzk3ZlpsM2kzcURvS0RLMWFJRklQcUhYQ0w0TUVsT01FUVU2UEF0MEtMWFQ4WGFqWERDZkJFQnRKb2pCYmV5M294SS1HSkNKcWJEOEdwenFDZ1Y2N1gwQUF3Y2hqdGUwLWJINkh6T1hMdENyM0xiQmlqVDc0SzFGOWtCQ3dPWElYeWdVRldWeUVENGhmaDl5U0YxVS13Mm0yMXJ0QUxrNHc?oc=5",
-   "time": "2026-12-07T17:42:26+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "bea338eb9d",
-   "title_fa": "سپاه پاسداران انقلاب اسلامی ایران می‌گوید پنج نفتکش پس از برخورد با مین در تنگه هرمز دچار آتش‌سوزی شدند: 8 رسانه مقایسه شدند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iran War: American F-16 jet downed near Strait of Hormuz - WHAS11",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN2JrUTVjXzVIQU1mVG1Ib2NEYlVQdllyUUZ3d0hZeWdnckZJc0xUeUVVMjJmcmFXZHZUdnMwUUtvSkNiSU8xbjN1d2VDMElLWlVDTVE4QnlmWFItZ3RxRTEtWTNiRmxxVHBaQnhnWVBtNHlOenF4UE9jVVdvdmxtNVllTDBBeEtaNk5FY0FxMjRIX1YxaUZ1V1lFbXZOYmhabG9JS3Ruc054MWI3Y1NHeU9tZFZXeEhISVBzRFJXcVJqQ2hjaEtfbVcyZGE0NFBoRU41b0VMMTRwR2puUlAtMzNxWnJ2TmNhQXd5Nk5UZw?oc=5",
    "time": "2026-12-07T17:32:00+00:00",
@@ -343,25 +347,6 @@
    ],
    "id": "40e7e259be",
    "title_fa": "جنگ ایران: سقوط جت اف-16 آمریکایی در نزدیکی تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "The Media Line: US Military Says F-16 Crash Near Strait of Hormuz Likely Caused by ‘Incorrect Targeting’ by Another US Aircraft - SRN News",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUmNxTm0xZWl6RU1IOE84dU1oUTBpSVFoNTI2VjdYbDRpTWNqZ1ZBTDVfTkNSOW9oWFpDN3c0NmpsbmlYYVIza3BQX0M3S3NYdHUwejZaVG9LdDBPSGpNdDd5VzNhZDRFQTdHZUZnWWtTOU9oWWhuc2hzblpFMG5oX1dSdmd5NXF0YnFtWVhGUkVUaVFtNDhYR194dzd5VGJfREVFeVFuRTZpOW1TMUVqRWlWMTRKU0ZERnJMeGRBbEVIUnpjc2ItNUt5cEdEbDBKd3hHcWJ4aU1mQWdqaUE?oc=5",
-   "time": "2026-12-07T16:44:50+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "13cadde71f",
-   "title_fa": "خط رسانه‌ای: ارتش آمریکا می‌گوید سقوط F-16 در نزدیکی تنگه هرمز احتمالاً به دلیل «هدف‌گیری نادرست» توسط یک هواپیمای آمریکایی دیگر بوده است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -486,9 +471,9 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - Santa Cruz Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdW1NTDFVaWpZZVVXeU5fRlNyRkd0blNMOVp3c0FqLWFTdml6TUoyUGxCbHFlYV9VOHZuQ0FEa3FFSU1USDFYTmpyZnVxbndzcEp6Y2dZQVRqYzhESTBrdDVodjU1ZDk2ODl4d2FDbl9ibjFsbWRjU1ZWcVlwNTk4S2RJWWt5S29KOWZ2YU9zeDh4SGc3TVl4dnJYcDNBdl9YTFJGUHA4OWV2eTZVMGh3NTNhd2JuNzdwcWc?oc=5",
-   "time": "2026-12-07T15:56:46+00:00",
+   "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - Orlando Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMGdBeG8xU0QzWUVUTGx1dFJydmI0cDFOX0hwNmdzbEkxNTc3bkJqNEZfTmExRHY4anlTNGpLTkNrZWdxX2dmWXFlcm1SVlFWMVF0aE5LR0lVYk9ycXZWZXRrd3BtZXd5ODY0NXYwNndqSi0wXzBNQ0ZGWk1TdXg4Ny1nNTVfMDNRT2FKdzc3ZjJqTTd2U2VEd3FVMmdQb1gweUVYU010eHhvTmRWTkxYemZ3UVQ4amc?oc=5",
+   "time": "2026-12-07T15:57:09+00:00",
    "score": 6,
    "tags": [
     "دادهٔ اقتصادی آمریکا",
@@ -575,7 +560,7 @@
    "src": "GoogleNews·Hormuz",
    "title": "Conflict intensifies around Strait of Hormuz as Democrats seek to curb Iran war - Stars and Stripes",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMG5PSjRDT3ExNmExNmE5TnF0STZvaUJlRlgzeVZQblhVdHpFX095WmNNbkFFOTQ5eDRzNm5wWm10NlJDTm9jSng5RmVQdGxRVnhEVGowY3pJRlBOY0d1ekt5VFBoS1Vpb2g3WU5BZ29HbktZeHcwRE5xUEQ4a0hNcHBabXRldjJHc3dRZ0hJcFZDTWhPYWgtM19tTjBSTjZQYVF4WGNjeHNrYzU4SGNVbkNSWmdldDVk?oc=5",
-   "time": "2026-12-07T15:45:00+00:00",
+   "time": "2026-12-07T15:45:36+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -680,6 +665,25 @@
    ],
    "id": "d94d0c960f",
    "title_fa": "جنگ ایران تنگه هرمز"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US Military Says F-16 Crash Near Strait of Hormuz Likely Caused by ‘Incorrect Targeting’ by Another US Aircraft - The Media Line",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZFd3UGpaSGhIOHhKQkd0TTB4VThtclR3LV9qZF9zQXh2VVFzQ1ptV0k5SWM0YW9GaWhBczNrSmQ1TndZYUVsNXAyQS1mTDNDenZiSl9oLVFEdkhMbU5SZU5qZEdHWnVnRl9kR2Jja0Jsa21OQmYyU3VOWlF6bnVndmd6U01Lbl9YM1lCV1hQcy1IRjNGWkZqSDdxNVBDcjRRUjhubE00Tmx5d0Utd3gxOURPUDRDTVBfemhuLWJ1cWhxcHpUMVlSTDE5enBGeHdaRGdzYVc0RF9saWpNTGc?oc=5",
+   "time": "2026-12-07T14:16:27+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "28ac67664b",
+   "title_fa": "ارتش آمریکا می گوید سقوط F-16 در نزدیکی تنگه هرمز احتمالاً به دلیل «هدف گیری نادرست» توسط یک هواپیمای آمریکایی دیگر بوده است."
   },
   {
    "src": "GoogleNews·gold",
@@ -898,25 +902,6 @@
    "title_fa": "ارتش آمریکا نفتکشی را که قصد شکست محاصره دریایی ایران در خلیج عمان را داشت، از کار انداخت"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings - Fox News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGV6UmV6WG1ZSTM0TER2VHRlSDU0NDk2eV9IRHgwZ3M2MzNreEdFanJiS1BiSnlpdmdYV3hjZ0VheUV0bWFUUV9wdlNlRHRpeE9BbUYwMUNSUVRxUjZjeW5jbmh4VjM1OGZyYkdaTVM2eUZDTUNOXzR5c3VTdDQtZlh1ZUJqUUY0QnVRTEV5WVBtOG9xN3dfQlctSHh4YUlGZVQ4akVrSC1QX09tYUJPRtIBtgFBVV95cUxOLWloMzRqN05jb2xHaU1Mb3A0VXZEaFY2cWNIUTNSV01rRm1IVVZEbWlkTUR4SktMY1NGUm0walZFZmJyV280bVdjdy1mNUNvelJJemowY1ZWN21fS0lSdnlBdkctTlBsZDU5QXYtQ2R3M0R3UTdZMkhYeGZZaVpjMGwzSm1fVzdwWlN2c1hJWl9qYVpGUVBOUW1GTlFvUlZCZno2Nnd1ak5LVzR6ZTdrRnJmMXhkdw?oc=5",
-   "time": "2026-12-06T23:17:39+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "2df8040100",
-   "title_fa": "حمله آمریکا به نفتکش مرتبط با ایران در خلیج عمان در حالی که خدمه بارها هشدارهای مربوط به محاصره را نادیده می گیرند."
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "Trump Calls for Giant Rate Cut Before Fed Decision—Data Worries Economists - Newsweek",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXlkMGFoUnZucnNwNFZXdkZEbmlzV0xoWnFldUdMUzZUbm5sRUZUQzdWdUY4b2FoQklwTU02clh6M0ZfR2ZDNXFfTGdudWpScFpIRnhINTVQdzJRcnhTQnhyV2xRZnZ3UnFMSGh0SkhSMTc0X1JtWlpQSTZUMXNVQTVJZXl5azJieWJnVjhnd0EtSnBCaWowWmJWemw1SjVURUJFSE5GMy11UFJx?oc=5",
@@ -1126,6 +1111,74 @@
    "title_fa": "ترامپ خواستار کاهش \"عظیم\" نرخ بهره قبل از نشست فدرال رزرو شد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "🇺🇸 George Gammon believes the Federal Reserve is about to make one of the biggest mistakes in central banking history With inflation being driven by an energy crisis and disrupted supply chains, George questions what raising interest rates will actually ach - X",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XWkFzOHk3YWFPdTlqYzBQelVxcUtLMzFsbm91QlVMclNzVF9RY091VEplWW1xUzJlYmRVMzdUX1RLaE9pcHF1N0NWc2RUalFmZWxvM1dNbHdBOVdBbS1KYS0tMDkzR1VWNWlhSQ?oc=5",
+   "time": "2026-12-07T19:30:34+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "f9b64c179a",
+   "title_fa": "🇺🇸 جورج گامون بر این باور است که فدرال رزرو در شرف مرتکب شدن یکی از بزرگترین اشتباهات در تاریخ بانک مرکزی با تورم ناشی از بحران انرژی و مختل شدن زنجیره تامین است، جورج این سوال را مطرح می کند که افزایش نرخ های بهره واقعاً چه دردسرهایی خواهد داشت - X"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
+   "link": "https://www.investing.com/news/commodities-news/vance-us-not-in-major-combat-operations-with-iran-after-downed-jet-near-hormuz-strait-5071649",
+   "time": "2026-12-07T19:24:58+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ac519899e2",
+   "title_fa": "ونس: آمریکا پس از سرنگونی جت در نزدیکی تنگه هرمز در عملیات جنگی بزرگ با ایران نیست"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "Italy warns ’tech bubble’ has parallels with 2008 financial crisis",
+   "link": "https://www.investing.com/news/economy-news/italy-warns-tech-bubble-has-parallels-with-2008-financial-crisis-5071610",
+   "time": "2026-12-07T19:24:30+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ac9e5d0a5d",
+   "title_fa": "ایتالیا هشدار داد که «حباب فناوری» مشابهی با بحران مالی سال 2008 دارد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker attack exposes Dubai ship manager’s fight to overturn US sanctions - TradeWinds News",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2ZDMENBU2RreHRIVm9QU2VzRTNTWEtvbFE5SG90eS10ZzhpRzc1RF9WLUtieHpGOXBQMXBsZjhpZ0NyODlvUTQ4NXh4b2tidTljUEJUbDNOek9hbllMWmh5dDBZeU0xd0VnNGRNWEN3bFlFRUdKVWd6WmZ5bXk1b29MZ1R3QzZmblBRMXVFekhnWlVtOVN1NkJJY1dYS1Fkc2F2RU9NVkUxRHE3UEVQVG0tRjZGX3dhV0p2SE9Cd0hNdw?oc=5",
+   "time": "2026-12-07T19:18:45+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "fb680da329",
+   "title_fa": "حمله به نفتکش مبارزه مدیر کشتی دبی برای لغو تحریم های آمریکا را افشا می کند"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "🇮🇷 Araghchi argues that Washington already had a diplomatic solution to Iran's nuclear program in 2015. He points to the JCPOA as proof that Tehran was willing to accept nuclear restrictions and says Iran honored the agreement until Trump pulled the U.S. o - X",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qa0pQbzdvaWVjRWZFLTg5cHJ4MW1aSmoyYnJycnphSnpwZmxTSHM5YXNwWl8zLUZOY2xHNDNJMS1lZF9Udy1JNGdRTUJIcVRUeFVaSlJTdUNvUWpTNzBYcmF1dG16Uy1uRm9mMA?oc=5",
@@ -1162,23 +1215,6 @@
    "title_fa": "پیش بینی های گاز طبیعی، نفت WTI، نفت برنت - با نادیده گرفتن معامله گران حملات نفتکش ها، نفت عقب نشینی می کند"
   },
   {
-   "src": "Investing·economy",
-   "title": "Italy warns ’tech bubble’ has parallels with 2008 financial crisis",
-   "link": "https://www.investing.com/news/economy-news/italy-warns-tech-bubble-has-parallels-with-2008-financial-crisis-5071610",
-   "time": "2026-12-07T18:49:35+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "ac9e5d0a5d",
-   "title_fa": "ایتالیا هشدار داد که «حباب فناوری» مشابهی با بحران مالی سال 2008 دارد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Unknown Projectile Strikes Tanker in Strait of Hormuz - Yemen Online",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sekJ6Vm1XYU42dzNhZzJtaE11Y0hodjNEMFlCTDNrQXZZNzNocXFqNWQ0bjYzRVFmU2FiaTdKOEJUeHgxQ25HZzY0VzJsc21pblZqQzBkVkc?oc=5",
@@ -1196,7 +1232,7 @@
   {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief - Radio Free Europe/Radio Liberty",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YcmdVWTdaLXFVSGdFUl8wR0ZNWFpyMGtRcHJsV1p6aF9iTzgyZjVSQXdrTGw4alZhUUJGVnR5NzROaTBFcEpTeTFkMlhNQzhxaVhKdnI4M2d3RENxcEx3NmhhaUNIVVFYRk1qMDVFdmt6Y2pranfSAXhBVV95cUxNdkFZeV81ZVhWZUVTTEk4bUI4YzJla1FBNDVIZlgwOGVqUkxkVmdQZmVQYXg1Nl95S2t1d0xWckc1NTlSRDRGMDg3VkRQZFYtejFGaTdnNzhuTnFRRUZtQUp1ckkxZ1kyd2pMRW1oR1ZjNmhCU1NNX0M?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12QVl5XzVlWFZlRVNMSThtQjhjMmVrUUE0NUhmWDA4ZWpSTGRWZ1BmZVBheDU2X3lLa3V3TFZyRzU1OVJENEYwODdWRFBkVi16MUZpN2c3OG5OcVFFRm1BSnVySTFnWTJ3akxFbWhHVmM2aEJTU01fQ9IBeEFVX3lxTE12QVl5XzVlWFZlRVNMSThtQjhjMmVrUUE0NUhmWDA4ZWpSTGRWZ1BmZVBheDU2X3lLa3V3TFZyRzU1OVJENEYwODdWRFBkVi16MUZpN2c3OG5OcVFFRm1BSnVySTFnWTJ3akxFbWhHVmM2aEJTU01fQw?oc=5",
    "time": "2026-12-07T18:16:32+00:00",
    "score": 4,
    "tags": [
@@ -1207,8 +1243,39 @@
     "+",
     "+"
    ],
-   "id": "ba2ad1dc7e",
-   "title_fa": "رئیس سازمان انرژی اتمی گفت: رهبر معظم ایران اجازه مذاکرات هسته‌ای با آمریکا را نداده‌اند"
+   "id": "ba2ad1dc7e"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran's Ayatollah Mojtaba Khamenei gives no permission for nuclear talks - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sdmFXS2ZaX2lKdzFSOGhQck4tazh0V2p0Ti14YlE5QUYyQ29kM25pS3FDUHhVR0gzbHQtN1haUWJBc1JkNjJ1VnotMTBLVkY2cDdvclFqZHN5SGdvUXFVNkE3VHVmemJLSFE?oc=5",
+   "time": "2026-12-07T18:15:10+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d9d2567339"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran nuclear chief says unseen ayatollah won’t let them negotiate - Denver Gazette",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWm1qbW9FOHlLRzVaUHFIbXluazBwZjJJNjNBaFQ2bTczbUk2WWViNkI2M1dNMGtiMF9xemE3NWYxS3EtMnRXVzFBaENLdnFYUkxlV0JyTEw2T3FVSUpwZGVIbWVJOFZkdW0xcE02VWhNbkRkLUNZckgzbEY4XzEtZXNXSU8zbmNHSURJRjhMejRaT3g2V1NDQ2pKeHpYWkk3ekM3NXVMY0lWZw?oc=5",
+   "time": "2026-12-07T18:10:42+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f6970bda95"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1224,14 +1291,13 @@
     "+",
     "+"
    ],
-   "id": "816374ab52",
-   "title_fa": "ارتش می گوید اف-16 در نزدیکی تنگه هرمز به دلیل \"هدف گیری نادرست\" توسط هواپیماهای دوست سقوط کرد."
+   "id": "816374ab52"
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Iran nuclear chief says still-unseen ayatollah won’t let them negotiate nuclear energy with US - Washington Examiner",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWU44N1lNYjZ3YVNLdnpnZ095YU9mMmRRZ3JWcG9PSnc4WFd0eHYzN3lJc1gwb1c5TmhUU0kwclp6YWVMV2N3RGJsV3BtV3h1Nnd6ZHRMUDhXNGpuek1kWllQUmpXaVp2ZURqZ3lqUk9rTVpKT3Nkank0SVdNa3JVLWo2OHR4bWJybVlQQXF6ZEVNemVzSnJuTEdPeEJmdTAybEZHTHNBaWpsSUR5RF9FeVVyWjU5VnJNZHR3MkQzYUhrR083TjZRandSb0VRWmNqT0dHQ01sN0Y4dDE3Wk9RZW1PVFg5Zw?oc=5",
-   "time": "2026-12-07T17:49:33+00:00",
+   "title": "Iran Nuclear Chief Says Supreme Leader Has Not Allowed Nuclear Talks - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzcGtyNGgtSC05aFhKS2ttRU1vaE9lX0twLWtQZXE1MnFrVndUR0tJTEozVkhZZExUTkJNUXpvQzl2bjBqc0FDVGJWVFRsTlpxN0Y4?oc=5",
+   "time": "2026-12-07T18:04:31+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1241,7 +1307,7 @@
     "+",
     "+"
    ],
-   "id": "c2aad85426"
+   "id": "d5df67d5ad"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1322,70 +1388,6 @@
     "+"
    ],
    "id": "1f9380fc43"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Shafaq News..Iran: Khamenei has not authorized nuclear talks - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxfOWE4WkFyNi1aQjVuaC1udTFOcE9zTV94X0U3MkJIMWpxOTdWcFQyOXFFZHNPSTgxQm1pakJfVUlBb0lpRksxN0dTMUhFLVlwSmxMT0lRUmVPV3pHMjV4R1QtSS1nT0JybjhhVk44bEk3QTdFaE01cFR6MURLd2Jxa2F2MVE?oc=5",
-   "time": "2026-12-07T17:23:29+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "478da53d52"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "German President: War Against Iran Was Avoidable - Tehran Times",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcGZrV1lCMmZPYlh0cWt0RkpDSVk4THZucDlPeWR4VS1hZWhhbDM1SjY0azQ4bm9aX1N4N1l0XzVRUjZyRFJQbjBrLWRTNDA5R3ZMY2QybTZTN0dNNDlHS3VhVk9Kd3l5TnU0WmJzaWlXR0gzeFhqdXBTSmVlMGVGMXNYU1hnYXZqNDdkbnFXWlA?oc=5",
-   "time": "2026-12-07T17:05:46+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "fe085262f8"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran's supreme leader has not given any permission for nuclear talks, nuclear chief says - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObHF0Y0h2SUdGaG9yWHdjckgwbHhuMEFSUDV0bFBPMWVtbmdPWW5USUFEYzhicVhUU0gyanl5bE9XaWhicDAzLVRzTUVhRk54ZXRtYnpTNnFmdmppZ0M5TldpYmxrdXVrTEl0RmxuYnRTVjBlcUJrcjlNSzJwZVBxWm9lRVRCNEh0dERJWlNOZlZkekN1SkJFQ1VKY3RPaXJ3S2h1UmdrSVMyQTJBZS1yVGlzWGljTFpKLVRBWTcxdGl6b3NBWVZ5eWRNclRkb01QWkxSTU9tMFJ3UGo2T0hLVjZzM07SAesBQVVfeXFMUE5WMHg2VFFMdWxZeTJOS1ZqM1ZJOEVydGtPYkRXejZXenVlTUxHdFE4eGFMUFl2UkVlcTkxQ0dNZTFoQjRTdjllRnFrZnM4b2FLXzhJekhMMUFJUDJSRFlrYWVLbV9vdXN6VzdKNU8wSnpIcXJPSmJ5eWpPbzVEUklpTkxuZEhTcHBtTWV1VEJQR3R0Z051dlpPOVFSb3B1bWpsdFd4cjN0a0FfUVpJaVl0b2c5V3p5d1A4QWlJU2FORHRESGc3QVBNNFZRQ3pSaENlTllCckxoa0RsR0cxSTU2a254a0NzX1pQcw?oc=5",
-   "time": "2026-12-07T16:59:14+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b1aa50c48a"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Eslami: US, Israel seeking intelligence through IAEA inspections - Tehran Times",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFJIQWdILWxId3NseHNUbXJrZ3dMV2w2NXZvU2pSSUhRY2xvclB2Ul9kQ1JmRTdBdHBWei0zaWhTMEZsZ2tBa0QzMVZXRFdlbzVGdzlObkszazNtbU9fbk4wWGtoSWpNaWJPR3VoVkJoT1F6cDlHc3A2d3lzWlR5R2xRV0haRjdqS1ppWTFLbmdRaW5PYmhhMVZOR1lUcXRBUmMxZw?oc=5",
-   "time": "2026-12-07T16:58:06+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "79548ee7ee"
   }
  ],
  "calendar": [
@@ -1666,14 +1668,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (44)",
+  "GoogleNews·geopolitics": "ok (45)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (39)",
+  "GoogleNews·dollar": "ok (37)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
