@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:14:46.379821+00:00",
+ "updated": "2026-12-07T00:24:17.725307+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -68,20 +68,6 @@
   },
   {
    "src": "Investing·economy",
-   "title": "Ukrainian drones strike Russian factory as cross-border attacks intensify",
-   "link": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
-   "time": "2026-12-06T10:20:44+00:00",
-   "score": 2,
-   "tags": [
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "1c7a827f9e"
-  },
-  {
-   "src": "Investing·economy",
    "title": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
    "link": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
    "time": "2026-12-06T22:06:21+00:00",
@@ -93,6 +79,16 @@
     "?"
    ],
    "id": "2396a89604"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "UK jobs market weakens again, recruiters say",
+   "link": "https://www.investing.com/news/economy-news/uk-jobs-market-weakens-again-recruiters-say-5069809",
+   "time": "2026-12-07T00:06:19+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "fa1a7e5479"
   },
   {
    "src": "MarketWatch",
@@ -518,7 +514,7 @@
   "GoogleNews·geopolitics": "HTTP 503 (0)",
   "GoogleNews·US data": "HTTP 503 (0)",
   "GoogleNews·oil": "HTTP 503 (0)",
-  "GoogleNews·Hormuz": "HTTP 429 (0)",
+  "GoogleNews·Hormuz": "HTTP 503 (0)",
   "GoogleNews·Iran nuclear": "HTTP 503 (0)",
   "GoogleNews·trade": "HTTP 503 (0)",
   "GoogleNews·central banks": "HTTP 503 (0)",
