@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:47:45.843358+00:00",
+ "updated": "2026-12-07T23:57:07.560490+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -235,6 +235,21 @@
    ],
    "id": "a1ca224bd2",
    "title_fa": "ایران می گوید نفتکش در تنگه هرمز به مین نیروی دریایی برخورد کرد و آتش گرفت"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "November jobs report shows unexpected decline - kjnbtv.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObGhoOG93aC1KcUpmVVdjREVVajl4eW5MNXNlWC1mZm81OTJhaTRsWVVDaGxBNHlNd05ZX2p6VkhUckJzdkRIbXowRHY0eklHNHhPdXI3WVBJQkJ5dG5sejBEMVNZdTQwTkZfd1ltM1ZnZlEwRzdULVg4X0VncnZqeUdUUE5QbkNkR0U3aS1sRUd0YkRHbF9jamVGX3FvaEt4Wmd6bVE5NjVSX0RQOVUyVlNqa3VZTjg?oc=5",
+   "time": "2026-12-07T23:32:00+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "93f4216435",
+   "title_fa": "گزارش مشاغل نوامبر کاهش غیر منتظره را نشان می دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1214,8 +1229,7 @@
     "+",
     "?"
    ],
-   "id": "a2c376987b",
-   "title_fa": "پیش بینی های گاز طبیعی، نفت WTI، نفت برنت - با نادیده گرفتن معامله گران حملات نفتکش ها، نفت عقب نشینی می کند"
+   "id": "a2c376987b"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1358,22 +1372,6 @@
     "?"
    ],
    "id": "16a73d7e4b"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "The United Kingdom remains committed to a lasting diplomatic solution that ensures Iran never develops or acquires a nuclear weapon: UK statement at the UN Security Council - GOV.UK",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZWp5cVlyT3p1S1E2VWFFQXk5ei04LTBtMjlzVl9qX1VUd1BzcDhjUzhaNkMwOHcyeGc1SUhCdkF4LWQ1OS1DVEROdnF3cklSSWlUQUVocHlhLUtvS2dwTWlxOHI5V2x6WTV6QzFTeWRMQ082TnZ5XzE2eGNZd0dOejBWRTFtajJYdkZzZVNvZFdmWVVpTGcwUGxweTVJZVZaY1JfNTVuYklhMTk5QTE3RWNjSzRoOURzR29XNVQ4OXFvWHAyaXo3TXZ0TVV0V3ItVFdFbklvWGRfaGJRUTJqdlZyeFhkT2VOeDNGWHR0M2RYZFk3V0pacTl2QnFaWGwzeG5hZmF0T05CbWtrcVNHQlJUbTZTWkNK?oc=5",
-   "time": "2026-12-07T21:56:25+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "8e313cad1b"
   }
  ],
  "calendar": [
@@ -1659,7 +1657,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (52)",
+  "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (1)",
