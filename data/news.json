@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-07T02:55:02.778202+00:00",
+ "updated": "2026-12-07T03:04:22.835892+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "oil prices rise after Iran military warnings Hormuz - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYy1kUlJWQU4xdkxmZXgwWEVpdHNXdGEydEJ2dWhuaElGV3ZCTDFCUTRPQ3BUOUd4ZmdncnVxalpjd2RYemRTSk5TNlZCX01mWlpJbUU4amxEWlZLZUtDaWdUREE2V3k4djlfVzVNb1Ryb2E5R2VJcnVHdzdTY24tSGhWRlhvbE5QM0tV?oc=5",
+   "time": "2026-12-06T08:26:10+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "06e015444d",
+   "title_fa": "قیمت نفت پس از هشدار ارتش ایران به هرمز افزایش یافت"
+  },
   {
    "src": "GoogleNews·banks",
    "title": "Protestors in Paraguay demand President Santiago Pena’s impeachment after ueno bank collapse - The Straits Times",
@@ -15,6 +36,23 @@
    ],
    "id": "1590c519ee",
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5",
+   "time": "2026-12-07T02:47:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "3e67ad03d2",
+   "title_fa": "ایالات متحده می گوید نفتکشی را که تلاش می کرد محاصره ایران را در حالی که مذاکرات هرمز متوقف شده بود، از کار انداخت"
   },
   {
    "src": "GoogleNews·Fed",
@@ -485,7 +523,7 @@
    "src": "GoogleNews·Fed",
    "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
-   "time": "2026-12-06T23:29:06+00:00",
+   "time": "2026-12-06T23:31:47+00:00",
    "score": 5,
    "tags": [
     "سیاست پولی انبساطی",
@@ -499,25 +537,6 @@
    ],
    "id": "6866d87738",
    "title_fa": "ترامپ خواستار کاهش \"عظیم\" نرخ بهره قبل از نشست فدرال رزرو شد"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Samsung and SK hynix tariff threat: Trump's reported 300% warning and USTR's separate proposal - NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWHlJMWRjYlV3VlZLT0d4VllzbmxIbVgwWnBDVlJqSEp0aTkzN1I3YUZ0YzFMR3I1cmZZUHdieUpMWWRzSEx6cmcyeFdrbkFuSGVpXy1sWVczbjlpTTI3elFNd1JCZUdLR2pPRjRNeXRrT0xvTy10V09hUm00d1NlbkZ4djBrUkhwMlRSV2FFVkFubk0ydXBoanJVYkFXMWV4TE9wemtuQ051bVFGTVByV1VlUGFScVU?oc=5",
-   "time": "2026-12-06T21:36:32+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "053c60823e",
-   "title_fa": "تهدید تعرفه ای سامسونگ و SK hynix: هشدار 300 درصدی ترامپ و پیشنهاد جداگانه USTR"
   },
   {
    "src": "GoogleNews·Fed",
@@ -950,23 +969,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says - Stars and Stripes",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMnNKdGI2RVJNZ2FzVEE0eHdQdlRJX0Z1Wjc4aVFfYnkteXpVMGdnbXVzTm5pY3ZsZFNPcVp3NW9vQlE4c3B2TFZncVNsMVY2UElpN3JwUzFnRnlnamhENGhxVDNOazBFVkNxTHI3bHNBY0M5Q1ZSS2Q2V0RDNjVXbTNsejdLTm1vWXdFQXE3QjNqT2FPMG5ranQwRmFQZHFwUVB0emVZeUVYTmpR?oc=5",
-   "time": "2026-12-06T20:42:40+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7d00ca3461",
-   "title_fa": "سنتکام می‌گوید هواپیمای نظامی آمریکا یک نفتکش را در خلیج عمان از کار انداخت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Commercial tanker in Gulf of Oman disabled by US military - Arab News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczE5MGFVTmtkVzRYY29JUFozdC1DejdHTUhaZUpEcllpU2VHMDZSQXBFQXEzbkxKR1VBeFp2aUNYNlNMWWo3bGFNd2RGbWZDOVN0bDl0aXBqNWFLLVBsVlhCQzRITGo1QmZEeGJSVmRIT21YazFlb3VIYXlVR1NVbzFkTE9KelQ1S0NockpOYmNPUFFWSHRFUlJSVmlCQ1JMc0FWcQ?oc=5",
    "time": "2026-12-06T20:24:49+00:00",
@@ -1153,6 +1155,23 @@
    "title_fa": "ارزیابی اولیه حاکی از آن است که آتش دوستانه باعث سقوط هواپیمای اف 16 آمریکا در نزدیکی تنگه هرمز شده است."
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says - Stars and Stripes",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMnNKdGI2RVJNZ2FzVEE0eHdQdlRJX0Z1Wjc4aVFfYnkteXpVMGdnbXVzTm5pY3ZsZFNPcVp3NW9vQlE4c3B2TFZncVNsMVY2UElpN3JwUzFnRnlnamhENGhxVDNOazBFVkNxTHI3bHNBY0M5Q1ZSS2Q2V0RDNjVXbTNsejdLTm1vWXdFQXE3QjNqT2FPMG5ranQwRmFQZHFwUVB0emVZeUVYTmpR?oc=5",
+   "time": "2026-12-06T15:04:40+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "7d00ca3461",
+   "title_fa": "سنتکام می‌گوید هواپیمای نظامی آمریکا یک نفتکش را در خلیج عمان از کار انداخت"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Five oil tankers catch fire in Strait of Hormuz - Tabnak",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcE9aUTFSeUhGMWhGYjFzTmdKVDhLdnFBWG5PSkVFR0ttdGhlVmFJbjBaTnRfNTNKcHFmVUpPeFltakp0a082NE05eUM1d0k5OEY0bGFsZUppZHVHUWw0cWxEZWRtRjRobzRXSHJQbHNWaXBOdzM3aHFZdFJYSVNXT05rUzQzbGpq?oc=5",
@@ -1202,8 +1221,7 @@
     "?",
     "?"
    ],
-   "id": "d012c4a94e",
-   "title_fa": "USD/JPY به‌عنوان FOMC به 160.72 سقوط کرد و به‌عنوان یک رویداد دوبخشی CPI آمریکا ظاهر شد"
+   "id": "d012c4a94e"
   },
   {
    "src": "GoogleNews·oil",
@@ -1350,22 +1368,6 @@
     "?"
    ],
    "id": "bec0f34974"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "CIA chief says Iran’s oil revenue will dry up by year-end - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YOW9PanBuNWFhY3VZVG96OVRDdDBBQjZZY0FDd3ZZWE1DWTlCaUFpRWZkWWczVzQyMGdqcGZUcFNhSlJhZlNLZEtaRkptOHd2QkE?oc=5",
-   "time": "2026-12-06T07:38:34+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "07baf80238"
   }
  ],
  "calendar": [
@@ -1637,7 +1639,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (41)",
+  "GoogleNews·banks": "ok (42)",
   "GoogleNews·geopolitics": "ok (39)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1645,7 +1647,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (52)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (52)",
+  "GoogleNews·dollar": "ok (53)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
