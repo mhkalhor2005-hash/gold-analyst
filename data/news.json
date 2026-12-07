@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:39:43.377285+00:00",
+ "updated": "2026-12-07T20:49:03.195146+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -270,6 +270,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran's Fars News Agency reports that an oil tanker caught fire in the eastern Strait of Hormuz after hitting a sea mine - صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSi01UXV0WWNNTXNpQ1plaUJITWUzQVFkRW5pWjYxRVZsd0tNX2FURHRZUGRNWWxpVWpPdnZxQ3dNcGxGSFQxUFRmZ2FBZzd6cWlqLUEtODQwZlZMREVWWDR2S3A4V3VscExqYUFZY0FyaS03WWdkQTlhVm9vNU8xSGNpSGd3clFUUHVyREpHSWlTMlYxeElRdmV6STYwdFplZGloYzQ0V2R5TlpKeTRGQllrVUZyTVE2UVdTemo3TGJYRDk4VTY1ekozWUx6ejRrR3ZnN2d2YTY0b2ZSVnRsZWlhR2NFOFRIUzJ6cHdJTFlxdmtKandFdFVRbkp1R2c?oc=5",
+   "time": "2026-12-07T18:44:39+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "84853d014d",
+   "title_fa": "خبرگزاری فارس از آتش گرفتن یک نفتکش در شرق تنگه هرمز بر اثر برخورد با مین دریایی خبر داد."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "UKMTO reports projectile strike on oil tanker west of Hormuz - Egyptian Gazette",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1MwTlVWdnVYeEFjS1dIQjhmRUpCd0pMaEdNT3Y2eWxNQVNGelJVVk1oeWxGdG0tUTZkZUtIQ3JzenlWM3FMd0tMUXk1aS10YnZVNVhNMFgxNEg4dWQ5bldtdTJaTko1QUxOTXVtbXZNMEtFNEJxN1BFaWJfbGVNZE1USjcxSDNKX1J4bmJCSTJOMUZlM2l1TVhuZ2k?oc=5",
    "time": "2026-12-07T18:22:18+00:00",
@@ -305,23 +324,6 @@
    ],
    "id": "da178bd6f2",
    "title_fa": "ایران می گوید چهار نفتکش در تنگه هرمز به مین برخورد کرده و آتش گرفته است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "UK Agency: Oil Tanker Struck by Unknown Projectile in Strait of Hormuz - شبكة يافا الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vd1AzTHR1eGVPN083N3FwbmFicjZlT2JBdTlnVXVWeHBkUi14YXNScnpIZEhwTjBWN09ERDdLSThqMWxiWkJIRWZIU3RZU2ZO?oc=5",
-   "time": "2026-12-07T18:20:02+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1d93aab144",
-   "title_fa": "آژانس بریتانیا: نفتکش مورد اصابت گلوله ناشناس در تنگه هرمز قرار گرفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1173,6 +1175,23 @@
    "title_fa": "در آستانه افزایش نرخ بهره فدرال رزرو آمریکا، ارزش دلار کاهش یافت"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Depleted Onshore Inventories Expose Oil to Simmering Geopolitical Turmoil - Hart Energy",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOajhSRk5LellMVllrdDFFMTNReFRxQ3NUTlpDVFpTQkQtY2otdmx0UTdPVXRBaF95QUdwekQ2X3IzV29CQ1dpQXlHeXlmV1NZdV95ZWgyd3A3dnFqa1Zwa09zY0Y1OG1iNE5UcGdSQVJndkNHVE9vMkZaLW5VVHcxREZsQ1RyZENmanBKc1NSU181YTVpT1hLakVyNHJkU2Nz?oc=5",
+   "time": "2026-12-07T20:22:41+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "4bc02e104c",
+   "title_fa": "ذخایر خشکی تمام شده نفت را در معرض آشفتگی ژئوپلیتیکی در حال جوشش قرار می دهد"
+  },
+  {
    "src": "GoogleNews·central banks",
    "title": "China's 25-Month Gold Buying Streak: PBOC Adds 20 Tonnes, Reserves Hit 2,455 Tonnes - News and Statistics - IndexBox",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamM0SmhzVTluV2xEQUsydF8wZjZ4b0FaUFhVczJhcnNZMHZ2NktrYnM0c2N0YzlXd21UaHVNekY5bWM3ejRuOE5MTEZTMzA0aFhid1JicVA1R25oNEd3a3dvMXBES2p5QVlocXhfNDVQTm9WalFWMlAzQjE3WEg4SE01Ni1QSVJGdjVUR3JkU2d5MmNSSkJzYkxvUTI2V3NtdW9UTDlvSDVOa2hpX3MxZmx1azJESlZGdWhTRThvQmc?oc=5",
@@ -1222,8 +1241,7 @@
     "+",
     "+"
    ],
-   "id": "4735a8121d",
-   "title_fa": "شورای امنیت به‌روزرسانی‌های مستقیم برنامه هسته‌ای ایران را دریافت می‌کند"
+   "id": "4735a8121d"
   },
   {
    "src": "Investing·commodities",
@@ -1288,22 +1306,6 @@
     "+"
    ],
    "id": "f9b64c179a"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "World news today, 7 Dec: Iran claims 3 tanker mine attacks - DNE Africa",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oLTNWeHlzSlR1LUFmX1FPdFdvajB1WlZTRkhmUzFwaDZ3V3M1TE5NWUV5YkJKVHdLZ1hjY0hwb3FMRGkyU3ZXQUxXdkZzb2FNc3NQUWV0YVhFSmRKWFZQV2pMaVlDV3BpNG9MVFRwZE9CQQ?oc=5",
-   "time": "2026-12-07T19:25:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "0c3148c3cf"
   },
   {
    "src": "Investing·economy",
@@ -1667,15 +1669,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (43)",
+  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·geopolitics": "ok (44)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (40)",
+  "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
