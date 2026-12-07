@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-07T04:01:01.959562+00:00",
+ "updated": "2026-12-07T04:10:18.609781+00:00",
  "items": [
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Guterres links reopening of Hormuz to Iran’s nuclear programme - Crisis Monitor",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2dMVm9TMTJaZlhRNi1FM0JDU05NZ2N0dnhPcjI1VXZiYUZmM3psdjE0SVp4c0RxRlhkQkw4TzZqMVJ5VFkyRkpyX3NOcUZHVjJHRXZDQnBqMXZ3cjVhekdjUlhUaGthNUZKWjVhRWRzbVdKbzQ0Q0k1YVpIaDY0dkZfRC1fMkZwZ0lZYUhYS0std09acUNra016c2pmUQ?oc=5",
-   "time": "2026-12-06T16:53:23+00:00",
-   "score": 8,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "پروندهٔ هسته‌ای",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "+",
-    "+"
-   ],
-   "id": "019ce3a748",
-   "title_fa": "گوترش بازگشایی هرمز را به برنامه هسته‌ای ایران مرتبط می‌داند"
-  },
   {
    "src": "GoogleNews·oil",
    "title": "oil prices rise after Iran military warnings Hormuz - Startup Fortune",
@@ -57,6 +36,23 @@
    ],
    "id": "1590c519ee",
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Explosion hits oil tanker escorted by US in Strait of Hormuz - Mehr News Agency",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzFGWVpqbDl1U2MwclVldTlJVE5vemhQdlFVMUlOZ1lJend6d2NJRm5WekZNdDJyQmU1V3FQYjRaOXlUQ0VfZVlMTnFadGp1UnJ6aXpQQjJwZFhxakQtMnFhQzJsTHVlQk5LQ0gyX01aMDVxSlpkaWFjNFN3WVJhOUNpYkt2azhKTTFDUTlxT2dnMW5iZ1VxRjNZdXQ?oc=5",
+   "time": "2026-12-07T04:07:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "47c17e4c0d",
+   "title_fa": "انفجار یک نفتکش اسکورت آمریکا در تنگه هرمز"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -299,23 +295,6 @@
    "title_fa": "CENTCOM: آمریکا نفتکش را در خلیج عمان پس از تلاش خدمه برای «نقض» محاصره دریایی از کار انداخت."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Trump calls for a “giant” Fed rate cut, saying lower rates would ease Americans’ debt burden. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYVYzeFVkdjdnWTIxWjhKbElhYmZHYkJZRFB4MTlFSWNTVG43eHVuUEFPVTRhQmltTlFYazNrOGdTOEdMdS1Ka3RHbzlQbW9FNHNtYmp5MHVMcDBxRUQ3UzRmNVJhVzB5V0NRTkpjMHVnUURaUklfa0ZiQ2pTX1dkbV8xZldiaGs?oc=5",
-   "time": "2026-12-06T18:46:45+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "79fa9bfa7b",
-   "title_fa": "ترامپ خواستار کاهش \"عظیم\" نرخ بهره فدرال رزرو شد و گفت که کاهش نرخ‌ها بار بدهی آمریکایی‌ها را کاهش می‌دهد."
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Sea Mine Sets Tanker Ablaze in Gulf of Oman - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GUjZvb3AwS19fU2Z2RUtqWktDSmtnNU5JZEdjMEIwdGkwODltRHZCWDJvYlJURVBNVzZSNUR2TUpWaF9GVkMxWUFwNkZLb3gwWEdnQ3Zic0RWTHlxWDIwNXBtOHNKWnlQUHZnakJITEE?oc=5",
@@ -525,9 +504,9 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Dow Jones and Nasdaq Futures Slide as Trump Demands Major Rate Cut Ahead of Fed Decision - FXLeaders",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3dlNGVvRnJRUzQ1WEZFbUN6LUtvSjZ3Nmltb1pWODdOS3k3R2JpcXZRVlV5bXNrejVUTERaVF8wTC1CeFNTQVdseGIxLTZZRlhUU3VpTWVMWkxldFpEOG5NMW04dl8xcTNGNVpRVUZrVmdnU2dPdXJjaGRESjZMX25oMWZVX1lZX2I3ZDN0ZVhYMGpqU2ZQMTBmY1FGcUlYV1NTNWZCekFxX0R0N3pzTW90al9VSUlmdGZUU3dZb3NrZk5helhkQjNGSQ?oc=5",
-   "time": "2026-12-07T01:53:07+00:00",
+   "title": "Donald Trump urges Federal Reserve to deliver ‘giant’ rate cut - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1lUc05VQ0tESnc2UDFIYkw3UWpKdUJxbGpkU2xWWXhUaWluY2hfdmtTcjN5cFVweUc1TUV1dDVoZ3NtVHd4X2h2aTlGSFV0LWhTbllkT3NTOFJfS3ZLOXJmaVBpdjR5QjdLSmVTRzRZUlRXbm0wbFhYNndoS0Jqc2N6bXVnTkVw?oc=5",
+   "time": "2026-12-07T01:21:00+00:00",
    "score": 5,
    "tags": [
     "سیاست پولی انبساطی",
@@ -539,8 +518,8 @@
     "?",
     "?"
    ],
-   "id": "e3499eeebf",
-   "title_fa": "قیمت‌های آتی داوجونز و نزدک کاهش یافت زیرا ترامپ خواستار کاهش عمده نرخ بهره قبل از تصمیم فدرال رزرو شد"
+   "id": "5609a9b8ab",
+   "title_fa": "دونالد ترامپ از فدرال رزرو می خواهد که نرخ بهره را کاهش دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -581,23 +560,21 @@
    "title_fa": "ترامپ خواستار \"کاهش قابل توجه نرخ\" قبل از دسامبر FOMC شد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Ryan Fournier: President Trump calls for massive Federal Reserve interest rate cut to aid housing market - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNk9GWEpBbElfQndYYzJvcDBZQ1JpeFRxVXNyTkFkZ1V0Y0RIVmwzRGtfR1BpdjdNZWFLc3Rjc0JMS2pJYzQtQVJJa2txd2JyME1lcjZ3a212R0k4SXRwOHgxRWsxd0ZRN0VtNjBiNVhJMkJaMmt2TWhZaXVCcmk5QXJ2ZW93SU01eHVTbmlLU3RhUQ?oc=5",
-   "time": "2026-12-06T15:30:12+00:00",
-   "score": 5,
+   "src": "GoogleNews·Hormuz",
+   "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - アラブニュース",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb2wzcHFYN01Jd2g4T0QwLWI0U0J2ckRVNmNBQlNWaHZITlljZzFLVk9lV211ck9XbzdTOXJxQnp0OU1uVDVuWlBSN3N6YXRBVi1ORVphbmo2R0R4WFNRRXBVV0gxTlh6NFBWWnV3WGdyTHZMeU00TFZELWYzVWRwdXM5ME95X2h5WlZ4UTN5a1dXeVlhVERPeDNaVTczU3dNVFVYdm5hc0NYTVFxdzlST0FkN2NIbmxGLUZuTEtnSzRjZnI1X2FsdjRNUmZMOHhZQnc?oc=5",
+   "time": "2026-12-07T03:52:59+00:00",
+   "score": 4,
    "tags": [
-    "سیاست پولی انبساطی",
-    "فدرال رزرو",
-    "ترامپ"
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
     "+",
-    "?",
-    "?"
+    "+"
    ],
-   "id": "26510cafff",
-   "title_fa": "رایان فورنیه: پرزیدنت ترامپ خواستار کاهش گسترده نرخ بهره فدرال رزرو برای کمک به بازار مسکن است"
+   "id": "bcef68d4c4",
+   "title_fa": "ارتش آمریکا می گوید یک هواپیمای آمریکایی دیگر جت F-16 آمریکا را در نزدیکی تنگه هرمز سرنگون کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -630,23 +607,6 @@
    ],
    "id": "5a2d6724a6",
    "title_fa": "اختلال در هرمز فشار بر زنجیره‌های عرضه فیبر مصنوعی جهانی را افزایش می‌دهد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-   "time": "2026-12-07T02:28:09+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "bcef68d4c4",
-   "title_fa": "ارتش آمریکا می گوید یک هواپیمای آمریکایی دیگر جت F-16 آمریکا را در نزدیکی تنگه هرمز سرنگون کرد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1225,7 +1185,8 @@
     "+",
     "?"
    ],
-   "id": "7cf81495eb"
+   "id": "7cf81495eb",
+   "title_fa": "آمادگی نیروی دریایی ایالات متحده در کانون توجه، در حالی که چین جنگ ایران را مطالعه می‌کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1241,7 +1202,8 @@
     "+",
     "?"
    ],
-   "id": "cfa4f029a7"
+   "id": "cfa4f029a7",
+   "title_fa": "حوثی ها از حمله هوایی به تاسیسات نفتی در صنعا پایتخت یمن خبر دادند"
   },
   {
    "src": "GoogleNews·US data",
@@ -1372,6 +1334,38 @@
     "?"
    ],
    "id": "ae45ee53cc"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Israel's involvement complicates US-Iran nuclear dispute, Turkish FM says - Türkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUVTQm8wal9Rd2RDT3RoUnpwX0lWSXpnUl8yRDVBTDR4VjVjNDBObUhWUnFOWERHNGJINFV0YVRiZXFLUVlBR3dxVzVjN25mWjVOSTQzSEl0VTd5alhDQnJaX2pOSnljTkhUOVJ3STladkFfN290MXZaWDJsMmZyT3lWSTZmNjlsYlkzV3ZRb1E3WFlMdUxMM0dkS2hSc19yOHJjNU1NTnR4MmZwVmpLaTNvMG5wdw?oc=5",
+   "time": "2026-12-06T07:57:21+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6c6f7adf2b"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "CIA chief predicts Iran will run out of oil revenue this month - The Arab Weekly",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTdVa0dOMkR5QnBrSkVZdkJ1QzhXaUZjeXFYRmFtdTM2cTUzbzR4bWY0UWdQTThEQVd4RWx4dTByZzlIcW02N281ZGljNzA4VzFsNnloWGxKcVpaemVDV3hCSmw5eDM0aWpFVmZMWGlsVUlpUE13YVVKN2JTbHVvZTN3cmJybms?oc=5",
+   "time": "2026-12-06T07:54:38+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "bec0f34974"
   }
  ],
  "calendar": [
@@ -1643,7 +1637,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (43)",
+  "GoogleNews·banks": "ok (41)",
   "GoogleNews·geopolitics": "ok (37)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1651,7 +1645,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (53)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
