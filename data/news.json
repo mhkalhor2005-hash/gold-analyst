@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:40:06.679006+00:00",
+ "updated": "2026-12-07T01:49:24.307678+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -110,6 +110,25 @@
    ],
    "id": "f20ab37a06",
    "title_fa": "ارتش آمریکا نفتکشی را که قصد شکست محاصره دریایی ایران در خلیج عمان را داشت، از کار انداخت"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Five tankers burn in the Strait of Hormuz as Iran tightens grip on the world's oil chokepoint - Daily Voice Of Asia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQk55V2ktdGhYQlF3eUJ5Z3hFMmlKSXB5dU1EY05NbWx0Mll5WFgxRk9aSFRaRmxiSjN0bklxUGZEa09Uc2Y2ODM5cGk1QWdOUkFia0Z0T1hhV1Vucng1bGFKUVF0UTdpQk1tcGZSTnN5bjZVaG4wSXIyUGhSMW5tUXBGYm9rTUJYbWVhZlFfY3pXZ2xac2FabElwQVBkTFE4QmVrbTktUWVYb1lNRzZsaW5iU29QeEYxWTE4RDZaU1g?oc=5",
+   "time": "2026-12-06T23:18:17+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "663e99994a",
+   "title_fa": "آتش گرفتن پنج نفتکش در تنگه هرمز در حالی که ایران مهار نفتی جهان را تنگ می کند."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -344,25 +363,6 @@
    ],
    "id": "b3e1bcf111",
    "title_fa": "بسته شدن تنگه هرمز موج‌هایی را در سراسر منطقه ایجاد می‌کند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Five tankers burn in the Strait of Hormuz as Iran tightens grip on the world's oil chokepoint - Daily Voice Of Asia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQk55V2ktdGhYQlF3eUJ5Z3hFMmlKSXB5dU1EY05NbWx0Mll5WFgxRk9aSFRaRmxiSjN0bklxUGZEa09Uc2Y2ODM5cGk1QWdOUkFia0Z0T1hhV1Vucng1bGFKUVF0UTdpQk1tcGZSTnN5bjZVaG4wSXIyUGhSMW5tUXBGYm9rTUJYbWVhZlFfY3pXZ2xac2FabElwQVBkTFE4QmVrbTktUWVYb1lNRzZsaW5iU29QeEYxWTE4RDZaU1g?oc=5",
-   "time": "2026-12-06T17:17:05+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "663e99994a",
-   "title_fa": "آتش گرفتن پنج نفتکش در تنگه هرمز در حالی که ایران مهار نفتی جهان را تنگ می کند."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1189,23 +1189,6 @@
    "title_fa": "پنج نفتکش در تنگه هرمز آتش گرفتند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Why Iran Oil Revenue Claims Need A Serious Reality Check - ИФЗ РАН",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYURJeUVKZ2pLTjU0VkJBVHRkMkQ4MF9SMUpyUDlOb0FOd0VDVml2X0ZyLTNsNFp2RDRsUDRROGpBODNiaDlid2ZKQkN6SHFIblhzQ01nT3YxRHVoVzViU2w4V0EzVHA4ZFVVSW9wWXcwUWxxd09kb2g5WGtjNFFaTQ?oc=5",
-   "time": "2026-12-06T14:29:58+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6df5062049",
-   "title_fa": "چرا ادعاهای درآمد نفت ایران نیاز به بررسی واقعیت دارد؟"
-  },
-  {
    "src": "GoogleNews·geopolitics",
    "title": "US Navy Readiness in Focus as China Studies Iran War - STL.News",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlak1EV2ZjVFdCdTRuYTlVaGpVMV9aVFFrdlMtVW8xUG1hd0dib29BWGc1RXZlMHlZRldtUGlYMmI5Q3pub3UzNVFGZ1UtSDRVbGlnMFlUcEVwNm5jZUIwbzJvUHVVNWlnejZfLXFSLWh2M3pyZnN1MzRqMkctbXc?oc=5",
@@ -1221,7 +1204,8 @@
     "+",
     "?"
    ],
-   "id": "7cf81495eb"
+   "id": "7cf81495eb",
+   "title_fa": "آمادگی نیروی دریایی ایالات متحده در کانون توجه، در حالی که چین جنگ ایران را مطالعه می‌کند"
   },
   {
    "src": "GoogleNews·US data",
@@ -1368,6 +1352,22 @@
     "+"
    ],
    "id": "6c6f7adf2b"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "CIA chief predicts Iran will run out of oil revenue this month - The Arab Weekly",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTdVa0dOMkR5QnBrSkVZdkJ1QzhXaUZjeXFYRmFtdTM2cTUzbzR4bWY0UWdQTThEQVd4RWx4dTByZzlIcW02N281ZGljNzA4VzFsNnloWGxKcVpaemVDV3hCSmw5eDM0aWpFVmZMWGlsVUlpUE13YVVKN2JTbHVvZTN3cmJybms?oc=5",
+   "time": "2026-12-06T07:54:38+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "bec0f34974"
   }
  ],
  "calendar": [
@@ -1639,15 +1639,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (42)",
-  "GoogleNews·geopolitics": "ok (40)",
+  "GoogleNews·banks": "ok (41)",
+  "GoogleNews·geopolitics": "ok (39)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
