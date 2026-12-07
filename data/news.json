@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-07T20:49:03.195146+00:00",
+ "updated": "2026-12-07T20:58:28.890968+00:00",
  "items": [
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Overhauls Consumer Compliance Examination Approach - Consumer Financial Services Law Monitor",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTklHY0NST0VZTE43ZW9qcHBzRW9UZE5PTXJpNVlWTlBxNkF2eVRCZ0xLLWFXZW9LbmE1UXNhcFdFSTRWbE1ndjloY2t6d09YWkVYUnQtcFVNS3hKZFNrd0RpX1lPcmxNN1lveWJsU2pkWGxZbVpKcjY5ZEFSV3ZQWVVNdWJMMy1qYmlCaWhpbk02UzVQLW9rRkhZbHFwT1Q5VGtIenh2V0p0d1ptTTdOVGU3c2hTLU0?oc=5",
+   "time": "2026-12-07T20:51:40+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "254c1062e8",
+   "title_fa": "FDIC رویکرد بررسی انطباق مصرف کننده را اصلاح می کند"
+  },
   {
    "src": "GoogleNews·banks",
    "title": "OCC closes Indiana federal savings bank, appoints FDIC as receiver - JD Supra",
@@ -168,6 +183,21 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "LNG tanker hit by unidentified projectile near Strait of Hormuz - Middle East Online",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGpJUlltTlVyTFh4VDctSE5xeWg1akFIb0pOR09GWVVpNW16NmV2SWZWSVRzSFhYTWdiYmxramtMS1VrQXM1T1p6MHFYd1NtR3ZpeUhnY05LVTVOQmxIR3BtTjZlQk83OU5ad2JvOF9abzRoZ1RMV3ZKNVJXM2F4Rm1MbmFpSlhuU0JiZlBfcWdZWEd3OWc?oc=5",
+   "time": "2026-12-07T20:54:42+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "7668c7c0b3",
+   "title_fa": "تانکر LNG در نزدیکی تنگه هرمز مورد اصابت گلوله ناشناس قرار گرفت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "UKMTO: LNG tanker hit by 'unknown projectile' in Hormuz - Middle East Eye",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcW53TlpCWnJOSC1lNnl2dURCYk1Tc0dGeXZJajM1cFZWcEk4RlB4RFVUYTJJUDlPVUxjZFhHZEhlamtFQzB6YnhqdHM2a1dyQ0pDaW9fT1NjNVRLbFAxX2VhVl9ybUt0Vk1NbXVXYWVfUHZsVDFpRjdjVldIQ3UyMlRwYmdmZ0ZCeVJTSUhkVy1FeGNSUnFxaUV6RV81OHc1TGZRZjVB?oc=5",
    "time": "2026-12-07T20:21:00+00:00",
@@ -267,25 +297,6 @@
    ],
    "id": "4e7dff8212",
    "title_fa": "ایران می گوید چهار نفتکش در تنگه هرمز به مین برخورد کرده و آتش گرفته است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran's Fars News Agency reports that an oil tanker caught fire in the eastern Strait of Hormuz after hitting a sea mine - صوت الإمارات",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSi01UXV0WWNNTXNpQ1plaUJITWUzQVFkRW5pWjYxRVZsd0tNX2FURHRZUGRNWWxpVWpPdnZxQ3dNcGxGSFQxUFRmZ2FBZzd6cWlqLUEtODQwZlZMREVWWDR2S3A4V3VscExqYUFZY0FyaS03WWdkQTlhVm9vNU8xSGNpSGd3clFUUHVyREpHSWlTMlYxeElRdmV6STYwdFplZGloYzQ0V2R5TlpKeTRGQllrVUZyTVE2UVdTemo3TGJYRDk4VTY1ekozWUx6ejRrR3ZnN2d2YTY0b2ZSVnRsZWlhR2NFOFRIUzJ6cHdJTFlxdmtKandFdFVRbkp1R2c?oc=5",
-   "time": "2026-12-07T18:44:39+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "84853d014d",
-   "title_fa": "خبرگزاری فارس از آتش گرفتن یک نفتکش در شرق تنگه هرمز بر اثر برخورد با مین دریایی خبر داد."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -803,26 +814,7 @@
    "title_fa": "آمریکا نفتکشی را که در تلاش برای شکستن محاصره ایران در خلیج عمان بود، از کار انداخت"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Climb as Iran Reports Another Tanker Mine Strike near Hormuz - Palestine Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUxiR3hQZDBhRHVPYWtLYV9DcG9OQ05HRHlrNy1Pa0lVN1VfN1Q3SFYwcWdneHFqTlFBRm1LZGF3a1VfdEd1R1U3X2p0YW5nNThsN1N3Y2h0YXNPZ0lWeDN0Yk9jdHhEUWhxVWFzZU9fVEF0RGFGU0ZiTFpqOF9rZkRpSHpxYk9oVjdYUjZ5R3pFdGxNYnVUbWVBamxhWjBGeHZKcnJCdE5aTkE?oc=5",
-   "time": "2026-12-07T10:04:05+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "019427a045",
-   "title_fa": "افزایش قیمت نفت در حالی که ایران گزارش می دهد که یک مین نفتکش دیگر در نزدیکی هرمز مورد حمله قرار گرفته است"
-  },
-  {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery - Crude Oil Prices Today | OilPrice.com",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSlNXWW9BQWVNNldpWENWQkY1eTk5djZPcFJ3Q2ZHUnJsSDBkUXlkN0xEX2p2VFRvT0VOWlYtYmJVSUNSOUpLZy1EVkhyUG1OUGJ6R0ZlRjcxWHIwa2oxV25lcUx0eFBvZHFFVVpaNjhjS1AxT2I4c2JqRVhXQklmZmt4MTZWVEVYc3plZWVoclBZOUE5dWtCT0VXSEdYaTBILU1qZm16NVNsMkZkTUUydjhQQXJoNFc2WkHSAb8BQVVfeXFMTUc4dHdhaDRKTUNHc0NpbThGYmJBajBuTEw1Y01rRURFWXBDOXlBUDZ0Wm9YWm5EaTV4bTVPMk9uU1dhZV8zR3AteWdIdUdqY1pSUlZwd3Jkdko5alptOW1RRmU2aGVkaWEzUXdqMHJwR2JJQmRSVFdQOFVsOTBzb2dBaVRaSDRwZFZmVnBSbkp3UUkwSlpvZ3VyM0p0NVNydnVabWZpelRZTlEwb0RyZGpxTGlLZXNicHVqeG9QYUU?oc=5",
    "time": "2026-12-07T09:45:00+00:00",
@@ -1158,21 +1150,38 @@
    "title_fa": "ترامپ خواستار کاهش \"عظیم\" نرخ بهره قبل از نشست فدرال رزرو شد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Dollar eases ahead of expected US Federal Reserve rate hike - Realnews Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWJ6LU5EbHFVQjZTazZYWmNpUVhhcXB3UDBvTTJJM01ZaWVEMHFzYjRGQXVlWXJIbG1xT0wzT2cta1B0M1hYdVpmdnh4ai1fTzBZOXptczhiMUU5dFM4MXdXcUFkV1FncmR3OHJxNU0wbXkxN0dXbEhURmNsZm1QMm40TUNzdkEzZHhnOFJSSlBOTmc?oc=5",
-   "time": "2026-12-07T20:38:49+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Khamenei's assassination left Iran without nuclear fatwa: Araghchi - The New Region",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tQ0dyeEpPWVVQcEE3c1pjS3ZkaGhYUm91ZFZyVHB6QlZpcElBWWJ4NURxSUZERWdVNm5DU1dpZnhieG1RQURMQ0lRTQ?oc=5",
+   "time": "2026-12-07T20:52:36+00:00",
    "score": 4,
    "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
    ],
    "dirs": [
-    "-",
-    "?"
+    "+",
+    "+"
    ],
-   "id": "33c0d7ff3b",
-   "title_fa": "در آستانه افزایش نرخ بهره فدرال رزرو آمریکا، ارزش دلار کاهش یافت"
+   "id": "1d255a5ed8",
+   "title_fa": "عراقچی: ترور خامنه ای ایران را بدون فتوای هسته ای رها کرد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Falls as Supply Recovery Outweighs Attacks - Rigzone",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTh2eGZENGVFSktoZ1ZmUFJfNUxtZUp4NllCdVZBbVNadlVQcnNZNXNTRTB1M2wwbXI5V0ZfZF84Vmx2YU55VEtGYXB5eGJoRWItaEd6V0toX3VLN3FvaF9EZWZQNzJON0lPdkRYWm5IWE95dmFwaVJpUkxybVRBRXFhOXppSFNHYjBfVmI2RWx2M05hbmIyTHl1YTljV29FQV9HMkgzd2Ffd1FE?oc=5",
+   "time": "2026-12-07T20:52:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "0eaeeff656",
+   "title_fa": "نفت سقوط می کند زیرا بازیابی عرضه بیشتر از حملات است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1224,8 +1233,7 @@
     "+",
     "+"
    ],
-   "id": "3c3466d3f5",
-   "title_fa": "وزارت امور خارجه: حقوق هسته‌ای ایران نیازی به شناسایی ندارد"
+   "id": "3c3466d3f5"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1308,6 +1316,22 @@
    "id": "f9b64c179a"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "World news today, 7 Dec: Iran claims 3 tanker mine attacks - DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oLTNWeHlzSlR1LUFmX1FPdFdvajB1WlZTRkhmUzFwaDZ3V3M1TE5NWUV5YkJKVHdLZ1hjY0hwb3FMRGkyU3ZXQUxXdkZzb2FNc3NQUWV0YVhFSmRKWFZQV2pMaVlDV3BpNG9MVFRwZE9CQQ?oc=5",
+   "time": "2026-12-07T19:25:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "0c3148c3cf"
+  },
+  {
    "src": "Investing·economy",
    "title": "Italy warns ’tech bubble’ has parallels with 2008 financial crisis",
    "link": "https://www.investing.com/news/economy-news/italy-warns-tech-bubble-has-parallels-with-2008-financial-crisis-5071610",
@@ -1356,40 +1380,6 @@
     "?"
    ],
    "id": "63f9d49cf9"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Pulls Back As Traders Ignore Tanker Attacks - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQjlzSVY0Znp1cE9Xb0pILWtZb1kxcmZyaU12dmFFYjdqUExjb3Fwc1BVVDlRanVndDZDaVVjWmlvMmJ1X2JweVRDeWpBNnBvUE1ZRFhhRk13U3R0MzdqRHk3SVVwdjRfTnJxZ1RvNjFoQ1ZSMHhibVJ0WG4xdkMzTVRsNDFWUVRUOUdlcHhNWUpSMExiYTVoTjZVdTc3RWN3cFhSU2lZZHRmbmk3anJkbVA3OVZKU3U0VDd6S3FoMnFtQTR3UkhSN2lIek11SEo1MldpSg?oc=5",
-   "time": "2026-12-07T19:12:39+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "a2c376987b"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Carlson speaks with Iran’s Araghchi about war, nuclear program - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW5yNjNibnhfdWROclRWQmtTOGx6WDRVYUo4bkdWYXIteE4xaVMyWlM3bFIyc0tLR2RaM3Ayd1U5V1lOWHoxNHNRclA3NExETXRScHhKeFo0SVdnSVZfZFBVUE82WHdqbEN0Um01TzJaNFRjX00weU01MW5KbmF4NjJPRDVOZW5WYTF6OWhsZTNDVE1zbWhGY0IxVkZSZHNsakR1dnB1M1BwQdIBrwFBVV95cUxQT2FuN01QUzVSX3JrSmlVbDhhRjJLckNNNVhXWUN6RUpLWUUyQXhvNEhlV0trRjVnVF9YQVZBd3BRbjRxOEQtR1RNVUNpVUxGSzVVWlh4UnMzNVBCOHJHSUJGc2NfNHNnMmx4SHRwMHlPd1J0TDFpanl4TWZobkY0elF5U2hrVzE0bTJCVGRjOTBPcDJmODZxd2g0OVRLMUJzdGcyNnpqZ2U1UDVvM0Rj?oc=5",
-   "time": "2026-12-07T19:06:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "a6f01a2cfa"
   }
  ],
  "calendar": [
@@ -1670,7 +1660,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (44)",
+  "GoogleNews·geopolitics": "ok (45)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
