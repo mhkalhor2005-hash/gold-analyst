@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:36:27.554916+00:00",
+ "updated": "2026-12-07T02:45:46.087968+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -191,21 +191,6 @@
    ],
    "id": "9430d5524c",
    "title_fa": "ایران می گوید نفتکش پس از برخورد با مین دریایی در شرق تنگه هرمز منفجر شد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "UPDATE - US disables tanker in Gulf of Oman after crew tried to 'violate' naval blockade: CENTCOM - US Muslims",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUXBBZkc3blhjU2Zyb3pVbS1FRFZmN0d5MUdBQmFHaG9HWFFCaGcyRHZPSU8zMmdJTy1KRTNjVmlGdnNDcDhZdV93TnB2dE5pWVlIVU51UVd5VGZzUkYwQmJiaXFJbmxsUlZPRC1aQUpOUnVUb1ltNHFWR3ZfRFVodEVUV0laanc4NzVSTGJyUzBwNmhmQ1ZSVnJlbFk4YUR1dVp5YVN2YnFfQzTSAbsBQVVfeXFMTkRISDY1TFRtQ1VTeUxLZDBvUnBiRjhJVzRLSk1WZ0dkUWI0R2F5YnVEMGUtTXU3R3Y0RkVqcndVMDhRal9VVFVvNEg1OHR0WW5mNW9URzhqdFZxUmVzWkZLYWZ4TjBNUFBuTS1GZGJhanRfUEpELTJWb0VYeXRmSG9VQjEzNTV4UElJYTdqakozOXZ3V3Z6VG5CRkxpQl9jVDRaVEFMNFNObzZaWUh1Qk5GVmVDMkZKZmtVMA?oc=5",
-   "time": "2026-12-06T21:36:24+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "ed86e702d7",
-   "title_fa": "به روز رسانی - CENTCOM: ایالات متحده نفتکش را در خلیج عمان پس از تلاش خدمه برای \"نقض\" محاصره دریایی از کار انداخت."
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -410,7 +395,22 @@
    "title_fa": "فرمانده نیروی دریایی سپاه: تنگه هرمز به طور موثر بسته شد"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·US data",
+   "title": "US Payrolls Unexpectedly Fall by 6,000 in November - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3VmQlF6RkhROGZZQmxWUk12dXBudWp6WWM0eUM0OVp2NWNpV3JpVFluWlFHMThfd1JqcHRpZUdjMnpqNmEtRzd3UTFoZnFQbVc5b2J0cmw5bk5WUmRzY29IQTBlem9TRmNyY2FOdXpqQUlXLXpCbUFVWWgwc0JMUVMyV25jUQ?oc=5",
+   "time": "2026-12-06T11:52:43+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "ed6995ea22",
+   "title_fa": "حقوق و دستمزد ایالات متحده به طور غیرمنتظره ای در ماه نوامبر 6000 کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·dollar",
    "title": "Markets keep December Fed hike priced in after US payrolls fall 6,000 - JournalArta",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0xReEtMYktwNDJwbEFqOUxBdFlUQk5ZZWtwaEJHQnNNaGM5QTc5d19ReURVTjJWYlNZMzBCQ0QzRXRIR1IzSHhTYlc5RnQ2b21wenJrV2dLYkRPWmdLdXZhS2NCTDc1QTBFaDRCSHVpUWRwSGsxRldZUlhWQjBIaXZ1UXE1VURjMVZ0anNFTlJmZnNpUXphSWxiVzB2TzM5Mm1abTBrOElJRlE?oc=5",
    "time": "2026-12-06T09:29:10+00:00",
@@ -460,25 +460,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWNZRURRVWo4QVJuV2lPMVhyelJSVG1zVUQxRkRXX1FNUUFSZEFLUXk5OHZSeGZYLTJScFVHaEZBTUk4cGx5MGdrZXp1WExQdG05OExMODdrMkllYjY0WVU5WUcxWXdjZU1Qd3g4T0dzVG1WZDZwUDFLUE5tRUFsUDBUSHFwVXBSclBTdFUyems4OHd1QS0zcmx6VXlmS2hpTTBvbHdKQ1Y2Z9IBrwFBVV95cUxPZndUM0dUNTV5dFpoNW83N1RhOVBQWTlJdzdWVXN3a3FOT1I1eHgzYXJLS2RaMElIRzUzYk1YS0c5U1RYbjRsRmlEaDlraUE5dktQMkV6RGZ4LVp0ODdRWnlzczRlcFQ5RmhRekFpVTlQbHJwamNfYy1aVVBydTh0V1hzT1VucTZ5djFCc0wxaWhuWk1LcXJhUEVjRm1lZWE2akItSGlZa0gwUHRPdmZJ?oc=5",
-   "time": "2026-12-07T02:15:26+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "fdc58efe20",
-   "title_fa": "ترامپ از فدرال رزرو خواست تا کاهش «غول‌العاده» نرخ بهره را تصویب کند"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "Dow Jones and Nasdaq Futures Slide as Trump Demands Major Rate Cut Ahead of Fed Decision - FXLeaders",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3dlNGVvRnJRUzQ1WEZFbUN6LUtvSjZ3Nmltb1pWODdOS3k3R2JpcXZRVlV5bXNrejVUTERaVF8wTC1CeFNTQVdseGIxLTZZRlhUU3VpTWVMWkxldFpEOG5NMW04dl8xcTNGNVpRVUZrVmdnU2dPdXJjaGRESjZMX25oMWZVX1lZX2I3ZDN0ZVhYMGpqU2ZQMTBmY1FGcUlYV1NTNWZCekFxX0R0N3pzTW90al9VSUlmdGZUU3dZb3NrZk5helhkQjNGSQ?oc=5",
    "time": "2026-12-07T01:53:07+00:00",
@@ -495,25 +476,6 @@
    ],
    "id": "e3499eeebf",
    "title_fa": "قیمت‌های آتی داوجونز و نزدک کاهش یافت زیرا ترامپ خواستار کاهش عمده نرخ بهره قبل از تصمیم فدرال رزرو شد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Donald Trump urges Federal Reserve to deliver ‘giant’ rate cut - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1lUc05VQ0tESnc2UDFIYkw3UWpKdUJxbGpkU2xWWXhUaWluY2hfdmtTcjN5cFVweUc1TUV1dDVoZ3NtVHd4X2h2aTlGSFV0LWhTbllkT3NTOFJfS3ZLOXJmaVBpdjR5QjdLSmVTRzRZUlRXbm0wbFhYNndoS0Jqc2N6bXVnTkVw?oc=5",
-   "time": "2026-12-07T01:21:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "5609a9b8ab",
-   "title_fa": "دونالد ترامپ از فدرال رزرو می خواهد که نرخ بهره را کاهش دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -590,6 +552,23 @@
    ],
    "id": "26510cafff",
    "title_fa": "رایان فورنیه: پرزیدنت ترامپ خواستار کاهش گسترده نرخ بهره فدرال رزرو برای کمک به بازار مسکن است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot Takes a Different Path From Netanyahu... Nuclear Deterrence Instead of Regime Change in Iran - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40aVZrdktLX2FWYkd6Y0pkSVFOTUMzY0YxU0VnczJ6eXJESmhTQ1VzRGFFRXRZQ1JkLVU5elQ5bTlCSjk0M0JubFc4V3dHVXd4VktDVjFtM3lDSHJSQ1M0THRSRnhtOVo3NFY0N2h0djg4bHltN0VB?oc=5",
+   "time": "2026-12-07T02:27:36+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "92b3fe9cf3",
+   "title_fa": "آیزنکوت مسیری متفاوت از نتانیاهو در پیش گرفت... بازدارندگی هسته ای به جای تغییر رژیم در ایران"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1219,7 +1198,8 @@
     "?",
     "?"
    ],
-   "id": "d012c4a94e"
+   "id": "d012c4a94e",
+   "title_fa": "USD/JPY به‌عنوان FOMC به 160.72 سقوط کرد و به‌عنوان یک رویداد دوبخشی CPI آمریکا ظاهر شد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1366,6 +1346,22 @@
     "?"
    ],
    "id": "bec0f34974"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "CIA chief says Iran’s oil revenue will dry up by year-end - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YOW9PanBuNWFhY3VZVG96OVRDdDBBQjZZY0FDd3ZZWE1DWTlCaUFpRWZkWWczVzQyMGdqcGZUcFNhSlJhZlNLZEtaRkptOHd2QkE?oc=5",
+   "time": "2026-12-06T07:38:34+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "07baf80238"
   }
  ],
  "calendar": [
@@ -1643,7 +1639,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (52)",
+  "GoogleNews·trade": "ok (53)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (53)",
   "GoogleNews·فارسی": "ok (0)",
