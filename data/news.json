@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:43:52.787661+00:00",
+ "updated": "2026-12-07T16:53:35.824366+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -21,6 +21,21 @@
    ],
    "id": "2f7f9d96c8",
    "title_fa": "ایران مدعی برخورد نفتکش با معدن دریایی در تنگه هرمز شد و پهپاد آمریکایی سرنگون شد"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "United Fidelity Bank Fails in Biggest U.S. Bank Collapse Since 2024; 89% of Loans Tied to Apartments - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ib2lzZENPR1lMYjE4cGs0TTdnVnhqNDI1SjVNaW9HQ2w4OVVwSWwzc21DWVFZS2EyOTdHZ1kxeXZwczl6MTJJT243YWxfQ05BbW9IbA?oc=5",
+   "time": "2026-12-07T16:50:42+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "ecf16a1d2b",
+   "title_fa": "بانک یونایتد فیدلیتی در بزرگترین سقوط بانک ایالات متحده از سال 2024 شکست خورد. 89 درصد از وام های مربوط به آپارتمان"
   },
   {
    "src": "GoogleNews·banks",
@@ -81,27 +96,6 @@
    ],
    "id": "030f20858f",
    "title_fa": "بانک ها با نزدیک شدن به آخرین مهلت ژانویه 2027 با بررسی دقیق انطباق FDIC جدید روبرو می شوند"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump Demands Giant Fed Rate Cut as Warsh Faces Rate Hike - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbDVYQlJRMjJYU1NVUnRNd2RyQzd2TzhmSnBiRDBPMVVaSjBUMzNGZGh5V0NfTlZ2MzY4amNpVFZkc09xS016eWlDVFQ0dmVsazhaR0xpbjBTQ00zMzNzZjNoeXAtdmZsOWFiWGpjN2dGSEdQSXlmUXZ5aDU2VmIxZWZFRFR3LThGOXc?oc=5",
-   "time": "2026-12-07T09:11:38+00:00",
-   "score": 7,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "+",
-    "?"
-   ],
-   "id": "f902a9ef78",
-   "title_fa": "ترامپ خواستار کاهش غول نرخ بهره فدرال رزرو شد زیرا وارش با افزایش نرخ بهره روبرو می شود"
   },
   {
    "src": "GoogleNews·Fed",
@@ -214,6 +208,23 @@
    "title_fa": "نه چندان سریع: تحلیلگران هشدار می دهند که کاهش قیمت نفت خام به معنای تسهیل در سال آینده نیست - RFD-TV"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - Daily Herald",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMlBWMmVuTGlzQlQ1eVk5SGd3QzhYTTBfS1lNYm9FX3Y5bXhZcEt5cnJzWU9jaDVWVkNWZ3RBVWdxallubzlXMmVKNUF1Y3hHdE0zYlNJTDJhNXBzckRHaVlYRk1fMmQ1SWN3SDhaVkdUd1lLN1ZRMTVPZGsyTlhKcHBrNURLUV8zX3NpVU56MHQ1dW9VYW9nM1FSVFpFRGlweUFQLVI5Z0Vvdm52QnRwVm9n?oc=5",
+   "time": "2026-12-07T15:57:40+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "274fa65c9d",
+   "title_fa": "تمرکز بر واقعیت: ترامپ مدعی است که \"تورم واقعی وجود ندارد\"، از فدرال رزرو می خواهد که نرخ بهره را کاهش دهد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "US Forces Disable LPG Tanker in Gulf of Oman Over Iran Blockade Violation - Ship & Bunker",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2MydFF0WldBR1pUUzJnclJoY29YZmtHOWQ1X3Z6TEhCSmFMN3lhSVI2S2ZsQ3NPeG5ENVFqd20wVGxMZ1NzMW9uc3kyZm84T0I4WFR3bHRTbTd2VHpvRFpCYnlPa0lHWTBHeEQ2dGpmSDFIUVV3TU1mZzh6U0U3T29Ldm95aENRNlFsN0VMTmhfbWFnckg1N3ktbGpDeDJTYkhwODY2aC1yZ3NzV2JackxjcUVqNEx1?oc=5",
@@ -233,7 +244,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Attacks On Ships In Strait Of Hormuz More-Than-Double In October - NDTV",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNblFHMFNXYWd4WFdlMkdROS1tdEp1TVJlNi1fblM1N1dSWlUtT0FFbXhDaldIdWtIOWxFVTJQT3pKSkRsQjJHZWZzeUpDbWgzRXA5VklwOWR3cGlnMmpLWkkyY2xjd1d1a21ZT29ycExMMy00MjN6VENYc3RtN0dYTzJBd2hQelB2Rk1zMS1ZQ3JCWmJ6aGlVRHJIR2VvdFZDMXRnNUQySDPSAbABQVVfeXFMT1ZISkNDOXJEdTJ4RklsZ0ZYRS1PMDE3LTBvVUx1d3hiNmhSS3ZvemU0LWxocHdLcHBHU1hPVjJhQTRZRVowbXZRVUs0UGd6NFg3V2xzSVBVaHhrVDNiQXg5OTZyTFNyTEdvbXhmLXl6ZkR6T0xFaUlqYUNWN21sM0NFTXFkQV9zTXlrbVNxSTBvZFZpX01XXy1jamoxX1h4SEdoLUlUOHVlYzF5ZlY4bDY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNblFHMFNXYWd4WFdlMkdROS1tdEp1TVJlNi1fblM1N1dSWlUtT0FFbXhDaldIdWtIOWxFVTJQT3pKSkRsQjJHZWZzeUpDbWgzRXA5VklwOWR3cGlnMmpLWkkyY2xjd1d1a21ZT29ycExMMy00MjN6VENYc3RtN0dYTzJBd2hQelB2Rk1zMS1ZQ3JCWmJ6aGlVRHJIR2VvdFZDMXRnNUQySDM?oc=5",
    "time": "2026-12-07T15:54:48+00:00",
    "score": 6,
    "tags": [
@@ -321,25 +332,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran War Strait of Hormuz - The Batesville Daily Guard",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTU5CQ1d5MW5HaEdzRnQtR041LUVTeHIwQW13eTMyQ0dKbldlelVqemdZZzB1T1RrZ3lBakE2VW40S05RNFVSRG9vYXNpU01JZ2dzT1NhaGV3c01OeGctMlgtdDNQeTdvenZCZ1AwN3JuZ05PWk80ZFV4bTlWcXNhWGVSeXVxQzNkdnhIZHU2YWVLMXItclZtZ3BGY0xPck90VjNjVzZLRnRoZjI0TVJXNkNB?oc=5",
-   "time": "2026-12-07T15:24:16+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "ac7111f117",
-   "title_fa": "جنگ ایران تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iran says oil tanker hit mine in Hormuz; UKMTO reports tanker struck by unknown projectile - Arab News",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTmRwczcwamhBTk14YUJSWjhzU2JCUm9JV2NIR1VGSXhmMXRxOGVTUlN4M2NyUFRtSlJuUHJYRDBXaTFZa2xFcXFuZGFGSWE0QUFnYjBLOUJfd0lHanljN2gxc2tVLVVGUWNoemxPZWhHTU9qb1J5NmRaalZrNnk5ZFRqeUVJcmxjSzlHbWMzY3ZLSkJMeUl5eWNlWWdTNDdWSHExS3RUeWRrTnZfc3ZqSklSalBaR1E1UlFBT2Y4QnktYjllalVUMTVhclY3SjA?oc=5",
    "time": "2026-12-07T15:09:36+00:00",
@@ -356,6 +348,25 @@
    ],
    "id": "34d73ce678",
    "title_fa": "ایران می گوید نفتکش در هرمز به معدن اصابت کرد. UKMTO گزارش می دهد که نفتکش مورد اصابت پرتابه ناشناس قرار گرفته است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran’s navy says oil tanker catches fire after hitting mine in Hormuz - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkgzWjZoR3B1aXdFa0xrSC01ekZJQUItdzBtZ1dwT3h3UjRRODFXZ2dxRDhEcmFzUmVuWXZfN1g1cU5BWlUtX1NGMFZsWDJiUUhQSF9ackRtZkRJbUx0bXl6TzlIQUtFRXc0ODlVS0NNdy1yXzUxSndUODZzNGZ4WElWMW42THFXcWNpTkNVS01vTXVYX0FCejFxSVZGNXR2bnQwNVJucDhfdjhWY2c0NHFpQQ?oc=5",
+   "time": "2026-12-07T15:09:36+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "2347ff94a1",
+   "title_fa": "نیروی دریایی ایران می گوید نفتکش پس از برخورد با مین در هرمز آتش گرفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -574,23 +585,6 @@
    "title_fa": "آمریکا نفتکش با پرچم آنگولا را در خلیج عمان در بحبوحه محاصره ایران از کار انداخت"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkdwV0djN2ZSbEhET0RuRmFPV0p3ZzRucDlnd3Q1RWdkcnFMMDUxVWdjTjdCN0h3RlVPZi1hOGxENUhaOXk5aUxPNVdLYXNFTElKa1pxZ0JmRlBMU2NsUnpkVG50MzRtaFR0UFd2b1FvWXBPYVNpdElVX1hPUTd3U0xJeVdkS2E4aFpfS0JLeTJrZlJrUnRDd1oxZmdabURLXy12bFlINEd6dw?oc=5",
-   "time": "2026-12-07T05:01:00+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "274fa65c9d",
-   "title_fa": "تمرکز بر واقعیت: ترامپ مدعی است که \"تورم واقعی وجود ندارد\"، از فدرال رزرو می خواهد که نرخ بهره را کاهش دهد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall - CNBC",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5",
@@ -722,25 +716,6 @@
    "title_fa": "ترامپ اصرار دارد که آمریکایی‌ها با تورم مواجه نیستند و فدرال رزرو بازار مسکن را نابود کرده است - در زمانی که وال استریت انتظار دارد وارش افزایش یابد، خواستار کاهش «غول‌کننده» است."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Trump presses Federal Reserve for giant rate cut as hike odds top 95% - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzN1SWZXU3pZcExZV3dPQ2tudURCWF9TUXU2SVYyeDUtWWRnTzBhSnpLcnhwZ1BEN0NGTkVmeWc1QWxpWnA0ejAzOEp4UzZOeGxGZk5RcTc3Nm9wR3JoTndjR0VfbGVGeEFHeTAyejUzcjU4UmpkbHBlY1JjeTZjUEZYQjAxUHhpVkVZYTg3Wlh3S1pZTVJGRmFIT2VISzFFMnFWWHZwenJmams?oc=5",
-   "time": "2026-12-07T08:05:39+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "914aac150f",
-   "title_fa": "ترامپ فدرال رزرو را برای کاهش شدید نرخ بهره تحت فشار قرار می دهد زیرا احتمال افزایش 95 درصدی افزایش می یابد."
-  },
-  {
    "src": "GoogleNews·dollar",
    "title": "105.00 Reclaimed: US Dollar Index (DXY) in Focus Ahead of FOMC Meeting, US CPI - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQmUxYXJ0OUIyb0NkUGdVT0h4Y2x2cnVCMW1nTmg2NjJ3b2RsRGpoRXVKbXVUMjlSbFN1V2Jya1FUMkd0YUpaRDNMa2NvcGFpLW9qVGtUdF9ZV0RjeGM2NHJLZmFQeld5bmw5VXFsYU40Z3hzdy1OMEdhQjRGRnhLd2ZFdi03WHo0bWJPTGlIb3hDdVhxdEFHcGliU19rRzFWUTlmZ0l1Wk5pUjZVRm52a1V2OFlJWndYQzNDU1R6ekVSSHc5QmpVZXVyU2J1OUk5YlVPSGp3?oc=5",
@@ -818,25 +793,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Donald Trump urges Federal Reserve to deliver ‘giant’ rate cut - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1lUc05VQ0tESnc2UDFIYkw3UWpKdUJxbGpkU2xWWXhUaWluY2hfdmtTcjN5cFVweUc1TUV1dDVoZ3NtVHd4X2h2aTlGSFV0LWhTbllkT3NTOFJfS3ZLOXJmaVBpdjR5QjdLSmVTRzRZUlRXbm0wbFhYNndoS0Jqc2N6bXVnTkVw?oc=5",
-   "time": "2026-12-07T01:21:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "5609a9b8ab",
-   "title_fa": "دونالد ترامپ از فدرال رزرو می خواهد که نرخ بهره را کاهش دهد"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
    "time": "2026-12-06T23:31:47+00:00",
@@ -853,6 +809,23 @@
    ],
    "id": "6866d87738",
    "title_fa": "ترامپ خواستار کاهش \"عظیم\" نرخ بهره قبل از نشست فدرال رزرو شد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Baqaei: Iran’s nuclear rights require no recognition - Tehran Times",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWm0zZnd4N0NYaTNjYVBWX1lTM0xlLUhLaGk1NF8wdDc1RmhBNC1EVEZHU1hqQm5jMF83WjU3SUVzUUtaRTIzaVZKNXYyUk8tQ092Sm1TYUoyZldXOVUyb2FOSlhVVVprNTZWX3A5eEduU25sWWV5WDNtV04yeGFEcmFrSk5VeWVoakwtb3hXUlZxa3h5NEE?oc=5",
+   "time": "2026-12-07T16:52:43+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f3f0697fc1",
+   "title_fa": "بقایی: حقوق هسته ای ایران نیازی به شناسایی ندارد"
   },
   {
    "src": "GoogleNews·oil",
@@ -957,23 +930,6 @@
    "title_fa": "به گزارش رسانه‌های ایران، اسلامی رئیس‌جمهور هسته‌ای ایران می‌گوید رهبر ایران اجازه هیچ مذاکره هسته‌ای را نداده است."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve Faces Heat Over Likely Rate Hike - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRW1GUEdkc3hnVUk4OGU3MGN5aktsZjRVc21TNlYwU3Awb1ppWTEwYms4Z2NVZVBrYnp4REN3NkZJbnZJLV9xcHlSY2V5eEZWN1FGek5sM19PM0FVdlNqcC1JRFZWUGROX3VLT2g4MERDclZSV2xDQjRKbjBScURscTdOT1FuYTg4QWJ5YTVCMHk?oc=5",
-   "time": "2026-12-07T15:33:19+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "9a0560b1c9",
-   "title_fa": "فدرال رزرو به دلیل افزایش احتمالی نرخ بهره با گرما مواجه می شود"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "🎥Iran war: US disables another tanker trying to breach blockade - JC Post",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YbGE3YlJBRzNWR21ELW13YmV6NjN0LU1hU21ZU2pxRjhOZG1vSGN4Z3BUXzdPV3p2SUJmV0JvYk4taVg3THBDUWg1UUtvVnh4MmdEZnYtOHg2TUVCTk1TZlZjWExIQnBVdjNjdkxB?oc=5",
@@ -989,6 +945,23 @@
    ],
    "id": "897b916eee",
    "title_fa": "🎥جنگ ایران: آمریکا یک نفتکش دیگر را که در تلاش برای شکستن محاصره بود از کار انداخت"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran says supreme leader has not allowed nuclear talks - Oman Observer",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjVGeTJYNDhTaEpVYkhTVkMyLVNxRGwxRFFmcUQybE5KU0puT3FwRG5xenFzZk10WEZpTzJtOXA1NlR1eTZMYk9CRnBZTzdhV3FneGVxeDByTmMxN3BoRnRUVFZIY1RIb0M2Z2hOdmZ0NWdFcW9qU21obGVSTjNxSFlKcEoyc243bF9hdGdoZHVBOE5xLTJlOGNTdjdfQl9Oaks5N1UxZWRyZ3pPdy1lVdIBWkFVX3lxTE05LWZXa0lqLXVJbGxERVk1OGNuZFBYby1SOFdILUtudEw4TlJWSUpPM2J0NWRCdzA3dzJvcWhjcmpoN0pOeHNtQktQZk56MDZuUUtEM1pPWWJJdw?oc=5",
+   "time": "2026-12-07T15:31:22+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d3e6ef2e0e",
+   "title_fa": "ایران می گوید مقام معظم رهبری اجازه مذاکرات هسته ای را نداده اند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1062,20 +1035,22 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Iran nuclear chief says supreme leader has not allowed nuclear talks - Naharnet",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGlEeTU0dUd1d0ZCc3NlbmZPV3pUNHZleHB1VUNNbVc1QXh3Zkt4c2NfNjIyNVBnZFdzOUExbl9nVkoyejYxUk9vVXQ2cDNobjNqcjFKTks3eGpjdENOc2RlSnNSY2MwWTZDUHlpbUlRRDRWTlNONlh0aHVkV1NSTmhxbDZsc2lDSEJWdFNRU096Y2w3aGNmMXZlMEp2M0RLU0lpd1FLdjc5S3h3UUE?oc=5",
-   "time": "2026-12-07T14:57:34+00:00",
+   "title": "Iran says no nuclear talks planned without supreme leader's approval, dismisses Trump's 'Pickaxe Mountain' threat - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuTlJkVkRBbUFRZWtVRm43SThDSUNCNlpSSXVERUE4RUxSOXQ4OTRoT2VkeE5EcjhEYldHdXNIRlBXcWpmVWVBdFBPLU1fZHh1UG96S1huVQ?oc=5",
+   "time": "2026-12-07T14:39:04+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
    ],
    "dirs": [
     "+",
-    "+"
+    "+",
+    "?"
    ],
-   "id": "642fa9068d",
-   "title_fa": "رئیس هسته‌ای ایران می‌گوید مقام معظم رهبری اجازه مذاکرات هسته‌ای را نداده‌اند"
+   "id": "d911ff0a46",
+   "title_fa": "ایران می‌گوید هیچ مذاکره هسته‌ای بدون موافقت رهبر معظم انقلاب برنامه‌ریزی نشده است، تهدید «کوه کلنگ» ترامپ را رد می‌کند."
   },
   {
    "src": "Investing·commodities",
@@ -1146,6 +1121,25 @@
    "title_fa": "با افزایش نگرانی‌های عرضه نفت، حملات نفتکش‌ها افزایش می‌یابد"
   },
   {
+   "src": "GoogleNews·gold",
+   "title": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWxlMnBkYTJrODlnR0ZBOFZXd3BCMEJjUmdwakkxRGZlVzZkcmFGRlV3WmNmRFliZmp6bEYySDdRcjQ0bG5tNFFXci1kNDhZTlBjUzNQbWJGLTlWbXg1dWt5aVZhVGRHZ3BOQjRRd2xqelpxRF9TcS1qTTRNMTJXSDZhcThJZjVJWEdHUWg3N2g4QQ?oc=5",
+   "time": "2026-12-07T14:23:30+00:00",
+   "score": 4,
+   "tags": [
+    "چین/شرق آسیا",
+    "خرید بانک‌های مرکزی",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "cb9f097561",
+   "title_fa": "چین کاهش قیمت طلا را برای پیشی گرفتن از فرانسه و ایتالیا در ذخایر بانک مرکزی خریداری می کند"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran rules out nuclear negotiations for now, says Supreme Leader has given no approval - Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQajhJMHoyZGtXVV9rc3pxeUZURUlQOUZPemZZbkZsY250OUY2VWs1bjhaZ3lfdFJZRU9HSnpPTzFlMmpkTjFkUVlTNTBHT0xUT0dFRWRGZlhDN1NZaFJ4REVtUmZpN0xTQW4xYWpRZW1OSmZEOU5rNTVkRVFPOXBxQUJyM21lbXFiTTg4ZDg3TVg4c0ptR0NVM2NQWEZFT0FrTjl1ZVV2bkdRdWFTMXJqTEs5M2FGRXF6UlZDMk92OTR4RjROWTdwSmp5aWFNcVdJQlRtSDdkbl9TQQ?oc=5",
@@ -1178,23 +1172,6 @@
    ],
    "id": "7aa59ebe50",
    "title_fa": "ایران ادعای دبیرکل سازمان ملل را مبنی بر محدود کردن NPT غنی سازی رد می کند: حق با کیست؟"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran nuclear chief says supreme leader does not allow nuclear talks - Arab News PK",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2FiRUpPUEo4dGFKeVA2ak1hX21zM2RvUGxEQjlvN3RvdVVBemxjV1VyOGV4RVZpZ2J4WHJ1Nm1zUzNXNUNGdkg3djlVMG9qdlp5NlhfT3FSUUFrZm95eEhEM2YwN0pTaF9YMDM5WjZrdnRQTHNNYjNZT290c21nNlFHZ1ZaNGlEREYwWlpueW5kNWJYN2Q4UmNPSTVuWmpTbmI0bXlwaFVzRnNZMFNnRg?oc=5",
-   "time": "2026-12-07T14:12:46+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "a9bbf6c3e6",
-   "title_fa": "رئیس هسته‌ای ایران می‌گوید مقام معظم رهبری اجازه مذاکرات هسته‌ای را نمی‌دهند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1261,7 +1238,8 @@
     "+",
     "+"
    ],
-   "id": "c4226bd00c"
+   "id": "c4226bd00c",
+   "title_fa": "اسلامی: فشار آمریکا و اسرائیل برای بازرسی های آژانس با هدف جمع آوری اطلاعات درباره ایران"
   },
   {
    "src": "GoogleNews·oil",
@@ -1408,6 +1386,24 @@
     "?"
    ],
    "id": "0441fd64c7"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "China’s PBOC Keeps Buying Gold for 25 Straight Months Amid Price Pullback - NAI500",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRklVa0NnbEE0NGZkV3BDSlA5Sl9ERG1sNFowam8wYmo5QXBhcW5vZ05yd1h3UzBWUUJHaW5QWkhTNHNBUEtEWTFOV0FyZVBMbmw1VDlDMDdZaHZ6dUROeFlHUE5YeHROSXc2aTVPMVUzQ0V2N1VVdi1rVE9ZQjJhTjY4QXB6RF9ONFZMRHJLNGFtcWFCaUxnMk8ycllaZ0pMSkE3d2RpQjc?oc=5",
+   "time": "2026-12-07T12:27:46+00:00",
+   "score": 4,
+   "tags": [
+    "چین/شرق آسیا",
+    "خرید بانک‌های مرکزی",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "c32c2e6066"
   }
  ],
  "calendar": [
@@ -1679,13 +1675,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (44)",
+  "GoogleNews·banks": "ok (45)",
   "GoogleNews·geopolitics": "ok (41)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (51)",
+  "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (0)",
