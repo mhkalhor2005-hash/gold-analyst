@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-07T07:46:36.995682+00:00",
+ "updated": "2026-12-07T07:56:25.782412+00:00",
  "items": [
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Guterres links reopening of Hormuz to Iran’s nuclear programme - Crisis Monitor",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2dMVm9TMTJaZlhRNi1FM0JDU05NZ2N0dnhPcjI1VXZiYUZmM3psdjE0SVp4c0RxRlhkQkw4TzZqMVJ5VFkyRkpyX3NOcUZHVjJHRXZDQnBqMXZ3cjVhekdjUlhUaGthNUZKWjVhRWRzbVdKbzQ0Q0k1YVpIaDY0dkZfRC1fMkZwZ0lZYUhYS0std09acUNra016c2pmUQ?oc=5",
+   "time": "2026-12-06T16:53:23+00:00",
+   "score": 8,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "پروندهٔ هسته‌ای",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "+",
+    "+"
+   ],
+   "id": "019ce3a748",
+   "title_fa": "گوترش بازگشایی هرمز را به برنامه هسته‌ای ایران مرتبط می‌داند"
+  },
   {
    "src": "GoogleNews·banks",
    "title": "Protestors in Paraguay demand President Santiago Pena’s impeachment after ueno bank collapse - The Straits Times",
@@ -15,6 +36,25 @@
    ],
    "id": "1590c519ee",
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US Military Accidentally Downed Its Own F-16 Aircraft Near Strait of Hormuz — Iran Security Chief Says Tr - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNdnlocVBFUVFGUVpnVjI5VWN1cWNFQlZIS0NTbWF1elU4R1d3dkt2Rk9DYmszMDlZMW01UDhVRjRUTHhITW9DaHU5VWhLYTlYWUtUa3VVR1lLYzRxQk5yOExtanM5WXZsUkRMcExkYmNnQkIxbjg2eVJuT294WE1aVmEtR0dlTDFzZk4wdUo0UkVnN2d3NTNSSFVNbzlvbUdPNlozdldIMWgyQWRnTGtxVmhwOGQ0VFZyM2ZaQ3ZuaHF6dTZpSXNEM2lVMGlSV2h2MnE4ajFpcG1vSFhIUXJfSm5kZ2J4NEQ3Q2pNYXl0cWxGWU9IMGNaX2R1RWxoXzRBZm1oeHVwaEU5UC1Ed3Y0NHFENGxEQkNudFd3M190TQ?oc=5",
+   "time": "2026-12-07T07:39:02+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "a415ac9e92",
+   "title_fa": "ارتش آمریکا هواپیمای اف 16 خود را در نزدیکی تنگه هرمز به طور تصادفی ساقط کرد - رئیس امنیت ایران گفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -138,6 +178,23 @@
    ],
    "id": "5730f8c45c",
    "title_fa": "ایران آماده بازگشایی تنگه هرمز است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "'Violating' oil tanker explodes after hitting mines east of Hormuz Strait: IRGC - MorungExpress",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0gzSFZUc0ZJSTdwOWQ2VU1Fcm9IOW9BSWJUNUFjcTEtY21oZUdrdkVldmlNd2FhTEZDYzY4N0FLZnd6OTR6YWwyWEdFNVFXOWdzVWlPLTNMNEFMYk4zOGZVcF8tcWNVX3NBeWhEVDJqR29GbTRUNDBxT2FSOFhUYldLTi05YVFTWlJkaEZKaXR1Z3RMX0J5UEM0MmNxNXgwc19DZzFPUGVLUQ?oc=5",
+   "time": "2026-12-07T05:03:13+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ad77be4dac",
+   "title_fa": "نفتکش «متخلف» پس از برخورد با مین در شرق تنگه هرمز منفجر شد."
   },
   {
    "src": "GoogleNews·Fed",
@@ -395,21 +452,6 @@
    ],
    "id": "20aa6ad1c1",
    "title_fa": "CENTCOM: آمریکا نفتکش را در خلیج عمان پس از تلاش خدمه برای «نقض» محاصره دریایی از کار انداخت."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz Effectively Closed: IRGC Navy Chief - Tasnim",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkN1XzJlUUFicHd4Mk5SWkk2VjZXRlpRQTBvR0xrX1I3a2lMUUJGT05sYlp1cTZBbGRnUTVXZ2FJX0hSeWNIajdzX2ZfNERyX21fNUJKQ1ZjOTJmNWZvdEV6YTNaMzlrZVFDdzdjU1NpM3ZtcU5jSnloSjN1TUYxWnF5RDcxeXl4cy13czlGWndyRlowandicWdyY0VTOUlLakstbWJEY9IBrAFBVV95cUxONTh2LXBNeVQ1by1DUnhMdGotbHh6VkNjd3hfd2tfZU9xM2NIWXlVWG5vTV8tQ2UxM29Zc2xpMFE5TW9SZ0haLUc0LW5qZW5GZ29DazByanRIN3djZ0hVUVZkUlpjYjZrbFVkbjFEVHFHbzVUSXQxSFhsdW9HNThmUjc3Yjc2MnNfejVHaUduWjQ0eTVPNGlhSlczUHh3VTNaQkRRYVRwdEp3Y05M?oc=5",
-   "time": "2026-12-06T12:31:32+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "f79b10cdc0",
-   "title_fa": "فرمانده نیروی دریایی سپاه: تنگه هرمز به طور موثر بسته شد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -699,6 +741,23 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks - ET EnergyWorld",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZE8wWktFVFlKWlNPM19GSzcwdWFGWmxXbWdCMXVIQW9ROHROYWl1NUd2TFdFcXk5c1lnQWhuTExBSEJfd2gxYWpodWlpQWQ1QjUzYlNHRm9MMm5OT2tvbjM5QmxQb29nc2JFS2drUFIwSjVNQWZXeWtuSUw3TUQ3VE55M18tOFpuZk16Q21fQ3hsbTdJeTh6Q1cwLS1vQ0pUTG0zNDNyS1FxZTU2bjNpVlc5QS1EdTUyLXUwUDcySUZiMGhOa2h0OGE2MFcwOWvSAc8BQVVfeXFMTmRPMFpLRVRZSlpTTzNfRks3MHVhRlpsV21nQjF1SEFvUTh0TmFpdTVHdkxXRXF5OXNZZ0FobkxMQUhCX3doMWFqaHVpaUFkNUI1M2JTR0ZvTDJuTk9rb24zOUJsUG9vZ3NiRUtna1BSMEo1TUFmV3lrbklMN01EN1ROeTNfLThabmZNekNtX0N4bG03SXk4ekNXMC0tb0NKVExtMzQzcktRcWU1Nm4zaVZXOUEtRHU1Mi11MFA3MklGYjBoTmtodDhhNjBXMDlr?oc=5",
+   "time": "2026-12-07T05:33:03+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0d582c81a2",
+   "title_fa": "نفت به دلیل نگرانی های عرضه و حملات نفتکش ها بیش از یک دلار در هر بشکه افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Tankers hit at Fujairah transfer hub as Iran targets alternative route for Gulf oil exports - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeVlsQk5abUZ4U2dDSjNCQTJEay1DZFctelFHd0NoVkUzU1NWRDhTRkZTalNIM093WDNoRkpvY1FkcEhOcmYyMlJLVHJiLUxYS1hPU1AtbWFoLTB4VFNBVXFpMEdhQ19uUmtRTHo1WUIyU0RKNEM0dTVPT2NlYlFGX2NXX3B4eTFVY3dXcUwxeFRfelAyU01FV1FSbmRnNk55MU5MU3RQbWlKNzA1eVB5ODZCTnRZQVJ2MnNuc2JvM1hmaldUR2ZZUlAyblpoUm1EMENzV1piQ2h4UTBsY2VjMXlBZkZyUmQwYWVLZg?oc=5",
    "time": "2026-12-07T05:21:40+00:00",
@@ -780,6 +839,23 @@
     "?"
    ],
    "id": "cae43a1abc",
+   "title_fa": "حمله به تانکرها در نزدیکی فجیره تهدیدی برای تجارت نفت کش"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb2lvNmtvZG5lcnBKeHczQXVtczNxbG1iYlE4VUIxeENxc1RoLWRzZzl0eUpaVjBCNlpnSlZhSDFEZ3h3dzdXQVdiaGtiQmFDTDctYVBTaFk3RWNMMUQ5T1o5Tm1hYVVDOVNWdS1hWVdOajV2dnB6OWdzb3BuTzdSWUV2MWNDT2V5d2xWNndn?oc=5",
+   "time": "2026-12-07T04:57:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "8396454172",
    "title_fa": "حمله به تانکرها در نزدیکی فجیره تهدیدی برای تجارت نفت کش"
   },
   {
@@ -1108,7 +1184,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iranian army says it downed US drone near Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbk95UV9GZVI4Zml4LXFCRUhiY0pIVmR5RWVLaVEzMlBtQVVpcUczcVk2Z1J6eVNSbGt5QUx4Sy12eG4zU0Z6bXlwTkpoRE1yZUNrWkZmWXZqd1luc0xyZFh6eDRES3RzaUo5TUQwWnp6VzhGWHh1d09KV19PTU51aFY2Ry10SFBONFRpNWZiLXVTYVA2MV8xV3hwSklZTkJ0SGllUmV3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0RJbHhmN0lzcDd3M3E5MHlpODVkSE9Fb3RrUUFtYzRYLXN0MXdZTENQSWpNazFxM1BCWTQ3OHZIYWhsckgtbVZkbWo1SnV6Z19md1h5alI2aTV3R08zeURKZXVtMlFadTd3XzhSdGFmVEFhWHQxSnZuMXlKUVJZOUtNVDRJTTVJc2Jrb0hWWE1FUVJ5RF9vazZwcmtOUmdX?oc=5",
    "time": "2026-12-06T20:57:45+00:00",
    "score": 4,
    "tags": [
@@ -1153,8 +1229,7 @@
     "+",
     "+"
    ],
-   "id": "e3023f0408",
-   "title_fa": "ارتش آمریکا اعلام کرد جنگنده آمریکایی در نزدیکی تنگه هرمز با شلیک گلوله سرنگون شد"
+   "id": "e3023f0408"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1170,8 +1245,7 @@
     "+",
     "+"
    ],
-   "id": "12149bfeaa",
-   "title_fa": "نفتکش تجاری در خلیج عمان توسط ارتش آمریکا از کار افتاد"
+   "id": "12149bfeaa"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1187,8 +1261,7 @@
     "+",
     "+"
    ],
-   "id": "2278ee92b9",
-   "title_fa": "نفتکش تجاری در خلیج عمان توسط ارتش آمریکا از کار افتاد"
+   "id": "2278ee92b9"
   },
   {
    "src": "GoogleNews·oil",
@@ -1204,8 +1277,7 @@
     "+",
     "?"
    ],
-   "id": "f5286612b1",
-   "title_fa": "سهام شرکت بریتیش پترولیوم و سایر شرکت‌های بزرگ نفتی در معرض آزمایش جدید عرضه تنگه هرمز"
+   "id": "f5286612b1"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1225,9 +1297,9 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Oil tanker hits sea mine, catches fire in Sea of Oman, Iran says - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0xCMXZUZ2xZdlh0SzAtNGliQVhZVzNJOHVuTkpfMS1LcUEybjFIZjdTSFpLRzRCeEdkVWc2ZFFjUndpWEF2M1RkTGhiaGRVZE1WMks0RDY0ZGprRGxQdk05MVNaeG1wNlJscVhjN0FYVVZGUzJraGlaOXZsYTh6ME0tT3FDQ1lFaWZNa2lvbUdNYWFJdDVINnFxNE5FV2tKY2VVa05OUE9PNG8?oc=5",
-   "time": "2026-12-06T18:41:47+00:00",
+   "title": "Oil Tanker Hits Sea Mine and Catches Fire in Sea of Oman, Iran Says - US Muslims",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkQ3LVVLNDBsbld3OW1yZ0MxbUFST2gzX1QyUnJJUDd5Rl8tazJQX19PYUJEWVRLWVYzRHdNaHdqVWNnN29xWFNtWWhvdFZhVXZENWI4VEpHNHFGTmY3djVLd1pEcGV0Zkc5T2xQQVg2ejgtZ3dmekcwZmNIYnNJVkwxOWNRMHdpZVJlMmp4MlZ5dGlJMHAyRHNhTkdKME16Z0txaVV2NNIBtwFBVV95cUxPUFM0cGJEcGo0QW1USmdJWmRjRm5SOFhLaWdybFduWk1jTVB5REwyaERPaGdaSS1Yc3lVSE45U3hZQVdGQ3BSd2JZOVVDNEFLd3k2QWo4MnhzbWU1S3N3QlhqQnJZSU5aZG5JaExGQkZmVS0wcFNKeV9qYTNkbndKU2JmNl9jT1UyRlFCRlRDSFNhamdwWTdkRVJHcy1PeWRHTkdVXzJ0WWVnZUUwZFkzcjc0by1XVGs?oc=5",
+   "time": "2026-12-06T18:39:00+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1237,7 +1309,7 @@
     "+",
     "?"
    ],
-   "id": "84eff65b85"
+   "id": "6c98a2917f"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1302,72 +1374,6 @@
     "+"
    ],
    "id": "58480db38f"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Friendly fire caused US F-16 crash near Strait of Hormuz, preliminary assessment indicates - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHFhcHJ0dzA0MWd2NXVkSE1XTy1TbmdjZklGMDdQTUlzMkp2NjQzWEdVVDFaa2tDVEFFS1NpcVFTRi0zU1BuMUd5Ml93X2xJMHhTbXRBSUlJamZaTXJTVjZVY0FkUk1uLVBlNEVBTUZWRWFjbFZsUTVzWF9zaXh0bnd2NWh6a3MxZER4TGdEa0w0b2pVR3pYVi1KQ3BHSnZ4RUFxcDBxVkhkVzlpZVdVTmZIVDRobDVYb2ZiZjg1SkZvVEN4MFh3WHJGYw?oc=5",
-   "time": "2026-12-06T15:21:16+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "480ddf6406"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says - Stars and Stripes",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMnNKdGI2RVJNZ2FzVEE0eHdQdlRJX0Z1Wjc4aVFfYnkteXpVMGdnbXVzTm5pY3ZsZFNPcVp3NW9vQlE4c3B2TFZncVNsMVY2UElpN3JwUzFnRnlnamhENGhxVDNOazBFVkNxTHI3bHNBY0M5Q1ZSS2Q2V0RDNjVXbTNsejdLTm1vWXdFQXE3QjNqT2FPMG5ranQwRmFQZHFwUVB0emVZeUVYTmpR?oc=5",
-   "time": "2026-12-06T15:04:40+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7d00ca3461"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "US Navy Readiness in Focus as China Studies Iran War - STL.News",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlak1EV2ZjVFdCdTRuYTlVaGpVMV9aVFFrdlMtVW8xUG1hd0dib29BWGc1RXZlMHlZRldtUGlYMmI5Q3pub3UzNVFGZ1UtSDRVbGlnMFlUcEVwNm5jZUIwbzJvUHVVNWlnejZfLXFSLWh2M3pyZnN1MzRqMkctbXc?oc=5",
-   "time": "2026-12-06T14:10:43+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "7cf81495eb"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Houthis report airstrikes on oil facility in Yemen’s capital Sanaa - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEVfejUwZWt1azFrSFByMWJjc0l4ekRpQW96dzZfQzhQYUswbW5tZl9PejQyZGxsZmtGSy1MaWM3ZFktaDFoM3M4YTVCZHo3enZyZjVBcXFIQ01lb2FBNXBUT0labE1Bb2wzQzVRNXJJdTRmNGlUdE11VE43VHRwcHR4UXpwZ0F6NTE0OUNNeW1ENTluQktYTHFXS1lQc1FCWTJyX1VGUXJlN3BH0gG0AUFVX3lxTE5DVElBaFF3STFfY1F1MDVDd282bzRwaW9naDhmeDdUYVZ5ZEs5bTFnLU1fYWdRVGk3Z2gtNzhFeEdtN2x2LXRrOUJ6eWxpbHBJcWtsTk10SWVTazVmajZvZHdhdzZibG9YRXd4VWNaMVBnbUpLdWNRd21RU21jckxVdkZpLTVydUNSbkdXSzRTbExTWm8zNmlOQ2tnSGlhQjlzUnZqZElwZWVyX3FIZU5xWGFDSw?oc=5",
-   "time": "2026-12-06T13:17:39+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "cfa4f029a7"
   }
  ],
  "calendar": [
@@ -1645,10 +1651,10 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (50)",
+  "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (42)",
-  "GoogleNews·فارسی": "ok (0)",
+  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
