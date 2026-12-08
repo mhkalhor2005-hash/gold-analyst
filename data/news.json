@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:33:41.400796+00:00",
+ "updated": "2026-12-08T17:43:06.735971+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -204,19 +204,53 @@
    "title_fa": "FDIC به دنبال دریافت نظر در مورد تغییرات برنامه بررسی فناوری خود است"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Unbanked households dip to 4.1%, FDIC finds - Banking Dive",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXFwcy1NUzBvbTBSRUNnZDRnekZCRy00dllaS21ycU5XMkYwN0JIcGR0WU85alpvM3MxMGpGYVZ6Q0pDNjAxVXYzNEc0di12cmtkT2hFbVFwdG1xdUZaVGVsVnNUb1RNRVBsd0tIeVd3V2x2RnpTZWViT2tTMWJkYlBTZkhtUGhBZkNzaHNka1ZGSUZhWkxIRWJkdGpsNWc0NkM3dFRvVEhNNFk?oc=5",
-   "time": "2026-12-07T17:35:18+00:00",
-   "score": 7,
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker burns after mine strike in Strait of Hormuz - Mehr News Agency",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWNrTEE2ZHRqa3haQms0Z1UwRGl3dzdZVkJyZWJnUU9nd0RjSDlCNjNfM2szbFBUVTJ5SXRkNi1ZU1l0ZDR2aVZPSGNtYVU5ZnlnSTkzR2kxVUFweUJxelVWaFdJUHJUaTNkaXBVc1ZZV2dfbWk3YzkwWkh6enBfSWhrQVg1eWRiblFOamZtdVBiRjlF?oc=5",
+   "time": "2026-12-08T17:35:00+00:00",
+   "score": 6,
    "tags": [
-    "بحران بانکی"
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "49e291eafd",
+   "title_fa": "تانکر نفت پس از اصابت مین در تنگه هرمز سوخت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Two More Oil Tankers Catch Fire After Hitting Naval Mines in Strait of Hormuz - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnVheEdROTllRGdiWkRJTnptaWJYVXREN0ZKUG1HUDVvZjBMSEJSeVI1SzdSZktjVzVHQ19aU1hTSjBXb2JUVEYyZnVDTWZiNjBTbF8yMjMtQTJ2dDVrNzBHTkotV3V1T0RYTmpMdDlwT2hFNm9uYm1lS1ZrT3RXNnVRTXZWR3dEZFFpVS1fRGk0T1pySG1aeXNGR3N4Zw?oc=5",
+   "time": "2026-12-08T17:34:25+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "865e253a5f",
+   "title_fa": "دو نفتکش دیگر پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفتند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker strikes a mine in the Strait of Hormuz - TodayPress.tv",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1p1cGg4ZDhib0dsd3Uxc1JNTW40anZNQW1NNUdzeU50dFhqaTdLOXk3N1FFelFhUUFDTG1pRThBX1pFbUNCYVNSMGZGM3hLbFoyemJ3dGlHSW4wVVBjcGlQZGZMQjdzXzhJRERjeTdlMmZqNk1LbnV0UGM2T2dXeXpn?oc=5",
+   "time": "2026-12-08T17:21:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
     "+"
    ],
-   "id": "e1327c3b70",
-   "title_fa": "FDIC نشان می دهد که خانوارهای بدون بانک به 4.1 درصد کاهش یافته است"
+   "id": "849a9fefa9",
+   "title_fa": "برخورد نفتکش با مین در تنگه هرمز"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -429,8 +463,8 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran War Strait of Hormuz - chronicleonline.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmRESXRsdTluak8td2paVW9lRkZYV3VPZFBoQjliVVczU2VpWXFMN2FHVWs0czlFRk1hSmF4M21KcnhBcGNXLTYwTnU5eGlLZzRXWl90Y2RwRnRwOWFWWW9rRkRzaktxV1dHRHhkV21xY0hUd2dUTmJNUDNhNnBLR0FfeWc5WGFjMWFWMk1pYmtweHY0QVNPVEtRNTR5cGZFX19KQ0Rxei1qYWlJN1J4NHdIc0x0X2M?oc=5",
-   "time": "2026-12-08T12:04:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTU40cVloN28ySjA3dENzcUQ3MVctN2h1SE1YaTZUSi1uTEp2bUVUZVBzaC00YnFwRlFieXZjQzlNWUQ2ZjlGcUVsdE9ZdHBJS04xVE94MDdad2lPTVlkT2Z2cEFYTHJ6dFZNUDMzTjh4U3J4Qld3VHF4RUxGVGNkVUFEVkp6ZllJV2xDOEc2NEQ1R1haeWEtbzNyQUJqUzZtYS03X0hYcEUwa0JWMWVvd3BxcXJBbXc?oc=5",
+   "time": "2026-12-08T12:09:41+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -542,21 +576,6 @@
    ],
    "id": "c9bc752324",
    "title_fa": "ایران می گوید برای بازگشایی تنگه هرمز آماده است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC Says Three Tankers Exploded After Hitting Mines in Strait of Hormuz - IranWire",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNclEwWEpvRFZBN1hJeUoxTkFLR3hDY000bnlhOFJHVlg3SWUwMHhlTlpWdnpXMXNBdThmY3NNNWd5XzNNTkUwc3FueVVuazQzVllNcURrNFBwa2djSXByZDZnUjZqM25Qb0pSOGJ0NU91ZjVZSWktN3Z4MldNMVFEWUdKbFlNYTJzOGdCbS1hTjR5MERaNnYtOFJ6bFYzVkJRdGZNTDllQXN2SldlREE?oc=5",
-   "time": "2026-12-08T10:16:14+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "e29c6a253f",
-   "title_fa": "سپاه پاسداران می گوید سه نفتکش پس از اصابت مین در تنگه هرمز منفجر شدند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -701,25 +720,6 @@
    ],
    "id": "5657d49aed",
    "title_fa": "تانکرهای نفت پس از اصابت به مین در تنگه هرمز در آتش سوخت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Tanker shares rise after Iran intensifies attacks in Hormuz and STS zones - Lloyd's List",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEprSGROYUdvMmNvWXJsUlJYcmlfYXVpc1JFLTZKLVljUUtHWnNRY212dmNTMENROERMTHdJcUhUdU44bHNWUE1hNERvYVF0NTctazBIcGRkSzU4YlUtUll6RzdwVUdEOU5yRG5wUGJYV3FCWDhQX1RCZFd6NVFtWERTMkpBeGRKN0ZpYUp2alpaQ0xPWUZCMFF3cUM2UHFQUmhVWHBnZDN0ZDZmVjI0?oc=5",
-   "time": "2026-12-07T23:29:11+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "0bd8eff660",
-   "title_fa": "پس از تشدید حملات ایران در مناطق هرمز و STS، سهام نفتکش ها افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -927,6 +927,23 @@
    ],
    "id": "cd5654dcb8",
    "title_fa": "قیمت طلا در آستانه تصمیم فدرال رزرو و شاخص قیمت مصرف‌کننده ایالات متحده، از سطح 3800 دلار عقب‌نشینی می‌کند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1BydFYxbjVDWDF0Q2E0UV9Rd1JQNm1rR3dLN0hQb0pWbFFnclEwc1NzeURDaFY2dGp0SVhwams4eDJ2RXRGMzY4cTF5YUV4V1VVRERuUXVEaEhBNndRM2lCMkRvdWlqWnBrbERNYnZZVTFsRVR6NjQ4RHZDNlZKWnFqdFlGV1RfUXMwYVZDSjB0d1d4ZDJvcUpieXVwU01FSER3TnE1UVpsQTRa?oc=5",
+   "time": "2026-12-08T17:30:00+00:00",
+   "score": 4,
+   "tags": [
+    "تحریم",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "465114b0cd",
+   "title_fa": "آمریکا شبکه قاچاق نفت با روابط روسیه را تحریم می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1218,8 +1235,7 @@
     "+",
     "?"
    ],
-   "id": "833bd7e003",
-   "title_fa": "در حالی که حملات نفتکش ها نگرانی های مربوط به عرضه خاورمیانه را احیا می کند، قیمت نفت افزایش می یابد"
+   "id": "833bd7e003"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1362,22 +1378,6 @@
     "?"
    ],
    "id": "7e829ea514"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran adopts policy of nuclear ambiguity, atomic chief says - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QTlptZ19WNHoxRzRHUm5lMkJHbHFNTTFwdmxLSmxtakdFbEYzbGw4ODMzdXdLWmhBZXpRZzBkZWFqSVpIOW5DbTNSM0lLem5YNXc?oc=5",
-   "time": "2026-12-08T13:55:52+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "eb3b2c4ad7"
   }
  ],
  "calendar": [
@@ -1671,9 +1671,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (99)",
-  "GoogleNews·trade": "ok (50)",
+  "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (45)",
+  "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
