@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:40:54.594724+00:00",
+ "updated": "2026-12-08T23:50:12.786727+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -969,23 +969,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "US announces raft of new Iran sanctions, vows ‘devastating response’ if Tehran reacts - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDkzb0JLclFwenQ1OXZ5bU9XZU1Wd0FJY2pxSHQtLW41YmZCbWR0Y0V1UGVtNnBQN1FyWTFGdEE4amlELXVKVTlUUzl6MmRjRk83dG96Q0p3TWV4TFg5cloyVUFvbEZXd2VvRHVKamM0c0tab3ltejU2UUZYWk56bGdaZ3ZQUHVscVBWb2dSeXEyOTV0STBoM25BenhRcExfV2w4RGFtS2RoWEN1S1E1WnVJd9IBuAFBVV95cUxNWXkybDBDOW1aeU5ESnVKbVJFRVVBb1F2SDdOQWs2dkh2X0JtOFQyNndCc0FHekdVaG0tVVRCTWtudFpKTk92QTg1R0FhdkI0TWYtaDRWT0dlOGd1cDBpZ0FIdHV0cXpPT1BNZjFSOUMzVjYydUpyMVAwWVVIMGEtUTBtVHY2YjcyTXJkNFFRQ0JHTjBkNERPSTR2dlpvTDQ1VlVVVWt5NmJ5c0VMTVVMT3gwN0ZRR0JV?oc=5",
-   "time": "2026-12-08T18:21:17+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "3c31d9d6cf",
-   "title_fa": "آمریکا مجموعه‌ای از تحریم‌های جدید ایران را اعلام کرد و در صورت واکنش تهران متعهد به «پاسخ ویرانگر» شد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iran has capability but no desire for nuclear weapon, says Iranian nuclear chief - Middle East Eye",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU5wUmtvRGlvN3RoYW1rdk5SbkVIRXBwUGlRWjk1VDJlVkZMUUF4ejlWQTByT3hqckF3R2NkSFppWWVaM3luTHR1Umd3al9uLVp3LU1kX3dVMElIRC1Mb3AybEo0OGRzLTVaYnNTQ05YUVJnMG5RVVhkZlA0NnFuS28tTnliOExCRFZ6TTVmVXBCcXo3eTljV2JZaUh0WTdWUzVycTBGNGVRRHlOZmkyMExzcFRSakszLXFrVG5oVmlVQm1naGpz?oc=5",
    "time": "2026-12-08T18:15:00+00:00",
@@ -1000,6 +983,23 @@
    ],
    "id": "1438452545",
    "title_fa": "رئیس‌جمهور هسته‌ای ایران می‌گوید ایران توانایی دارد اما تمایلی به سلاح هسته‌ای ندارد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US announces raft of new Iran sanctions, vows ‘devastating response’ if Tehran reacts - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDkzb0JLclFwenQ1OXZ5bU9XZU1Wd0FJY2pxSHQtLW41YmZCbWR0Y0V1UGVtNnBQN1FyWTFGdEE4amlELXVKVTlUUzl6MmRjRk83dG96Q0p3TWV4TFg5cloyVUFvbEZXd2VvRHVKamM0c0tab3ltejU2UUZYWk56bGdaZ3ZQUHVscVBWb2dSeXEyOTV0STBoM25BenhRcExfV2w4RGFtS2RoWEN1S1E1WnVJd9IBuAFBVV95cUxNWXkybDBDOW1aeU5ESnVKbVJFRVVBb1F2SDdOQWs2dkh2X0JtOFQyNndCc0FHekdVaG0tVVRCTWtudFpKTk92QTg1R0FhdkI0TWYtaDRWT0dlOGd1cDBpZ0FIdHV0cXpPT1BNZjFSOUMzVjYydUpyMVAwWVVIMGEtUTBtVHY2YjcyTXJkNFFRQ0JHTjBkNERPSTR2dlpvTDQ1VlVVVWt5NmJ5c0VMTVVMT3gwN0ZRR0JV?oc=5",
+   "time": "2026-12-08T18:07:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "3c31d9d6cf",
+   "title_fa": "آمریکا مجموعه‌ای از تحریم‌های جدید ایران را اعلام کرد و در صورت واکنش تهران متعهد به «پاسخ ویرانگر» شد"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1191,7 +1191,7 @@
    "title_fa": "بسنت می گوید شی موافق است که ایران نباید سلاح هسته ای داشته باشد"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Tanker attacks risk holding up oil trade shuttles in Gulf - Transport Topics",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEMkdtdUdnUVBlZnplc243cWZTNGhCc0p6UWpMRktKY040X3JHLXgwQy1nU2JtdzZDQnF6RjRmZDIxSDhqRjFua29qNXJGMF9vaVBHd1AxdW5sR1hXRDB4S1NtN0Q4eVByUjg0?oc=5",
    "time": "2026-12-08T15:04:13+00:00",
@@ -1653,16 +1653,16 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (60)",
+  "GoogleNews·trade": "ok (58)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
-  "GoogleNews·فارسی": "ok (2)",
+  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
