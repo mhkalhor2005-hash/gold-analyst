@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:13:57.225299+00:00",
+ "updated": "2026-12-08T20:23:22.642274+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -516,7 +516,7 @@
    "title_fa": "گزارش ها از آتش گرفتن نفتکش در تنگه هرمز در پی انفجار"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
+   "src": "GoogleNews·Hormuz",
    "title": "Iran says it's ready to reopen Strait of Hormuz - VOV World",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaHZNcnowSVRxLURZN1FkNzdvbnpxQW9PdHZ1X040ZjZHVVFZRERDRTM5TEdURHlaSEZ2YVduNTdLd3V0cWowRlY5T0xhNll1UFp4dm14N2lqOXRUbHc0TlUyUWJFRXRpVDZjckFGenVVVkNxVnZvdlBfWFBRVjljSjVsWmdoSHRYclhUXw?oc=5",
    "time": "2026-12-08T10:49:00+00:00",
@@ -1269,22 +1269,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "US issues fresh Iran sanctions - Apa.az",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tSXlmMEVoV2tKaWhuNUJja1MtSDhVR0t6RDlaTkhfWkRhMVd4cjZlaG9NTnRfRHd5czhXR1hxVURXbzYwYjZUT2hXODVuVGdFcTZGRVcxcE80bjh6QlRHR0ZxZUV5M3RJUlJ3YnAzdW8?oc=5",
-   "time": "2026-12-08T14:41:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "965ab7b447"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iran reaffirms nuclear red lines amid calls for diplomacy - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3hLN21WNjhxTW5Ham85d2ExWUhMMWRDazlWSVpyN2d5eS1BOHFIQ0JtM0QwazJmVE5VZlBRTjhiUUpnY1NwcGRpbmpldnd2aDBGdDBhazNtSWQ0RHZia0lnRjNhNEs0czRkTVJrWEVabS0yTUZrWlUtZTFOUmhtNEwtMmNxQ0FoTEs0ZGoxSFMzMkhHYXROVnVSTEhqNkXSAaQBQVVfeXFMTmtFLTVPUVl0cHgxamUyNEx1MGt4Zm8wSXZnUU9nUHUybjBHYVR2X3BKQWJDVkRaVFdqSUk2b0w3dVNnNDl1RkN5enpucmpaTzFhMEZBRzh5WktlN2w0bld5ZTlFclRPdHVKd211RVlKQ1NrN2ZzeFZSNEZLME1WM1p4Ymk1cW1nRF8wQXlCdU9FNVVtUUpFMktDTzdHUnpEMnNoSDQ?oc=5",
    "time": "2026-12-08T14:40:36+00:00",
@@ -1330,6 +1314,22 @@
     "+"
    ],
    "id": "2ffee023dc"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US issues fresh Iran sanctions - StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON3k1bzhkWFMydDFLakhlNTM1V3lYYURTeEhWSG8xRktxWFJVWGZ0aXkyMEh3OUFwbVFQemo4Yl9JbmY4UEhSZVUxN01WbEx0LVFneVZtQ0lmMU9GREpKWW9RWFNKTHJfcFk2VzdEaUZyN2w3S2JLRTJDb3lySjMyRWJMRUhUb08yZmc?oc=5",
+   "time": "2026-12-08T14:24:17+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "522a1bfd2f"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1668,8 +1668,8 @@
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (99)",
-  "GoogleNews·trade": "ok (52)",
+  "GoogleNews·Iran nuclear": "ok (100)",
+  "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (2)",
