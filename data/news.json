@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:49:52.536788+00:00",
+ "updated": "2026-12-08T01:59:14.288404+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -443,7 +443,7 @@
    "title_fa": "تانکر LNG در تنگه هرمز اصابت کرد، آتش سوزی در کشتی رخ داد - UKMTO"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
+   "src": "GoogleNews·Hormuz",
    "title": "Iran Navy Says Tanker Hit Mine, Caught Fire in Eastern Strait of Hormuz - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZY1lZaE1iYUtTT2w5cktuNTVDb2FKeHN3T00xVF9pbjh4eXBsUTBwVlM1am9aeWgwVXVVXzFXQXNSX2oxZVhpUlRUVmJJNlFHN1JsZQ?oc=5",
    "time": "2026-12-07T19:46:56+00:00",
@@ -1334,6 +1334,22 @@
    "id": "657d3f90c1"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Why Iran Nuclear Talks Keep Hitting A Wall Right Now - ИФЗ РАН",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTkRWYWV3ekU3N2ZoRkp5OVVqT1dmbmNsVHgwM2s2RDZGSUxZSVhlaVlmWVBRclpLcVRvWXcxZUhYZG5ITk1sRU93Y0c2cE5uTVZkX0Y2MGJlSThBMnNHUXlDaG8wUVBsSjROYlc0dDNFX1JoOFE?oc=5",
+   "time": "2026-12-08T00:07:14+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "5e4608dbed"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
@@ -1364,22 +1380,6 @@
     "?"
    ],
    "id": "921ea4f68c"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Tanker attack exposes Dubai ship manager’s fight to overturn US sanctions - TradeWinds News",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2ZDMENBU2RreHRIVm9QU2VzRTNTWEtvbFE5SG90eS10ZzhpRzc1RF9WLUtieHpGOXBQMXBsZjhpZ0NyODlvUTQ4NXh4b2tidTljUEJUbDNOek9hbllMWmh5dDBZeU0xd0VnNGRNWEN3bFlFRUdKVWd6WmZ5bXk1b29MZ1R3QzZmblBRMXVFekhnWlVtOVN1NkJJY1dYS1Fkc2F2RU9NVkUxRHE3UEVQVG0tRjZGX3dhV0p2SE9Cd0hNdw?oc=5",
-   "time": "2026-12-07T23:12:29+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "fb680da329"
   }
  ],
  "calendar": [
@@ -1659,13 +1659,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (46)",
-  "GoogleNews·geopolitics": "ok (52)",
+  "GoogleNews·banks": "ok (45)",
+  "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (51)",
+  "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (1)",
