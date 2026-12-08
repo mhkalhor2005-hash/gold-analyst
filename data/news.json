@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:31:32.281428+00:00",
+ "updated": "2026-12-08T23:40:54.594724+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -196,23 +196,6 @@
    ],
    "id": "849a9fefa9",
    "title_fa": "برخورد نفتکش با مین در تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Did Iran Hit Qatar's Gas Tanker Umm Slal In Hormuz - https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yYk93WGk4d1FNaWM1ZEZuTHZ1Yy1qRUFmdUlKTGJxT05YTllKSC01ZEg1RXdSTlNaT3hYYnhxUXlnTUNyUDhSdy1IT1dhNUZGb1pQQ3FMeXAweExUSThlNHdSX3poYnNuSXFZYjU5UG1zaTZV?oc=5",
-   "time": "2026-12-08T17:13:34+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "eec3bea813",
-   "title_fa": "آیا ایران با نفتکش ام سلال قطر در هرمز برخورد کرد؟"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -512,6 +495,25 @@
    "title_fa": "روسیه از تغییر سیاست تولید اوپک پلاس در سال 2027 خبر می دهد"
   },
   {
+   "src": "GoogleNews·dollar",
+   "title": "Dollar Index Hits Highest Since March 2025 on FOMC Rate Hike Expectations and AI Investment; Yen Weakens into Upper 160s - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Rc2JRTG12aDdFTlN2MU1TSnNGaEdMTUhRZGlSNTNzMGNBcHNxNzY4ODdLNjUxc3FfNnRqN1FlY1UxbFI5YzFlRDFONUpnNS1Xa3c0OTkwM2c5TXRJVVJJYTBNMW1lZGNEYndXNWlnUi15bW1SN2c?oc=5",
+   "time": "2026-12-08T21:55:00+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "-"
+   ],
+   "id": "88ecfebf95",
+   "title_fa": "شاخص دلار در انتظارات افزایش نرخ FOMC و سرمایه گذاری هوش مصنوعی به بالاترین حد خود از مارس 2025 رسیده است. ین تا بالای 160 ضعیف می شود"
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus - StoneX",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMW9IUTIxRnp6d0Z6ckhBc2RCWHR1VHpDNFZ2UVROajQ5WHVSRGMwN3FCMFlHbWo3d3NnUEpZTVd3aDV1MEwyaHFsVUhhM0NzNmhKZ0IwLU9abk1ocG1NQnplX3ZveGdiTmFoYW5XM1pXUDdrOHk4RFFxMU9OaWZ1MXE0QXdkekdCNy1OVFczYXhVMm5YcDYtOE40LVR2UGFSYlRyc2RB?oc=5",
@@ -529,6 +531,25 @@
    ],
    "id": "93e16cc28f",
    "title_fa": "طلا و تورم، نمودار نقطه ای نرخ بهره فدرال رزرو را در کانون توجه قرار دادند"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "Dollar Index steadies near 104.60 as markets brace for Fed decision and US inflation data - VT Markets",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMTlDWUhlaVk5eGZTY1lwOWlVdVc5cFVTSW8xSmRETHVRc3pKazRPM01tQ1R6SEw4SFROZlBWZXB2NzRfaS1VUUs4ZkZVdHNoQ0ZBSGU0N2RDTnpNWUlUYkVMc2pjOFI5UnVXZ0RHRkYzZVRiZHhQTHZYUklBZVl6S1BNSXFmRWF3cWVROVhRbDIxTEZmQnBRck5zZ2IxM3dyYnhQdlRhYWQ1Y29USTh1ZkJ5UGVBYVFIc0pMRHc0VWJIalRZNEhrclVOcjh4eHU2?oc=5",
+   "time": "2026-12-08T18:20:32+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "-"
+   ],
+   "id": "7cb809b245",
+   "title_fa": "شاخص دلار نزدیک به 104.60 ثابت است زیرا بازارها برای تصمیمات فدرال رزرو و داده های تورم ایالات متحده آماده می شوند."
   },
   {
    "src": "GoogleNews·trade",
@@ -586,6 +607,23 @@
    ],
    "id": "6fd65b8fec",
    "title_fa": "ماشین صادرات چین هنوز هم زمزمه می کند، پس جنگ تجاری آمریکا چه می شود؟"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds Amid Tanker Attacks In The Middle East - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU2RNOV92S3hUNXVMb2J4SFA0eTQyOUpDTE9SZU5OY2xNbnZjZ0oxYUU2OU9QNlAyUW85ODktaUhLRWZmdjg4aTlhMTBRemlEYlYzT3B1VUpOZUZCLUttZ2V4M3BwbVc4YVNmX2pnWUhMdnZpNUY5SlpwTTZlZ0JUNDhKcVRtZkp0dWpVQlFwMHYteGY2ZnR3RTZFUVZWZ1lBNHVhaEZCSFM4bUlTN1ZEYWxLWks3SV9NbE5RdUVaN3RBLXJwLVVDQkt3STFJN2xNaGUyZlVIMlhtQQ?oc=5",
+   "time": "2026-12-08T23:30:52+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "c6458e230a",
+   "title_fa": "پیش‌بینی‌های گاز طبیعی، نفت WTI، نفت برنت - در بحبوحه حملات نفتکش‌ها در خاورمیانه، نفت افزایش یافت"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -654,23 +692,6 @@
    ],
    "id": "ee8af736a3",
    "title_fa": "ثابت ماندن نفت با حملات تانکرهای خاورمیانه، بازار را در حاشیه نگه می دارد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds Amid Tanker Attacks In The Middle East - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU2RNOV92S3hUNXVMb2J4SFA0eTQyOUpDTE9SZU5OY2xNbnZjZ0oxYUU2OU9QNlAyUW85ODktaUhLRWZmdjg4aTlhMTBRemlEYlYzT3B1VUpOZUZCLUttZ2V4M3BwbVc4YVNmX2pnWUhMdnZpNUY5SlpwTTZlZ0JUNDhKcVRtZkp0dWpVQlFwMHYteGY2ZnR3RTZFUVZWZ1lBNHVhaEZCSFM4bUlTN1ZEYWxLWks3SV9NbE5RdUVaN3RBLXJwLVVDQkt3STFJN2xNaGUyZlVIMlhtQQ?oc=5",
-   "time": "2026-12-08T22:50:39+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "c6458e230a",
-   "title_fa": "پیش‌بینی‌های گاز طبیعی، نفت WTI، نفت برنت - در بحبوحه حملات نفتکش‌ها در خاورمیانه، نفت افزایش یافت"
   },
   {
    "src": "GoogleNews·gold",
@@ -1170,25 +1191,6 @@
    "title_fa": "بسنت می گوید شی موافق است که ایران نباید سلاح هسته ای داشته باشد"
   },
   {
-   "src": "GoogleNews·central banks",
-   "title": "China likely overtakes France and Italy to become world's third-largest holder of gold reserves - BGNES",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUtKUXV2OWQ2VTV3WXBJSmtzdmN2RW1OdW9yNHd0a2xXR0Z4TTZWM1ZBMEFyTjkycTBUM2hzaWJmLTJ0X3Z1czIwNHpXZE02VURMcDA4bVh0eVg0MXRfSmlaQXMtVEpWbE0yMTBBcWJqUHJXMUZBLVVzOTQwdHRSYW5ja09TOS1ZRzdTUXN5eDlScmZjSmRLRDgyWVJnQkNBZ29IcXM3alFzUjRLcVRIcDE5cDBOMnp3dDF4Y3FPNHd6V1U?oc=5",
-   "time": "2026-12-08T15:07:27+00:00",
-   "score": 4,
-   "tags": [
-    "چین/شرق آسیا",
-    "خرید بانک‌های مرکزی",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "fdd6f95862",
-   "title_fa": "چین احتمالاً با پشت سر گذاشتن فرانسه و ایتالیا به سومین دارنده ذخایر طلا در جهان تبدیل می شود"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker attacks risk holding up oil trade shuttles in Gulf - Transport Topics",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEMkdtdUdnUVBlZnplc243cWZTNGhCc0p6UWpMRktKY040X3JHLXgwQy1nU2JtdzZDQnF6RjRmZDIxSDhqRjFua29qNXJGMF9vaVBHd1AxdW5sR1hXRDB4S1NtN0Q4eVByUjg0?oc=5",
@@ -1651,16 +1653,16 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (51)",
+  "GoogleNews·banks": "ok (52)",
   "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (58)",
+  "GoogleNews·trade": "ok (60)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "HTTP 429 (0)",
-  "GoogleNews·فارسی": "HTTP 429 (0)",
+  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
