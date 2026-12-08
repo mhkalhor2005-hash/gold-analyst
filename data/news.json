@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:18:18.792597+00:00",
+ "updated": "2026-12-08T10:27:35.262658+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -231,6 +231,23 @@
    ],
    "id": "e29c6a253f",
    "title_fa": "سپاه پاسداران می گوید سه نفتکش پس از اصابت مین در تنگه هرمز منفجر شدند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker catches fire after striking sea mine near Strait of Hormuz - AzerNews",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yN3hxWk50R3l5MHAwUGlrZFdLS1MyVzJIRFl4MUNfMzgtLTE1MjhscFdTTzV4NHdXbmlJZ21fNkEzSl9sWDM5N1FRMTNleURpbks3Mg?oc=5",
+   "time": "2026-12-08T10:07:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "19a6cfa51e",
+   "title_fa": "نفتکش پس از برخورد به معدن دریایی در نزدیکی تنگه هرمز آتش گرفت"
   },
   {
    "src": "GoogleNews·US data",
@@ -550,25 +567,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Watch Oil Prices Hold Decline Even as Tankers Attacked Near Hormuz - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnh0eU5pejFEZ19TR05IRnIxTWE5RlB0TlcwbXBENTVXVHcxa0Y0dlMzWlJhRzJXTFYtalJVdl9IZE9fMVIwR2liWm0yeklkNlNibDFwMVFjaHNVWFJwVHozWWJtR201YmtzQ2E3MDlNeC11VE5IdkJEcXphN3Y0eUdMNGtDZ05rdEVuck1qZDI1R0d6RVZJM2swaEtZUDYteGlwRnp5WURvV3NsaUE?oc=5",
-   "time": "2026-12-08T00:00:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "7cb4647abb",
-   "title_fa": "شاهد کاهش قیمت نفت حتی با حمله به نفتکش ها در نزدیکی هرمز باشید"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Oil Holds Decline Even as Tankers Attacked Near Hormuz - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXRvb2hoVlk3ZjZpN3dVUnFpd1kzMmtteHlQRU9WTi1GclR5MUNqcVN6ekZXQ20tWGNTZ1NuOVJWd0pzXzdpa0RBYnlhZ0RHZHpYcU9tcmo2MUg3aW9nb0pKTWkwdmNaZ0tXSnF4MEl2R0I0VGx2REsxUlhQUGtxcnVrQWU3THZ0cnRhWWVXYWdGb3RFSktjajEyRFNYX2d3V3hGNkVCZEFXbW1uUlF2RlVuNzJjVjFlQXV0emZFcFdkV3Vf?oc=5",
    "time": "2026-12-08T00:00:00+00:00",
@@ -585,6 +583,25 @@
    ],
    "id": "73dd908513",
    "title_fa": "حتی با حمله نفتکش ها در نزدیکی هرمز، نفت کاهش می یابد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Watch Oil Prices Hold Decline Even as Tankers Attacked Near Hormuz - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnh0eU5pejFEZ19TR05IRnIxTWE5RlB0TlcwbXBENTVXVHcxa0Y0dlMzWlJhRzJXTFYtalJVdl9IZE9fMVIwR2liWm0yeklkNlNibDFwMVFjaHNVWFJwVHozWWJtR201YmtzQ2E3MDlNeC11VE5IdkJEcXphN3Y0eUdMNGtDZ05rdEVuck1qZDI1R0d6RVZJM2swaEtZUDYteGlwRnp5WURvV3NsaUE?oc=5",
+   "time": "2026-12-08T00:00:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "7cb4647abb",
+   "title_fa": "شاهد کاهش قیمت نفت حتی با حمله به نفتکش ها در نزدیکی هرمز باشید"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -962,25 +979,6 @@
    "title_fa": "ماشین صادرات چین هنوز هم زمزمه می کند، پس جنگ تجاری آمریکا چه می شود؟"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Fed December Decision: David Rosenberg Warns Rate Hike Would Come Amid Weakest Job Growth In 30 Years, While James Thorne Backs Trump’s Call For A Cut - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPOHFIZ2N1TklCNEhscENXamdqRlRhTWtfN2hLc3FxVjRHNFVKNlR5aEUxay15XzN1YmVjR19vZXZPSXpESS1zSEp5YW5TcG80MGRWeTVXbmdFZjZYc3MzbVA4WGNwN0xlZlk3NDRSRTRyWURoZGFyek00S3NDdFJxUkZXTGxkWEFSMjc1YVpBRFlTQ2t0VzBucm5nNTBEUng3NUsycFdhYk9WdFdFLVgxbTFOSjFSVXRHR0NyX3hISTlOb0ZJc3dhODVDT245WmZaek9vX3gxd2s1SHhmUVVrRnRudEZhSWh1NlVKYks5dktjbTRfbTNMVkhPZXlQZXZsYlV5cFB1aTdCOTlaSlNpR2xTekI2bjlUejZ2d2ROV244a3VRU3A0b1Bpcm9sMFJRMDRz?oc=5",
-   "time": "2026-12-08T06:33:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "?"
-   ],
-   "id": "d9b2e23585",
-   "title_fa": "تصمیم فدرال رزرو در دسامبر: دیوید روزنبرگ هشدار داد که افزایش نرخ بهره در بحبوحه ضعیف ترین رشد شغلی در 30 سال اخیر رخ خواهد داد، در حالی که جیمز تورن از درخواست ترامپ برای کاهش حمایت می کند."
-  },
-  {
    "src": "GoogleNews·central banks",
    "title": "Finance Minister, BoG Governor reportedly met sanctioned Russian firm on gold for oil - 3News",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVjc2eE5fQWVDaDk2RXpWWkxWOTFQWG9QanFsNkRxeFloeGhkRlRFTWV3YWFoSHZYV296dXM3QUhqZ05UUFFFUzlxSEhfa28xWTRGMHFkcldodDVHLTZlelVMY1NBNGREY3hJdEJ2OHdFSVUwdnVLSnhYXzEtQkNERw?oc=5",
@@ -1190,6 +1188,25 @@
    "title_fa": "ترامپ اصرار دارد که آمریکایی‌ها با تورم مواجه نیستند و فدرال رزرو بازار مسکن را نابود کرده است - در زمانی که وال استریت انتظار دارد وارش افزایش یابد، خواستار کاهش «غول‌کننده» است."
   },
   {
+   "src": "GoogleNews·central banks",
+   "title": "PBOC Buys Gold for 25th Straight Month as China's Reserves Overtake France and Italy to Rank Third Globally - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTU1TN05pSkJMellZX0lkN05iOTdZWVYtV0htc2dWcEFqVGQtMTFLdnhJVGFOR3BSZV85VE9OdzJ3MHFkMDVaSnJCOHRRMFdRSUVySVhlU3MxUjZ3Q0xKU3YyTHlPSVdEMDM0OS11MDBvUmlTSWc?oc=5",
+   "time": "2026-12-08T10:05:00+00:00",
+   "score": 4,
+   "tags": [
+    "چین/شرق آسیا",
+    "خرید بانک‌های مرکزی",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "7a37c41f83",
+   "title_fa": "PBOC برای بیست و پنجمین ماه متوالی طلا خریداری کرد زیرا ذخایر چین از فرانسه و ایتالیا پیشی گرفت و در رتبه سوم جهانی قرار گرفت."
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Qatar Accuses Iran of Targeting LNG Tanker in ‘Dangerous Escalation’ - Kurdistan24",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV2wxZktWOFl0bmZLVkZIazY4bDVOWnUybmpyTl9ZZVRrNXFPZVJ4R0ZhQlFZSFRrdzBuZ3RCVWNSblJkdjRaRDhvREhMb1ZBRzhrcE4ySkZWTXYzandKNGotMTlDckpac0RYRjU0UG9OZGJfOVo0SEN1WU9fMFRta1BVX281bUhCV3Rya0pRTnR0RjNlREw3WUN6eXgyT2ozQnR6R3FhOVUwMDJnY2tF?oc=5",
@@ -1209,7 +1226,7 @@
   {
    "src": "GoogleNews·Fed",
    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9reXR4d1doM3FKQ1JDeWVvTUdiT2ZPS21lRjhuV09mdlFSUTlzaGJLNGpmVjNTMjJxQ3Yxa1NpaVBGWnZuOXRzU2EwV2ZGZ0p5bktPZXcydXR4RWhtZGdUSkN2Njl0U1Z4SE5sVkd0TGxQMG4zUXFHY3J4WQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9reXR4d1doM3FKQ1JDeWVvTUdiT2ZPS21lRjhuV09mdlFSUTlzaGJLNGpmVjNTMjJxQ3Yxa1NpaVBGWnZuOXRzU2EwV2ZGZ0p5bktPZXcydXR4RWhtZGdUSkN2Njl0U1Z4SE5sVkd0TGxQMG4zUXFHY3J4WdIBgAFBVV95cUxOeHZsN3hHV0t0MDh5bE9IdjF2cnR2N1BVLUU0ZlNzNnk3OHRsSHJ4ZFVsMFp1SXpJUFlDQkF4Q2FNUjBRTkE5cGhHd1FIT2dGaEM0dEtYanUyM2R0TjNweFJOTVpBZG56ZEUxbXhObng4Zm9HZXpIQlFRYVVSVzlxQQ?oc=5",
    "time": "2026-12-08T10:00:01+00:00",
    "score": 4,
    "tags": [
@@ -1220,8 +1237,7 @@
     "?",
     "+"
    ],
-   "id": "a7c2971c70",
-   "title_fa": "پترسون: کوین وارش خواهان یک بحث بازتر پشت درهای بسته فدرال رزرو است"
+   "id": "a7c2971c70"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1368,22 +1384,6 @@
     "+"
    ],
    "id": "b6a888f7a3"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Foreign Minister:Iran New Plan Paves Way to End War and Return to Diplomacy - ISNA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmZNZm1kV1Zia0FXVTc4QUl6RnZXR0ZMX1RQcnotRWVrdEZSQ2hXYWlEYnZMMWNXM2E3NEJTTzZWTkQ3NGVIejRESUFIOUVMWlNXUVlYUFRDcmk4cnpWSXh5Ykc4ODl4TTRXazNxQTJmbDdLRmhqRFRkS1RMVkpXOWdPMWYxRFlFaEFFSnhoOUZJQXV5ck1yY1Bpams2TW1zcWfSAU5BVV95cUxQQ3Ric1NJRGxXbkJkclRoYUJfNjF6SkdVWktZaUFaa3VTLWhVeEdkeEN0b3lTRFVNMTdrODJGVklvQU9EVjZVWEJDdWlxb2c?oc=5",
-   "time": "2026-12-08T08:36:17+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "fd67084587"
   }
  ],
  "calendar": [
@@ -1664,14 +1664,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (46)",
-  "GoogleNews·geopolitics": "ok (57)",
+  "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (45)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
