@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:03:15.164632+00:00",
+ "updated": "2026-12-08T23:12:34.398923+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -400,21 +400,6 @@
    ],
    "id": "c9bc752324",
    "title_fa": "ایران می گوید برای بازگشایی تنگه هرمز آماده است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC Says Three Tankers Exploded After Hitting Mines in Strait of Hormuz - IranWire",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNclEwWEpvRFZBN1hJeUoxTkFLR3hDY000bnlhOFJHVlg3SWUwMHhlTlpWdnpXMXNBdThmY3NNNWd5XzNNTkUwc3FueVVuazQzVllNcURrNFBwa2djSXByZDZnUjZqM25Qb0pSOGJ0NU91ZjVZSWktN3Z4MldNMVFEWUdKbFlNYTJzOGdCbS1hTjR5MERaNnYtOFJ6bFYzVkJRdGZNTDllQXN2SldlREE?oc=5",
-   "time": "2026-12-08T10:16:14+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "e29c6a253f",
-   "title_fa": "سپاه پاسداران می گوید سه نفتکش پس از اصابت مین در تنگه هرمز منفجر شدند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1219,7 +1204,8 @@
     "+",
     "?"
    ],
-   "id": "82acb785e1"
+   "id": "82acb785e1",
+   "title_fa": "چین از نظر ذخایر طلا از فرانسه و ایتالیا پیشی گرفت زیرا PBOC خط خرید شمش را افزایش داد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1362,6 +1348,22 @@
     "+"
    ],
    "id": "1bd4830e0a"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US issues fresh Iran sanctions - Forth.News",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02Z0F6NFpyVlpEVDBOYlRvUWJ4LUlIWk12WllJQjVJN1JTdmcyczhLWWJGWjRKWEZPVW03Um9VemhKTmlEZ25GcG96QXpubUZvYlhtaXJoNU5DN2wwS3JTSW9R?oc=5",
+   "time": "2026-12-08T14:14:04+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "90f50c4929"
   }
  ],
  "calendar": [
@@ -1655,9 +1657,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (57)",
+  "GoogleNews·trade": "ok (56)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
