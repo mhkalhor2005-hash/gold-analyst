@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:06:23.873014+00:00",
+ "updated": "2026-12-08T00:15:40.019422+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -174,21 +174,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Leaner FDIC IT Exams Don’t Mean Less Cyber Risk for Community Banks - CliftonLarsonAllen (CLA)",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT3gzUERDSTVuaTdVRE5sVng5OGM0RHpldVYtTEt3el9xNGlMQWsxYkcycFdTdjFZZDRoY3J5T2ZJOGw0WG1oS25pV0NoRXN0b284Sl9mS29sU2N5ZFRxRGwxT1o5Tll4NEZQQ1lFRXZqbFlHemZNR0NyNlNnRVN6TmYteUFob3JwNDh5YjNnVFJYVmZsc0ZnWkFhQkZaZndtX3lDZjc5RDU5Tzd3YWNwc1VQRUI5VlV2Q3MtQjFlYkMwQkFtTDZNVWlmdw?oc=5",
-   "time": "2026-12-07T13:54:50+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "b537f2a3aa",
-   "title_fa": "آزمون‌های ناب FDIC IT به معنای ریسک کمتر سایبری برای بانک‌های جامعه نیست"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "FDIC And CSBS Back Voluntary Standards For Bank Service Providers - Legal 500",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTF6Q3Q5dVRKNDJZeTN2UDNYdGMxN084alhvQ0xaSEZlMVV3elhPenRXSVBoZ3ZJMjk3UDRTQkYxN2tSa3h0bkF0LU9odDBTdUdCTThWbGtqbm0wOGVJTzl2eGR1UXVIcS1jczB6b1l5NFExdDNjenBXcEJEdTBQTlI1cE1VY0FQQlo4ck5oZkJYVG5vbFlSTEc2UFVjb3NKc1Zfd25ZZ2RFanE5M2ZEaVV5dF81Q2Y5dnkzWG5iZ0UtQUhfODY1MHZvUVFyVk5EeUNV?oc=5",
    "time": "2026-12-07T13:40:39+00:00",
@@ -252,6 +237,21 @@
    "title_fa": "ایران می گوید نفتکش در تنگه هرمز به مین نیروی دریایی برخورد کرد و آتش گرفت"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "November jobs report shows unexpected decline - kvrr.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLVJIZTBtX3k0WUhLQkhTUEtEbS1WRDA2UF9OZXhRb21xdlJRNy1mdHBSTXhkTzBoU2ZXMG5yRmFMNkh2cnNJUjlXRFJ3eFBIQUN0emZFMXlOcmcxaEc1c3gwRTNfNWQyaVNpd1lHUzN3bldzRFJOR21xWlg5S3ZRWVBFT2Exc0NzbEdQTmpqdXhGU3pyUVNzc2pxQ2tvbE93N0cyd2VWN2JLV1FYVWhhQXg2Ykw?oc=5",
+   "time": "2026-12-07T23:32:00+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "9321bff2e4",
+   "title_fa": "گزارش مشاغل نوامبر کاهش غیر منتظره را نشان می دهد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker shares rise after Iran intensifies attacks in Hormuz and STS zones - Lloyd's List",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEprSGROYUdvMmNvWXJsUlJYcmlfYXVpc1JFLTZKLVljUUtHWnNRY212dmNTMENROERMTHdJcUhUdU44bHNWUE1hNERvYVF0NTctazBIcGRkSzU4YlUtUll6RzdwVUdEOU5yRG5wUGJYV3FCWDhQX1RCZFd6NVFtWERTMkpBeGRKN0ZpYUp2alpaQ0xPWUZCMFF3cUM2UHFQUmhVWHBnZDN0ZDZmVjI0?oc=5",
@@ -309,7 +309,7 @@
    "title_fa": "ایران می گوید 3 نفتکش به مین در تنگه هرمز اصابت کردند و دیگر اخبار خاورمیانه"
   },
   {
-   "src": "GoogleNews·dollar",
+   "src": "GoogleNews·US data",
    "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss - WSJ",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
    "time": "2026-12-07T21:11:16+00:00",
@@ -356,7 +356,7 @@
    "title_fa": "UKMTO: نفتکش LNG در هرمز مورد اصابت \"پرتابه ناشناخته\" قرار گرفت"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
+   "src": "GoogleNews·Hormuz",
    "title": "Iran Navy Says Tanker Hit Mine, Caught Fire in Eastern Strait of Hormuz - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZY1lZaE1iYUtTT2w5cktuNTVDb2FKeHN3T00xVF9pbjh4eXBsUTBwVlM1am9aeWgwVXVVXzFXQXNSX2oxZVhpUlRUVmJJNlFHN1JsZQ?oc=5",
    "time": "2026-12-07T19:46:56+00:00",
@@ -887,6 +887,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "US military attacks LPG tanker in Gulf of Oman - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUk5hNVVkUUYwcG02MnhIYmo2RmVNRVdzZWpBREJuOFY3OC1mX0dqcVNITmM5NW9RNWtlUE9XOWZYT0FjRnRTVklWZlpUSERwdDNOdk9iLXlSSC1CZ1JYQzhBOHl0ZFBPMnNTLWVhV2NvNEo4SUJyQWk5MGFEeVFSa0RvZ1h1Z084aU9ZUFMxdmxJMTI5N0dISk9iSDhjd9IBowFBVV95cUxNbnhEMmF3bTdaNjlmQXdETDdYTzV3N215UkpBVENrYV9TQnRjOWs5dXlOQWdyWWFReXE1TWhxT1FMa2F4MEFVaE9WVHhHTGtyWWV3cEE3VnE2dWZncnFQcFd6cTR5QVh0cGpRSm9xTndjZUJvRkdoWEc4ZmppTXdHSmw1U2VoczljSktVdFhTMUdMdWdRU0Mzek1qYmJNRy1JSldz?oc=5",
+   "time": "2026-12-07T08:08:11+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "a820ffb52b",
+   "title_fa": "حمله ارتش آمریکا به نفتکش LPG در خلیج عمان"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall - CNBC",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5",
    "time": "2026-12-07T02:47:00+00:00",
@@ -901,6 +918,25 @@
    ],
    "id": "3e67ad03d2",
    "title_fa": "ایالات متحده می گوید نفتکشی را که تلاش می کرد محاصره ایران را در حالی که مذاکرات هرمز متوقف شده بود، از کار انداخت"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Dollar Weakens as Traders Await Fed Decision and U.S. CPI Data - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOGtESXJpcGEzNU5LcTMxaGJDcElhMGJMQ1RoX1JBOXk3YmFHa3hFc25tTjg0WGhYS1FxbGt5M2J5OWtPLWhJZkNISUNrSVd4a2hYcEV6eVlGa20tTlNjQUxzWmU0c2VGeUc1U0lHdG1WQzFDeWhkS2dGZU9LT21QeHBtTmZVX2RZWDExVlNKaXh6TGpfR1JuR1VzRndaRmh0ejVpaHV5LVpOUVZuNW1MaU1SalZJSllvZkZiRGNoNERMQQ?oc=5",
+   "time": "2026-12-07T21:09:55+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا",
+    "ضعف دلار"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "+"
+   ],
+   "id": "2835a89cac",
+   "title_fa": "دلار کاهش می یابد زیرا معامله گران منتظر تصمیم فدرال رزرو و داده های CPI ایالات متحده هستند"
   },
   {
    "src": "GoogleNews·gold",
@@ -1131,6 +1167,23 @@
    "title_fa": "ترامپ از فدرال رزرو خواست تا کاهش «غول‌العاده» نرخ بهره را تصویب کند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "F-16 crashed near Strait of Hormuz due to 'incorrect targeting' by friendly aircraft, military says - KSHB 41 Kansas City",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSFI2X0QwT1NqOW1yd3R2RFZVbmhzWm1IMVBwZnNSXzBIQmVJZnJGZWRIcXpoa3J0MTh1QnNFQjA0NzRDS3IyNm5EbmFQQnR0cnp4WXZfUUJVWUhzTmpzUGhaR2I4ajBuUEQ5YnItM0ppQ29sNF9aSjY0SXdjWTc2eEFDeGlnblNxd2NEc2dJV3pvOGRhNjZ2Z0c4RTN0Ym1zQjZzX04wQVBHeXB2Y2VGWVkzV2tuZWUxOEZYU0NrZG9iT2VFQ3A1SkJ3?oc=5",
+   "time": "2026-12-08T00:14:38+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "816374ab52",
+   "title_fa": "ارتش می گوید اف-16 در نزدیکی تنگه هرمز به دلیل \"هدف گیری نادرست\" توسط هواپیماهای دوست سقوط کرد."
+  },
+  {
    "src": "Investing·economy",
    "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
    "link": "https://www.investing.com/news/economy-news/us-removes-8-iranlinked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-5072135",
@@ -1178,8 +1231,7 @@
     "+",
     "?"
    ],
-   "id": "a2c376987b",
-   "title_fa": "پیش بینی های گاز طبیعی، نفت WTI، نفت برنت - با نادیده گرفتن معامله گران حملات نفتکش ها، نفت عقب نشینی می کند"
+   "id": "a2c376987b"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1195,8 +1247,7 @@
     "+",
     "+"
    ],
-   "id": "357fe3145f",
-   "title_fa": "بدون چراغ سبز برای مذاکرات هسته ای ایران و آمریکا"
+   "id": "357fe3145f"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1212,8 +1263,7 @@
     "+",
     "+"
    ],
-   "id": "d98aac8fd4",
-   "title_fa": "آیا آیزنکوت اسرائیل را به جنگ با ایران بازمی گرداند؟"
+   "id": "d98aac8fd4"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1324,54 +1374,6 @@
     "+"
    ],
    "id": "8e313cad1b"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s supreme leader has not authorized nuclear talks with US: Nuclear chief - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckRqTnpLQjlPRTRxNUJwcU0wVGlyTzFpSGdJMmpsYVdQR1JGeHBxbnB6M0s2cnN1bFZtVWQ3LUJ4RVpUVjRNM210WjZkQXZ6M3RnNVRPOWZfQTlyaklVTFZTYXZ5NUlmaC1OMDhISWJuSWFyVjB2TG1tZFBtcXhLQ1hsblJMOUpoRWEyYmJQbmZHeDZwa2FUUkg4WkxpaFcteS1PWWNTT2VMYlRfbURZN3ZLa0VmUW12VTdYamhn?oc=5",
-   "time": "2026-12-07T21:40:50+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "32dc78a8fb"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Vance signals restraint as Iran holds firm on nuclear negotiations - The Arab Weekly",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUE4xRDhwQVNBS19GemRyUnNHWndNMmdXTnFxdzQtTHUxWjFOWVlkR3d4OVB1MnU2bUVzTk1fVnY2Rm0wQ3lQRzRrQjFhdzVsN1ZnSkl6aWZITnM2X2tUd1QyYlBCUE5aaXRja3haZWl2QXc4YW5QNkNFZUhMdHRBT212R2FwUGEydEQ4Rk56cw?oc=5",
-   "time": "2026-12-07T21:40:17+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "ab8ec0bbba"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "At Reagan National Defense Forum, Gallego Highlights How Iran War Has Hurt Readiness, Urges Stronger Export Controls to Safeguard America’s National Security in Wake of Nvidia Scandal - U.S. Senate (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQcUNVczJkNnJNOTBFVllqMXhsa1BPUW1DSlRWSmE0aDdjZU52Z05nTzdfdFRXTDl3V0wxM2VKdHVRUE91aERTbVdnMTRBZUd0NzFGQ09vX0dXeG1xOE9HZ1M0dVpzRlI5eUFPX1BoNzVMbWRaV1pMOGpmRmR0d2VwOV9mV19DdHdpWTJpUGE2eXpEanBuZEV1bWtMVUU4U3RSWUNxOWlLUk13X3djc1J5ZTdBQ3hCWk1vakVYNThxRkJuWmQxYzJEUEhWY2pjZ0ZVM2JZb251WlliOTVTb1FOTHpacmZSWVpMcXZhNnRuZDFrNFZ1RDBwYUVnc3pvNXNfUUpTcjhDZ2hxT0w3M1Q2ZXNVemZDaFh2bjlMUUN3Z3psczB1SW8yOFBGVjNrNnZSM0x2amlSaTk0dkg3dXF5Q2R0VnB5ck9CZWIwWEkxY0M1dw?oc=5",
-   "time": "2026-12-07T21:37:55+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "379e77fa2b"
   }
  ],
  "calendar": [
@@ -1651,15 +1653,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (46)",
-  "GoogleNews·geopolitics": "ok (41)",
-  "GoogleNews·US data": "HTTP 429 (0)",
+  "GoogleNews·banks": "ok (45)",
+  "GoogleNews·geopolitics": "ok (43)",
+  "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
