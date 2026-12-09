@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:05:03.491288+00:00",
+ "updated": "2026-12-09T09:14:30.868600+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -256,6 +256,21 @@
    "title_fa": "دستیار ترامپ ایمیلی نادر ارسال می کند که به هیئت مدیره فدرال رزرو فشار می آورد تا نرخ ها را پیش از تصمیم افزایش نرخ کاهش دهد."
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "CIO Notebook: November Payrolls Miss Creates Clarity for December Fed Meeting - Neuberger Berman",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnNsYmo1bHBOUHpINjJ4TGpCSXJNZkZvTktKT3doU0ZndjRCN1p5UndMQVBCOVcxZGxIYTBkNG5QbmtiUUZoLTdmV2NUNUs5QU9fWlVFYjVweFRKekR4TlYwVzFXd04tTDNzaHlhNUZUUk0tWEQ3b2l5M0FsZkNNdzJiNTh3YXBTWExQTTBtd1F6RGdWM1o4WjY1TnNrRXhjVkFGNG1aQ05kcERaQTItWVc5ZVlCQQ?oc=5",
+   "time": "2026-12-09T07:41:16+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "0054a8f60e",
+   "title_fa": "دفترچه یادداشت CIO: خانم حقوق و دستمزد نوامبر برای جلسه دسامبر فدرال رزرو شفافیت ایجاد می کند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Houthi Strike Injures 13 in Riyadh as U.S. Widens Iran Oil Sanctions - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdDRVc3pnQ3lGcTljRFVrYTEtdDVaXzlBc3RnQVZ3VEkzZXlUbjlLN0VJYnc1aUNQZTFjdU1GazM2TjFJazRETlItaUh2RHdEU0FEaE1SSzZTb29NVzhFVWtENlRyRUdtRzBTT3VLUks0UkxXRGs3ZFU4OG9pMVpOR05DM0xKdHMyenE2dEFENFVqTjkzc2ZjZjNR?oc=5",
@@ -345,23 +360,6 @@
    ],
    "id": "34b63e08f5",
    "title_fa": "ایران به نفتکش های خلیج فارس حمله می کند، آمریکا تحریم ها را تشدید می کند: پنج دلیل برای اینکه پایان دادن به جنگ بسیار دشوار است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Claims 7 Tankers Hit Strait Of Hormuz Mines, US Denies - https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DUTd3UUc4Mk9QVWl6bHpreFNrVkNveTg5TkFZYUdETGJVa2MzNWd6Z0dYWmQtcFdDSjhBalcxdFZDVFBpQ1hJN1lQWkhsb3Q3ODd1YTJwMjdaVGcyMEJoeUh3QldOZFRUamZva1I5TGdMSDk1R09vSmhn?oc=5",
-   "time": "2026-12-08T23:45:38+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d952f7ddd1",
-   "title_fa": "ایران ادعا می کند 7 نفتکش به تنگه هرمز برخورد کرده اند، آمریکا تکذیب می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1691,13 +1689,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (43)",
+  "GoogleNews·banks": "ok (46)",
+  "GoogleNews·geopolitics": "ok (42)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (92)",
+  "GoogleNews·trade": "ok (89)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (2)",
