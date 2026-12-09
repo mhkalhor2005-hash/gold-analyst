@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:47:41.861109+00:00",
+ "updated": "2026-12-09T14:56:36.747266+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -514,7 +514,7 @@
     "?"
    ],
    "id": "34051f80d0",
-   "title_fa": "‘Totally political’: Trump ramps up attacks on Fed as rate hike looms"
+   "title_fa": "«کاملاً سیاسی»: ترامپ با نزدیک شدن به افزایش نرخ بهره، حملات به فدرال رزرو را تشدید می کند"
   },
   {
    "src": "GoogleNews·gold",
@@ -553,6 +553,25 @@
    ],
    "id": "bf56876fc1",
    "title_fa": "ترامپ فدرال رزرو آمریکا را در آستانه افزایش نرخ بهره مورد انتقاد قرار داد"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump announces 25 percent tariff on countries trading with Iran - Bota Sot",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0tXQnRfbjVyTUhoWkg2dVFjWkFvdWl4Q0VBTTR0d21jZWNkVUV2Si1haE55TFc1RFBqTjlsNTJoeldYMnA0Yk9KeDBRRF9GampoZ1Fubjl3Q2F2WXFja01IZ1VuSG4xZy1FM2NJMk4zbFpXTnJWRkVMZl9pNE1TOTdwbWsyTG5nekd1V0hRY2JNSFE1aks2V2x3WlZwd3k3UWhRVkc3Mm1tTzh0NmxzSlBod0FtTU9Ua25LQmVR?oc=5",
+   "time": "2026-12-08T20:57:34+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "840d706bdb",
+   "title_fa": "ترامپ از تعرفه ۲۵ درصدی بر کشورهای تجارت با ایران خبر داد"
   },
   {
    "src": "GoogleNews·US data",
@@ -607,7 +626,7 @@
     "?"
    ],
    "id": "c50e5b1f57",
-   "title_fa": "Oil turns higher as traders weigh tanker attacks against supply glut concerns"
+   "title_fa": "در حالی که معامله‌گران حملات نفتکش‌ها را در مقابل نگرانی‌های مازاد عرضه می‌سنجید، قیمت نفت افزایش می‌یابد"
   },
   {
    "src": "GoogleNews·oil",
@@ -624,7 +643,7 @@
     "?"
    ],
    "id": "8f7ebf4971",
-   "title_fa": "Oil Tanker Attacks Force USO, XLE ETFs to Face Critical Test - United States Oil Fund (ARCA:USO)"
+   "title_fa": "حمله نفتکش به USO، XLE ETF برای مواجهه با آزمایش بحرانی - صندوق نفت ایالات متحده (ARCA:USO)"
   },
   {
    "src": "Investing·commodities",
@@ -641,7 +660,7 @@
     "?"
    ],
    "id": "980ff446be",
-   "title_fa": "Oil climbs on Hormuz shipping risks"
+   "title_fa": "افزایش نفت در خطرات کشتیرانی هرمز"
   },
   {
    "src": "GoogleNews·trade",
@@ -865,7 +884,7 @@
    "title_fa": "سوال کلیدی برای جلسه سیاست فدرال رزرو این است که آیا این یک پیاده روی Dovish یا Hawkish خواهد بود؟"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil dips as traders weigh tanker attacks against supply glut concerns - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM0tUVWdkMlZBazB0OEdXV1lTYlVYNXc2T2xfQ252M1BvR2QzVUZLREFZVV9UNVJ0VmtNQVJXTmZ3QUY4UWF2dHl1UjFscTBOYXdkZjNCeUtrV0dueVBaT3NmM09US0J1SmZkWDRkMHU5VVlRTk5IVjl0WkhMNGFFZzFYVEVUTk1fMEVGRkdZUjdZRlExQVpSOEFqUWJHVFAwbEJXZDRNT0JWb1lkWGZjUGhsRHY0b2VRRlBhZWJ6YkVRVF9mWEpoNQ?oc=5",
    "time": "2026-12-09T11:58:29+00:00",
@@ -880,6 +899,23 @@
    ],
    "id": "c01d13bd96",
    "title_fa": "در حالی که معامله‌گران حملات نفتکش‌ها را در برابر نگرانی‌های مازاد عرضه ارزیابی می‌کنند، کاهش می‌یابد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "What time is the Federal Reserve rate decision today, December 9? Stock market retreats on rate hike bets - Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2ZCNlhMenA1UkFaamJZdVpFWFR5V1lFOXlfN0lWODVPRHJyVS1TRDJHT3Q5Mm5kNHFrdVVYeXR2RVVxVklnY0FQWVc5MVlIYjhMTVhwUFZfNTVXbDdZWTVRd2xjQjg4cGg3UjRhVWRldHpaeGxMcVdpWl9jWmMxWTVFODFKdXFNVHhiZzI4SWEzYTJxN1Y1V3NYblp5azRsSDdlRFJhSUVDSjJ5eGVEZW9TaTE2TFZGd0V6Q1JOT0lTZkZ3Q25iNW40UEpvZkgwTEw0d3Z6T3lFMHdSLURfZ2JXRk41SFJpTzBYQdIB7AFBVV95cUxOU2ZCNlhMenA1UkFaamJZdVpFWFR5V1lFOXlfN0lWODVPRHJyVS1TRDJHT3Q5Mm5kNHFrdVVYeXR2RVVxVklnY0FQWVc5MVlIYjhMTVhwUFZfNTVXbDdZWTVRd2xjQjg4cGg3UjRhVWRldHpaeGxMcVdpWl9jWmMxWTVFODFKdXFNVHhiZzI4SWEzYTJxN1Y1V3NYblp5azRsSDdlRFJhSUVDSjJ5eGVEZW9TaTE2TFZGd0V6Q1JOT0lTZkZ3Q25iNW40UEpvZkgwTEw0d3Z6T3lFMHdSLURfZ2JXRk41SFJpTzBYQQ?oc=5",
+   "time": "2026-12-09T11:47:57+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "b520ea8554",
+   "title_fa": "تصمیم فدرال رزرو امروز 9 دسامبر چه زمانی است؟ عقب نشینی بازار سهام در شرط بندی افزایش نرخ"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1003,23 +1039,6 @@
    "title_fa": "با عقب نشینی بازدهی خزانه داری ایالات متحده پیش از تصمیم فدرال رزرو، طلا دوباره رشد کرد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil futures: Crude steadies at lower levels, tanker attacks downplayed - Quantum Commodity Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHk3bjBKTW1VUHdqWU4yLXkwa2g5WGJuS1RiQVFxNmpOVWpQMzd4WGlLUlRUS1VlXy1HUkZtUDNJNGh2MGhLSzViNGJ0UXR6UzFyMTJEVnNDOUFMUUpCekhtWVgxaUpmY3RCZjhpZnlsWFpsMDZTcmZZRVVEdEdQdV9IX05hd3hFQmFuajgzRW9lSVpONmhWbVZUeGJDZWtFWnVDOEtwcEdIM19aMjFzaw?oc=5",
-   "time": "2026-12-09T10:19:33+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "496056d84e",
-   "title_fa": "قراردادهای آتی نفت: قیمت نفت خام در سطوح پایین تر ثابت است، حملات نفتکش ها کم اهمیت است"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Scorn, dismay - readers sound off on MLB lockout, Iran war | Letters - Erie Times-News",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcEFTYm5qUVhhc1VGYXExVjRaWHFsMGJ3dGhGWmV6U1I0Ul9saGctVjJZLUllRW1sTjBuX3owMTRWWXd6aWJ1TUZPRDhNWDFBUnV2MHV4REhxOG8wdUN0WTFPeUltLWRjSExNTjh0REpqTXQtdDVXN1FJUW5MaDktaEFOM2h6RUZqZkhyQlY2VFFaend4YjAwb21CTG1Ua0dsNkNPV1V5cVBtcFpaSC1Ibmd2c051NnJXZjV0cEhJZ2VWNjQ5UmlsdXFTMmNRTGUtb3Zidi0zTWpBUUpsNFh6NzZfOA?oc=5",
@@ -1035,25 +1054,6 @@
    ],
    "id": "2bc20f1584",
    "title_fa": "تمسخر، ناراحتی - صدای خوانندگان در قفل MLB، جنگ ایران | نامه ها - ایری تایمز-نیوز"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Eurozone Bond Yields Hold Near Four-Month Lows Ahead of Federal Reserve Decision and ECB Comments - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3ZXUEY2UTFaVzFSQmRta1MyNlVMRWZ3QVZ6Q0pOaHc1V0pyX3pLcG9qUGpLMTQ5b29tUFVxZzkzbWRXU2xScnI0WUt2M2lscFNmcEtjX3ptMF8xZGxqUkwteDZRbE54QnN0VnVfZFlKNFMwQWszYml5aUIzRkJVblViVU9sZw?oc=5",
-   "time": "2026-12-09T09:40:46+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "بازده اوراق",
-    "بانک‌های مرکزی دیگر"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "b1ceaa7872",
-   "title_fa": "پیش از تصمیم فدرال رزرو و نظرات بانک مرکزی اروپا، بازده اوراق قرضه منطقه یورو نزدیک به پایین ترین حد چهار ماهه خود باقی ماند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1158,6 +1158,23 @@
    "title_fa": "ایران خطوط قرمز هسته ای را مجدداً تأیید می کند"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Why Bessent's New Iran Sanctions Actually Matter Right Now - ИФЗ РАН",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ySFFtUDZnM2dwYjNXeEF4OXhXeWU1SFJidk5RdzNFbFFibFBpd1BwWTlHdVZRaWRUdnR0N192MkpsNnc4YzRPR2FTbnJHdzRPWG1qMVlCT1BqeWx6RlZvSUVFS0x1UzQ2clNDQlJuZ2dJMl8yM0l3U2hOUFdscTQ?oc=5",
+   "time": "2026-12-09T05:53:08+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c8e97bc948",
+   "title_fa": "چرا تحریم های جدید بسنت ایران در حال حاضر اهمیت دارد؟"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkJnQ28tSU5UNU9jLTkwbkt3T3hyTEc2R2tEVlo1MWpnc0FIZEJTSmFkRDk3RzAxWXFWTk5YbUQyYUg4VDc5SmE5S09icHI3TndsRF9Zd0xkdllackUzNHMycDRlQS1hQ3o5cnQ0bDNZRFFhTjZsZ2R1X1gyRFBXV0pVQ2xuLUkxT1Q3cFlPLUtBU1dLVU1qOUROMnlXdk9paEdLTmNrUXhyTGtGaUFoUjdYOA?oc=5",
@@ -1222,8 +1239,7 @@
     "+",
     "+"
    ],
-   "id": "a44061abcd",
-   "title_fa": "یک \"حساب\" اقتصادی؟ بیسنت وزارت خزانه داری آمریکا تحریم های جدید علیه ایران را اعلام کرد"
+   "id": "a44061abcd"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1374,22 +1390,6 @@
     "+"
    ],
    "id": "4d153dbb09"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "U.S. Defense Bill Drops Contentious Measures to Deepen Military Ties With Israel - Haaretz",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMDlYaVYxMHlKN2c3NnpWbV9DbWVWNzc1LS1jWkVqZU9zYUJKQ2tUNUpKSzBQR2hId3ZPNVN4NkRvUXJzTFdlMHZLTXEyTUNMMEZKSFRRWHQzYUR2NzBVak92Y2xqLVg1TVZ1dlh6NWRyYmFfajRKSkpuNUM2VDVtcU1GYVJ0N1NlZU9VdnZNLTJpUkh2MGUtVUxXOXVhTGN2d2prY3B1enpkSWRvYTJVYUFhc3Q1RmRWdFlXWG5hWmRjbXlKeTVmMHBnNDZ3Y25oVkVta0RjNm9zV3NsQlJrR2w5X2t3dkUxWm5iX3daWmc5S2lEWTVwbVF0Nm1PZWdN?oc=5",
-   "time": "2026-12-08T21:41:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "5f809e8e01"
   }
  ],
  "calendar": [
@@ -1677,8 +1677,8 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (46)",
-  "GoogleNews·geopolitics": "ok (42)",
+  "GoogleNews·banks": "ok (45)",
+  "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
