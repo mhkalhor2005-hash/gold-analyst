@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:36:46.935994+00:00",
+ "updated": "2026-12-09T17:46:17.051040+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -480,6 +480,25 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "Federal Reserve rate hike talk and Treasury buyback concerns spark debate over gold and debt - The Flag - AM 1100 and FM 92.3 WZFG",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWpidTZlM05KS3p4bjVwek0zb1I3Z1dNR3VwM01qMThqMTRqSWRDbjYwMHJzWW0takVLcGE2Qnl1eERPNG5WX0w4U25XbzJBckdEclJwb3ZaVE1hVk8yTktFME5tNE1wN1VhbXRlSDFTMWtsWUJodG01elZ6Nnc4a29MZWJ5M19WOWhFaFdCSmEyMi1ZaEJObi15ZjduMmtmS2lKMW50bjZtZy1wLUtJdkNhbHZUVEx2VEhUX192YWhPb25jNnZV?oc=5",
+   "time": "2026-12-09T17:39:38+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "8aeaa56e6e",
+   "title_fa": "بحث افزایش نرخ بهره فدرال رزرو و نگرانی های مربوط به بازپرداخت خزانه داری باعث ایجاد بحث در مورد طلا و بدهی شد - The Flag"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "Trump insists there’s ‘no inflation’ as Fed considers another rate hike. But data says otherwise - Yahoo News New Zealand",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zbmJTclNta3N2bi1JZDYxaG5qOFZwTlUtLXZPQTY5RzRmSi1QMFIzZ1kwZ0VIR2hwVEtfNHZiYThyTWNLN0w5RFQ5eW1lQTdzUGlwdWpIQkJOdnZ5VFB2MVBTT3NUVHBOc3ZaUlJHazQ0SnQ0WjUzWENzaw?oc=5",
    "time": "2026-12-09T17:08:17+00:00",
@@ -496,25 +515,6 @@
    ],
    "id": "3716cb9e20",
    "title_fa": "ترامپ اصرار دارد که «هیچ تورمی» وجود ندارد زیرا فدرال رزرو افزایش دیگری را در نظر دارد. اما داده ها چیز دیگری می گوید"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump puts pressure on Federal Reserve ahead of expected interest rate hike - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUVENzFtSlpQVzJzMnYzc3M1YUZfdk9BSVZDelZnUUwzRG9wVE1xUkFqS0Rna3B5QUhsNkdIcHFJMTBMX3JnZEQ2d3gzdER2WFhIdWxkRDJQczQyd3Z5d2xUWWUyXzN1LUpQT3d5c2ZMT1BZNi16dkdtQlAtRkJsdkxzTXVCeThJQmc?oc=5",
-   "time": "2026-12-09T15:16:26+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "9511244133",
-   "title_fa": "ترامپ پیش از افزایش نرخ بهره، فدرال رزرو را تحت فشار قرار می دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -536,26 +536,7 @@
    "title_fa": "لیزمن: وارش فدرال رزرو قرار است دوباره با ترامپ در مورد نرخ ها مخالفت کند"
   },
   {
-   "src": "CNBC·economy",
-   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "time": "2026-12-09T13:05:01+00:00",
-   "score": 5,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "9dfc8d8f72",
-   "title_fa": "لیزمن: وارش فدرال رزرو قرار است دوباره با ترامپ در مورد نرخ ها مخالفت کند"
-  },
-  {
-   "src": "GoogleNews·gold",
+   "src": "GoogleNews·central banks",
    "title": "Gold price today: a $1.6 billion warning emerges just hours before Fed decision - TradingView",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEozWFBfTXNLS0dIVEdobkR1RDR1ZzJpUGJnYkJ2NWo0NnJjTnVsVHBjVEtXODAydFZpX1ppelNGQ2Nkb3M1bDN4UDgydVVXS2w0SHNBNkFBNTFaSEktT1NaWkxGR3lEY1ViUEdTVUxGbllxdzBBTzZSTDNmMzVBcFFKeUhLX2pqcWVFUmVCaXRMdmZFTFpXcEJOczd0VTRrNkN2cno0T1FoSHVtNXFieVF6dkNMUjBqX0hJaG90TFlrSU5ROTVuY1R4aVRxTjg?oc=5",
    "time": "2026-12-09T11:49:31+00:00",
@@ -572,25 +553,6 @@
    ],
    "id": "04623eabd1",
    "title_fa": "قیمت طلا امروز: یک هشدار 1.6 میلیارد دلاری چند ساعت قبل از تصمیم فدرال رزرو منتشر شد"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold price 22k today 10 gram Hyderabad: Latest city rates ahead of US Fed interest rate hike decision tonight by FOMC - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdXNuTVJQSDlZZ1ItM2lkVmdmazV0anpmUkRBN0M5QS03UUJlWkZjUm1SeGFVV1NucXRsWG5lWU8yNXQxQ1AwVTktUTVSRGNPc0wtNXhEOUszMl9pNTI3RFB1WkhqbWNHSFg0U0JNZmVaMW5IcENvckVfbEoxak5lakhUc1RKdFNseF9kS1F0U1FiclBqM1RXNVZkUnNzUGNsRlozVFo5QnIxbEdHdi1hLTN2OXRxeGJ2Z3dsOElkdEVqalNDN0NYTFR3OHJmdjAxemxrNjUtc3NoaFNYb3hKQWg4Mklxa1h0cXUwaU5neHE2TnV3UndCbk9GZFFKUFpnN2NkS3NFYThpWTl6X01wbFNR0gGXAkFVX3lxTE1UU09hQXV4cW1McXVsYWY4OVpGb3ZWNVlzNnF6UlV2Mlk2TTJ2SVFMQzZvVzdSeXFTektfUTlRV1c3WGs3MmJnRzJYcjVaaEZUaEdxT2VoRXVfbFlkSE83S0wwb3pWWHJSWDUwMWZHWHBnVXB1NjBWblIwWTBYV1hEU1ZXMzVSRGJwc1dIaFdHckp1cjI1a28xbUNMWDJzRUZJSjNrVW8wY1pUSlJhSjZqTUo4aUhYMTZjeHhNcHpXMnl6eDBENnZ2V1QzbnF4WVotUnJ1NGd6cFNkZ3JkSzVVcm14WjQtaVd4LV93NzdDTlFpS3ZxYjRVdlZfcmp3ZFhienBwWWZnNmZCXzY2OERNRVRXWUU5bw?oc=5",
-   "time": "2026-12-09T06:22:54+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "510a8aa033",
-   "title_fa": "قیمت طلا امروز 22 هزار تومان 10 گرم حیدرآباد: آخرین نرخ های شهر قبل از تصمیم فدرال رزرو آمریکا برای افزایش نرخ بهره امشب توسط FOMC"
   },
   {
    "src": "GoogleNews·dollar",
@@ -716,6 +678,23 @@
    "title_fa": "رئیس اتمی: صنعت هسته ای ایران هرگز متوقف نشد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil climbs on Hormuz shipping risks - Newswav",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFFjRmxJNXBfZVZNZ01CVEhIUVVubkJmZEFWMGRQU3BZOEJvQ0p1YXBZaDlTOFZ1UUY3eS13a2lOeTNhT290UTdRUlEta1Ytem5uZllMMnhQMnZNdFBfWWp4d3lWU0tUMk1IaWhWYzBlUjRVRFFIcDRNZTg3ekRtX0VB?oc=5",
+   "time": "2026-12-09T15:13:36+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "33d93d715e",
+   "title_fa": "افزایش نفت در خطرات کشتیرانی هرمز"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Eisenkot coalition pledges to thwart nuclear Iran, maintain military superiority - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lOE1OSzZLRC1pUENzOWZjOTk5d3hiYUtyNFNwMDgtRXJSUThaZDlRZ095UGtEQUlGM3N3M1V3SVZ5dldNZDE2dE10MWI?oc=5",
@@ -752,7 +731,7 @@
    "title_fa": "در حالی که معامله‌گران حملات نفتکش‌ها را در مقابل نگرانی‌های مازاد عرضه می‌سنجید، قیمت نفت افزایش می‌یابد"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil Tanker Attacks Force USO, XLE ETFs to Face Critical Test - United States Oil Fund (ARCA:USO) - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQUtEZTB2aWF2LVhIM0s4bWQtbUpObEQ5X3JKcldTT3RsMlljZ2lSNlNWMS13Y01NU3Z3UWZ6eXQ5SFlwQVgweWxmbl94Qm5kYVFUMnRha18xRU1mMldxdFRwc1RxSjR3dVRFQ1EwTVZZLWdhTzhra1BqWW1qRklXTkRiQ0tVa2J4TF9WYVIyaE9PLXFKNElXYmw3OVBYRzdxSXc5b2Q3TGlzSVBjVFRnWTZfYVBfV1k5MFloQ0VoZy1BVGNFTVItcG9OUzkwOGcya2RiM211TW1Qb1JGU0NtWEpYVE5WZw?oc=5",
    "time": "2026-12-09T14:30:46+00:00",
@@ -784,6 +763,23 @@
    ],
    "id": "58435b5336",
    "title_fa": "افزایش نفت در خطرات کشتیرانی هرمز"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "time": "2026-12-09T14:03:34+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "dfcb819f98",
+   "title_fa": "ترسیم شده: تجارت نفت از طریق تنگه هرمز توسط کشور - سرمایه داری بصری"
   },
   {
    "src": "GoogleNews·trade",
@@ -1197,6 +1193,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Iran rejects UN Security Council nuclear programme briefing | The Daily Guardian - newspaper - Magzter",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSU05NlZwZmp2eUd1eTZlc1VtYzBoT2UySW56VEtzRi1sTmFJcnIyLWZQSkhONzRDN0tSNmlCZGdoT3RnaFptamtoOFZRQnZmd2UzZ0JqZU1La0RCZDJ4b1hvTVRSTERaRDExdlZxNXFmNjBmVWJtb3FINFExczMyNnhjQVlFVEp2aURsQk40ZGR2UHk4NUQ5ei1RdGEybnJfeEF5bXdYeWNGZmRRT01lczZNRXdmWEtGUldYQg?oc=5",
+   "time": "2026-12-09T02:29:49+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "79f7de1100",
+   "title_fa": "ایران جلسه توجیهی برنامه هسته ای شورای امنیت سازمان ملل را رد کرد | دیلی گاردین - روزنامه"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2Rjel9kT25JUVRpQkwtWDFoYlgxQnNzZk94eU43dk95dFRsbjhLRGlod2NodWxONGpPY1Aza2xpSDc2UUJJTFN5QkRYZEJ1R0tZVDI1Mkg2YWpCLVk2V1IxcGhndml3RzZLVzJfQlJZWXl5RXVWdUFCenBUWFdVbzFIZ3daNFRxSTg1QkxqQm5XR2VwTkNxQXhpRjNRRk9TLVV0NUc5ZWdDOFlDYlg1eUh30gG3AUFVX3lxTE5YWl9YQWo1b3hXUUphTW1oZWNDeXhfT3AyaDliWmcxM0FZUGpzZ0tKSEtxOWwtdWtNWnl1NTVHbTBITU1YNFBGRl92LUlPa1FvUDhPVW9xSVZnT0RhZlNoUFlOVTNVbnpjYkdlbVJoeWRXMHlhR0lHc2twczkyQnQ2M3BQRW1qdjdFcEUwVXpMcTl4dnRCTjB2ZklieFNiUXJYbkhuXzVPRF9TS0R5TjFDQy0xRGtvTQ?oc=5",
    "time": "2026-12-09T02:10:11+00:00",
@@ -1228,8 +1241,7 @@
     "+",
     "?"
    ],
-   "id": "c57646d82e",
-   "title_fa": "ترامپ می‌گوید فکر می‌کند اسرائیل باید به تأسیسات هسته‌ای ایران ضربه بزند"
+   "id": "c57646d82e"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1294,24 +1306,6 @@
     "+"
    ],
    "id": "338f07dc0f"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold price seen struggling for 3-6 more months amid Fed tightening, Metals Focus says (GLD:NYSEARCA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa1VmXy16VVRLLTA5cGh5bG0wSXZ3c2pNek00WUNOSTYzS0Rhbng5a0pMTDJEeGN1RlNkT2N2N1R6ZklYMlNJeDBqdGZuMGNLZVlGTXlJb0g5ZzN2ZVBGQ2FUSmREQ2Nodm8teE5RZ2VBWV9BMlJpeGZDYWF2Tmk3dFF3REZtOWNLM09PUFllNVpHX0tvOUtPN21UampfM0ZBT1MzeDAwRmFnY0dkYzgtQmZUendHT3JjaG01ajZ4cGFpdUxvaUE?oc=5",
-   "time": "2026-12-08T22:40:55+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "طلا",
-    "صندوق‌های طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "e595df7dc4"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1679,18 +1673,18 @@
   }
  ],
  "status": {
-  "GoogleNews·gold": "ok (100)",
+  "GoogleNews·gold": "HTTP 429 (0)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·geopolitics": "ok (44)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (44)",
-  "GoogleNews·فارسی": "ok (2)",
+  "GoogleNews·dollar": "ok (45)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
