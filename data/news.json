@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:37:48.521648+00:00",
+ "updated": "2026-12-09T05:47:11.028320+00:00",
  "items": [
   {
    "src": "GoogleNews·central banks",
@@ -172,23 +172,6 @@
    ],
    "id": "35a0dfd07d",
    "title_fa": "شفق نیوز..نفت با حملات عربستان، تحریم ایران بالا می رود"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Explainer: What's behind frequent tanker attacks in Strait of Hormuz - Xinhua",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vU1d3Rm04eXVwWFRJcThfNDMyM3RzRTRZME1TR2FRdjJ0QVFUN012YkNoRzUtQ3E1UW1jSENnRzV0aXZ4dVQyYTBfSHhKeGRibWh5eURCYUpqSHVhbkYzeU5LeXJpWDBBVjNFNEZfVExMbkZ1VG9wUE1iN1U?oc=5",
-   "time": "2026-12-09T04:57:15+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "12b7fb5b12",
-   "title_fa": "توضیح: پشت حملات مکرر نفتکش ها در تنگه هرمز چیست؟"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -647,7 +630,7 @@
    "src": "GoogleNews·oil",
    "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkJnQ28tSU5UNU9jLTkwbkt3T3hyTEc2R2tEVlo1MWpnc0FIZEJTSmFkRDk3RzAxWXFWTk5YbUQyYUg4VDc5SmE5S09icHI3TndsRF9Zd0xkdllackUzNHMycDRlQS1hQ3o5cnQ0bDNZRFFhTjZsZ2R1X1gyRFBXV0pVQ2xuLUkxT1Q3cFlPLUtBU1dLVU1qOUROMnlXdk9paEdLTmNrUXhyTGtGaUFoUjdYOA?oc=5",
-   "time": "2026-12-09T04:44:50+00:00",
+   "time": "2026-12-09T04:49:11+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1241,7 +1224,8 @@
     "+",
     "+"
    ],
-   "id": "6922c4aa9e"
+   "id": "6922c4aa9e",
+   "title_fa": "جنگ ایران به خانه باز می گردد – OpEd"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1390,6 +1374,22 @@
     "+"
    ],
    "id": "54d7f88631"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices rise due to tensions in Hormuz - Inspenet",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03MHZidjNhdkd1UGVsVF80VzRicUV0UzA3QmJ2bURNNlhzbERrMXVmQ2U3T096SVlYWnN0RVJJajlpRkFpYWJPdUo0ZjA1R1dRaUl5SXRVbndBZmFLbU9jc0ZnTDlVRlBYSFpwNXV4YVl2VU1sRTZqN3ZEWQ?oc=5",
+   "time": "2026-12-08T14:46:36+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "5127b7c9fb"
   }
  ],
  "calendar": [
@@ -1678,14 +1678,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (52)",
+  "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (83)",
+  "GoogleNews·trade": "ok (84)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
