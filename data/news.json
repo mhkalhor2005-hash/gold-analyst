@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-09T06:34:21.299681+00:00",
+ "updated": "2026-12-09T06:43:55.704815+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdVlDVFJmSWMwblZfQkFUcENjMmdNdHNac0ZOYmJrNS1ScWhyMHRhSGxKTkJGRlQyOXJaVVlXZ1YyTkd6RU5INnhPSUQ5TDJITE1DaFBCQ3dWUlEtR210OUluRExTaFV1ZHRnbHdjNNIBdEFVX3lxTE1qUGQ3MkVrOTk4aVVxVDU2b0lUM0hud3ZpeW5wbWNCRFVvUHlyWmw1d2dObE8xQU9kb19KS1FNbTE2TDRnMEVPbDI2Q3dqdDZELTZZVkhBR0FDQm01MmJFWWhoNTAzU3djTHN6Z3Fkbk9BNDN2?oc=5",
+   "time": "2026-12-09T06:24:15+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تحریم",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "3ffb71a29c",
+   "title_fa": "حمله حوثی ها به برج ریاض در پی دو برابر شدن تحریم های نفتی ایران توسط آمریکا، 13 زخمی برجای گذاشت."
+  },
   {
    "src": "GoogleNews·central banks",
    "title": "Gold, Silver Prices Today: Bullion Extends Recovery Ahead Of Fed Decision. Will Warsh's Guidance Trigger A Fresh Rally Or Selloff? - شبكة تواصل الإخبارية",
@@ -370,7 +391,7 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack - Bloomberg.com",
+   "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMy1UcE9uRkdHOTIyLU15eW9WVS1iOHFfSTZWdjZ3QWRKUkdtMEdPTVdwUEk4WDMzdl9qUzR1eERjeFg3eHV3d3VJVWFaVXJUZ09wU3RDaHhUVGJwYWtRMFpUYk1UQkhZZk5FSXNhWHhlRG8zQUdjQzdsZGdndlFEZkI2TUphWDlRYkdhTy1UNWJTZzBVZ3RCenZ1R3lsb1Y3UldfUlllNnlfTFdka3pQNVEzdw?oc=5",
    "time": "2026-12-08T08:14:23+00:00",
    "score": 6,
@@ -633,6 +654,40 @@
    "title_fa": "ماشین صادرات چین هنوز هم زمزمه می کند، پس جنگ تجاری آمریکا چه می شود؟"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "U.S. Treasury Declares Victory in 100-Day Iran Oil Isolation Campaign - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0dJNG1GQWdSY1daZElERjVtdHNmc2dtWUdWT3JoQnRXOVhZa3cxT1JiSUVKUUpNd0E2blpsVnJfOGhxenVBbC1QRE1zY3RtNlMtMTdwWlBMMlU0dzlZNWluaEdQZDlaWWo1VUE0QkNXSHRlZHAzZnRiRUEtLW5CcEU4TVA?oc=5",
+   "time": "2026-12-09T06:23:57+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "cfccdc57c1",
+   "title_fa": "وزارت خزانه داری آمریکا پیروزی در کمپین 100 روزه انزوای نفت ایران را اعلام کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Why Bessent's New Iran Sanctions Actually Matter Right Now - ИФЗ РАН",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ySFFtUDZnM2dwYjNXeEF4OXhXeWU1SFJidk5RdzNFbFFibFBpd1BwWTlHdVZRaWRUdnR0N192MkpsNnc4YzRPR2FTbnJHdzRPWG1qMVlCT1BqeWx6RlZvSUVFS0x1UzQ2clNDQlJuZ2dJMl8yM0l3U2hOUFdscTQ?oc=5",
+   "time": "2026-12-09T05:43:28+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c8e97bc948",
+   "title_fa": "چرا تحریم های جدید بسنت ایران در حال حاضر اهمیت دارد؟"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "Citadel's Frank Flight: Warsh Is Locking in the Tightening - The Dark Side Of The Boom",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcG96NlVHdUpVZ1ptcjlWTWtWYVF2eUdmM2xUNG9LekdoRmIxLW1XTllKeEJpU1JJLU9HMGRjbThuNUdmdTJkc01JTkdnMTlUcGRSc2tITWNrejVqVFBGVlAxX3NmTmstTTgzT09BTkZhZzAyTXZTejEtN3JobmJiY1hZaktzWnA1RkE?oc=5",
@@ -716,23 +771,6 @@
    ],
    "id": "13de5d829f",
    "title_fa": "قطر ایران را متهم به حمله به نفتکش ام سلال در هرمز در روزهای پس از مذاکرات دوحه کرد."
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Atomic chief: Iran's nuclear industry never stopped - chinadailyhk",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydEV0SkVxRGpqcDdNcnlwbkhka0h3S1NuYktrbkFxUWU4T2V3T05XODRxelRUcjZ3NkFrNnQ4NlVMUE93OVFGUDlUZUlraE5kZWlFa1k2ZDE?oc=5",
-   "time": "2026-12-09T03:04:25+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "728e8f1976",
-   "title_fa": "رئیس اتمی: صنعت هسته ای ایران هرگز متوقف نشد"
   },
   {
    "src": "GoogleNews·oil",
@@ -922,6 +960,23 @@
    ],
    "id": "dfcb819f98",
    "title_fa": "ترسیم شده: تجارت نفت از طریق تنگه هرمز توسط کشور - سرمایه داری بصری"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran negotiator says he ordered US warship strike amid Vance talks: ‘Target immediately’ - WFIW",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZl9zbWxTYTVRSlBZVG5SS2tIN1UzTFdGampPdE1FSGxDU0xPZnhIQ2NEcmlMMFM5Vkgza1A5VmxfZTRrQm15YVNOVU9xQzg2dC1SdTVuUWdsck9rYlQtLTZFSVVIM3k0NkE2QjZ0V0FhYkhlR0ZZVFAxWEs5by16WlRzNFVRcUFHQmRfaTkyNGswZ0pnZDlpZ1lLQUtubWtBSW9fdWZzNnpibW95OER0MFBBQjBuSzduTFpHdjUtTk4?oc=5",
+   "time": "2026-12-08T23:29:51+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "338f07dc0f",
+   "title_fa": "مذاکره‌کننده ایران می‌گوید دستور حمله ناو جنگی آمریکا را در بحبوحه مذاکرات ونس داده است: فوراً هدف قرار دهید."
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1196,8 +1251,7 @@
     "+",
     "+"
    ],
-   "id": "6922c4aa9e",
-   "title_fa": "جنگ ایران به خانه باز می گردد – OpEd"
+   "id": "6922c4aa9e"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1213,8 +1267,7 @@
     "+",
     "+"
    ],
-   "id": "4d6aea2b7d",
-   "title_fa": "رئیس هسته‌ای ایران می‌گوید مقام معظم رهبری به مذاکرات هسته‌ای آمریکا اجازه نداده‌اند: ۸ رسانه چگونه آن را تنظیم کردند"
+   "id": "4d6aea2b7d"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1232,8 +1285,7 @@
     "+",
     "?"
    ],
-   "id": "cef398529a",
-   "title_fa": "چین سومین کشور دارای ذخایر رسمی طلا خواهد شد"
+   "id": "cef398529a"
   },
   {
    "src": "GoogleNews·oil",
@@ -1266,22 +1318,6 @@
     "+"
    ],
    "id": "98d312d1cf"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Eslami: Iran’s Nuclear Activities Continue Uninterrupted Despite Recent Conflicts - وكالة سبأ",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4UkpxdTJJV0MyMWQ0RFlFNUxlOE1fU1M3TDVDRGZndkZfc0xXdHE2R21QTUxTR1d4WE1kamJtVjVveWphdkdQVE1WRWZONE0?oc=5",
-   "time": "2026-12-08T17:02:47+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "e15d093d29"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1366,38 +1402,6 @@
     "+"
    ],
    "id": "54d7f88631"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise due to tensions in Hormuz - Inspenet",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03MHZidjNhdkd1UGVsVF80VzRicUV0UzA3QmJ2bURNNlhzbERrMXVmQ2U3T096SVlYWnN0RVJJajlpRkFpYWJPdUo0ZjA1R1dRaUl5SXRVbndBZmFLbU9jc0ZnTDlVRlBYSFpwNXV4YVl2VU1sRTZqN3ZEWQ?oc=5",
-   "time": "2026-12-08T14:46:36+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "5127b7c9fb"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran's Sunni Scholar Mawlawi Abdul Hamid: Nuclear Weapons Are Not In The Iranian People's Interest - MEMRI | Middle East Media Research Institute",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3d2dDlCUloxZnFrTDVuTGpLQ29Pdm9mbDNGcDNUVjhZajBhcDFBbVdGWmRNQnp3em5WbHdlTFJLRW1ia2lPSnlNb0FpV3hoVVBFcWZuOXNTaWREX215NHVnOVZ6OWdCdmxHNThYNzctTmVpa3J2UE51SjhNOVoySmZlcFE1MllKRGIwcXA5QjFsTFNqdTdUcmF2TkFtTnpLaWxzUDdWTWYxUldxbGJqbDlXZmRaazhOVFE?oc=5",
-   "time": "2026-12-08T14:43:58+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1cde168351"
   }
  ],
  "calendar": [
@@ -1685,15 +1689,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (87)",
+  "GoogleNews·trade": "ok (86)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
