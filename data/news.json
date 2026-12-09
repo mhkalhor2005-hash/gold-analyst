@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:14:47.205309+00:00",
+ "updated": "2026-12-09T01:24:05.274383+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -198,6 +198,23 @@
    ],
    "id": "42669c974a",
    "title_fa": "شفق نیوز.. نفتکش پس از برخورد با مین دریایی در هرمز آتش گرفت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker burns after mine strike in Strait of Hormuz - Mehr News Agency",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWNrTEE2ZHRqa3haQms0Z1UwRGl3dzdZVkJyZWJnUU9nd0RjSDlCNjNfM2szbFBUVTJ5SXRkNi1ZU1l0ZDR2aVZPSGNtYVU5ZnlnSTkzR2kxVUFweUJxelVWaFdJUHJUaTNkaXBVc1ZZV2dfbWk3YzkwWkh6enBfSWhrQVg1eWRiblFOamZtdVBiRjlF?oc=5",
+   "time": "2026-12-08T17:35:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "49e291eafd",
+   "title_fa": "تانکر نفت پس از اصابت مین در تنگه هرمز سوخت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1212,8 +1229,7 @@
     "+",
     "?"
    ],
-   "id": "d361208ee2",
-   "title_fa": "قیمت نفت در بحبوحه خطرات موجود در تنگه هرمز افزایش یافت"
+   "id": "d361208ee2"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1356,22 +1372,6 @@
     "?"
    ],
    "id": "e3277def67"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran adopts policy of nuclear ambiguity, atomic chief says - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QTlptZ19WNHoxRzRHUm5lMkJHbHFNTTFwdmxLSmxtakdFbEYzbGw4ODMzdXdLWmhBZXpRZzBkZWFqSVpIOW5DbTNSM0lLem5YNXc?oc=5",
-   "time": "2026-12-08T13:55:52+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "eb3b2c4ad7"
   }
  ],
  "calendar": [
@@ -1667,7 +1667,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (62)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
