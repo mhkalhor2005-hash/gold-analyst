@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:24:05.274383+00:00",
+ "updated": "2026-12-09T01:33:22.744440+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -198,23 +198,6 @@
    ],
    "id": "42669c974a",
    "title_fa": "شفق نیوز.. نفتکش پس از برخورد با مین دریایی در هرمز آتش گرفت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil tanker burns after mine strike in Strait of Hormuz - Mehr News Agency",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWNrTEE2ZHRqa3haQms0Z1UwRGl3dzdZVkJyZWJnUU9nd0RjSDlCNjNfM2szbFBUVTJ5SXRkNi1ZU1l0ZDR2aVZPSGNtYVU5ZnlnSTkzR2kxVUFweUJxelVWaFdJUHJUaTNkaXBVc1ZZV2dfbWk3YzkwWkh6enBfSWhrQVg1eWRiblFOamZtdVBiRjlF?oc=5",
-   "time": "2026-12-08T17:35:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "49e291eafd",
-   "title_fa": "تانکر نفت پس از اصابت مین در تنگه هرمز سوخت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -461,6 +444,25 @@
    "title_fa": "تانکر LNG در هرمز در حالی مورد حمله قرار گرفت که ونس می گوید آمریکا به «عملیات رزمی بزرگ» علیه ایران چشم دوخته است."
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenQyV2VXYnFzNFo3d1owNnlIYy15SEVsVlBHN2hRS2E2MVNRSnFSYk9WM2FMODNibk40WEJQTmpRdDIyckk1enRNVjQzaFlGcTF1TnRVRUhqRlJJVXNuZnRmeWEtNkEwQjBoUmozTDBZdXBIc21hTWtjTVVKU0JuaXZkMldoVUxrUmJfNGdBaFZHdUpLUkN0RzFvU29TR2FLc1JHcVBRMEpuWWlicDVaWQ?oc=5",
+   "time": "2026-12-09T01:09:00+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "88ed985af1",
+   "title_fa": "ترامپ فدرال رزرو آمریکا را در آستانه افزایش نرخ بهره مورد انتقاد قرار داد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Russia signals unchanged OPEC+ output policy heading into 2027 - Oil & Gas 360",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNzZMMU5aMkpRbFNXRUNFbW5yZDFDb0t0TU5iYjNSSGQ1b284aU9sQnA5bGtramZjV0djVGs3THgzZlJrc29yd0FCOHd0ZHNoUnVGX1pFTVplOVRIbURKMmVNZmsxbWc3Sm01Z29za1BIelNRMXlnT1pTVUZaNTZscV9McXkySll3aTMxWmJvdlZyZGp3OXc?oc=5",
@@ -645,6 +647,23 @@
    ],
    "id": "c6458e230a",
    "title_fa": "پیش‌بینی‌های گاز طبیعی، نفت WTI، نفت برنت - در بحبوحه حملات نفتکش‌ها در خاورمیانه، نفت افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran reaffirms nuclear red lines - https://dailyasianage.com/",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WN3BNMi1XYWNsZHc5Q1NwdC14di1FMllZMWpmbzhXYVMtS3hTY081Y1BIdHRuX3FVRmZfZFR4ZkRpQUNicFVDTGZnVXNUXzV0OFlEMVlrMnROQmdVZ19JVGd3ZWRzaTVua2tNQmZBRU1LVHo3YkJwblJn?oc=5",
+   "time": "2026-12-09T00:26:50+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d0eaf1211f",
+   "title_fa": "ایران خطوط قرمز هسته ای را مجدداً تأیید می کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1180,6 +1199,23 @@
    "title_fa": "بسنت می گوید شی موافق است که ایران نباید سلاح هسته ای داشته باشد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Tanker attacks risk holding up oil trade shuttles in Gulf - Transport Topics",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEMkdtdUdnUVBlZnplc243cWZTNGhCc0p6UWpMRktKY040X3JHLXgwQy1nU2JtdzZDQnF6RjRmZDIxSDhqRjFua29qNXJGMF9vaVBHd1AxdW5sR1hXRDB4S1NtN0Q4eVByUjg0?oc=5",
+   "time": "2026-12-08T15:04:13+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "802281a07a",
+   "title_fa": "حملات نفتکش ها خطر توقف شاتل های تجاری نفت در خلیج فارس را تهدید می کند"
+  },
+  {
    "src": "GoogleNews·central banks",
    "title": "China Overtakes France and Italy in Gold Reserves as PBOC Extends Bullion Buying Streak - Tekedia",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHNYU0g4LTAtZXR5SlZoM0lsTjRjSTlkaVJwc2FKc3BfRUd1Q3Jmc2E2eThwS0FzX3doYlJPZUFPX2NlTEFYMG9Ebk5zVU5HX0FKR2d0a1U1eFlvZ01NUkZxckFOc25naFh0SnNrVFY3TlNubG0yX25fZWZTSDhxTkRrZzBPcE5wcV80OG9vV2xua0FrTF9faWRqSUdCeFpCQW03WlJvNWlDSF92QUxGNDF3?oc=5",
@@ -1195,8 +1231,7 @@
     "+",
     "?"
    ],
-   "id": "82acb785e1",
-   "title_fa": "چین از نظر ذخایر طلا از فرانسه و ایتالیا پیشی گرفت زیرا PBOC خط خرید شمش را افزایش داد"
+   "id": "82acb785e1"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1212,8 +1247,7 @@
     "+",
     "+"
    ],
-   "id": "54d7f88631",
-   "title_fa": "ده ها فرد و نهاد به فهرست تحریم های مرتبط با ایران توسط ایالات متحده اضافه شدند"
+   "id": "54d7f88631"
   },
   {
    "src": "GoogleNews·oil",
@@ -1246,22 +1280,6 @@
     "+"
    ],
    "id": "1cde168351"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US issues fresh Iran sanctions - Charlotte Observer",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZGNybU9iQnZzMmcwVzV0bEo4X012ZmpmdHlTN2NpZHhKZERyWFBnV3VFRlhGaVJ5UGhvN0xRVWhtTDJlYUhYRWNVZ2Z5Vl9Vek1lRUpLbjFZR18wMGZjUFBXSVhSQW9pV015UWdyc29XLUpCTkRSUEllcDFlUF95TU9VT09KQQ?oc=5",
-   "time": "2026-12-08T14:43:11+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "83e08ac8ab"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1342,36 +1360,20 @@
    "id": "90f50c4929"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5",
-   "time": "2026-12-08T14:05:00+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US issues fresh Iran sanctions - Yahoo News Singapore",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vc2hKY3luSnNod3ExWkV0N0RZcGlNcnY1NXlFQk9GbmRWZW5pQWo1NTJoZU45ODRSTVIzRXZ2dUhoc0RrNXE2aWswcHFLN00zcVdTa0x2WURZWkZtbHdtb250WU96TWhLbTdVc3VUcVNYSVR0a0tKSld5UQ?oc=5",
+   "time": "2026-12-08T14:13:06+00:00",
    "score": 4,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
+    "ایران/خاورمیانه",
+    "تحریم"
    ],
    "dirs": [
     "+",
     "+"
    ],
-   "id": "343d25a745"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise as Hormuz shipping risk outweighs surplus concern - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUkhEQU8zd2w2UGJhOFpZUE84Z1hFSHg0aXhxUlNpck9pVzJ3b3VjVzhuZ3l6UEItNFo4NVlqMmFCYjlsMzRqNDN0Z2UwN1U5MUFwRlh0SUpYZEZldWVxQkFsTVcxTDJ0TEQyTzdPcFhjWjFqRHVSOFdpc2VjS1ZXRWM1V2JYQQ?oc=5",
-   "time": "2026-12-08T14:01:52+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "e3277def67"
+   "id": "d7b5cd3274"
   }
  ],
  "calendar": [
