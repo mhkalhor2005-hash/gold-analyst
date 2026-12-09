@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:43:27.471573+00:00",
+ "updated": "2026-12-09T12:52:52.071988+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -21,27 +21,6 @@
    ],
    "id": "3ffb71a29c",
    "title_fa": "حمله حوثی ها به برج ریاض در پی دو برابر شدن تحریم های نفتی ایران توسط آمریکا، 13 زخمی برجای گذاشت."
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Jim Cramer Warns the Fed's Expected Rate Hike Won't Fix US Inflation - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXhFUkdVckF3dnFjcXkyQTlxOEpUejNOS2JrOGJKQ29XSEZjc1dnTnNLRFYyV3Y2UTdEbTRiSjRpMzVmZ05GT0ZxTTVydzJnWmE1Q0s0SklZa3drWE85ZGo0My1XSzVFOGcxakVjZ1lhV2NRSzRxZGFBYVVVOGRvWmVXTFNPR2JHYjFKVGU5OFZPM3pnODdFZl9ENA?oc=5",
-   "time": "2026-12-09T06:03:00+00:00",
-   "score": 8,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?",
-    "+"
-   ],
-   "id": "3a4dc36586",
-   "title_fa": "جیم کرامر هشدار داد که افزایش نرخ بهره مورد انتظار فدرال رزرو تورم ایالات متحده را اصلاح نمی کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -548,6 +527,23 @@
    ],
    "id": "925459439f",
    "title_fa": "دولت ترامپ در حال تلاش برای قطع روابط نظامی با کانادا در شرایطی است که تعرفه های 50 درصدی خودرو در پیش است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Qatar Blames Iran for Attack on LNG Tanker in Gulf - The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ENTB4bWJpQVFTdkRkM3B3RllObmlRUDNWbzZmSDdhSjFDNDk2Y2hvUk9nZ21uUUQ4RmZmdFZpam5uZnV6M1ZCMDVRR2F1OFhMeEpVMEphVUZrellGRkpqWjhIQ0tzb2g5djJ0V3RIeWJfUVNBc2xMMFZn?oc=5",
+   "time": "2026-12-09T12:44:40+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "81a21fe8e4",
+   "title_fa": "قطر ایران را مسئول حمله به نفتکش LNG در خلیج فارس می داند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1687,16 +1683,16 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (42)",
+  "GoogleNews·banks": "ok (47)",
+  "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
-  "GoogleNews·فارسی": "ok (2)",
+  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·فارسی": "ok (3)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
