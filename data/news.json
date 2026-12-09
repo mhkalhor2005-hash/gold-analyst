@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:08:58.686631+00:00",
+ "updated": "2026-12-09T00:18:35.195140+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -126,6 +126,25 @@
    ],
    "id": "d952f7ddd1",
    "title_fa": "ایران ادعا می کند 7 نفتکش به تنگه هرمز برخورد کرده اند، آمریکا تکذیب می کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US intelligence chief says \"world does not need Iranian oil\" amid fresh Iran sanctions - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMXNXbjFPZlpjUXc1cktyZmdFQTBGdmhOYVVUWXZ1WnVwUXdIZ3psREItUkxQTUptNjM5NmFNMEVmNm5XRDJSTkt1Z2dIaG1yMXFsUlU1cjAtcDFjWS1jVVZ6d25tVEp5ZlZqQTQyNDZKSEgza2dtbzItTVkybmtJN2VBNHFlS1RzNlh1UThtUExScFRsQ0xVZktWZ2xPQnp0Q2cxcnRTMlZMemdHaGpELUo4dWNpNm9rVmhJN2hrRG5ySEVmcVJCNncxei1ZWHlH?oc=5",
+   "time": "2026-12-08T23:15:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "6b3e674316",
+   "title_fa": "رئیس اطلاعات آمریکا می گوید در بحبوحه تحریم های جدید ایران «جهان به نفت ایران نیاز ندارد»."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -620,23 +639,6 @@
    ],
    "id": "c6458e230a",
    "title_fa": "پیش‌بینی‌های گاز طبیعی، نفت WTI، نفت برنت - در بحبوحه حملات نفتکش‌ها در خاورمیانه، نفت افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran negotiator says he ordered US warship strike amid Vance talks: ‘Target immediately’ - www.wfiwradio.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZl9zbWxTYTVRSlBZVG5SS2tIN1UzTFdGampPdE1FSGxDU0xPZnhIQ2NEcmlMMFM5Vkgza1A5VmxfZTRrQm15YVNOVU9xQzg2dC1SdTVuUWdsck9rYlQtLTZFSVVIM3k0NkE2QjZ0V0FhYkhlR0ZZVFAxWEs5by16WlRzNFVRcUFHQmRfaTkyNGswZ0pnZDlpZ1lLQUtubWtBSW9fdWZzNnpibW95OER0MFBBQjBuSzduTFpHdjUtTk4?oc=5",
-   "time": "2026-12-08T23:26:20+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "338f07dc0f",
-   "title_fa": "مذاکره‌کننده ایران می‌گوید دستور حمله ناو جنگی آمریکا را در بحبوحه مذاکرات ونس داده است: فوراً هدف قرار دهید."
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1175,7 +1177,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Bessent says Xi agrees Iran should not have a nuclear weapon - Forex Factory",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY0hUT2xsNnpfWjdxWncyMG1YSEJ4aG40aDhTcXYwTXNKZ2FHaDJZWkdEQ29nX0NYZmQtaW4xbHQwaS1nYW5qSnl3ZmcxTHNIelFaYU5sM1pHcGJoUUYweFJYSHNTSHBlQ2txOFZQeVVwSko1YWZNYWdSeF91WFVxMFB1b0diWUpBcHFyWHl30gGTAUFVX3lxTFBHcUtVMVVNQ0liUjByYzU4XzE3OWRVLVh3NjY5MmpEVzJvbWtOa1d5R0kwZWlZdTJxdHNWQ1VQdUtuaWFpbXF5RlR5cVhjZUt5UEN5d3J6dVppaG1XRHFIVV9uX3ZMR081ajRGOUp0Y1BUS08xc2x5ck0waDJaRW55ZF85WWVjMGFYWFpaVmlHem1ybw?oc=5",
-   "time": "2026-12-08T15:25:44+00:00",
+   "time": "2026-12-08T15:10:17+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1651,15 +1653,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (61)",
+  "GoogleNews·trade": "ok (60)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
