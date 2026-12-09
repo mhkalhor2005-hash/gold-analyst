@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:13:21.667365+00:00",
+ "updated": "2026-12-09T04:22:43.216450+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -359,21 +359,6 @@
    "title_fa": "تانکر LNG در پی حمله در تنگه هرمز آتش گرفت"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Reports of Tanker Fire in the Strait of Hormuz Following Explosions - WANA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUk9UdzV1aGlxRTNtSmlBRTJ0bTFsc2hOdkstckw2ZG1fNU12UWFEX3R2RDI0MkZ3MG5KNWJEcDlndUlhbUlHVkNnM05UOUxLOWpZR2dNN2UycjlXbndUNnJlYldEVzZ6MFFUZTVqaUo2QVBidTVIaFhzLXotWnphYUlQdi1lUHdQRGZlbzZwUzM?oc=5",
-   "time": "2026-12-08T10:52:02+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "56bea43389",
-   "title_fa": "گزارش ها از آتش گرفتن نفتکش در تنگه هرمز در پی انفجار"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran says it's ready to reopen Strait of Hormuz - VOV World",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaHZNcnowSVRxLURZN1FkNzdvbnpxQW9PdHZ1X040ZjZHVVFZRERDRTM5TEdURHlaSEZ2YVduNTdLd3V0cWowRlY5T0xhNll1UFp4dm14N2lqOXRUbHc0TlUyUWJFRXRpVDZjckFGenVVVkNxVnZvdlBfWFBRVjljSjVsWmdoSHRYclhUXw?oc=5",
@@ -465,7 +450,7 @@
    "title_fa": "روسیه از تغییر سیاست تولید اوپک پلاس در سال 2027 خبر می دهد"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·Fed",
    "title": "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus - StoneX",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMW9IUTIxRnp6d0Z6ckhBc2RCWHR1VHpDNFZ2UVROajQ5WHVSRGMwN3FCMFlHbWo3d3NnUEpZTVd3aDV1MEwyaHFsVUhhM0NzNmhKZ0IwLU9abk1ocG1NQnplX3ZveGdiTmFoYW5XM1pXUDdrOHk4RFFxMU9OaWZ1MXE0QXdkekdCNy1OVFczYXhVMm5YcDYtOE40LVR2UGFSYlRyc2RB?oc=5",
    "time": "2026-12-08T18:47:56+00:00",
@@ -1198,23 +1183,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Watch Bessent Lays Out Next Phase of Iran Sanctions Campaign - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUtmRDE3aEJibVFKcjg5RkNVTGY2ZzI0Ny1Kbjk2R2VITmpsS1I1MExKOHNlM0xMeUJrWEFTYy1TZ210OFBab1BveXE0TjBKV1ZzVGFuZGlFMUl0emRXa3VXN1dIaTZleGNqM21TV0o3SUprZ3ZOQnY5dXZoUWk1MUVQRW40d0VlQTVUSEpISjlxME4wMnZVbW9iOUczdWpTQTdNcWdJSHB0TGZ4aGc?oc=5",
-   "time": "2026-12-08T16:18:15+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "885eeabb7d",
-   "title_fa": "سازمان دیده بان Bessent Lays Out مرحله بعدی کمپین تحریم های ایران"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iran's nuclear industry remains operational despite attacks - Mehr News Agency",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3ZfTmE2QlFuR2MyRnEyTkdYMi01YXFBeFN6ak5lcWdUSzVOR1RwakU2X3FMckZTNjFKekdiT0Q1UHhIZE9PMFFiWEExZU5XcnNKR0RSc09Mdk1QdlZOVEFFVTl4SzRiVHZHQjdWNGg0M0xPQWtCalNKTTJvUmE4a3QwbHR2aW82b19KWnlQQ3hMZ0lQWVRNUXZCMA?oc=5",
    "time": "2026-12-08T15:47:00+00:00",
@@ -1229,7 +1197,8 @@
     "+",
     "+"
    ],
-   "id": "578b6b975c"
+   "id": "578b6b975c",
+   "title_fa": "صنعت هسته ای ایران با وجود حملات همچنان فعال است"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1245,7 +1214,8 @@
     "+",
     "+"
    ],
-   "id": "7b53de3d65"
+   "id": "7b53de3d65",
+   "title_fa": "بسنت می گوید شی موافق است که ایران نباید سلاح هسته ای داشته باشد"
   },
   {
    "src": "GoogleNews·central banks",
@@ -1374,6 +1344,38 @@
     "+"
    ],
    "id": "90f50c4929"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5",
+   "time": "2026-12-08T14:05:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "343d25a745"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices rise as Hormuz shipping risk outweighs surplus concern - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUkhEQU8zd2w2UGJhOFpZUE84Z1hFSHg0aXhxUlNpck9pVzJ3b3VjVzhuZ3l6UEItNFo4NVlqMmFCYjlsMzRqNDN0Z2UwN1U5MUFwRlh0SUpYZEZldWVxQkFsTVcxTDJ0TEQyTzdPcFhjWjFqRHVSOFdpc2VjS1ZXRWM1V2JYQQ?oc=5",
+   "time": "2026-12-08T14:01:52+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "e3277def67"
   }
  ],
  "calendar": [
@@ -1662,12 +1664,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (80)",
+  "GoogleNews·trade": "ok (81)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (53)",
   "GoogleNews·فارسی": "ok (2)",
