@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:18:35.195140+00:00",
+ "updated": "2026-12-09T00:27:55.144103+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -1088,6 +1088,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "U.S. Treasury Removes Eight Iran-Linked Tankers From Sanctions List: how 10 outlets framed it - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2UxcGc5dElROGxRSFFVLUNITnBrd01rZmpUWUNLSG1pR29YdWVadHo4MXFrRlJGWF9mc1l3azk3OFY4YVpiZXNYNGtJdUd6ajNNVkd6WVA3Y1dpY01zTlBlekNHUHk3ci0xX1FsS3AxSENWTndmbkhQRHZPMXc0c0RDSEtuREtJN2I4Tk80ZWp0eW1ZV050bVUyVDJvdTVJWHN6QS1CMzBBay01NTlHVUt1Q0dRVFRJNFJLXw?oc=5",
+   "time": "2026-12-08T17:24:16+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "af91b110bc",
+   "title_fa": "وزارت خزانه داری آمریکا هشت نفتکش مرتبط با ایران را از فهرست تحریم ها حذف کرد: 10 شرکت چگونه آن را چارچوب بندی کردند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran rejects UNSC meeting on nuclear issue, citing expiration of resolution 2231 - Tehran Times",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUJoV0FIMUlJaGY0OUJwR1pxWlFSNC16em91TW5sUURleU1Ccl9PNUJaX2JxTEZPYmQ1T3U2SXRHVnlZelg0MXhCd2dlNFZLZTZnRXZiWXd2U05RVU5DeXhBelVSY2FEUmM1eHZNbTJMZU53WGpxa2NDUHlJVG9CVUs3MENsMDNmYmFyTW9sY3R1YmNqNUQweW11eTJ6djA1MXc?oc=5",
    "time": "2026-12-08T17:03:59+00:00",
@@ -1204,8 +1221,7 @@
     "+",
     "?"
    ],
-   "id": "802281a07a",
-   "title_fa": "حملات نفتکش ها خطر توقف شاتل های تجاری نفت در خلیج فارس را تهدید می کند"
+   "id": "802281a07a"
   },
   {
    "src": "GoogleNews·central banks",
@@ -1352,20 +1368,6 @@
     "?"
    ],
    "id": "31e1829d8a"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz disruptions delay Qatar’s LNG expansion plans - safety4sea",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHE0TzFaWVFkSkRtZjhNbHQ5ODJDVzE3LXIzU3JxWUlpbUpvekNCOXJFRHF4aHBpa2tmc3NyQzdGXzB0V0UxaUNCUVhhMTVfRmpMOFhZM1lhSmd3R1JfdjRCQXQ2eHRhMjhDUmhEV1MwOVdtdHJjNHdPXzBYaHdDOXZLZl9DNldNQzRUaEN3?oc=5",
-   "time": "2026-12-08T14:14:44+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "1bd4830e0a"
   }
  ],
  "calendar": [
@@ -1654,7 +1656,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (58)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
