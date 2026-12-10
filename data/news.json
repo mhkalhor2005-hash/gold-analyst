@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:25:01.556686+00:00",
+ "updated": "2026-12-10T11:34:18.864022+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -539,23 +539,6 @@
    ],
    "id": "31b74a3084",
    "title_fa": "با وجود فشارهای ترامپ برای کاهش، فدرال رزرو نرخ بهره را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates — despite Trump’s demands to do the opposite - Scotsman Guide",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVZWYURqTlY5cGlJYlRFRkNCamVpY2NoZHFWT1RSUl9Xd3FaaWlrU2pBX3dWMF9mOXMwOWZvMUgyY0JRZ0tfWC0ydkZiX1k2dkN0MmdpTHM0dGJZYXY2ajNIeUdUUnJtQm1IbDNxdzhLamJqNDVjM1NrLUlRMVhBamFJZzJIU2FBbFc5XzNneF8zVS1YYkFsR2txM3oxN0ZPVTZKd3drdFhTcDFlWFExYUlRZzZDdw?oc=5",
-   "time": "2026-12-09T22:16:22+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "ca7c0a6cb2",
-   "title_fa": "فدرال رزرو نرخ های بهره را افزایش می دهد – علیرغم درخواست ترامپ برای انجام برعکس"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1185,10 +1168,11 @@
     "+",
     "+"
    ],
-   "id": "0987328e01"
+   "id": "0987328e01",
+   "title_fa": "آمریکا تحریم‌های جدید ایران را صادر کرد - مذاکره‌کننده سابق آمریکا برای توافق هسته‌ای 2015 برجام"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·gold desks",
    "title": "Gold struggles below $3,800 as USD sticks to gains amid hawkish Fed, ahead of US CPI - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWkgxM1RwVnNTSl82WlFLVTFzVXo0RzdlcUhvVFdlUGFtVE5VVFVsZU1XMTRualFSVDZKUWdMV1NYTzhNcEJCa3Y3WEJleVRWemctMzUwZG1ZaWI5dkNMallZZHR3dERlbUtzRmtNU3pGQllWMWJpVlh1X3ZlblhSLUxmUDJoY3VRWUwxUWNXNDRNSzZIaUtRUHB6TkJQVWRjenhVLTc3Z19xUUs0RGRiLWdEVFFuM2VFbzRPTFFQeGNEdnNObDdKbm1RREc?oc=5",
    "time": "2026-12-10T08:51:33+00:00",
@@ -1348,6 +1332,24 @@
     "?"
    ],
    "id": "044067996a"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Business - Federal Reserve defies Trump with second rate hike - France 24",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekRyNGlqVmdCSkkzcDk5VkNLeUdxU0FUY2JqSWs2UV9rdEROMGd1RjFtWUZZMU1ZVVZBbUQ0Sm5sT2tPd2dmZjJJdlhIUGE1eWVkd3l3b3pXQXBlVkxJejRYbFhtRWIwUkRLWmlOOHk2VURNMGxubWZkRE9LVVN6MVdORUk?oc=5",
+   "time": "2026-12-09T21:50:39+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "575dc48a58"
   }
  ],
  "calendar": [
@@ -1635,13 +1637,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (46)",
+  "GoogleNews·banks": "ok (45)",
   "GoogleNews·geopolitics": "ok (35)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (86)",
+  "GoogleNews·trade": "ok (87)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (63)",
   "GoogleNews·فارسی": "ok (2)",
