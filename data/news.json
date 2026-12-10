@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:42:31.205378+00:00",
+ "updated": "2026-12-10T14:52:04.903805+00:00",
  "items": [
   {
    "src": "GoogleNews·gold",
@@ -25,10 +25,25 @@
    "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
   },
   {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Proposes Rule Granting Qualifying Custodial Deposits Relief From Brokered Deposit Restrictions - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWThrVGw5ZnV1cmRCQ1RqbjYwdXk3SjFTbGFqLWdmcVlhdmdXRDlYcV8tNThXN3pYU2Y3QTlPRVF3YUxYM1I2VDZ4UWRkQVQxTWFac3VEaEJ3Q3g1TGZETmF6M0tIUDF1RVV6RGM2NGNYWVBCLUJaV2ZSQzZmVldMeC1CYkJJODRMbF8tWExfVG84dVJEVXRCSjY5dnVVZWFjbGRwNWFQUURHbnFDN3FJOWdtLW82WTV5UkhGS1puTGdoemNScFVFNjNkVXY1YTRCQkVDX1g0S3N2UWVBdGUwa0U1YjdVRUFGaTYwaTR2MTh3OHBwdlZwVDN3cWdscVZq?oc=5",
+   "time": "2026-12-10T13:56:24+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "f63a1f2db8",
+   "title_fa": "FDIC قانون اعطای معافیت سپرده های نگهداری واجد شرایط را از محدودیت های سپرده واسطه ای پیشنهاد می کند"
+  },
+  {
    "src": "GoogleNews·oil",
-   "title": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWZMaWpsUTZWSmZsY1lja0VrMXNQVExaWXRDNGtsckt5MG1aeE9lUUM1X2FoOWdzX3ltSkhFbVRkUDVfZkhydXpubS12dmtJNHlNRndnakpQQno0VmdWUHJkWHlHWGUtYkxOdktjTWF5LXBoZC1mSG5fcjVZZVVPM0s0cGNXdC04UEZDaU81MDJLb1EwelU3bGY2MHh3UQ?oc=5",
-   "time": "2026-12-10T13:47:44+00:00",
+   "title": "Iran war risks fracturing Saudi-Russia oil pact: Bousso - Marine News Magazine",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0QzTHNwNThHSVhFSjdDYnJpWl9YNUVJUmhrZnhwbkdKRzFGNXFwT0hzNnEyTlNOWXJzc0FJc0FhWVg0TXBsb2xtSGRvWUVzSnVmYmpXSXZrNHlpdG1WU01kQXAwODEtb0VDSFdkblE4NkVZZmhXenloclE3WjNxN2J5Z3A0QXBuUWtpRHF1elFySmIyTlRQbEtYWmg3VW8?oc=5",
+   "time": "2026-12-10T13:08:20+00:00",
    "score": 7,
    "tags": [
     "ژئوپلیتیک",
@@ -42,8 +57,8 @@
     "?",
     "+"
    ],
-   "id": "e22cb836bf",
-   "title_fa": "چشم انداز: جنگ ایران خطر شکست پیمان نفتی عربستان و روسیه را دارد: بوسو"
+   "id": "c9ae90f48c",
+   "title_fa": "بوسو: جنگ ایران در خطر شکستن پیمان نفتی عربستان و روسیه است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -297,6 +312,21 @@
    ],
    "id": "efddbd689b",
    "title_fa": "فدرال رزرو نرخ های بهره را افزایش می دهد - حداقل 2 افزایش دیگر نرخ بهره احتمالا در سال آینده خواهد بود"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Inflation report will land a day after Fed hikes rates - ABC11 News",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHVRVlE4VjZubk50UXNsWlJjTzRLbG9kS1QxLXd1MEdEUVV2emoxWnNsSUNyLUVjUEtGVU9EVERONVNZTjJ1Rm1PWU55ZlJ0dFBSc3Y4M25YWGh4eUFYM3AzT1JOSFljNjRiREFLYUt6SndhTDhLbXJ4VUhtQVI2ZHgxbF9yc1U?oc=5",
+   "time": "2026-12-10T13:13:39+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "949911b402",
+   "title_fa": "گزارش تورم یک روز پس از افزایش نرخ بهره توسط فدرال رزرو منتشر خواهد شد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -626,9 +656,9 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates, hints at more hikes ahead - NBC Bay Area",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWcySkZZY3JodXhBTnFVRkstWnMtb2FCeGNfZjZ5ejh4a1lKb1UwYU8weWR0RGNoZkZTSW1FMlAzUWxKcmZ2NTZnZFBpR212NUNXbDdNQWlCLVdmTjYyMkNDdE11ZmdoRkVYRUthc1BRTy1fWXRycmw2aVNpVmVtUUVEaFJIeXhmeGc3NlFsb2ltemZ3UjZmZkpNT0RjNTBkS0I5X0FMLUxzcDQ?oc=5",
-   "time": "2026-12-10T00:41:58+00:00",
+   "title": "US Federal Reserve raises key interest rate by 0.25 points - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFdIQ2lIOXp0SHlzNnktYmpadU5hTnZ5QWpRR0RvNDh2UXJXcGFqak0yb2ViQzhkeEQ0Q3JHa3hGcGwzZnJWMmJWcnhCV2tTRXlsNnFMLU50M2ZrMmNGcVM5dmN3YTFZVXNCQ0hUTW5tSE5feFpEQllPdnZranlpMDRhUDNWRkctSjlTZERoMmtfUVhMRTdtU3Q5bw?oc=5",
+   "time": "2026-12-10T00:33:00+00:00",
    "score": 6,
    "tags": [
     "فدرال رزرو"
@@ -636,8 +666,8 @@
    "dirs": [
     "?"
    ],
-   "id": "67452390ab",
-   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد و به افزایش بیشتر در آینده اشاره می کند"
+   "id": "e64d441397",
+   "title_fa": "فدرال رزرو آمریکا نرخ بهره را 0.25 واحد افزایش داد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1051,25 +1081,6 @@
    "title_fa": "با وجود فشار ترامپ برای کاهش، فدرال رزرو نرخ بهره را یک چهارم افزایش داد"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran’s Army Navy Says Oil Tanker Caught Fire After Striking Mine East of Strait of Hormuz: who 6 outlets blamed - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN2tUVTRvaHk2Z3poS0NGbHBqSVgxUGFwd3ZqSmpqUDlINng0N0s0S3diOXF6T3Z4X2xxOTV0c2xkQmNUdXVmc0QyZHZiaU9FNy1sWjVNNDBPLXFjdDlKcjFWa29YZml4bEFVa3pTckNNY2xsbkNHQS1GV3JqUXhLUGxSUHNydlZYMF92R0hxZTVtUGZGaUhGMlR1bHMtRHVqOTRVSm9UOHNKMWtQZXdUQy1ycjhwcnBYQXF4ZmQ4UG4tcFhwMUhlZUtXOThTWDFQS2VuZVpaeHEzUmJDWnpReEppcGI4RmdoVEE?oc=5",
-   "time": "2026-12-09T17:57:07+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "62ff0524a9",
-   "title_fa": "نیروی دریایی ارتش ایران می گوید نفتکش پس از اصابت مین در شرق تنگه هرمز آتش گرفته است: 6 نفتکش مقصر آن هستند."
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London - gCaptain",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckJEdjk2Y0xpMVd3bVBGa2p1ZUFrQ0tTYzJydTJsUmtjS3MtUV9vSXdsSkl2UjZtZjlRMkFPdGhuNFB1MzNWWTRVQmFyb014akdyVHhLSGlPWlVhSFBieTN4MDBPSGZZT3hvdDNDZDFNR0p0T0NzeVBHS1o1dmJPeU0zWk9iNGQ1d203TUdMNWwtcWVORnFrREZYcmFyNWs4MXQ1Yl8tbw?oc=5",
@@ -1127,6 +1138,25 @@
    "title_fa": "دونالد ترامپ به تازگی هشداری در مورد اقتصاد دریافت کرد: درآمد تعرفه ای او بیش از یک سوم کاهش یافت زیرا کسری بودجه همچنان در حال رشد بود."
   },
   {
+   "src": "GoogleNews·gold desks",
+   "title": "Gold remains under pressure as US CPI data backs Fed’s hawkish stance - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWh4eTJKb3l0c0Jzem1VT2N0SDN6NDRybUNCQkZ2NzBJTk1TUGZGNDl0M0ZxcmZWOGQ1aGlyekJVMjNYQnd1em9jVG5DZWpOZ1dmN0sxLVd1WjNuYVVabzJpU1dyTGtjQ0RoUi00b0ViUHNuN3NSeE9PMFhKS2lleFI3ck05UWRfcTBzUXRFVlF3ZW9oRENPaktJeHJ5VlFENU1NWXpVM0pUZw?oc=5",
+   "time": "2026-12-10T14:14:53+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "f663d6ff97",
+   "title_fa": "طلا همچنان تحت فشار است زیرا داده های CPI ایالات متحده از موضع جنگ طلبانه فدرال رزرو حمایت می کند"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "FBI director Kash Patel bought a leveraged chip fund on Trump's tariff-pause day - Quartz",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCLUltMVgxdjdqTnJzWGlEbU8xRkdrNmI1dVg4RlhDOWxJTW5KZlpka2JOODJ6djNUVEJSVjlfWnJtdVBXc3F6QVFMMHdaTVIxNkU2bHBPWnRiZHJaZEMyaTlJNUJQR1BZQlhIbU1GNVVmeUQwblVfSA?oc=5",
@@ -1161,8 +1191,7 @@
     "+",
     "?"
    ],
-   "id": "62dc029d30",
-   "title_fa": "کش پاتل در توقف تعرفه ترامپ پول نقد کرد"
+   "id": "62dc029d30"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1180,8 +1209,7 @@
     "?",
     "?"
    ],
-   "id": "bcdcf3bf59",
-   "title_fa": "فدرال رزرو با افزایش نرخ بهره ترامپ را به چالش می کشد و سیگنال های افزایش بیشتر را نشان می دهد"
+   "id": "bcdcf3bf59"
   },
   {
    "src": "GoogleNews·oil",
@@ -1218,24 +1246,6 @@
     "?"
    ],
    "id": "37fa35ef79"
-  },
-  {
-   "src": "GoogleNews·central banks",
-   "title": "Kofi Bentil slams government over secret Gold-for-Oil talks with sanctioned Russian firm A7 - GhanaWeb",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQczF5OE02d1hCdG5ZdW1KZ0llNnd0QjdaRm5XaFpXdElyaXJrNXdrVzhyTFVUWlBEUG5MY0JuYllmc0xManVLUlBfeFE4dzJELVlSZjRscWtKSTNEMjdSS0pTNGRXekhKQkNRYXNkWUQ2dGxrNTFSYUt1emVJenBkUVBQRGNlaXNGRTFnOWsyNV9MQmtRUzlrSnlxNjlhSGMxRVBTcUozdU9wY1ZibUJ6R3NIbVJNMkZYeHJwcXZXcGJ6bXVpamNzZkc2NGtTU3U4Y0VzbXI3NWlGVkQ3cHQtUg?oc=5",
-   "time": "2026-12-10T08:28:49+00:00",
-   "score": 5,
-   "tags": [
-    "تحریم",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "763f23a309"
   },
   {
    "src": "GoogleNews·central banks",
@@ -1344,24 +1354,6 @@
     "?"
    ],
    "id": "d2c70b4483"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold rebounds above $3,800 despite Fed rate hike, US CPI inflation data in focus - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1NGc2tfeF9aeFdkNDRUUXkxUk1rc3Rwc29PeURoU2hobGdldnFVMHEyX3hlOXVSd0Q1UUJVa0ZzVmZIWGpRa3hDR1ZlY3VqYVlxMXk5M2JXU1U2ZWExMVNKMzQ5T2FnRmZOYTN5LXdYdTA5My1wU0dqTTlVYXZLMmM1Mlp4X0RBand4WVhVNDZiMklFSVhUbldkZTR3S3pVMVMtdk0wenppdU1LSUpLcDEzVzFtaTk3WkVWZXpR?oc=5",
-   "time": "2026-12-09T23:22:56+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "251ae02f90"
   }
  ],
  "calendar": [
@@ -1649,15 +1641,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (33)",
+  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·geopolitics": "ok (34)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (94)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (66)",
+  "GoogleNews·dollar": "ok (65)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
