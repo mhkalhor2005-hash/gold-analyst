@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-10T11:34:18.864022+00:00",
+ "updated": "2026-12-10T11:43:47.464437+00:00",
  "items": [
+  {
+   "src": "GoogleNews·gold",
+   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
+   "time": "2026-12-10T01:39:50+00:00",
+   "score": 9,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "9368c8dfbc",
+   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
+  },
   {
    "src": "GoogleNews·banks",
    "title": "FDIC Set to Review Final Stablecoin Regulations for US Banks Under the GENIUS Act Today - CoinGape",
@@ -165,6 +188,23 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "time": "2026-12-10T10:43:08+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "874bc1092a",
+   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد و شاهد افزایش بیشتر در آینده است. وارش می گوید تورم خیلی بالاست"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "Federal Reserve raises key interest rate by a quarter point, signals more hikes to come in 2027 - WKYC",
    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPQl93ME15eWUxdkJVZ1F4Yl90djl4Z3JRZlNxWnI0NE5HME5LOWZuRDQ3S0lfWjFRYW5FU2gzTTYxQk9JRjNqMUZPSFY2bVY4azV2QTJvOVpVTzV6Z2s1YUpmXy1FdUYtLTFqbzk4M1owcDVvYlRmYTZqd1c0M3pSWHpFeUVKQ1dDODdLVDZaVV9ocVRwcHc2Y3pqUm1ESjFZZEdTT0RXVER6WlM2X2NJZ1c2X2NQVUtERzd3b2h5N1o0YUo2WjhQdmZuRk9TUGRvVW95Z28zRFc0UUlnVFZwRFA4OC1pU0VuQklWRkxLc0RwNVNJaDRZZ1ZGLS15aVBnbjlFSzktcUhWeVBKOWNyTXNlNGtLaGFiQWszcEtB?oc=5",
    "time": "2026-12-10T10:35:00+00:00",
@@ -211,6 +251,42 @@
    ],
    "id": "495c29a44e",
    "title_fa": "AI Optimist Warsh وزنه‌ای متضاد در برابر نقاط Hawkish است"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "Fed raises rates by 25 bps, signals more hikes: Should gold ETF investors brace for lower returns in 2027? Experts views - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOV2QzcHYxQzBaSUIyNnNrZEd5S2FweDNCSzZ5elhUY08tUnBSdXNNUkVYay00VWR5c0pZbGxobE9fOTg4QjNHSWxLcTI3aVBaNXZpUlZJOHVXbjlnWXVQNXh3cUtCdURlb0lWeVhsRFc4VElzZEsyQkhfS09COXFzbGF6cy03X19WeXd3SVptc1JpWFhkbE9rZi1LbWdiQ3k3WXhhc2JVUi1hWVEyTUhrNXc2UFVENVU1T0QwR3otVGZaQ1VkalZKM0VYLWZ4WUYyRkR0b216aVhyTVBsaDEybXdqRU40UVBVMFNGU2hkQWEyV2g3U0gteHlEQUZzWTdIQUJMeUEwbzQydUR5VHQ1OGg0b210dkx30gGYAkFVX3lxTE5XZDNwdjFDMFpJQjI2c2tkR3lLYXB4M0JLNnl6WFRjTy1ScFJ1c01SRVhrLTRVZHlzSllsbGhsT185ODhCM0dJbEtxMjdpUFo1dmlSVkk4dVduOWdZdVA1eHdxS0J1RGVvSVZ5WGxEVzhUSXNkSzJCSF9LT0I5cXNsYXpzLTdfX1Z5d3dJWm1zUmlYWGRsT2tmLUttZ2JDeTdZeGFzYlVSLWFZUTJNSGs1dzZQVUQ1VTVPRDBHei1UZlpDVWRqVkozRVgtZnhZRjJGRHRvbXppWHJNUGxoMTJtd2pFTjRRUFUwU0ZTaGRBYTJXaDdTSC14eURBRnNZN0hBQkx5QTBvNDJ1RHlUdDU4aDRvbXR2THc?oc=5",
+   "time": "2026-12-10T09:27:39+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "طلا",
+    "صندوق‌های طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "3b2d3c7710",
+   "title_fa": "فدرال رزرو نرخ بهره را 25 واحد در ثانیه افزایش می دهد، سیگنال افزایش بیشتر می دهد: آیا سرمایه گذاران ETF طلا باید برای بازده کمتر در سال 2027 آماده شوند؟ نظرات کارشناسان"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Morning Brief: Fed Debrief; Focus on U.S. CPI; BoC Raises Rates While SNB Remains on Hold - www.christophe-barraud.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcV9LV3NXRnFfM2NadTZvSGU1M3AxbVBhTUlEN0ItUXBwNFkxU3Q4eklMb095VmlJQm1ZenR3U1ljeDh5YnRObXotYVItbkwybFhMV2FxSUF1LTJVdi1lVTF5anA2MFp4TU5laWx3NWdWTUtFcU1neHpQZDg0WWtpRW9oeFBRUGhMclc0bnhYQ18wS0hZdEsyUGR0MDNDUm5TSHl5T0h1cGlucVllRXI2QXRfUmpwSVR1QU9JaWFB?oc=5",
+   "time": "2026-12-10T09:15:05+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "c8c7693d26",
+   "title_fa": "خلاصه صبح: Fed Debrief; تمرکز بر CPI ایالات متحده؛ BoC نرخ ها را افزایش می دهد در حالی که SNB معلق مانده است - www.christophe-barraud.com"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -294,23 +370,6 @@
    ],
    "id": "f656ef3f5d",
    "title_fa": "چرا فدرال رزرو با ترامپ مخالفت کرد و دوباره نرخ ها را افزایش داد؟"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-   "time": "2026-12-10T05:19:07+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "-",
-    "+"
-   ],
-   "id": "874bc1092a",
-   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد و شاهد افزایش بیشتر در آینده است. وارش می گوید تورم خیلی بالاست"
   },
   {
    "src": "GoogleNews·trade",
@@ -507,7 +566,7 @@
    "title_fa": "فدرال رزرو در نشست دسامبر نرخ بهره را 25 واحد افزایش می دهد، دو یا چند افزایش را در سال 2027 پیش بینی می کند. وارش می گوید \"ما در مسیر درستی هستیم\""
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·dollar",
    "title": "VIEW Fed unanimously raises rates; Treasury yields pull back - Reuters",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
    "time": "2026-12-09T22:21:45+00:00",
@@ -822,6 +881,23 @@
    "title_fa": "پس از اینکه فدرال رزرو نرخ بهره را افزایش داد، بازدهی خزانه داری متفاوت شد"
   },
   {
+   "src": "GoogleNews·dollar",
+   "title": "Fed unanimously raises rates; Treasury yields pull back - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2F4NVR1d0VTakZoRG42NnNWZGc5NzV4end6TmhyVjItaXBTZkZySEQ4cV93QUpmOVQ4V0dTSUVyLU9KUXlCa25TeEh1My1aaTlhV1dXUUNfRDdPNndtUWpCVUVlRG9TLTB0ZzVJX213ZTZBMTE2LTZaUXFTd0lJOUNwcnNMR3A2VDJoR0FFNmtFdEVZZmpPcnEzMWdjYVZJNC1nM2pINHpfXzRta2c?oc=5",
+   "time": "2026-12-09T19:26:36+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "بازده اوراق"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "e75fb1d925",
+   "title_fa": "فدرال رزرو به اتفاق آرا نرخ بهره را افزایش داد. بازدهی خزانه داری عقب می نشیند"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "US Federal Reserve Raises Interest Rates Despite Trump Pressure - NDTV",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM01IRlFGTjhwMlZaT3ZNMGNQT0RSWXZKcjc0RFFfVzZlZzRUN1hycy1mTlRzZTYtSXpvRVFIZVNTejdZRlk5Vkk0bXN4dlpibjlqSVpxRDE5UzY3aEU1RU9BRzV5aVM3TnhlcllBSm9hUEotd215SzFVb211cUpKZGNWeWhySkhGNGk0VzFvOUcwU1BDRzFucmhPR09hYXVrVHlMZmQxb9IBrwFBVV95cUxNSDQydWt2cjNOdWdWZ1V1MWQ3WnZSeWQtSnZEZ3NESzEwVmwwU1dPUHdBVDNTSHJERTJnS0JZT0otQjNqeVQtLTBGanpaZGNiRDVveEVGLVhYU2FLTy1BT3NCSGI3R0RtZF9KTWJSUHZoYi1vdFNwakNxRlliUmFFeFdEQ2gzSEtXNWlFV0ZodXlLME5sc2pTREo0U2xrT3VEUVNWMFdMT1VoMEdVeDdJ?oc=5",
@@ -837,21 +913,6 @@
    ],
    "id": "57bc596e5a",
    "title_fa": "با وجود فشار ترامپ، فدرال رزرو آمریکا نرخ بهره را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "US DOLLAR INDEX EXTENDS GAINS AFTER FED RAISES INTEREST RATES, LAST UP 0.1% TO 104.83 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFFkaHhoZUFDdTFFZlZIRFZFOWJOR1NCWkRUSmptSzZ2Q2dPN3VVTHJDQnpTYm0tc3Y2YktBbzgzTUx2Tnlva0xOY2Z0RjRXbklvbTF1NEpkaTJzWXlkVDViVTlYUEdYN2FiQTFqN0dYSGRuSEQ2c196UWtHMU16QktVZmJKbFRULVhPNTFtc3VDMmlZZFVodGRRdmpldzM5Y1hybElsV3FpZw?oc=5",
-   "time": "2026-12-09T19:15:06+00:00",
-   "score": 6,
-   "tags": [
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-"
-   ],
-   "id": "cc30e40125",
-   "title_fa": "رشد شاخص دلار آمریکا پس از افزایش نرخ بهره توسط فدرال رزرو آمریکا با 0.1% افزایش به 104.83 رسید."
   },
   {
    "src": "GoogleNews·Fed",
@@ -1130,8 +1191,7 @@
     "+",
     "-"
    ],
-   "id": "9a6894e428",
-   "title_fa": "با کاهش قیمت نفت خام به زیر 90 دلار در بحبوحه جنگ ایران، قیمت گازوئیل دوباره سقوط کرد"
+   "id": "9a6894e428"
   },
   {
    "src": "GoogleNews·oil",
@@ -1149,8 +1209,7 @@
     "+",
     "?"
    ],
-   "id": "d741c5d2ec",
-   "title_fa": "قیمت نفت حتی در شرایطی که محموله های خلیج فارس با حملات مواجه می شوند، ثابت است"
+   "id": "d741c5d2ec"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1168,8 +1227,7 @@
     "+",
     "+"
    ],
-   "id": "0987328e01",
-   "title_fa": "آمریکا تحریم‌های جدید ایران را صادر کرد - مذاکره‌کننده سابق آمریکا برای توافق هسته‌ای 2015 برجام"
+   "id": "0987328e01"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1296,60 +1354,6 @@
     "?"
    ],
    "id": "d2c70b4483"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold rebounds above $3,800 despite Fed rate hike, US CPI inflation data in focus - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1NGc2tfeF9aeFdkNDRUUXkxUk1rc3Rwc29PeURoU2hobGdldnFVMHEyX3hlOXVSd0Q1UUJVa0ZzVmZIWGpRa3hDR1ZlY3VqYVlxMXk5M2JXU1U2ZWExMVNKMzQ5T2FnRmZOYTN5LXdYdTA5My1wU0dqTTlVYXZLMmM1Mlp4X0RBand4WVhVNDZiMklFSVhUbldkZTR3S3pVMVMtdk0wenppdU1LSUpLcDEzVzFtaTk3WkVWZXpR?oc=5",
-   "time": "2026-12-09T23:22:56+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "251ae02f90"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "FBI Director Kash Patel Bought Chip Fund Before Trump's Tariff Pause Jumped 55% - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa09acHBMU3RWMExYb0JWaEpMQnRNOXNDYjJOelVTdkQ4eDNYSDA3LTc2WGluQzFPNkpZdkQzNTJFZzJEQ0txZy1UZGJWbmtyYzkxYldKdUtSTFNPdXFXSUo4OFBCdkdqWkdYOGROZjlnR3NxcHN4NEpvcms0YjBIT0xXVEVuTEJTZngxTW51RQ?oc=5",
-   "time": "2026-12-09T22:59:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "044067996a"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Business - Federal Reserve defies Trump with second rate hike - France 24",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekRyNGlqVmdCSkkzcDk5VkNLeUdxU0FUY2JqSWs2UV9rdEROMGd1RjFtWUZZMU1ZVVZBbUQ0Sm5sT2tPd2dmZjJJdlhIUGE1eWVkd3l3b3pXQXBlVkxJejRYbFhtRWIwUkRLWmlOOHk2VURNMGxubWZkRE9LVVN6MVdORUk?oc=5",
-   "time": "2026-12-09T21:50:39+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "575dc48a58"
   }
  ],
  "calendar": [
@@ -1637,15 +1641,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (45)",
+  "GoogleNews·banks": "ok (44)",
   "GoogleNews·geopolitics": "ok (35)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (87)",
+  "GoogleNews·trade": "ok (86)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (63)",
+  "GoogleNews·dollar": "ok (61)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
