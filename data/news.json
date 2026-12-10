@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:11:38.454671+00:00",
+ "updated": "2026-12-10T04:20:56.576515+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -119,27 +119,6 @@
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
   },
   {
-   "src": "GoogleNews·central banks",
-   "title": "Gold, Silver Prices Today: Bullion Extends Recovery Ahead Of Fed Decision. Will Warsh's Guidance Trigger A Fresh Rally Or Selloff? - شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LbndLMk8zMGhablNXbGVmZ2dHcy1GczF6MEZ0QzNGYlNXMHdVTjVwM05iTEYzbE1xQWptWW4wWGZ1UVRTN1g4RnZMS3N3ZlV5eTVV?oc=5",
-   "time": "2026-12-09T04:27:46+00:00",
-   "score": 7,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک",
-    "طلا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "bd03d8b8a6",
-   "title_fa": "قیمت طلا و نقره امروز: رشد شمش قبل از تصمیم فدرال رزرو افزایش یافت. آیا راهنمایی وارش باعث یک رالی تازه می شود یا سلوف؟"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "Federal Reserve raises interest rates again - THV11",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFhUaGtMUkVEcmhULVBuS1BpdnBKQ2VDTEtFOVFvSDVDOHdRMm10dEp6T1ZYUzFHMF93UTdJRU5PRG5rc2MyVkUtQWp3b0FTWGU3YkFGWjVpZ05QUU81VjZRYnBYZ3dZZ0E5UTB6M3FMdEdLY0tGMi00SGNteWNnQ0RfbXg2RlRkRVFSQ195VGZhOFpPdEFBYklScEZlbTZBM0ZlMGdya1l6T1NQUEJDeE8tQ0l6WDBoeWIwNVY3clZIbHc?oc=5",
@@ -153,6 +132,23 @@
    ],
    "id": "67d2f8e156",
    "title_fa": "فدرال رزرو دوباره نرخ بهره را افزایش داد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed raises rates again, defying Trump’s demand for a cut - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5",
+   "time": "2026-12-10T04:02:07+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "11d7101cd2",
+   "title_fa": "فدرال رزرو مجدداً نرخ بهره را افزایش داد و درخواست ترامپ برای کاهش را به چالش کشید"
   },
   {
    "src": "GoogleNews·US data",
@@ -190,23 +186,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Fed raises rates again, defying Trump’s demand for a cut - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5",
-   "time": "2026-12-10T02:44:08+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "11d7101cd2",
-   "title_fa": "فدرال رزرو مجدداً نرخ بهره را افزایش داد و درخواست ترامپ برای کاهش را به چالش کشید"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
    "time": "2026-12-10T02:33:00+00:00",
@@ -236,21 +215,6 @@
    ],
    "id": "874bc1092a",
    "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد و شاهد افزایش بیشتر در آینده است. وارش می گوید تورم خیلی بالاست"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates - KUAF Public Radio",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbWt0STBKVVAyLVA5Q1R2LXlaVFN0WUROREFPeW9PYnhZS2xCSjcwNEhHQXkyUWZkRkMtVEFPOGMtUkxaVkhyRmtIWlhQQjlBd1NuYlNncC1rOGs3T2pPVzZ4TmZwd1pGYVNROWREOFZIZEpMY2NEbg?oc=5",
-   "time": "2026-12-10T02:25:15+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "4bfe9bc7c4",
-   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -319,7 +283,7 @@
   {
    "src": "GoogleNews·Fed",
    "title": "Federal Reserve raises interest rates from 4% to 4.25% - FOX 35 Orlando",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XYXBrSmFlTUk3WWhjYVZ1akRnd0JPWmdXeEJjcVNmWDRRdmE4UWs3VEJVSm5xT3FqNUpaTmxnam5USVI4WTNqY01JXzluYllUTG5SSlVJSEN4V3VBZTVaMzRucGJFSzVueHlz0gFrQVVfeXFMTldhcGtKYWVNSTdZaGNhVnVqRGd3Qk9aZ1d4QmNxU2ZYNFF2YThRazdUQlVKbnFPcWo1SlpObGdqblRJUjhZM2pjTUlfOW5iWVRMblJKVUlIQ3hXdUFlNVozNG5wYkVLNW54eXM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WWUEwdXNEYkxjbnN3d0piaEllSEtSMmVvRXNYWklFUDN2SER1RkhVZjRCNmhyX1ZBQ2N3QXZOOHZ3WGFVcThzeElDRHR6cFU2RVF2YzA2N2Q1OEc4c3Fza2c3a3pyUQ?oc=5",
    "time": "2026-12-10T01:13:34+00:00",
    "score": 6,
    "tags": [
@@ -652,6 +616,21 @@
    "title_fa": "فدرال رزرو با پیش بینی افزایش بیشتر در سال 2027 نرخ بهره را دوباره افزایش داد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "The Federal Reserve raised interest rates by a quarter percent. What it means for you - FOX 32 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10Z3U1Z1VJT0tUWFA2bjhGNm4zMDF0RzQwd2hFM3VkTzUwblk2NHdFUVd5N2I4MFlwalp6dXZMUnRiZ3YxX2NqUUtsQVdkejZfT1c0M2RMM1RFMndyMGZHbkRlOTZBQdIBa0FVX3lxTE5MdVpib04wdlZieFo0MHU3WnMzTkVQd1VxVzhIaDdiTjduNmtPNlpUZzUwazUzV0JmZVppWG0zdjRPTkF2MHhCLVczemhjTDJMYk5NRW93TUR3U2NCTFZKV2JGME42Z2wyVkU0?oc=5",
+   "time": "2026-12-09T21:59:51+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "c429ab7930",
+   "title_fa": "فدرال رزرو نرخ بهره را یک چهارم درصد افزایش داد. چه معنایی برای شما دارد"
+  },
+  {
    "src": "GoogleNews·dollar",
    "title": "US stocks and Treasury yields fall after Fed raises rates to 4.25% — and warns more hikes are ahead in 2027 - MoneyWise.com",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnJpcHlWV1RUNF8tRjgzVm04Q0N6OEpEU1R5TlpwRGhLZ2hubnlXZHJSaXJjUE5LQjloYnZBRXVvc0FJOWpjWGtWb1oxSzFQLWlXVW5RelhTNTdjMlVGbDNXeThOMUtXZ05pckhyTkFOSUtubVF3SktwVUFybWRhYmJn?oc=5",
@@ -669,6 +648,21 @@
    ],
    "id": "dbc66445d7",
    "title_fa": "بازده سهام و خزانه داری ایالات متحده پس از افزایش نرخ بهره توسط فدرال رزرو به 4.25٪ کاهش می یابد - و هشدار می دهد که افزایش بیشتری در سال 2027 وجود دارد."
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve raises interest rates to fight inflation - WHAS11",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcFFaeVpOU2VYX1JGMXo4eDgxelVmT0JOWVN1YUVaUWZOclM3QkZNQlUxYXZiZFNSci1kUnRnSmM5NExxOGV2MlFpN1dxeC1FYkdqQmJFQkctU3NVVUNzQ28wUW9MVFk1TkJCdVMxNW9RcXhYWXBYVjVFaERMNGxOXzRfSmFYWjZ1UTlTY1V1ZXB1cDNyNTIzM21hanBfM2pWN3hCNWI0MVZlYWl2MGh6aWhCWEREU3FzOXpKTzhMX2tjM0txNXgtZ2l4RFdRTUZESktBMVpUbEhjamhm?oc=5",
+   "time": "2026-12-09T21:16:00+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "dbe3b7455f",
+   "title_fa": "فدرال رزرو برای مبارزه با تورم نرخ بهره را افزایش می دهد"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1265,22 +1259,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Fresh Tanker Attacks Threaten LNG Supply Recovery Through Strait of Hormuz - Natural Gas Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUlMc1p6TU42UEtiSGJuNUpUZEpyTTlLNnJ4clJqWFVLSzFzOGFNZ0hpU3Y3dDRxdktRbkZETmM4c241V2M4NjFmMHBFbDVKWVRXYVgxTzdROUlnbGwzLWU1SnpwbGVmN2F4UElYMF9pVkQyMzd5U1lZWUU3Y0N1ZnpZeEk5ZmFFZlhwSzFPUmxfdmhxZTVsZXNFMUMzT1lpUVJkZS1Gb0JpZ182?oc=5",
-   "time": "2026-12-09T14:02:05+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "88db9eac66"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSnpBN0l6S0RRTTFaTjQwNmFNUnlBSHZxM295YmExR3ItM255SnJQb2UyZUdITFBqX2stZXo0a3E0emdMSVIwUHNHd0VfRm00allCQ0Nud2xMR0J2d3hxZlAwTGZMY21reWlxOTBFQ2lBU283clBicXJkSHlLOGdOSmtKSThROW00dFJYSnlkVW5zV0FfdnZOZnpKYkp6Q0VTajNOYzFEZUFWaXp1ZWNGR3pjN2w1c2s?oc=5",
    "time": "2026-12-09T13:53:30+00:00",
@@ -1314,6 +1292,24 @@
     "-"
    ],
    "id": "9a6894e428"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices steady even as Persian Gulf shipments face attacks - Transport Topics",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yVE1VQUhGMnBmcWxIQU1kQ2J4Tl9PZ0NlTS1pRkc1ZVVFMFl2anhseW9wSXNZaHE1TEluaFRxWmo2V3VRR2gzb3U1T1VyWEUxNk1uM2lDMzU4cDFQTTFtYzZESTZuWTB0RGVDWA?oc=5",
+   "time": "2026-12-09T13:20:27+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "d741c5d2ec"
   }
  ],
  "calendar": [
@@ -1602,7 +1598,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (44)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
