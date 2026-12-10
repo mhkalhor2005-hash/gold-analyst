@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:14:25.661832+00:00",
+ "updated": "2026-12-10T14:24:01.330139+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -66,27 +66,6 @@
    ],
    "id": "7cae3432dc",
    "title_fa": "اولین شهروندان (NASDAQ:FCNCA) با FDIC در مورد United Fidelity چه موافقت کردند؟"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "The Fed struck a hawkish tone, yet long-term Treasury yields fell on the day. The November CPI data is even more critical than the Fed's decision! - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmU2YUJ1ZnRleGd2M29OSU9Nck5vOXBMZ3pyQ3BBR2g5dEVGRFJRV3daa0hBRWlUMHcyLVdKTjhWcnFXWTlzY29tZUdtU0t3RlhnTGQ3WVVjcU5GVTVqRUFOSGpRVnZGUHA3cjZmaWFHYlBCS3QtODZFdFpWaXNnMlR5c1V6LVJaY1R5cURpNW9qUzdQcVUwVFRNcVFUeERzY2VoTTVDZzY4eTZiOURCRQ?oc=5",
-   "time": "2026-12-10T04:57:47+00:00",
-   "score": 7,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "479c3442a6",
-   "title_fa": "فدرال رزرو لحن جنگ طلبانه داشت، اما بازدهی بلندمدت خزانه داری در آن روز کاهش یافت. داده های CPI نوامبر حتی از تصمیم فدرال رزرو مهم تر است!"
   },
   {
    "src": "GoogleNews·banks",
@@ -168,6 +147,23 @@
    ],
    "id": "f8039430e6",
    "title_fa": "مرسی ایکه از از دست دادن 121 میلیون N دو سال پس از فروپاشی بانک هریتیج ابراز تاسف می کند"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "November CPI falls 0.1% a day after Warsh's hike, but core inflation still backs the Fed - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOHYzS3dtVFk1NXZqdm1qQUVXTXJoenBfdlY0RjhSTmhFQ29uakdUNEczcHRoUExqaWV0QnJnUklBbWlvYk5jN0xGcEtna05jN1VwMGZZTDBWYUhDSzkweVJFQi1aSnFYSThHRWlNNHFQaVlCejRUdzlxWFNPLTVnbDFLUXAtcEVKU2JUZFlvNF9rbnYtd2ZhWHJpNjJEMmJudER5TkdQdjQ5QWphaUNpaHFB?oc=5",
+   "time": "2026-12-10T14:11:48+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "5d2fe4bcaf",
+   "title_fa": "CPI نوامبر یک روز پس از افزایش وارش 0.1 درصد کاهش یافت، اما تورم اصلی همچنان از فدرال رزرو حمایت می کند."
   },
   {
    "src": "GoogleNews·US data",
@@ -299,7 +295,7 @@
    "src": "GoogleNews·Fed",
    "title": "US Federal Reserve raises key interest rate in response to inflation - The Brussels Times",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQektJZWRsYUdZSG90dnBOaGdncmx0SXBGWVRnR0FJaFNDUnhqLVJHY0Uwc2JvcFFrZkRZeUt5bnljY1JPZC1WaC0tVjdxa3drT2FMd1ZfX0RaWGs0NmlOd081TWNNbENKUkJxWWRaQ1ZtLXRpUlBGMkZkd2ZBLTVfaVBObG1pYnRsNktyVlc5cFc5bTdDMWFfNEZ0a3lrSFFWX0VoeUV3bzRKUQ?oc=5",
-   "time": "2026-12-10T10:30:00+00:00",
+   "time": "2026-12-10T10:32:04+00:00",
    "score": 6,
    "tags": [
     "فدرال رزرو"
@@ -513,21 +509,6 @@
    "title_fa": "فدرال رزرو مجدداً نرخ بهره را افزایش داد و درخواست ترامپ برای کاهش را به چالش کشید"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates - KUAF Public Radio",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbWt0STBKVVAyLVA5Q1R2LXlaVFN0WUROREFPeW9PYnhZS2xCSjcwNEhHQXkyUWZkRkMtVEFPOGMtUkxaVkhyRmtIWlhQQjlBd1NuYlNncC1rOGs3T2pPVzZ4TmZwd1pGYVNROWREOFZIZEpMY2NEbg?oc=5",
-   "time": "2026-12-10T02:25:15+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "4bfe9bc7c4",
-   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "US urges shipowners to increase oil shipments through Strait of Hormuz - FT - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ITmpTTWlQdVBMNkU4RmMxUW42YTUyUDlxWUhTVGx0WVBHNUFKMkoxb3VXV1RzVktOX3pqX1NwVUJkNVV5SVItZWJHUnVUaW4zN3c?oc=5",
@@ -639,6 +620,21 @@
    ],
    "id": "ebdbe1a803",
    "title_fa": "VIEW فدرال رزرو به اتفاق آرا نرخ ها را افزایش می دهد. بازدهی خزانه داری عقب می نشیند"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "The Federal Reserve Raises Interest Rates Again, With More Hikes Expected in 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnZzbDVlaGtYTHItYTRERHJNX0JKOHF1Ymwtbm5TamRlRFh1VDJJbFFQWERsOFhhalJfb1JvdHJGVy1NNXpqbzFtNW5PN0VTSnc4TmZDNmhYRkNIUDZOaWlzMjJuOFBPcXJJZnkyQm55MzlYdkd1OHFvemRRdG1kcnNGVkU1bnpsZkhyX21Zay1Pb1pQc0JXVS01T0J5bG9NeWxpd2R5SVdFbnNJd1VqT2hsMW9MN1ZBR0lkT2gxbUc?oc=5",
+   "time": "2026-12-09T22:07:01+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "937a21f2f9",
+   "title_fa": "فدرال رزرو با پیش بینی افزایش بیشتر در سال 2027 نرخ بهره را دوباره افزایش داد"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1047,23 +1043,6 @@
    "title_fa": "دونالد ترامپ به تازگی هشداری در مورد اقتصاد دریافت کرد: درآمد تعرفه ای او بیش از یک سوم کاهش یافت زیرا کسری بودجه همچنان در حال رشد بود."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates despite Trump demand for cuts - upi",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTENZRW80dU5YMkFsN2VqVWx1Nm1CTXl2WTVQSGdtVUYzWEU2Wm9tWWs4cGtfc1RZZDVBS3k2ZVRPTkJ0YlVJOUlsQXdKZC1QOVlGOC1iM0RMdWIzaUxGWUFValdDT0M5TjJ5NEFpRXpQU0tjYVFYSHZnZXFvTUlnRGJCNVdaUnQ5azZvdDlXTGFFRXFhVlpLYjBWdG8wc2l6V25hSDNRaHZrUDlIeTlB0gG0AUFVX3lxTE5QdFQyelk0Z3lBTDU2MFIzenJCSkVVTFJnNnZUakR0NnMzSVVNcGctdjg0bGN4NjlCakp5YlRpWUtlUDlFUXlMTDJlYVNYS3h5SFZxRUFBWGxVbHRLMzFsWk9xdUhCUTQtdVVBRWhPTFZWT1VYNHBzbno5QzV6amFVRnhMN19tQjFOd2FfalZxZkk2UzRvekJtQUN5TmJMRV8zYUpBSzF2Q25fanlFeW5WYlJaWg?oc=5",
-   "time": "2026-12-09T15:19:56+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "e6f47f0a91",
-   "title_fa": "با وجود درخواست ترامپ برای کاهش، فدرال رزرو نرخ بهره را افزایش داد"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "FBI director Kash Patel bought a leveraged chip fund on Trump's tariff-pause day - Quartz",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCLUltMVgxdjdqTnJzWGlEbU8xRkdrNmI1dVg4RlhDOWxJTW5KZlpka2JOODJ6djNUVEJSVjlfWnJtdVBXc3F6QVFMMHdaTVIxNkU2bHBPWnRiZHJaZEMyaTlJNUJQR1BZQlhIbU1GNVVmeUQwblVfSA?oc=5",
@@ -1193,7 +1172,8 @@
     "?",
     "?"
    ],
-   "id": "b471299f54"
+   "id": "b471299f54",
+   "title_fa": "با جذب سرمایه گذاران از شیفت هاوکی فدرال رزرو، بازده خزانه داری آمریکا بالاتر می رود"
   },
   {
    "src": "GoogleNews·gold",
@@ -1356,6 +1336,22 @@
     "?"
    ],
    "id": "a34d2df4a1"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil rises as tanker attack worries offset supply pressure",
+   "link": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025",
+   "time": "2026-12-10T14:13:06+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "1b509b2d4b"
   }
  ],
  "calendar": [
@@ -1644,12 +1640,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (33)",
+  "GoogleNews·geopolitics": "ok (34)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (95)",
+  "GoogleNews·trade": "ok (96)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (63)",
   "GoogleNews·فارسی": "ok (2)",
