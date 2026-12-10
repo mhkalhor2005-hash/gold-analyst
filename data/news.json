@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-10T14:24:01.330139+00:00",
+ "updated": "2026-12-10T14:33:29.333491+00:00",
  "items": [
+  {
+   "src": "GoogleNews·gold",
+   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
+   "time": "2026-12-10T01:39:50+00:00",
+   "score": 9,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "9368c8dfbc",
+   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
+  },
   {
    "src": "GoogleNews·oil",
    "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
@@ -292,7 +315,7 @@
    "title_fa": "فدرال رزرو نرخ بهره کلیدی را یک چهارم افزایش می‌دهد و نشان می‌دهد که در سال 2027 افزایش بیشتری خواهد داشت."
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·US data",
    "title": "US Federal Reserve raises key interest rate in response to inflation - The Brussels Times",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQektJZWRsYUdZSG90dnBOaGdncmx0SXBGWVRnR0FJaFNDUnhqLVJHY0Uwc2JvcFFrZkRZeUt5bnljY1JPZC1WaC0tVjdxa3drT2FMd1ZfX0RaWGs0NmlOd081TWNNbENKUkJxWWRaQ1ZtLXRpUlBGMkZkd2ZBLTVfaVBObG1pYnRsNktyVlc5cFc5bTdDMWFfNEZ0a3lrSFFWX0VoeUV3bzRKUQ?oc=5",
    "time": "2026-12-10T10:32:04+00:00",
@@ -657,6 +680,23 @@
   },
   {
    "src": "GoogleNews·dollar",
+   "title": "Fed unanimously raises rates; Treasury yields pull back - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
+   "time": "2026-12-09T21:07:41+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "بازده اوراق"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "0383264888",
+   "title_fa": "فدرال رزرو به اتفاق آرا نرخ بهره را افزایش داد. بازدهی خزانه داری عقب می نشیند"
+  },
+  {
+   "src": "GoogleNews·dollar",
    "title": "Fed unanimously raises rates; stocks, Treasury yields pull back - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFNoQkZNSUNXQjhCTXUzS1VOdWt6T1FwcERRbHJsVWV3VjRpZVhsNUdxOU5hOWtucWRLU18wMUhzZHVyTVBqVGhXTklSY29rZFNaMllnSEdZc2pCVExWMzJQMXRXV1lNWnBQcFpRWnZMa1J4NHlfYkNkU3ZvdUQzbHFETEFLdV9aMjhZRFZ3cjJ2TkYxR05YdHlQdGFpVkh1UEhRdkJyRGpVTnJ3Rk5faGR6MGFvWjBRXzVmUF8wQjRhNThRUUYxMExsMA?oc=5",
    "time": "2026-12-09T21:03:25+00:00",
@@ -754,7 +794,7 @@
    "title_fa": "فدرال رزرو نرخ های بهره را افزایش می دهد و درخواست های ترامپ برای کاهش را به چالش می کشد"
   },
   {
-   "src": "GoogleNews·dollar",
+   "src": "GoogleNews·gold desks",
    "title": "Fed unanimously raises rates; Treasury yields pull back - Kitco",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNampLNmVOU0JmNzRybG1LSktpUDAzVHdMblh3S2lMZXo1QU1rNzZkdTlZN1NhZjdfVF9BWnp0bGM5Y01zdnZUV0I3U1BOUkF5YmZnODI0Q0hoOTUxLUtxVU1EemxCTUlTUm9TM0FFWnVMYnEwemFHbUtVZVg5LWpVQWR6QUFHVTR0MTBjUjBLSUVDb2Fsa2ZNcjRia044US01VFk2SDJaWWk?oc=5",
    "time": "2026-12-09T19:42:45+00:00",
@@ -1153,8 +1193,7 @@
     "?",
     "?"
    ],
-   "id": "4ddaff9082",
-   "title_fa": "طلا به زیان روزانه زیر 3800 دلار می‌چسبد در حالی که گاوهای دلار در انتظار CPI ایالات متحده در میان فدرال‌هاوکیش هستند - TalkMarkets"
+   "id": "4ddaff9082"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1172,8 +1211,7 @@
     "?",
     "?"
    ],
-   "id": "b471299f54",
-   "title_fa": "با جذب سرمایه گذاران از شیفت هاوکی فدرال رزرو، بازده خزانه داری آمریکا بالاتر می رود"
+   "id": "b471299f54"
   },
   {
    "src": "GoogleNews·gold",
@@ -1318,40 +1356,6 @@
     "?"
    ],
    "id": "3a4b548d9b"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-   "time": "2026-12-09T21:29:47+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "ژئوپلیتیک",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "a34d2df4a1"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil rises as tanker attack worries offset supply pressure",
-   "link": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025",
-   "time": "2026-12-10T14:13:06+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1b509b2d4b"
   }
  ],
  "calendar": [
@@ -1639,13 +1643,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (48)",
+  "GoogleNews·banks": "ok (49)",
   "GoogleNews·geopolitics": "ok (34)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (96)",
+  "GoogleNews·trade": "ok (94)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (63)",
   "GoogleNews·فارسی": "ok (2)",
