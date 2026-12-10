@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-10T13:27:18.243212+00:00",
+ "updated": "2026-12-10T13:36:36.790081+00:00",
  "items": [
+  {
+   "src": "GoogleNews·gold",
+   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
+   "time": "2026-12-10T01:39:50+00:00",
+   "score": 9,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "9368c8dfbc",
+   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
+  },
   {
    "src": "GoogleNews·oil",
    "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
@@ -168,6 +191,23 @@
    ],
    "id": "f8039430e6",
    "title_fa": "مرسی ایکه از از دست دادن 121 میلیون N دو سال پس از فروپاشی بانک هریتیج ابراز تاسف می کند"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Kevin Warsh: FOMC hikes base rate as Americans' housing dream slides - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+   "time": "2026-12-10T13:31:00+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "5abbac5409",
+   "title_fa": "کوین وارش: FOMC نرخ پایه را با کاهش رویای مسکن آمریکایی ها افزایش می دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -811,21 +851,6 @@
    "title_fa": "فدرال رزرو علیرغم فشار ترامپ، نرخ بهره را یک چهارم افزایش داد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkNrbmhNNW53VjkyQjZVUmQzM0l5QzlsQXU3Yk0yd2RDanowaUxpanlPTWtINW9sMGNEQUpFdmlMY0NOWlNVMDdYN1ZyMGJWQkdHM0pldVJTeTFOQTAzVVpSUjFSdkZjVFh6Y2pQSEY4d3dQLUt4RC1fT3czNFNsMnBMeXR3LWhuV0dHbTdldXE?oc=5",
-   "time": "2026-12-09T20:00:57+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "037a028bd4",
-   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Federal Reserve raises interest rates, defying Trump's calls for cuts - azcentral.com and The Arizona Republic",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT3dpQnBFRi1hYm5zVXZsZUlSay0zcXRWS2lGbk1GN2xqdnY1Q0ZSaHVWbEt4OG16SzhHQi1jckpnaFVkb1ZLak0zNFhpN3hkN3lZUDdpb2NtMEwtX0JVVEx0MUd2eTYyQ2c5aDRsQUYzeml6eDltS2NvMHNsV1NQX3E4bUtWWnBsZWVZcHprMWdjdjlxSkpzUDBaaUJwUzlKUG5XRnRRZzQtNHk5VmVtajcxM05GdjRuMGJPS3lIa08yM0p1NUt0R1poaTFyZ29LQ0RJ?oc=5",
@@ -1151,43 +1176,6 @@
    "title_fa": "دونالد ترامپ به تازگی هشداری در مورد اقتصاد دریافت کرد: درآمد تعرفه ای او بیش از یک سوم کاهش یافت زیرا کسری بودجه همچنان در حال رشد بود."
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says 2 oil tankers catch fire after explosions east of Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1VUc1QzM2NzcE1EcGtiVVNBTWFQTWIzZVZGMG9hTzhEV29JQlpNNS04bzNFTTNrNUpVXzZ5Q2k1WEhXVUhpWkREMFprOWZ0ODZZNXJOaVUtamxIYko2enB5bXZrTlhMWTVNMHdiRVdWdVRzRXFtX0xMZXdNMzhZOWVmOUY2WURxQ1JCMnlfajZsT0ptMWs1WVlBWmFzSndFR1JvLS15YUhDTGgxa2NrRzJzR1JZT3hs?oc=5",
-   "time": "2026-12-09T16:01:28+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "d427a6eb0c",
-   "title_fa": "ایران می گوید دو نفتکش پس از انفجار در شرق تنگه هرمز آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Diesel prices fall again as crude oil drops below $90 amid Iran war - FleetOwner",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUNwNjZRU1lCdnpLaVJnWGx3RVJnNjk3NEZzVE5RczMwWmd0eWJiSldwejdNSU9YdndoZHk5V2ptNjdxLUFuc21LclJsV2pRQTRmLTZ1QmlCVnM1UVhwMmFRMXg0bzVWUUJrQUZ5MzJUUi1mWXY3RGRxSVo0aHk0TkxwcG1vbHEzQWRKYTJSZHhsV2xGNXBWTVRtTlR3c094cGRHZWdCMkVhTGdLUTl4ZEZFdE1jaFQzbW1EdnlTRHA3d2lCQks0SHp5cUlfM3Vo?oc=5",
-   "time": "2026-12-09T13:34:44+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "9a6894e428"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "FBI director Kash Patel bought a leveraged chip fund on Trump's tariff-pause day - Quartz",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCLUltMVgxdjdqTnJzWGlEbU8xRkdrNmI1dVg4RlhDOWxJTW5KZlpka2JOODJ6djNUVEJSVjlfWnJtdVBXc3F6QVFMMHdaTVIxNkU2bHBPWnRiZHJaZEMyaTlJNUJQR1BZQlhIbU1GNVVmeUQwblVfSA?oc=5",
@@ -1260,24 +1248,6 @@
    "id": "ef19979ea0"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve vs. Trump: US Economy Under Strain of War - نورنیوز",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYjgwb1psRUNjdng5TnN3ZjN1eXhDeklIMWh4bjVydjhaNTI4UWh6WDFXb3FUWmROWGxsVUlKWEhvcWZzdVZ1MUh0WWV5bHBfbTNsWjN4a1RpMFdSeGRrdFlBRWlZSWhjcUVCU09NZW1yZTBCeklBb3FHd2VTTU1OYnhrb21jTkdTemtZVTh3cnFGS3Ro?oc=5",
-   "time": "2026-12-10T09:24:46+00:00",
-   "score": 5,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "53117c92b5"
-  },
-  {
    "src": "GoogleNews·gold desks",
    "title": "Gold struggles below $3,800 as USD sticks to gains amid hawkish Fed, ahead of US CPI - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWkgxM1RwVnNTSl82WlFLVTFzVXo0RzdlcUhvVFdlUGFtVE5VVFVsZU1XMTRualFSVDZKUWdMV1NYTzhNcEJCa3Y3WEJleVRWemctMzUwZG1ZaWI5dkNMallZZHR3dERlbUtzRmtNU3pGQllWMWJpVlh1X3ZlblhSLUxmUDJoY3VRWUwxUWNXNDRNSzZIaUtRUHB6TkJQVWRjenhVLTc3Z19xUUs0RGRiLWdEVFFuM2VFbzRPTFFQeGNEdnNObDdKbm1RREc?oc=5",
@@ -1348,6 +1318,42 @@
     "?"
    ],
    "id": "6fd2565524"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "FBI denies wrongdoing in Kash Patel's chip fund trade on day Trump announced tariff pause | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaXo5eF9nRnY1MGZmQnBMS0E4Q3hUSWRBUV9iV0Z6eENoYnNvTkFaS05ObS1iTlk3UjZqblkwZlF0N2dkc3hjSE5BeXJEZ1MwV2hpb1BDMkNuZU9idkRmV3FvX1c5Qmo2dWxLQ3p6TmFaTTh5TC00b0FBWmJVaXByUko4eXNldU83Y281N2lsYXBhamZ3NElkQWF0LUwwd2NUTFUwSEtyaDc4N1F0QXVVUkVLX05jR2dZemp0T3lUb1NVQlNPWF9SVU0zM3pmYjdrVUlCQnJoV3d4T0tuLUd1ZS1ZZlp6OTRzbjZFa21hd0LSAfYBQVVfeXFMUHgtLXhzVm8zSi1kZmtJdHBRSXVSZm1qZDZrMjVWWFlFQmN1VzVEQWlvM29RWmtUcW90Vl9qME0zbGFVQUNlOVliMEhoR1NiLVJaR1VRLXphejJGSTJfaGNhQzV0UFNrTUJSb0s4N2E2LTNwUUVrdlNHeVVDWUp2QkFac0o5alNxNVZ5Ym8zYlVvUTFLQzJVUVdyRXVmanBPNHJqZnBkQnZ0S2NacVpYYUo1THNMX0hmaFZGVktzU1BpZ0xPTGVKY1V4VVdfTy1lRnZrZk55Wk1Zd05EUFBVajVQMHpuZTdjcHVoTmdYTEhkMFZJSkZ3?oc=5",
+   "time": "2026-12-10T03:08:54+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c04dd53bcf"
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Gold climbs back above $3,800 despite Fed rate hike as focus turns to US CPI inflation data - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV2N2dGpsVlktcHBDX2Q4Z29Ub3FtNEp4OVNtUkVSamM2aG9UZDFIbDZ3aWRlbzE1bmF0QmwzVjJnZ3JIbHJ2OXB3dTJJaVZETU5zZlhuTDlXejN6RWNxTXJPeGloeTJxWkdCRTc0Zk5UYUpVUXNGdndjTkJwcGhmTVQ1VUhTUlNvNGYwdE9wWXQ5eDBlU0loc3RvWnlncnRSMEtPbmh0V1YyQmZqaXRiWlFVSnpHV3lsdUpIV0sxNU5xczN1YWhUdmVxb1dlU213d3lKVUpiYUhJVjdKV05paw?oc=5",
+   "time": "2026-12-09T23:51:18+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "508a0c79fc"
   }
  ],
  "calendar": [
@@ -1635,8 +1641,8 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (32)",
+  "GoogleNews·banks": "ok (47)",
+  "GoogleNews·geopolitics": "ok (33)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
