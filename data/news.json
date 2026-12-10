@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:29:56.259473+00:00",
+ "updated": "2026-12-10T23:39:26.290658+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -81,6 +81,21 @@
    ],
    "id": "5d84d1f47b",
    "title_fa": "Affirm Holdings مجوز FDIC را برای تأسیس بانک Affirm دریافت کرد"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Banking Organizations Respond to FDIC’s GENIUS Act Rule, Highlight Progress and Remaining Concerns - Bank Policy Institute",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0FMVlUxMjJVdWpzellwU0szWnFRZXFuWWlQTUdYd2FMQWJTRlRwNV9GWV81OVZ4SktoUDBRaDhhYmppSHBnZ0JqZnFsRVJxUXNzUDlZSDRjTnZIUkVVb1dwa1Zmcm5sNFpqeHJFbHRMNFdhY3dzREctY3c5UEw2TXdZeXNJb3J4eXVWSk5RdFpEb2tJdi1wbHNVR3RoUmZNWWIza09yck9QZGJueU9CdEpnOA?oc=5",
+   "time": "2026-12-10T22:00:09+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "dd0f709485",
+   "title_fa": "سازمان‌های بانکی به قانون GENIUS FDIC پاسخ می‌دهند، پیشرفت‌ها و نگرانی‌های باقی‌مانده را برجسته می‌کنند."
   },
   {
    "src": "GoogleNews·banks",
@@ -243,21 +258,6 @@
    ],
    "id": "81692aed38",
    "title_fa": "تأیید کنید که سهام پس از نقطه عطف تأیید بانک FDIC، هدف قیمت BMO را حفظ می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Approves Framework for US Banks to Issue Stablecoins Under GENIUS Act - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2UzcE5aWEIzTVNRc2t2TmlZTFZURE53MjUteFIxYXFZbUhVb3hGbWRmMGFzS1ZCRDNuTDlvRDNNakRaUDF5UzhsMWpFVDh2bjE3YkVrQm9lTzVZMkRLUnBXd1BLWmdBTFFRS29JNUh3eU5uaVEzaWNsVjFLelVra1Bady01MEdkQUswMlpwcGlKQ1dqOXlsWWc1eGg?oc=5",
-   "time": "2026-12-10T20:06:08+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "819ab8adf0",
-   "title_fa": "FDIC چارچوبی را برای بانک های ایالات متحده برای صدور استیبل کوین تحت قانون GENIUS تأیید می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -577,27 +577,6 @@
    "title_fa": "هیئت FDIC قانون نهایی اجرای قانون GENIUS را تصویب کرد - شرکت بیمه سپرده فدرال (FDIC) (.gov)"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices are trading near 90 dollars amid Trump's threats of a new strike on Iran - المتداول العربي",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUgxc1pJM0xka0E5d3U3ZEpKR0RaUTBKalYzQlhOSW51OW9ZRjMwQ2E4RGxxSjJCNGFqeVY4dzBvUFNHNFVaMkxoOVdTbUo3Z2V5MmlDZGdwV3g2NUNEOXRIdEpjSk5tdHlGbWxUR2FXZC1lNFA5ZnhDb1NodXdXNkNYMlFLMEVOc3RCcXVrdFl0ZWJkejBjbENCbklvM3lDZlQteG0zMVhTVHZ1WTJXSnMzZ0p6N2dtNlE3N01IQ05EUFVFSlUxeU9hcEN0TEI5Q2E3Rg?oc=5",
-   "time": "2026-12-10T12:12:21+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "95b75693a4",
-   "title_fa": "در بحبوحه تهدیدات ترامپ مبنی بر حمله جدید به ایران، قیمت نفت نزدیک به 90 دلار معامله می شود"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
@@ -647,6 +626,27 @@
    ],
    "id": "7aaaace08b",
    "title_fa": "مرسی ایکه خراب شد: N121 میلیون بعد از فروپاشی بانک هریتیج ناپدید شد"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "The US Dollar Index surged before retreating; the FOMC's hawkish dot plot has been released, and the market is awaiting new guidance from the upcoming US CPI data. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0JFcTdlcGlqeFFnYTNzTDFVRXYxRmlKQ2FsX1lYSERfOXVOQzdrUzIxM1ZONjE3MjNWWXU4c3Jndm41ajNMR1FCWE9RaXpua1ZMUDV6dkpCdHhtV2g5R2hiME0tS1ctWjBRQmVFS3RIVkVTMnZlYmZEcVhCeUVIeDUtWWQ3SW5aMXFPdnVnc1lHMlU0aDJDQ2lrdDJuNHhm?oc=5",
+   "time": "2026-12-10T07:34:50+00:00",
+   "score": 7,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?",
+    "-"
+   ],
+   "id": "1e1698b4e6",
+   "title_fa": "شاخص دلار آمریکا قبل از عقب نشینی افزایش یافت. نمودار نقطه شاهین FOMC منتشر شده است و بازار در انتظار راهنمایی جدید از داده های CPI آینده ایالات متحده است."
   },
   {
    "src": "GoogleNews·banks",
@@ -958,36 +958,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates - KSDK",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWZyTi1IRzhqejVBaFNsZUdZdVRnNXNwdndVcGo0SzlVU2dOSmIwV1F4T09NMjJKa25pS0ZBNW8xaVJFa0V6WUJYMjQxMTVfdUxkNEtpNXdOQ1ZOWXdOd1VrT0pQZFo1cTE5QzVURS1HZjY0SDNFczJKUDFNQWJjaXJ1bGJ0UEM3M21YWTIzZGlsUGt0VDBocmRLa2xDY2VPVi1Fb2JWRUZNM2JXd3F4RTBfU2JYaXYwanc?oc=5",
-   "time": "2026-12-10T14:55:38+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "1e49fa740b",
-   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "time": "2026-12-10T14:52:12+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "8481d5b9e4",
-   "title_fa": "فدرال رزرو با اشاره به تورم مداوم، نرخ بهره را افزایش می دهد"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "Core CPI rises, Federal Reserve hikes rates, Nvidia cuts Huang pay to just $1 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXlQSEVUcmdlSDBqcFNTS2p6NGJxNGp4ck9QWGY4ZU1mR0x2czFqTkhVT0llUnlGQkhhZWpQVm1ySDJIRDNCR0VqdG9wblVOdWNCTkhzXzdrdVZoYmFMTVItaEFBMHJTbjVVQTM2aVpMU1VXaXgxbjA5SHNPdnlBbzBzQkFTZF9LSklPWlQ0UkpET21pYW4yb1pzd0pubE5RZkRTNDA5WGN3cUc4STdPclYtMHdDUG9vOERWVlFn?oc=5",
    "time": "2026-12-10T14:41:04+00:00",
@@ -1133,20 +1103,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Pasadena Businesses Face Higher Borrowing Costs as Federal Reserve Raises Interest Rates - Pasadena Now",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2E5ZHItUEwwT04zV0RKR2FDSkcza3hXd0FCOENtNzI2VGRNZHF1ZVZPUUpEQzI5R1c2SUpzdkg3LU9XM0JFWFZuR2NXMU9xd1RqbDJBaVA0QnczNTlKV0tnTVc2d0N0Tnc5dndYNXl5OTRuTF82SjY4MnI1NGkyWDM5M1A5RGVHeU53cU4zajZNSndXV0tNTzJURWx1RmVVUjl4NnJlZGpZTTFmTjVobEFSYk9Mck90ZGVRRW56djNCcFhp?oc=5",
-   "time": "2026-12-10T12:00:37+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "3c441f50bf"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "AI Optimist Warsh Is a Dovish Counterweight to Hawkish Dots - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWdTSGZTWDludVltUnlGVXNYMkFMOUFTUTNranRjYW4waDBNUEswTEp3dkh6dTNiVzlsVHlZUDdqZjdDUVVEcDBzRjZNUjY3LXFReWx4Rjd0SVdIeDg3cThIQ0lmbldXRGdKZ0hJSWpWSmp3YWdwaFdiVzRSUU5ZUzEtbnZzc3AzVlhRYmVvMFZFSDNqanpubGp5ZTNBM093LTlmYXZMcXlGbHJqdU5JRng2WVF6UVk?oc=5",
    "time": "2026-12-10T10:00:17+00:00",
@@ -1161,7 +1117,8 @@
     "-",
     "+"
    ],
-   "id": "3a4575275e"
+   "id": "3a4575275e",
+   "title_fa": "AI Optimist Warsh وزنه‌ای متضاد در برابر نقاط Hawkish است"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1175,7 +1132,8 @@
    "dirs": [
     "-"
    ],
-   "id": "844b39f1ba"
+   "id": "844b39f1ba",
+   "title_fa": "فدرال رزرو دوباره نرخ ها را افزایش می دهد و برای بیشتر برنامه ریزی می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1286,6 +1244,60 @@
     "?"
    ],
    "id": "9b7bd392e5"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "FBI Director Kash Patel faces questions over $100K stock investment amid Trump tariff pause - cbs19.tv",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVpCYmthSHZ0NXJwclF2Qm9vUThmNndNWG4yeVYycjdmVVlPWXo3ekdNem44eXBLQzduWl96RVQ1THRJVGJYMWRPM3Q2R1dxTUtocTZWLTVxRlRZUUpOUHpEYXRNajloT1ZJWi14Yy1EUnpybGUyZGVGbUdFZGhsMzhUZ1pyd1NCQWU0WjhQcHo5T0FZQndJUzlmaDVrRmZyVkZmemJpYzdxQ29QRlE?oc=5",
+   "time": "2026-12-10T23:07:46+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1fed594704"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "'Not easy for Kevin': Trump takes shots at Federal Reserve, Chair Warsh for raising interest rates - Spectrum News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2IyenFCdF8wbmJyc0o0TlBjQXo2U2ZaZFhPSkRiZnFtVUdHcGUwQXh1Rjh1d2MycjRFdTdjTWZoTjlEZFRyMHA3OXhJcFFpMUtNWlJpX1hhTDlDR3E1cUxrSWhJSEV2V0NVODd5dnVDMXBydjVQRDBmY29UR2lyRzFXZkhJNnhxeDhITFNaMVRtUDZGUFhCQkVINzlOdw?oc=5",
+   "time": "2026-12-10T22:02:00+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "3861bd0095"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Can Macron's Nuclear Push Keep France Ahead of China - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkZfNkRqTUxUZ19ldzFidHFOUF9CamVJOENuaTFnYnJMTnlvMl8taGR6bloxSU5QSU5Cd2ZUT0k2d042d0xQaHNBbEFxQnM3OUVKYTE3TGFvS2djZmdWMnJoYVFaMWE3c2thRHkzM3hEc2M5Ni05ekI5OEJCM2Mxa0ZJZF9jRmRRTnVfc25kRE5VTDNZVjFRYVhNM3pvVTl3dWpadGFfNkx2UzV1cnh30gG0AUFVX3lxTE9ySnAwa0dCMkRoVElhdUNsUFdndXR5Q1JuODBDYXNnLUJGQ09adHgzamp0Y3dXekdzYTRPVG5JYXo4NGd2Znd0Skdhb3hxNTVZQ2FqcEc1MnVYQzBvcjFITTRodEg4WmtRMDRKZDBycTRVWkNkZDNoZXM3dkg0ZkJneGlpUXV5UlJCZzFjQjNFYXk1cmY1b2l1YnlIU2ZZeGY4dTV4TGpxaUdBdS1rS0ZsNXNZbw?oc=5",
+   "time": "2026-12-10T22:00:00+00:00",
+   "score": 5,
+   "tags": [
+    "پروندهٔ هسته‌ای",
+    "نفت",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "b54e891470"
   }
  ],
  "calendar": [
@@ -1581,7 +1593,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (94)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (60)",
+  "GoogleNews·dollar": "ok (61)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
