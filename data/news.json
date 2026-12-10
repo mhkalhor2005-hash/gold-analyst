@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:43:25.533325+00:00",
+ "updated": "2026-12-10T03:52:34.940108+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -21,21 +21,6 @@
    ],
    "id": "3ffb71a29c",
    "title_fa": "حمله حوثی ها به برج ریاض در پی دو برابر شدن تحریم های نفتی ایران توسط آمریکا، 13 زخمی برجای گذاشت."
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "My ₦121m Still Trapped: Mercy Eke Speaks Out Two Years After Heritage Bank Collapse - Per Second News",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ekM3VW8zVS1BTFU0LUZqbm9sVndrOUI5NFVMaFZrSnhnWnQzaHNnelNDVmNFRFNRM2piV2Q4ZkpRdHkwNkxoM1BiTUtZX2ZTN21BVzFDUQ?oc=5",
-   "time": "2026-12-10T02:42:39+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "57263abd2d",
-   "title_fa": "121 میلیون ₦ من هنوز در دام افتاده: مرسی ایکه دو سال پس از فروپاشی بانک هریتیج صحبت می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -132,6 +117,27 @@
    ],
    "id": "1590c519ee",
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Gold, Silver Prices Today: Bullion Extends Recovery Ahead Of Fed Decision. Will Warsh's Guidance Trigger A Fresh Rally Or Selloff? - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LbndLMk8zMGhablNXbGVmZ2dHcy1GczF6MEZ0QzNGYlNXMHdVTjVwM05iTEYzbE1xQWptWW4wWGZ1UVRTN1g4RnZMS3N3ZlV5eTVV?oc=5",
+   "time": "2026-12-09T04:27:46+00:00",
+   "score": 7,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "طلا",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "bd03d8b8a6",
+   "title_fa": "قیمت طلا و نقره امروز: رشد شمش قبل از تصمیم فدرال رزرو افزایش یافت. آیا راهنمایی وارش باعث یک رالی تازه می شود یا سلوف؟"
   },
   {
    "src": "GoogleNews·oil",
@@ -488,7 +494,7 @@
    "title_fa": "فدرال رزرو نرخ بهره را به میزان یک چهارم افزایش می دهد - WHBF"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·dollar",
    "title": "VIEW Fed unanimously raises rates; Treasury yields pull back - Reuters",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
    "time": "2026-12-09T22:21:45+00:00",
@@ -871,6 +877,21 @@
    "title_fa": "فدرال رزرو آمریکا نرخ بهره را تا یک چهارم درصد افزایش می دهد و شاهد افزایش های متعدد در سال 2027 است"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Fed raises rates and signals more hikes in 2027 - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOERnX2lUU1pIYUM4Zl8wSl9vTVV5UTNGb3c3eDl3cmFLWnRqMjZNZTFlalVBSzJwYVltNHpsZ0IwTU5nS1pfTU8wT1B5T09xUVlod2xsLUhPZlhnSGM1NnZWNzd5blpIR0hDeTdxMFRRYU8zM2g4VTJ1UUF0b2NscDY5cnVrS3lNZFNVSGRJWENmbkdaQzhua0d3Si1DUEFKZ1hUU25YVXJoX1hZTDFVMGkxYmdpWk1UT3JaaWNlTDUtZw?oc=5",
+   "time": "2026-12-09T19:18:48+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی"
+   ],
+   "dirs": [
+    "-"
+   ],
+   "id": "ce402a7ffa",
+   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد و سیگنال افزایش بیشتر در سال 2027 می دهد"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "US Federal Reserve Raises Interest Rates Despite Trump Pressure - NDTV",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM01IRlFGTjhwMlZaT3ZNMGNQT0RSWXZKcjc0RFFfVzZlZzRUN1hycy1mTlRzZTYtSXpvRVFIZVNTejdZRlk5Vkk0bXN4dlpibjlqSVpxRDE5UzY3aEU1RU9BRzV5aVM3TnhlcllBSm9hUEotd215SzFVb211cUpKZGNWeWhySkhGNGk0VzFvOUcwU1BDRzFucmhPR09hYXVrVHlMZmQxb9IBrwFBVV95cUxNSDQydWt2cjNOdWdWZ1V1MWQ3WnZSeWQtSnZEZ3NESzEwVmwwU1dPUHdBVDNTSHJERTJnS0JZT0otQjNqeVQtLTBGanpaZGNiRDVveEVGLVhYU2FLTy1BT3NCSGI3R0RtZF9KTWJSUHZoYi1vdFNwakNxRlliUmFFeFdEQ2gzSEtXNWlFV0ZodXlLME5sc2pTREo0U2xrT3VEUVNWMFdMT1VoMEdVeDdJ?oc=5",
@@ -886,21 +907,6 @@
    ],
    "id": "57bc596e5a",
    "title_fa": "با وجود فشار ترامپ، فدرال رزرو آمریکا نرخ بهره را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "US DOLLAR INDEX EXTENDS GAINS AFTER FED RAISES INTEREST RATES, LAST UP 0.1% TO 104.83 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFFkaHhoZUFDdTFFZlZIRFZFOWJOR1NCWkRUSmptSzZ2Q2dPN3VVTHJDQnpTYm0tc3Y2YktBbzgzTUx2Tnlva0xOY2Z0RjRXbklvbTF1NEpkaTJzWXlkVDViVTlYUEdYN2FiQTFqN0dYSGRuSEQ2c196UWtHMU16QktVZmJKbFRULVhPNTFtc3VDMmlZZFVodGRRdmpldzM5Y1hybElsV3FpZw?oc=5",
-   "time": "2026-12-09T19:15:06+00:00",
-   "score": 6,
-   "tags": [
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-"
-   ],
-   "id": "cc30e40125",
-   "title_fa": "رشد شاخص دلار آمریکا پس از افزایش نرخ بهره توسط فدرال رزرو آمریکا با 0.1% افزایش به 104.83 رسید."
   },
   {
    "src": "GoogleNews·Fed",
@@ -935,7 +941,7 @@
    "title_fa": "فدرال رزرو برای دومین بار در سال جاری نرخ بهره را افزایش داد"
   },
   {
-   "src": "GoogleNews·gold desks",
+   "src": "GoogleNews·gold",
    "title": "Gold prices hit with wave of selling as Fed raises rates signals two more hikes in 2027 - Kitco",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM25MNExRckVWNGdGVnBuRUNFM2R6Wmo4cmJFNXFJZndqVXVELWd0ZExjckNrRkMyc2p6THh1Y0U3MUlwZFM3bmV6WXdKNmdmLVRtd2MzV0dtQkpmcTZSc0dVV2pLemNUQlZwdGdXNmxXejF5dkc0c0k3dnR2TVpTUzJmSlFnZXp6WVVkTTdlLVQta0hhZlRGXzUwRTNfeVIzQXJXX3NGWC1SOGhTVy0yRlhoTmdQbWhOdXFv?oc=5",
    "time": "2026-12-09T19:11:23+00:00",
@@ -1616,14 +1622,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (50)",
+  "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (94)",
+  "GoogleNews·trade": "ok (97)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (68)",
+  "GoogleNews·dollar": "ok (67)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
