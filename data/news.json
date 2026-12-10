@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:40:18.726259+00:00",
+ "updated": "2026-12-10T20:49:37.961817+00:00",
  "items": [
   {
    "src": "GoogleNews·gold",
@@ -960,21 +960,6 @@
    "title_fa": "ایران مدعی شد 2 نفتکش در نزدیکی تنگه هرمز منفجر شده است"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "US Federal Reserve raises key interest rate to 4–4.25% - GMK Center",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM0xOWXVsbkdfTTBLamNXaHNWMk9VTnQ1REN4MGJUV3VRUnQ1czFSalgxSVViSWhCMzE4cndlNDNsVHBBZ0FrcXZRMzBBa1hiNmYzeWdoelRMVnp0R2ZiZXBFUmRDalF5Rm1IMmp6bGNueV9jcUJiOTVlTXAzVU5JeWpDV0ZyRDY1eFdBVzB30gGOAUFVX3lxTE8zTE5ZdWxuR19NMEtqY1doc1YyT1VOdDVEQ3gwYlRXdVFSdDVzMVJqWDFJVWJJaEIzMThyd2U0M2xUcEFnQWtxdlEzMEFrWGI2ZjN5Z2h6VExWenRHZmJlcEVSZENqUXlGbUgyanpsY255X2NxQmI5NWVNcDNVTkl5akNXRnJENjV4V0FXMHc?oc=5",
-   "time": "2026-12-10T06:25:58+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "d187eef998",
-   "title_fa": "فدرال رزرو آمریکا نرخ بهره را به 4 تا 4.25 درصد افزایش داد."
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Intermittent Hormuz Attacks and Houthi Blockade of Saudi Ships to Persist Next Year: Windward - Ship & Bunker",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcldtbkhNbDQ3Vnl6QV9UX3AweVQ5OTVBZzZCWjRUNDIxcGMwUnJNM0xZUHBFaHNxbTRFSUtRZ0dIMlZBUmF4SzVxQ0M0NnVFZTkxOVlZWmpfN0RCOHBCbzJMV3AzdmwzclEzSmxnUFZhanZmY3p3VFJLYW1zdWFzdDdJUTk0MDlzTUM0VkczZmRNcDJldXp3cnE4dTdadlNxRzQ4dUNZY2RVWDhVVXRUMGZ5cmxzdlNNRVBlNVVfNFJqZVVvWWhsZG5pM0wxUThpX0E?oc=5",
@@ -1141,7 +1126,8 @@
    "dirs": [
     "?"
    ],
-   "id": "81cea64ec3"
+   "id": "81cea64ec3",
+   "title_fa": "فدرال رزرو نرخ بهره ایالات متحده را افزایش می دهد و سیگنال های افزایش بیشتر احتمالی در سال 2027 را نشان می دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1156,6 +1142,24 @@
     "?"
    ],
    "id": "cc02de8d5f"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Trump says ‘almost as though’ Federal Reserve wants to see ‘our country do badly’ after interest rate hike - Washington Examiner",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMU9wMHBYUUFwYXM4by1YeFhkd0l4a3BoTmJLZEpRcjNQWm5wTnJ3eFFoSWtWMDA3cm9aZGkzbmZsbmhldU4zclFVdmptcHBlTlhPek0zVm5KSkVlalZKSzBkc1Biallzb2hWT0FxUjhzV2hKRHpUNlFuc2tWc0VUeF8tdkV0aXZESmNzV2V5ZDNUWFZmNl9ZMjhmVXFfazVxU3RwOS1jUkNUYm9BV2hmTnhCNDBLcTNodEhjbVNRVXgzYWRsR2VFMUIwdXlzNncyQUhJNjloQUVGSWxVQzZ0YW5xdTFJWkM1SlBJQ1lFZkM?oc=5",
+   "time": "2026-12-10T20:16:49+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "e6105f3853"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1588,14 +1592,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (27)",
+  "GoogleNews·geopolitics": "ok (25)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (90)",
+  "GoogleNews·trade": "ok (91)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (58)",
+  "GoogleNews·dollar": "ok (59)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
