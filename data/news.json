@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:02:42.311660+00:00",
+ "updated": "2026-12-10T20:12:12.251140+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -929,21 +929,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "US Federal Reserve raises key interest rate in response to inflation - The Brussels Times",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQektJZWRsYUdZSG90dnBOaGdncmx0SXBGWVRnR0FJaFNDUnhqLVJHY0Uwc2JvcFFrZkRZeUt5bnljY1JPZC1WaC0tVjdxa3drT2FMd1ZfX0RaWGs0NmlOd081TWNNbENKUkJxWWRaQ1ZtLXRpUlBGMkZkd2ZBLTVfaVBObG1pYnRsNktyVlc5cFc5bTdDMWFfNEZ0a3lrSFFWX0VoeUV3bzRKUQ?oc=5",
-   "time": "2026-12-10T10:32:04+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "9b6fd96641",
-   "title_fa": "فدرال رزرو آمریکا در واکنش به تورم نرخ بهره کلیدی را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "AI Optimist Warsh Is a Dovish Counterweight to Hawkish Dots - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWdTSGZTWDludVltUnlGVXNYMkFMOUFTUTNranRjYW4waDBNUEswTEp3dkh6dTNiVzlsVHlZUDdqZjdDUVVEcDBzRjZNUjY3LXFReWx4Rjd0SVdIeDg3cThIQ0lmbldXRGdKZ0hJSWpWSmp3YWdwaFdiVzRSUU5ZUzEtbnZzc3AzVlhRYmVvMFZFSDNqanpubGp5ZTNBM093LTlmYXZMcXlGbHJqdU5JRng2WVF6UVk?oc=5",
    "time": "2026-12-10T10:00:17+00:00",
@@ -1139,7 +1124,8 @@
     "+",
     "?"
    ],
-   "id": "b40a966a89"
+   "id": "b40a966a89",
+   "title_fa": "تاجر نفت ایران که تحریم‌ها را شکست می‌دهد، محکوم به اعدام است و دوباره در لندن به کار خود ادامه می‌دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1252,9 +1238,25 @@
    "id": "6997a3fd9c"
   },
   {
+   "src": "GoogleNews·dollar",
+   "title": "Fed Unanimously Raises Rates; Treasury Yields Pull Back - US News Money",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXRWYm1tMW5OcnBaYTdNYUl5bmZwVE5nbmlod3p1LTFiRGx2T0d3ZndnaURYYTB4QlpLVEJZNUhJbXRJVWk2RzYzdldCaEpuQjlFdFRWQjZSdlRQZDJrQ0tMVFNkeFo1bkt2SC1ra3N6bkM5RE9BU1poZGdPNDJoV0ctd3hhV0Y3NThDZ0JWcFNSZ1pZNXY0Y0cwOVpBTWUweWRfZUdZdzlNVlhKTnF6T3cxS1llZG1wUUdMSA?oc=5",
+   "time": "2026-12-09T20:14:00+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "بازده اوراق"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "d8821362b6"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
    "time": "2026-12-09T20:13:03+00:00",
    "score": 6,
    "tags": [
@@ -1571,13 +1573,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (29)",
+  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·geopolitics": "ok (28)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (96)",
+  "GoogleNews·trade": "ok (95)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (63)",
   "GoogleNews·فارسی": "ok (1)",
