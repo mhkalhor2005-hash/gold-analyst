@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T20:12:12.251140+00:00",
+ "updated": "2026-12-10T20:21:34.791685+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
    "title": "What FDIC Consumer Compliance Exam Changes Mean for Supervised Institutions - JD Supra",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3dnR1I4UGNSR3gxb19pemVrWkJqb2JJelNPaG1kb1VSamNiTS05a3VuUnZsWGVNZ2tEVzhJSjJmcFpob2EtX3k0MklmVGtOZktsbDFQYnlVakkwczdENktmZ1NRZ3cyVDNQWEtMQVFoazc2X1pRaHczTHJDQXI5Z1lvUQ?oc=5",
-   "time": "2026-12-10T19:59:46+00:00",
+   "time": "2026-12-10T20:08:47+00:00",
    "score": 7,
    "tags": [
     "بحران بانکی"
@@ -15,21 +15,6 @@
    ],
    "id": "eaaa3e4639",
    "title_fa": "معنی تغییرات آزمون انطباق مصرف کننده FDIC برای مؤسسات تحت نظارت چیست؟"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Max Levchin confirms U.S. FDIC approval for Affirm Bank expansion - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPckZBd2RsaGt2a25DMGZubkRNLW5YREdLTmpNNzgxTFZMcWYwbTdpbE4tQVdody03QURPUGRuMkNMNzQzbjNLN3BybF9XWjFXbk9qSGFPR2NhVHV3MHZqZ1AwSl9KNEtBUmkzWkg2bzdIb0l1eFFXQmdhT2NFbU5yN2NnTDBlNVZjLXc?oc=5",
-   "time": "2026-12-10T19:35:51+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "7705408d14",
-   "title_fa": "مکس لوچین تایید FDIC ایالات متحده برای توسعه Affirm Bank را تایید کرد"
   },
   {
    "src": "GoogleNews·banks",
@@ -573,6 +558,25 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "WSJ Opinion: The Federal Reserve Raises Rates, Despite Donald Trump’s Objections - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeU81N2lWdU1NSU4xN3NBWVBUMHE1bFVyeVpnRTF0R3lZMl9mWDNSRzkzNUhzMmRoakpUYkM4YUdyX0RtVDQyc0FmWU9SSXpsVzFRNW94dmRRemxLNmZTbC1tV2NzR1VBZGt1ejJTcXljMzQtVVFaSzhHUE5yQzNiWHpnN2FYZUxtT2YxejVud2RpZTZaanNFblRyOXpYMkdBdVdwd1lHN0NxWEVxaktzdmhYOV9uUTlsTFMyS0FjbGtBUTV1S3hWb0l6dFVEd19FM295TzdWNW1OWVZlN3U5MDZZSmQ5QkNQdVlSVTFxUkxDLVE4V3VQa2xSWDQ2STg?oc=5",
+   "time": "2026-12-10T19:14:41+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "1f9f38e375",
+   "title_fa": "نظر WSJ: فدرال رزرو با وجود مخالفت های دونالد ترامپ، نرخ بهره را افزایش داد"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "Federal Reserve raises key interest rate by a quarter point - 9News",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZGlIa0x6ZXZLc1k4Z3kxOWlpdkFxaHRVNGVSR3YyZjZnbzk5U1hLMWE0ejFTWHpxMGNBQXpCRFBUbVZtYWVWUWNaZXEyd0lSdVBObVBrN2xhdTktTlNxOG0wbHN2TzFPWXprdmdGVld4NTlMUXpUMlRwbjQxeFdYeGh3S0F6SGhwNXN0ZmtUR1FIdlUtaHVESUpjdXowSzhNd1psTXRJUHFWcTQ0YzlxUEFYNWViRnFKNXh0aV9IQ1FaTmIxVk1Wa1Z2LXhwNDY4V09USXdIakZhU2NJbFE?oc=5",
    "time": "2026-12-10T18:39:00+00:00",
@@ -1063,21 +1067,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates, making it more costly to borrow money - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmRrczkya1d5TjNSYUZVcDQxbXA2NWlBeVlOeGRKMzhpRzlydGMtanY3SjhHN0xWN0Z5TTlaSXBNQ0NPanRvREdfVkREQjVSZE42NXM1ckZjSWJaWGpyNTRsd2hUM2tkY3o3aUtCVXduSF90dUhMdGF0ZVU3ZDBfR0lkc0ZZTzBqWUFMeTlYX0UxSVVKRURDaGFYd3VVVXR6cWt2SUk2RFp4cTZoME9JejFEOA?oc=5",
-   "time": "2026-12-10T04:09:00+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "961e2234d1",
-   "title_fa": "فدرال رزرو نرخ های بهره را افزایش می دهد و وام گرفتن را پرهزینه تر می کند"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "Fed raises rates again, defying Trump’s demand for a cut - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5",
    "time": "2026-12-10T04:02:07+00:00",
@@ -1141,7 +1130,8 @@
     "-",
     "?"
    ],
-   "id": "ebdbe1a803"
+   "id": "ebdbe1a803",
+   "title_fa": "VIEW فدرال رزرو به اتفاق آرا نرخ ها را افزایش می دهد. بازدهی خزانه داری عقب می نشیند"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1207,6 +1197,22 @@
   },
   {
    "src": "GoogleNews·dollar",
+   "title": "Fed unanimously raises rates; stocks, Treasury yields pull back - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNd2x3a3M0U041WWdRM19vay05SUVidGIxVFdNTFEtMVdYSVpIV1JwdzhlOENhX0NzSS1lUlR5bEx6aklOTG5RblZQRjRJaFgzZ0RoLXN2ZjE4RU95Sk5ReU1VUENfREFSa0tKTzNmYW13eWwyQURFelFySVpBRlVIX2NZemRYazRZM3drRnc3UFE4TWlON3ItbmtnUDUwU202ZzVJcVVxb201VzVIMTB4V3l4NGhlZUp5OTVWUHFlT1R1TVRQdlVuYmQ1UmZoVWlySjFVV0tqaHM0N2N6OTM2OTdUaDdxMmUtTWc1bDBlOUFrT1k?oc=5",
+   "time": "2026-12-09T20:42:47+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "بازده اوراق"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "b9d8bb16f3"
+  },
+  {
+   "src": "GoogleNews·dollar",
    "title": "INSTANT VIEW-Fed unanimously raises rates; stocks, Treasury yields pull back - marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzZDUmVQcU9uZGpiUndaUVFiQ1FOaEJ4TXR1WmVKdndDdmZEMDFmM1NGSEtGaWlOSUJRa3I3ZVNhZDhnMVViWkhNQ083T0ttLVNEaVFIY292b1F5SV9LSU0yeVotZzQtckNOdU52LXg4dF83dUJobE1IdFktZldzb3ItTlVMbjBVYUJxc1JNVUx3UlVMWnd2b2IwQll6LXlnZmRRQld5Wkk2alk2dWNXcnNqandoSENQcmV0bTcxZ2l1S0hHZFE?oc=5",
    "time": "2026-12-09T20:29:29+00:00",
@@ -1238,38 +1244,6 @@
    "id": "6997a3fd9c"
   },
   {
-   "src": "GoogleNews·dollar",
-   "title": "Fed Unanimously Raises Rates; Treasury Yields Pull Back - US News Money",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXRWYm1tMW5OcnBaYTdNYUl5bmZwVE5nbmlod3p1LTFiRGx2T0d3ZndnaURYYTB4QlpLVEJZNUhJbXRJVWk2RzYzdldCaEpuQjlFdFRWQjZSdlRQZDJrQ0tMVFNkeFo1bkt2SC1ra3N6bkM5RE9BU1poZGdPNDJoV0ctd3hhV0Y3NThDZ0JWcFNSZ1pZNXY0Y0cwOVpBTWUweWRfZUdZdzlNVlhKTnF6T3cxS1llZG1wUUdMSA?oc=5",
-   "time": "2026-12-09T20:14:00+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "d8821362b6"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
-   "time": "2026-12-09T20:13:03+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "dcda0accd7"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "Trump criticizes Fed rate hike, says Warsh won't challenge board - upi",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaEtBdHRNVkFaWEk0VHpvQ3BhWTlUMUluQ2VmU1hvVlhHeTVpWnhWTmRiOG9TMWxFNWNBTVJCTFBNNWlfVHY4MGJ3VF9lZk9qWV8xMnZIM1ZycG5XQnB4RmJ3OS1pR0I1SF9pZ3hvbnBhMmlrOUVkT2ZYQmlvWE9XMlY4UVZxZTg5U19xeGFB0gGTAUFVX3lxTFBkVnEzOXB4VHE0RU9oZGF6SXE0YXBPSk5ITnBURDVCNHQzRW1SdWRGLXdjYVdSS2ltLW1MNmh4ZFBtMVY5dTB0Y1kxRGdUTllHcjBPQ0dpZVo4cy1KLVNRbE53M3RBWXJyMFp6OU1zRHVPenRGREVSa1lSYTRHTHZ2eWd3cHYzSlNOYjdLWm9RUmtoSQ?oc=5",
@@ -1286,6 +1260,42 @@
     "?"
    ],
    "id": "0afc2a8d58"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed's Warsh doesn't want to take on his Board, Trump says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+   "time": "2026-12-10T18:15:28+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "4bf3904aa0"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Stocks slump, dollar jumps as inflation boosts US rate hike bets - AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3FOMkxFejJEdXRjUE5UT0dMa3ZFVmp4N1pUYnRTaVVjWWRNaEI3dXFHWnpwajliXzNPSnRvMllzRnpmYWV0eHpSQXZXeGxfak9xZXJNcVlYamJBUEpXYTN4aEkzdzBjUkw0R2ctWTNIb2p2QTRJNjZLVTZkODVZekFxOEJEQ1RBRWQw?oc=5",
+   "time": "2026-12-10T17:32:11+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "-"
+   ],
+   "id": "7001cd4da6"
   }
  ],
  "calendar": [
@@ -1573,15 +1583,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·banks": "ok (49)",
   "GoogleNews·geopolitics": "ok (28)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (95)",
+  "GoogleNews·trade": "ok (93)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (63)",
+  "GoogleNews·dollar": "ok (62)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
