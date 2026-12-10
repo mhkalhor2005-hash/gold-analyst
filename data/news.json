@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-10T09:12:59.340946+00:00",
+ "updated": "2026-12-10T09:22:17.096495+00:00",
  "items": [
+  {
+   "src": "GoogleNews·gold",
+   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
+   "time": "2026-12-10T01:39:50+00:00",
+   "score": 9,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "9368c8dfbc",
+   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Iran War Tests Saudi-Russia Oil Alliance as Geopolitical Divisions Threaten OPEC+ - Modern Diplomacy",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTA4SzdNY3NtT3BCSUphSXJtOU5jWEJJRllwSmx0YlY4OU9OVTlzNVJxRWRIVzdqalh0UFB3V3FWNWN0LV9LVEhnZDhuclpabVdGc3dMUXhiOE5EVTZuc0FHNDczd2RpVGx1Y2g4bFhPTFdQOG9DUVZlLWNDeW9yTXk1TTUwYTFzbFdod0JueW9uV2gxdzhTLXZRNERPbnVwNkJ1VTZWUTduakp0S1VRZmE5d3BMdUM5dWhZ?oc=5",
+   "time": "2026-12-10T08:40:55+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "روسیه/اوکراین"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "6ab1cf9e64",
+   "title_fa": "جنگ ایران ائتلاف نفتی عربستان و روسیه را آزمایش می کند زیرا اختلافات ژئوپلیتیکی اوپک پلاس را تهدید می کند"
+  },
   {
    "src": "GoogleNews·oil",
    "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
@@ -267,21 +311,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates again - THV11",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFhUaGtMUkVEcmhULVBuS1BpdnBKQ2VDTEtFOVFvSDVDOHdRMm10dEp6T1ZYUzFHMF93UTdJRU5PRG5rc2MyVkUtQWp3b0FTWGU3YkFGWjVpZ05QUU81VjZRYnBYZ3dZZ0E5UTB6M3FMdEdLY0tGMi00SGNteWNnQ0RfbXg2RlRkRVFSQ195VGZhOFpPdEFBYklScEZlbTZBM0ZlMGdya1l6T1NQUEJDeE8tQ0l6WDBoeWIwNVY3clZIbHc?oc=5",
-   "time": "2026-12-10T04:08:08+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "67d2f8e156",
-   "title_fa": "فدرال رزرو دوباره نرخ بهره را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "Fed raises rates again, defying Trump’s demand for a cut - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5",
    "time": "2026-12-10T04:02:07+00:00",
@@ -377,6 +406,21 @@
    "title_fa": "فدرال رزرو در حالی نرخ بهره را افزایش می دهد که مقامات از افزایش بیشتر در آینده خبر می دهند"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve raises interest rates, hints at more hikes ahead - NBC Bay Area",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWcySkZZY3JodXhBTnFVRkstWnMtb2FCeGNfZjZ5ejh4a1lKb1UwYU8weWR0RGNoZkZTSW1FMlAzUWxKcmZ2NTZnZFBpR212NUNXbDdNQWlCLVdmTjYyMkNDdE11ZmdoRkVYRUthc1BRTy1fWXRycmw2aVNpVmVtUUVEaFJIeXhmeGc3NlFsb2ltemZ3UjZmZkpNT0RjNTBkS0I5X0FMLUxzcDQ?oc=5",
+   "time": "2026-12-10T00:41:58+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "67452390ab",
+   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد و به افزایش بیشتر در آینده اشاره می کند"
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "Fed raises rates again as inflation concerns outweigh job market risks - Scripps News",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTlKckU5Z0Mzb2pmaVJhNFBnSGRwMGx2XzNrMnA0X0tPa3BkMFhDWVkwT1BfXzVWMWgyRk9VaWNOSjhDaDBmd0RlbGZPNkplVlpRSTBQbG90Q3FaM0ljRkxIRk04LTZ3VWV6Ym0tcXpQUmoxTmhFb3hjenZPYVBxVE1Pc3dXMnBHRFVTUlRsRU00cDZFVzFMWEZNUVZza1JuZmR1MzN5ZzBZVExDZFE?oc=5",
@@ -390,21 +434,6 @@
    ],
    "id": "1568f3f62e",
    "title_fa": "فدرال رزرو دوباره نرخ ها را افزایش می دهد زیرا نگرانی های تورمی بر ریسک های بازار کار بیشتر است"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "US Federal Reserve raises key interest rate by 0.25 points - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFdIQ2lIOXp0SHlzNnktYmpadU5hTnZ5QWpRR0RvNDh2UXJXcGFqak0yb2ViQzhkeEQ0Q3JHa3hGcGwzZnJWMmJWcnhCV2tTRXlsNnFMLU50M2ZrMmNGcVM5dmN3YTFZVXNCQ0hUTW5tSE5feFpEQllPdnZranlpMDRhUDNWRkctSjlTZERoMmtfUVhMRTdtU3Q5bw?oc=5",
-   "time": "2026-12-10T00:33:00+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "e64d441397",
-   "title_fa": "فدرال رزرو آمریکا نرخ بهره را 0.25 واحد افزایش داد"
   },
   {
    "src": "GoogleNews·US data",
@@ -422,6 +451,23 @@
    ],
    "id": "274fa65c9d",
    "title_fa": "تمرکز بر واقعیت: ترامپ مدعی است که \"تورم واقعی وجود ندارد\"، از فدرال رزرو می خواهد که نرخ بهره را کاهش دهد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve raises key interest rate to 4.5% despite Trump’s push for cuts - FOX 32 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsQUV6MDV2bEZVTHBJZW5taUNzbU0teFV5TlZhejRpQUhMbjRnTU5VNDRhbER0ZnE0b1RvMjdDMHNzY2QxWlc5YzA2RURId2I2WTMwMUtVXzl4dUdodHFSOUtVakhld9IBa0FVX3lxTFBBQm96OTRpMHB5eWFLOHJrSVhGczI5VWZvZFZMLXJnaEZkOERfbXRkNDg5SkV3RWhMZGlwcDNiOWpDd3FTQzE3N21WQS1XSG1wb1pvVkhxQXNIYS1FXzB1elBJYWhyVS1YY2Vr?oc=5",
+   "time": "2026-12-09T23:09:08+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "b349572135",
+   "title_fa": "علیرغم فشار ترامپ برای کاهش، فدرال رزرو نرخ بهره را به 4.5 درصد افزایش داد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -473,23 +519,6 @@
    ],
    "id": "31b74a3084",
    "title_fa": "با وجود فشارهای ترامپ برای کاهش، فدرال رزرو نرخ بهره را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates — despite Trump’s demands to do the opposite - Scotsman Guide",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVZWYURqTlY5cGlJYlRFRkNCamVpY2NoZHFWT1RSUl9Xd3FaaWlrU2pBX3dWMF9mOXMwOWZvMUgyY0JRZ0tfWC0ydkZiX1k2dkN0MmdpTHM0dGJZYXY2ajNIeUdUUnJtQm1IbDNxdzhLamJqNDVjM1NrLUlRMVhBamFJZzJIU2FBbFc5XzNneF8zVS1YYkFsR2txM3oxN0ZPVTZKd3drdFhTcDFlWFExYUlRZzZDdw?oc=5",
-   "time": "2026-12-09T22:16:22+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "ca7c0a6cb2",
-   "title_fa": "فدرال رزرو نرخ های بهره را افزایش می دهد – علیرغم درخواست ترامپ برای انجام برعکس"
   },
   {
    "src": "GoogleNews·Fed",
@@ -822,21 +851,6 @@
    ],
    "id": "57bc596e5a",
    "title_fa": "با وجود فشار ترامپ، فدرال رزرو آمریکا نرخ بهره را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "US DOLLAR INDEX EXTENDS GAINS AFTER FED RAISES INTEREST RATES, LAST UP 0.1% TO 104.83 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFFkaHhoZUFDdTFFZlZIRFZFOWJOR1NCWkRUSmptSzZ2Q2dPN3VVTHJDQnpTYm0tc3Y2YktBbzgzTUx2Tnlva0xOY2Z0RjRXbklvbTF1NEpkaTJzWXlkVDViVTlYUEdYN2FiQTFqN0dYSGRuSEQ2c196UWtHMU16QktVZmJKbFRULVhPNTFtc3VDMmlZZFVodGRRdmpldzM5Y1hybElsV3FpZw?oc=5",
-   "time": "2026-12-09T19:15:06+00:00",
-   "score": 6,
-   "tags": [
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-"
-   ],
-   "id": "cc30e40125",
-   "title_fa": "رشد شاخص دلار آمریکا پس از افزایش نرخ بهره توسط فدرال رزرو آمریکا با 0.1% افزایش به 104.83 رسید."
   },
   {
    "src": "GoogleNews·Fed",
@@ -1638,14 +1652,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (42)",
-  "GoogleNews·geopolitics": "ok (42)",
+  "GoogleNews·geopolitics": "ok (40)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (92)",
+  "GoogleNews·trade": "ok (90)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (60)",
+  "GoogleNews·dollar": "ok (61)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
