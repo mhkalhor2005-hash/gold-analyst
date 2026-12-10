@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-10T12:59:04.426172+00:00",
+ "updated": "2026-12-10T13:08:30.278788+00:00",
  "items": [
-  {
-   "src": "GoogleNews·gold",
-   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
-   "time": "2026-12-10T01:39:50+00:00",
-   "score": 9,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "9368c8dfbc",
-   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
-  },
   {
    "src": "GoogleNews·oil",
    "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
@@ -1064,6 +1041,25 @@
    "title_fa": "نیروی دریایی ارتش ایران می گوید نفتکش پس از اصابت مین در شرق تنگه هرمز آتش گرفته است: 6 نفتکش مقصر آن هستند."
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London - gCaptain",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckJEdjk2Y0xpMVd3bVBGa2p1ZUFrQ0tTYzJydTJsUmtjS3MtUV9vSXdsSkl2UjZtZjlRMkFPdGhuNFB1MzNWWTRVQmFyb014akdyVHhLSGlPWlVhSFBieTN4MDBPSGZZT3hvdDNDZDFNR0p0T0NzeVBHS1o1dmJPeU0zWk9iNGQ1d203TUdMNWwtcWVORnFrREZYcmFyNWs4MXQ1Yl8tbw?oc=5",
+   "time": "2026-12-09T17:27:06+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b40a966a89",
+   "title_fa": "تاجر نفتی که تحریم‌های ایران را بر هم می‌زند، در لندن به سر می‌برد و در انتظار مرگ است"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Crude Oil Prices Gain on Escalation of Attacks on Tankers in the Persian Gulf - Barchart.com",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNel9mQm5JX1M4ZDVZMTNEQnlfYzhHT3Q0bmRVa3hJOEoxckFpQnowTmVwMTdLc0xNRzZVTmhWVlU5VDEycS10RnE5ekpVTGFJSzZsR1pnLVFnZzZMU3VmVWR0b1MxcmtLcWFfVE9WbkV0QmprSVl0QUlJLWVkQU1zMzhfVHhPQTNJVnFJWEZlNTR2UWVnc3paV3ZIaWlBcjB1SGJTcWtuWFNoYnQyVHR5YjhWUG5jZlpNN1dQb0dR?oc=5",
@@ -1176,6 +1172,24 @@
    ],
    "id": "d741c5d2ec",
    "title_fa": "قیمت نفت حتی در شرایطی که محموله های خلیج فارس با حملات مواجه می شوند، ثابت است"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "FBI director Kash Patel bought a leveraged chip fund on Trump's tariff-pause day - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCLUltMVgxdjdqTnJzWGlEbU8xRkdrNmI1dVg4RlhDOWxJTW5KZlpka2JOODJ6djNUVEJSVjlfWnJtdVBXc3F6QVFMMHdaTVIxNkU2bHBPWnRiZHJaZEMyaTlJNUJQR1BZQlhIbU1GNVVmeUQwblVfSA?oc=5",
+   "time": "2026-12-10T12:59:00+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "899c8e0f1c"
   },
   {
    "src": "GoogleNews·trade",
@@ -1338,24 +1352,6 @@
     "?"
    ],
    "id": "c04dd53bcf"
-  },
-  {
-   "src": "GoogleNews·central banks",
-   "title": "Gold climbs back above $3,800 despite Fed rate hike as focus turns to US CPI inflation data - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV2N2dGpsVlktcHBDX2Q4Z29Ub3FtNEp4OVNtUkVSamM2aG9UZDFIbDZ3aWRlbzE1bmF0QmwzVjJnZ3JIbHJ2OXB3dTJJaVZETU5zZlhuTDlXejN6RWNxTXJPeGloeTJxWkdCRTc0Zk5UYUpVUXNGdndjTkJwcGhmTVQ1VUhTUlNvNGYwdE9wWXQ5eDBlU0loc3RvWnlncnRSMEtPbmh0V1YyQmZqaXRiWlFVSnpHV3lsdUpIV0sxNU5xczN1YWhUdmVxb1dlU213d3lKVUpiYUhJVjdKV05paw?oc=5",
-   "time": "2026-12-09T23:51:18+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "508a0c79fc"
   }
  ],
  "calendar": [
@@ -1643,15 +1639,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (32)",
+  "GoogleNews·banks": "ok (48)",
+  "GoogleNews·geopolitics": "ok (33)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "HTTP 429 (0)",
-  "GoogleNews·trade": "ok (92)",
+  "GoogleNews·Iran nuclear": "ok (100)",
+  "GoogleNews·trade": "ok (95)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (59)",
+  "GoogleNews·dollar": "ok (60)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
