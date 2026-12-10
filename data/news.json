@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-10T19:43:56.166901+00:00",
+ "updated": "2026-12-10T19:53:17.196756+00:00",
  "items": [
+  {
+   "src": "GoogleNews·gold",
+   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
+   "time": "2026-12-10T01:39:50+00:00",
+   "score": 9,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "9368c8dfbc",
+   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
+  },
   {
    "src": "GoogleNews·banks",
    "title": "Max Levchin confirms U.S. FDIC approval for Affirm Bank expansion - Traders Union",
@@ -392,6 +415,27 @@
    ],
    "id": "4c29c8fa86",
    "title_fa": "هیئت FDIC قانون نهایی اجرای قانون GENIUS را تصویب کرد - شرکت بیمه سپرده فدرال (FDIC) (.gov)"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices are trading near 90 dollars amid Trump's threats of a new strike on Iran - المتداول العربي",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUgxc1pJM0xka0E5d3U3ZEpKR0RaUTBKalYzQlhOSW51OW9ZRjMwQ2E4RGxxSjJCNGFqeVY4dzBvUFNHNFVaMkxoOVdTbUo3Z2V5MmlDZGdwV3g2NUNEOXRIdEpjSk5tdHlGbWxUR2FXZC1lNFA5ZnhDb1NodXdXNkNYMlFLMEVOc3RCcXVrdFl0ZWJkejBjbENCbklvM3lDZlQteG0zMVhTVHZ1WTJXSnMzZ0p6N2dtNlE3N01IQ05EUFVFSlUxeU9hcEN0TEI5Q2E3Rg?oc=5",
+   "time": "2026-12-10T12:12:21+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "95b75693a4",
+   "title_fa": "در بحبوحه تهدیدات ترامپ مبنی بر حمله جدید به ایران، قیمت نفت نزدیک به 90 دلار معامله می شود"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -928,21 +972,6 @@
    "title_fa": "فدرال رزرو آمریکا نرخ بهره را به 4 تا 4.25 درصد افزایش داد."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises key interest rates for second time in 3 months - FOX 13 Seattle",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56blNVOGRLUUJqcHlKQ2JtZkNYdkhmMUpkS2FaS0QxY0xNRnA4MUczVXh4NF9oMzhjR1FiUlVVQWttM0pFRDV5QlQxbF9ZZGx3Wi1jZ2RGNjVXdWk4cTZjaUpiUDM0Z9IBa0FVX3lxTE1IRkZqQXQ2WkNJakVSQ1BDLThMMWxDV09WcUhuYWFMbUd3MVY4X1l3eEpPR0VYSUY3UWZpOFNQbHNUNHZoQTFyaWVVSGlsZzhnSVhScFV0MWpRMWNWUjI4YURGNGJWZTI2cVhj?oc=5",
-   "time": "2026-12-10T05:31:41+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "8eec9e114d",
-   "title_fa": "فدرال رزرو برای دومین بار در 3 ماه گذشته نرخ بهره را افزایش داد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Intermittent Hormuz Attacks and Houthi Blockade of Saudi Ships to Persist Next Year: Windward - Ship & Bunker",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcldtbkhNbDQ3Vnl6QV9UX3AweVQ5OTVBZzZCWjRUNDIxcGMwUnJNM0xZUHBFaHNxbTRFSUtRZ0dIMlZBUmF4SzVxQ0M0NnVFZTkxOVlZWmpfN0RCOHBCbzJMV3AzdmwzclEzSmxnUFZhanZmY3p3VFJLYW1zdWFzdDdJUTk0MDlzTUM0VkczZmRNcDJldXp3cnE4dTdadlNxRzQ4dUNZY2RVWDhVVXRUMGZ5cmxzdlNNRVBlNVVfNFJqZVVvWWhsZG5pM0wxUThpX0E?oc=5",
@@ -1092,6 +1121,21 @@
    "title_fa": "VIEW فدرال رزرو به اتفاق آرا نرخ ها را افزایش می دهد. بازدهی خزانه داری عقب می نشیند"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Fed raises rates, sees more to come in '27 - Axios",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdUphRlg3bF93TU5jNjFaelQ5LU1QVmxOTlg1bGhKQkR6ZEpaM3NwNmh4NU83bU1ObjE0WERpWW5jYVlzVFFlSk5qcUFSU2JLLTZBRFNIYXdLN3FYS0ZxYWNxUGQ?oc=5",
+   "time": "2026-12-09T22:14:23+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی"
+   ],
+   "dirs": [
+    "-"
+   ],
+   "id": "7defbdb349",
+   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد و انتظار دارد که در سال 27 بیشتر شود"
+  },
+  {
    "src": "GoogleNews·dollar",
    "title": "US stocks and Treasury yields fall after Fed raises rates to 4.25% — and warns more hikes are ahead in 2027 - MoneyWise.com",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnJpcHlWV1RUNF8tRjgzVm04Q0N6OEpEU1R5TlpwRGhLZ2hubnlXZHJSaXJjUE5LQjloYnZBRXVvc0FJOWpjWGtWb1oxSzFQLWlXVW5RelhTNTdjMlVGbDNXeThOMUtXZ05pckhyTkFOSUtubVF3SktwVUFybWRhYmJn?oc=5",
@@ -1107,8 +1151,7 @@
     "+",
     "?"
    ],
-   "id": "dbc66445d7",
-   "title_fa": "بازده سهام و خزانه داری ایالات متحده پس از افزایش نرخ بهره توسط فدرال رزرو به 4.25٪ کاهش می یابد - و هشدار می دهد که افزایش بیشتری در سال 2027 وجود دارد."
+   "id": "dbc66445d7"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1124,24 +1167,7 @@
     "-",
     "?"
    ],
-   "id": "0383264888",
-   "title_fa": "فدرال رزرو به اتفاق آرا نرخ بهره را افزایش داد. بازدهی خزانه داری عقب می نشیند"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Fed unanimously raises rates; stocks, Treasury yields pull back - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFNoQkZNSUNXQjhCTXUzS1VOdWt6T1FwcERRbHJsVWV3VjRpZVhsNUdxOU5hOWtucWRLU18wMUhzZHVyTVBqVGhXTklSY29rZFNaMllnSEdZc2pCVExWMzJQMXRXV1lNWnBQcFpRWnZMa1J4NHlfYkNkU3ZvdUQzbHFETEFLdV9aMjhZRFZ3cjJ2TkYxR05YdHlQdGFpVkh1UEhRdkJyRGpVTnJ3Rk5faGR6MGFvWjBRXzVmUF8wQjRhNThRUUYxMExsMA?oc=5",
-   "time": "2026-12-09T21:03:25+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "edcac40693"
+   "id": "0383264888"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1272,24 +1298,6 @@
     "-"
    ],
    "id": "7001cd4da6"
-  },
-  {
-   "src": "GoogleNews·gold desks",
-   "title": "Gold remains under pressure as US CPI data backs Fed’s hawkish stance - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWh4eTJKb3l0c0Jzem1VT2N0SDN6NDRybUNCQkZ2NzBJTk1TUGZGNDl0M0ZxcmZWOGQ1aGlyekJVMjNYQnd1em9jVG5DZWpOZ1dmN0sxLVd1WjNuYVVabzJpU1dyTGtjQ0RoUi00b0ViUHNuN3NSeE9PMFhKS2lleFI3ck05UWRfcTBzUXRFVlF3ZW9oRENPaktJeHJ5VlFENU1NWXpVM0pUZw?oc=5",
-   "time": "2026-12-10T14:14:53+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "f663d6ff97"
   }
  ],
  "calendar": [
@@ -1577,7 +1585,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (55)",
+  "GoogleNews·banks": "ok (54)",
   "GoogleNews·geopolitics": "ok (29)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
