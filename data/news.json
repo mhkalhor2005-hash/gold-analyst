@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-10T21:27:25.156040+00:00",
+ "updated": "2026-12-10T21:36:50.447802+00:00",
  "items": [
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC announces cuts to budget, consolidation of supervision - American Banker",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjZQbV91Vk5sU3MxcW51djhEN3JYbThqeG9LSTU0ODhpVDdZcTk0alczS09lbXIySTUxclFzTXhCdzFvWk5DZUl2dHM4dUhfOXJYYUZ4NFhlYWJKVWZfWWQ5MWdXWmFfUzhpY2JMZ2NMSXhkanhzazR3Uy1wTV96MHMteDQxOWFDVHNRajZPS0JqbU1rY2ZGWEdB?oc=5",
+   "time": "2026-12-10T21:25:31+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "c5df2fc536",
+   "title_fa": "FDIC کاهش بودجه و تثبیت نظارت را اعلام می کند"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "Trump criticizes Fed chair Warsh over rate cut reluctance",
+   "link": "https://www.investing.com/news/economy-news/trump-criticizes-fed-chair-warsh-over-rate-cut-reluctance-93CH-5080418",
+   "time": "2026-12-10T21:20:55+00:00",
+   "score": 7,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "c857e27af0",
+   "title_fa": "ترامپ از وارش رئیس فدرال رزرو به دلیل عدم تمایل به کاهش نرخ بهره انتقاد می کند"
+  },
   {
    "src": "GoogleNews·banks",
    "title": "Affirm’s FDIC approval enables a deeper dive into banking - American Banker",
@@ -1050,14 +1086,14 @@
    "title_fa": "هنگ کنگ از فدرال رزرو پیروی می کند و نرخ بهره را افزایش می دهد"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObXR5dG1icUdOeXhQa3QzaGFKOFlpaGF2U0lRVUZiSHZPRXNZUlQ3Q0ttemNUSGZDX29GR0ZzZFBGRkQ4Y0VLT3U3YlRXczJDOWx1RzlwX21BaGh0SG96V2RFNVpnWnpZRGRSVUVTcEk4VmJJWS1nYWlJcGhjRXdEYV9jb2VuM2p0c0RLdDQ3bjI2d3ZtbklzeVV5RTBIQdIBngFBVV95cUxObXR5dG1icUdOeXhQa3QzaGFKOFlpaGF2U0lRVUZiSHZPRXNZUlQ3Q0ttemNUSGZDX29GR0ZzZFBGRkQ4Y0VLT3U3YlRXczJDOWx1RzlwX21BaGh0SG96V2RFNVpnWnpZRGRSVUVTcEk4VmJJWS1nYWlJcGhjRXdEYV9jb2VuM2p0c0RLdDQ3bjI2d3ZtbklzeVV5RTBIQQ?oc=5",
-   "time": "2026-12-09T23:12:22+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "US urges shipowners to increase oil shipments through Strait of Hormuz - FT - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ITmpTTWlQdVBMNkU4RmMxUW42YTUyUDlxWUhTVGx0WVBHNUFKMkoxb3VXV1RzVktOX3pqX1NwVUJkNVV5SVItZWJHUnVUaW4zN3c?oc=5",
+   "time": "2026-12-10T01:32:16+00:00",
    "score": 6,
    "tags": [
     "ایران/خاورمیانه",
-    "تحریم",
+    "تنگهٔ هرمز/کشتیرانی",
     "نفت"
    ],
    "dirs": [
@@ -1065,8 +1101,8 @@
     "+",
     "?"
    ],
-   "id": "b40a966a89",
-   "title_fa": "تاجر نفت ایران که تحریم‌ها را شکست می‌دهد، محکوم به اعدام است و دوباره در لندن به کار خود ادامه می‌دهد"
+   "id": "5b44de00b9",
+   "title_fa": "آمریکا از مالکان کشتی‌ها می‌خواهد محموله‌های نفتی خود را از طریق تنگه هرمز افزایش دهند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1086,10 +1122,28 @@
    "title_fa": "VIEW فدرال رزرو به اتفاق آرا نرخ ها را افزایش می دهد. بازدهی خزانه داری عقب می نشیند"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXdabFN6bDE0bjV2MWotRUFjSkdUak9uM1RGUk4xTmRmWDQ4elBHRVd6OGoyTmNWaW1UdUg2Nm5FZnBNeTh6RGF1VGNITDRRbnQwVkFrdmpOeUZweE1pSi13ZWFwdGczUGJUSGFSOXJ2LU9CT2sxbk13UlBwR0t4S0VhXzVpeXpabG95Qmt5QnJtT3lUaVVoWtIBngFBVV95cUxObXR5dG1icUdOeXhQa3QzaGFKOFlpaGF2U0lRVUZiSHZPRXNZUlQ3Q0ttemNUSGZDX29GR0ZzZFBGRkQ4Y0VLT3U3YlRXczJDOWx1RzlwX21BaGh0SG96V2RFNVpnWnpZRGRSVUVTcEk4VmJJWS1nYWlJcGhjRXdEYV9jb2VuM2p0c0RLdDQ3bjI2d3ZtbklzeVV5RTBIQQ?oc=5",
+   "time": "2026-12-09T22:12:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b40a966a89"
+  },
+  {
    "src": "GoogleNews·dollar",
-   "title": "US stocks and Treasury yields fall after Fed raises rates to 4.25% — and warns more hikes are ahead in 2027 - MoneyWise.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnJpcHlWV1RUNF8tRjgzVm04Q0N6OEpEU1R5TlpwRGhLZ2hubnlXZHJSaXJjUE5LQjloYnZBRXVvc0FJOWpjWGtWb1oxSzFQLWlXVW5RelhTNTdjMlVGbDNXeThOMUtXZ05pckhyTkFOSUtubVF3SktwVUFybWRhYmJn?oc=5",
-   "time": "2026-12-09T21:35:06+00:00",
+   "title": "US stocks and Treasury yields fall after Fed raises rates to 4.25% — and warns more hikes are ahead in 2027 - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15NktvYU5VUzB4ZHNCMndoM3FlQ0R1cnNKMFIwWlJyS0MyZ3RDWkpodThnRWlEQ2FNcV9TSDctYkhLdm9hYnY1Wk1pRTFhbThxN01uSjk5M1ZLaGxqX2tDT09ST003anN4eGljUld6NWFHaWNZbzRaZUFMWF9kYzQ?oc=5",
+   "time": "2026-12-09T22:00:00+00:00",
    "score": 6,
    "tags": [
     "سیاست پولی انقباضی",
@@ -1101,8 +1155,7 @@
     "+",
     "?"
    ],
-   "id": "dbc66445d7",
-   "title_fa": "بازده سهام و خزانه داری ایالات متحده پس از افزایش نرخ بهره توسط فدرال رزرو به 4.25٪ کاهش می یابد - و هشدار می دهد که افزایش بیشتری در سال 2027 وجود دارد."
+   "id": "dbc66445d7"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1120,8 +1173,7 @@
     "+",
     "?"
    ],
-   "id": "4bf3904aa0",
-   "title_fa": "ترامپ می‌گوید وارش فدرال رزرو نمی‌خواهد در هیئت مدیره خود شرکت کند"
+   "id": "4bf3904aa0"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1248,60 +1300,6 @@
     "?"
    ],
    "id": "899c8e0f1c"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve defies Trump's demands for rate cut - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWZHRjZTbEU3QWVSdk8yc3pVWEhqcnREeE8zbWdJUWxEaVFwREFqTV9pQ2I2OWZmenZWOG5FZ1RfWnZrNU52allVVHBHUEJ5VVJDUU1jTExXLWFWMnZnZHAzT0owUzZEdklteTNud2NldkF0VHRjcDltaV9CNnJKZ0JRWWc0MTF5RmFadTQzamE?oc=5",
-   "time": "2026-12-10T12:47:54+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "c748c9dea7"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Kash Patel Cashed in On Trump’s Tariff Pause - Political Wire",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnpRcThOckdLN0tCWkRqcTl5WG1VRmwySHl1T3duYTl0NFUtSUc2bDFrTEZwM2pUUXRIQzBiMzlxNzB5Z18tU3U2OHd5ZjlCdnFfdWNNM3BiUzdqVmVkV2R2OEV2NlNSSUR2WkJnSEJlU2JwV2dFR3pvbmZRMDhRcVdoZnUxMlZn?oc=5",
-   "time": "2026-12-10T11:51:53+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "62dc029d30"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "FBI Chief Kash Patel Bought Up to $250K in Chip Fund on Day Trump's Tariff Pause Sent It Soaring 55% - International Business Times UK",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYVZMLWcwY0dOTXhrV1NSMU05LXR4N1VUSmNxaFNkR3BxcEE2VHRSZVFwY1BsX195eUhqUU5na3hfYmpqSk9fTENKS1NsN0R2Y3p6aXRjc3hwekdvYWg5MlFfcUVQS2tjdTVkZDdiSmt3OGhJeE1COUpzVnEwWmsxcXpRQ19EX2lYc0liMTlXWFJtMmNHTkE?oc=5",
-   "time": "2026-12-10T11:42:56+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "07f3553e4e"
   }
  ],
  "calendar": [
@@ -1595,7 +1593,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (92)",
+  "GoogleNews·trade": "ok (94)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (60)",
   "GoogleNews·فارسی": "ok (1)",
