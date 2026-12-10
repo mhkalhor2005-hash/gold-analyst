@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-10T21:46:17.307332+00:00",
+ "updated": "2026-12-10T21:55:32.791746+00:00",
  "items": [
-  {
-   "src": "GoogleNews·gold",
-   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
-   "time": "2026-12-10T01:39:50+00:00",
-   "score": 9,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "9368c8dfbc",
-   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
-  },
   {
    "src": "GoogleNews·banks",
    "title": "FDIC Finalizes Stablecoin Rule for Bank Subsidiaries - Coindoo",
@@ -134,6 +111,21 @@
    ],
    "id": "81692aed38",
    "title_fa": "تأیید کنید که سهام پس از نقطه عطف تأیید بانک FDIC، هدف قیمت BMO را حفظ می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Approves Framework for US Banks to Issue Stablecoins Under GENIUS Act - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2UzcE5aWEIzTVNRc2t2TmlZTFZURE53MjUteFIxYXFZbUhVb3hGbWRmMGFzS1ZCRDNuTDlvRDNNakRaUDF5UzhsMWpFVDh2bjE3YkVrQm9lTzVZMkRLUnBXd1BLWmdBTFFRS29JNUh3eU5uaVEzaWNsVjFLelVra1Bady01MEdkQUswMlpwcGlKQ1dqOXlsWWc1eGg?oc=5",
+   "time": "2026-12-10T20:06:08+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "819ab8adf0",
+   "title_fa": "FDIC چارچوبی را برای بانک های ایالات متحده برای صدور استیبل کوین تحت قانون GENIUS تأیید می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -421,7 +413,7 @@
    "title_fa": "نظرسنجی FDIC نشان می‌دهد 4.1 درصد از خانوارهای ایالات متحده فاقد حساب بانکی هستند"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·banks",
    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates - CNBC",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yN2w1NkUyWEo4TVV4TlNlMXBaRUFoaHhHdGU2a1d3a3FzN1BKM2ZDczVrdVZOMC1BV0lxZWNubThjaTJ2MURUUFltQzdDeEhXcEIycGU1Mll2OHYzZFhZWTNGdWt3NUxSTEJ1ejY5c9IBdEFVX3lxTE1tUWpoOFVMMkJMcHlOMkoxOXJEek1sV1g4RmhmNG1abVhieW9za2pIU3djLXJGQVBDMERMM2lEaVFCVmZidzNBYUhKd1BNTU5HLVFaU2ZXbUU5dERyOFlnOVhyNndkWG92c1IyX0dvQk1sNFAw?oc=5",
    "time": "2026-12-10T18:03:25+00:00",
@@ -528,6 +520,27 @@
    "title_fa": "هیئت FDIC قانون نهایی اجرای قانون GENIUS را تصویب کرد - شرکت بیمه سپرده فدرال (FDIC) (.gov)"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices are trading near 90 dollars amid Trump's threats of a new strike on Iran - المتداول العربي",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUgxc1pJM0xka0E5d3U3ZEpKR0RaUTBKalYzQlhOSW51OW9ZRjMwQ2E4RGxxSjJCNGFqeVY4dzBvUFNHNFVaMkxoOVdTbUo3Z2V5MmlDZGdwV3g2NUNEOXRIdEpjSk5tdHlGbWxUR2FXZC1lNFA5ZnhDb1NodXdXNkNYMlFLMEVOc3RCcXVrdFl0ZWJkejBjbENCbklvM3lDZlQteG0zMVhTVHZ1WTJXSnMzZ0p6N2dtNlE3N01IQ05EUFVFSlUxeU9hcEN0TEI5Q2E3Rg?oc=5",
+   "time": "2026-12-10T12:12:21+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "95b75693a4",
+   "title_fa": "در بحبوحه تهدیدات ترامپ مبنی بر حمله جدید به ایران، قیمت نفت نزدیک به 90 دلار معامله می شود"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
@@ -630,6 +643,25 @@
    "title_fa": "121 میلیون ₦ من هنوز در دام افتاده: مرسی ایکه دو سال پس از فروپاشی بانک هریتیج صحبت می کند"
   },
   {
+   "src": "GoogleNews·trade",
+   "title": "Fed Raises Rates as Trump Criticizes Warsh - Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QTWFCbmhtR3dfY21iejFzbW5fX3ZkQ2VUWHNRdjlrTGZyN3BVX05QQ19MdThzeWJzVld1eC1pSzNJQnBWVUw0NFhXNVA5alZ3QTJJQzBFemtvR08xN3lZZlhB?oc=5",
+   "time": "2026-12-10T21:43:00+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "?"
+   ],
+   "id": "9d1bee53ac",
+   "title_fa": "همزمان با انتقاد ترامپ از وارش، فدرال رزرو نرخ بهره را افزایش داد"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "WSJ Opinion: The Federal Reserve Raises Rates, Despite Donald Trump’s Objections - WSJ",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeU81N2lWdU1NSU4xN3NBWVBUMHE1bFVyeVpnRTF0R3lZMl9mWDNSRzkzNUhzMmRoakpUYkM4YUdyX0RtVDQyc0FmWU9SSXpsVzFRNW94dmRRemxLNmZTbC1tV2NzR1VBZGt1ejJTcXljMzQtVVFaSzhHUE5yQzNiWHpnN2FYZUxtT2YxejVud2RpZTZaanNFblRyOXpYMkdBdVdwd1lHN0NxWEVxaktzdmhYOV9uUTlsTFMyS0FjbGtBUTV1S3hWb0l6dFVEd19FM295TzdWNW1OWVZlN3U5MDZZSmQ5QkNQdVlSVTFxUkxDLVE4V3VQa2xSWDQ2STg?oc=5",
@@ -647,6 +679,23 @@
    ],
    "id": "1f9f38e375",
    "title_fa": "نظر WSJ: فدرال رزرو با وجود مخالفت های دونالد ترامپ، نرخ بهره را افزایش داد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "France, China renew call for 'swift, unconditional' reopening of Strait of Hormuz without tolls - TRT World",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSSVJZdTBHbU9NZWJuclp1cnV1SUpuR3B0bHppU3REZkZZWkNGVVVFTUZTeGFEcFNCeEZ6LU4tZVNQZzRjYnFpNGZuTmx2aEpTdFFZOEpCWFc?oc=5",
+   "time": "2026-12-10T19:34:34+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "f6af68dfb8",
+   "title_fa": "درخواست فرانسه و چین برای بازگشایی «سریع و بدون قید و شرط» تنگه هرمز بدون عوارض."
   },
   {
    "src": "GoogleNews·oil",
@@ -1090,8 +1139,7 @@
     "+",
     "?"
    ],
-   "id": "327fba02b3",
-   "title_fa": "ایران مدعی شد 2 نفتکش در نزدیکی تنگه هرمز منفجر شده است"
+   "id": "327fba02b3"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1107,8 +1155,7 @@
     "+",
     "+"
    ],
-   "id": "cbe9161d69",
-   "title_fa": "حملات متناوب هرمز و محاصره کشتی‌های سعودی حوثی در سال آینده ادامه می‌یابد: به سمت باد"
+   "id": "cbe9161d69"
   },
   {
    "src": "GoogleNews·trade",
@@ -1124,8 +1171,7 @@
     "?",
     "?"
    ],
-   "id": "f656ef3f5d",
-   "title_fa": "چرا فدرال رزرو با ترامپ مخالفت کرد و دوباره نرخ ها را افزایش داد؟"
+   "id": "f656ef3f5d"
   },
   {
    "src": "GoogleNews·trade",
@@ -1156,24 +1202,6 @@
     "?"
    ],
    "id": "4b4b58ae65"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Midweek Oil Wrap: Brent Crude Holds Below $90 Despite Iran’s Hormuz Threats As US Oil Inventories Climb - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVVTenptUXp0dy1pc0k0TTRHY01oeG1XOEQ5UU1CdXYyOXRVaG1sd3ExaW1CWEZ6ZnFDT295cHJqSVZZMUNCOEJ1TjdMLWNJUTVpWDlacTlIQUpaclFpUVFGNGhMa25WeGRqcjRXQmt5N2hNM21Ja2ZUYndkaXFQZGNOMWJwcWVkMUFUZ0FR?oc=5",
-   "time": "2026-12-10T02:50:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "7fda24a801"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1262,42 +1290,6 @@
     "?"
    ],
    "id": "4bf3904aa0"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board' - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGZJVjdUeURUaUdGOFZNU25rbVNXVXNfVk85WGZhYzNtN2ZHcVJTZkU0b1dmMkd6ang5YUlPNG5UbS0xbmx4Vl9uOG9EMEtiS3U2dHprQ0tCaFpDQzcybmcwcVJUMTdpU3ZlZF9IaGtDbEZWSHRiWnVxTTVMVThJUFlfcGhIVXdXb0ZaYUFtT2YwTXFEZ0wzYkRBSFRCUUlfQjAyZTRFaHUtRmVfQUZ5Y05R0gG3AUFVX3lxTE5uelZlM21WODJEN1dCVkNEa19OcGQzOFJvMHdvVkZuSkYweUt0ckhvRS1iOUFTbEZpeE1pTGQtblNHMGZ6VWtBZWtFcExaOFNiVUlmNDltLUF3SHowMTVPa3BUYXZwTU5tcU1vUXZNZDlFX3l3M2Y1NUYtVlE2cXJVTU1xdEhUMDdsTE8tX0dnaWpMWElOMHBWUnhVV2tMZU1fMWd1SHJwYml1N0dheWtBd2FGNWdYMA?oc=5",
-   "time": "2026-12-10T20:38:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "ef50a1741f"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump criticizes Fed rate hike, says Warsh won't challenge board - upi",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaEtBdHRNVkFaWEk0VHpvQ3BhWTlUMUluQ2VmU1hvVlhHeTVpWnhWTmRiOG9TMWxFNWNBTVJCTFBNNWlfVHY4MGJ3VF9lZk9qWV8xMnZIM1ZycG5XQnB4RmJ3OS1pR0I1SF9pZ3hvbnBhMmlrOUVkT2ZYQmlvWE9XMlY4UVZxZTg5U19xeGFB0gGTAUFVX3lxTFBkVnEzOXB4VHE0RU9oZGF6SXE0YXBPSk5ITnBURDVCNHQzRW1SdWRGLXdjYVdSS2ltLW1MNmh4ZFBtMVY5dTB0Y1kxRGdUTllHcjBPQ0dpZVo4cy1KLVNRbE53M3RBWXJyMFp6OU1zRHVPenRGREVSa1lSYTRHTHZ2eWd3cHYzSlNOYjdLWm9RUmtoSQ?oc=5",
-   "time": "2026-12-10T19:16:02+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "?"
-   ],
-   "id": "0afc2a8d58"
   }
  ],
  "calendar": [
@@ -1593,7 +1585,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (91)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (61)",
+  "GoogleNews·dollar": "ok (59)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
