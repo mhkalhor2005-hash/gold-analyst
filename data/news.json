@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:27:23.331018+00:00",
+ "updated": "2026-12-11T21:36:40.022039+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -67,27 +67,6 @@
    ],
    "id": "172332316f",
    "title_fa": "در بحبوحه امیدها به کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین سطح از اوت رسیده است"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall 6% On Hopes For Iran War De-Escalation - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUTBKWUNRRWN1TXhpbndqTFI5OG9fRmQ4T1dUa1ljeDA2Mlk4Y1BNVGFKUGVKcWhjRkJNaHpBeDI4SVhxSGJkdUtzRDVJWlpuNEY5aFhvSDU1aEdleEItQl9kRGR6UWNUYUVNUFd5c1U5bkFGd3NxallfTXRWM3JtanNYV1M3bzRZWWxCVGxpQkczbVJWMjJVdGJQVEtLSXNrUG9mS0lEWmRZWjRKQlY5eHlnbXl4REQ2WHNPVW91X1E1Y2xwN1A2S0s4UGc5T3lmOVRB?oc=5",
-   "time": "2026-12-11T14:26:18+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "+",
-    "-"
-   ],
-   "id": "6481f43d88",
-   "title_fa": "کاهش 6 درصدی قیمت نفت به دلیل امید به کاهش تنش در جنگ ایران"
   },
   {
    "src": "GoogleNews·oil",
@@ -1193,6 +1172,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Fires break out aboard two oil tankers after they strike naval mines in the Strait of Hormuz - شبكة يافا الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paTVZLTZpa3VUOENkRXJaZW5zc0daSWpkcW5OYUFEMXlJalNieVBpc044NVVkcDNua1EzSXZmanUyVTlEVjdPUFQ0R1dyRlhC?oc=5",
+   "time": "2026-12-11T12:17:11+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "2d5da7c6cc",
+   "title_fa": "آتش سوزی در دو نفتکش پس از اصابت مین های دریایی در تنگه هرمز رخ داد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Two Tankers Catch Fire After Hitting Mines in Strait of Hormuz, Iran Says - Caspian Post",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXVrXzk4ZEUxMWIzcUZzRmwwM0o2RG9WMHZNTmNac1kzYmJUU2RPWnpmUmlwSDNLVko1QXlLQXEyNjlhZ0dxTFdWSVA2eFhoeDRJRzhMMmxYS0hVOVRPSHhLNXRtTDdETXFYbmNiSGx4VjdJYk9RNEpCRUZBcUVGSEs5bHlsQVhXNnJRemM2Mk9aN1REc09ERGJaV1VyWk1iNzFj?oc=5",
    "time": "2026-12-11T11:45:33+00:00",
@@ -1294,6 +1290,20 @@
    "id": "f82774e698"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Fed Raises Rates Again and Plans for More - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
+   "time": "2026-12-11T04:35:32+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی"
+   ],
+   "dirs": [
+    "-"
+   ],
+   "id": "844b39f1ba"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sSTBmUi1VNm9Td2FvMnpPSVhNWE5kR18ybDg2ZDZxMDUyeVM3eG1xYWJucHRsbFNETkN6eGRlUVRDY2FWR3VUWnc2VTh3dExKSmxsN0xrSmJnazhkZUJaTnhlN1FjOEZYMWx5V3M0Zm1nalp0NUhma9IBfkFVX3lxTFBNcG5zcUFFWVRVUTJrdnJQR0FQOE5rVWE4cllaRUs2TzJSOEwydFczTk9ORHlVWnFDNDhoNFZJdWRSNTJxdzk2ZnE4YnJ3ejZRWEFoYzcxTWs4QmpTQ0hmTnNxdXpRYWFLeVVxYXhBc3l4RG83MklndzBEMTJ1QQ?oc=5",
@@ -1344,24 +1354,6 @@
     "?"
    ],
    "id": "9d1bee53ac"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
-   "time": "2026-12-11T16:05:51+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "7826a731ea"
   }
  ],
  "calendar": [
