@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:54:22.223891+00:00",
+ "updated": "2026-12-11T09:03:47.345218+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -21,6 +21,42 @@
    ],
    "id": "ce0c8591e5",
    "title_fa": "کاهش قیمت نفت در حالی که تغییرات سیاسی در آمریکا و اسرائیل امیدها به کاهش تنش در جنگ ایران را افزایش داده است."
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "How Trump and Xi went from tariff war to trade truce By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pINjRhMDNDSzNmN3JKRUV1WVItVnJkSkFxLVctQVFtZUdnM2htb0VGOWE4ZW5uYmZwRFBGWmZ6UEQ5bWxfcEk5d2FZTE95ZzJoY0FwWlFhdFdKYjdDSTduQU16cXg1VFhWb1JpLWlsTUZ1bDhXMWl1WTd1bHJTZlBZNS0yNE55UmpGeFRFYkhtWE84RmRjZzRZUXpGWE9vd0cwWU5mUWY5b0dOX2c?oc=5",
+   "time": "2026-12-11T08:58:51+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "کاهش تنش",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "+",
+    "?"
+   ],
+   "id": "234664a49e",
+   "title_fa": "رویترز چگونه ترامپ و شی از جنگ تعرفه ای به آتش بس تجاری رفتند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Approves Final Stablecoin Rules for Supervised Banks Under the GENIUS Act - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1NDOGVGT2g5UWZBalF3Q2ZPT2RQYkhFa09YNWRGd1h0ZEVBYTVzUFJzNXBGQWo1aFhSRFdGblUyYW96RWJyd21GVDM4cVdNci0xYmFZQnBCUXZFZDhyVTh4MGUzREpjZ1lQbmxkOTdzRm52MlAtcjhtNmdNaGNQV3p5NzVoYmF3MUtwVE1PRG1EVk02NkxzVFUwdjRhbEpoSFV5VkYzcw?oc=5",
+   "time": "2026-12-11T08:51:51+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "f69a35725b",
+   "title_fa": "FDIC قوانین نهایی استیبل کوین را برای بانک های تحت نظارت تحت قانون GENIUS تأیید می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -723,6 +759,25 @@
    "title_fa": "مرسی ایکه خراب شد: N121 میلیون بعد از فروپاشی بانک هریتیج ناپدید شد"
   },
   {
+   "src": "Investing·commodities",
+   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+   "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+   "time": "2026-12-11T08:54:37+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "0fe42f7a8b",
+   "title_fa": "پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو، قیمت نفت 5 درصد کاهش یافت"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
@@ -755,44 +810,6 @@
    ],
    "id": "72850b2a5e",
    "title_fa": "یک نفتکش دیگر در هرمز با مین دریایی برخورد کرد و آتش گرفت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster By Reuters - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDFWeU5jaXEwdWJIcDYweTFrcW8zc3ZOYnFzYjQ4aEZpN3EzUDdSZTdDb3JVbVNUMVVQR2hycWxIUjZaeDE3Qk05bXp3NzlBZl9Yb3FhQ1pRZ01Mc2d3WFZBSXR0ZjV6NlVfRWZ4ZUJZb3RVWHJXbDQ5amx1eE5XZl80bFJoRklTa3QwRGhCVE1GVW8yM21XcjZtR0V0ZEdETXI1M3NvV0ZtcEE3WEU4V3h4NHpNaFplME5r?oc=5",
-   "time": "2026-12-11T08:07:17+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "1d18ada4b6",
-   "title_fa": "نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-   "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "time": "2026-12-11T08:00:35+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "cc3cf78beb",
-   "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
   },
   {
    "src": "GoogleNews·gold",
@@ -946,6 +963,25 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Oil Falls after US House Vote to Curb Iran War, Netanyahu Ouster - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRzVmlKSFo5akxRUHFPVjM1cVhzNmtuZWNBRlJxQnk2NmNMTWRDVTdPZ09hRV9GakhYV2xQZ0hOWFpGbHp0eUtZQ1ZIWVFuTFh0VE5iU0R1U0tqUDIycmRrRjhzVko1OTZlcEtVQ3hnYldYU3dlQ1hxV3VOREt1dnhBNEwwZXVpWFVPRG5BdzBpRjRNOGljdlVQTmIyampjMm5qY0FtMA?oc=5",
+   "time": "2026-12-11T05:49:52+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "5c01389968",
+   "title_fa": "سقوط نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و برکناری نتانیاهو - الشرق الاوسط انگلیسی"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Oil Prices Fall 2% After US Vote On Iran War And Netanyahu Ouster - Arise News",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUHRBVGY2QzFxV2ZuZVVOcDA3WUdCTklZUy15WU1WR3puSlpscUVNZlZiY2tTTWcxQ2NuRWtabXZPY1FvYmxKUGZlOUVqZkZLdHRxVUpuVEdXSExRSmYteUJHMWNGc0poXzVfMnVFUFZIQW14T1VzUmNlaU05RjFwN3NjUnBFREtSU1lGTGsyOA?oc=5",
    "time": "2026-12-11T05:30:29+00:00",
@@ -981,6 +1017,23 @@
    ],
    "id": "a51dcff0ef",
    "title_fa": "وود مکنزی می گوید صنعت نفت و گاز یک تریلیون دلار از جنگ ایران درآمد بادآورده به دست آورده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker strikes sea mine in Strait of Hormuz - Trend News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOeHJVVE1wOFFqZGNnMEhqekQ2MEN2c3ZLNFItMlRuLUp0TklTTUU3akx2RmxqRjE1WUhYMGRRVk1fRGRPT1M5d0RLREVtYm9U?oc=5",
+   "time": "2026-12-11T04:56:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "7665c56517",
+   "title_fa": "یک نفتکش به معدن دریایی در تنگه هرمز برخورد کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1075,25 +1128,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Crude Oil Futures Plunge as U.S. House Resolution Restricting Iran War and Netanyahu's Departure Strip Away Geopolitical Premium - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMSjRDYmU2d0VuSlBZOF85OW00NUp4THlhd2VBUUVZQlRqSWdEV0JMX29HYTV0QnIzb2M5bXZ3WWEzdWNraFZXVEs5bzQwYXdDZG41eXJkbDl3NE1tQVlUZ181NnIxZ2pZcW0yNHFDMzVJcmpteEE?oc=5",
-   "time": "2026-12-11T02:56:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "3f1c1d4564",
-   "title_fa": "کاهش قیمت نفت خام به دلیل قطعنامه مجلس نمایندگان آمریکا که جنگ با ایران را محدود می کند و خروج نتانیاهو از قدرت ژئوپلیتیک خارج می شود."
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Tacoma News Tribune",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yQjZYekZCT0dNNjVGS0tFOVlhQzJEQkpaNnhnRzQwaHR6bC1INUFYQTdqLXNrb1ZYdi05REZHTXhqMXdCX2hZT0tYamVVYlpRV053d3FSSWREc3ExZV9FX3c5T2RqeWVuOG9wSGpiTGxTbElx?oc=5",
    "time": "2026-12-11T02:22:06+00:00",
@@ -1123,8 +1157,7 @@
    "dirs": [
     "?"
    ],
-   "id": "2cc05c7f3d",
-   "title_fa": "فدرال رزرو نرخ بهره اصلی را یک چهارم واحد افزایش داد"
+   "id": "2cc05c7f3d"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1138,8 +1171,7 @@
    "dirs": [
     "?"
    ],
-   "id": "e92ea5b700",
-   "title_fa": "فدرال رزرو بار دیگر نرخ بهره را افزایش داد"
+   "id": "e92ea5b700"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1206,6 +1238,24 @@
    "id": "9d1bee53ac"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "WSJ Opinion: The Federal Reserve Raises Rates, Despite Donald Trump’s Objections - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNck5USlA4ZlhzN3VjYk9aRlRtcEM2TjZjbG1UdUtvUE96aEpycV9fN1BlTDVSUnNYVzhEMTctUEI5UWktWDl5bjg2YmVzYmNNTEpjS3FlNHVLSHdSX0ZnZWFhajdsVThXUGxkSDFUdThmZ0d4Nm9HaE9aTzI5YWFPR3BRaXZHb0lyOUxWb091bDZOWDZYbF9GRHZRWEJMa0FuaDA2RXdXUXJGM1dUX3FvVmJkOE1jOFhxSjNiN1pJck5XYWZDdzNEOGNLQ3RHQXJ6S2tmNW5qTHZBSThyZnZMMmt0T0laZXFEeDNOYmpvVGk3ZWc0YWp0VTVPNGsyeHB2SndXZFVUUE9BOVRDYk5sVVRZazZadHRjSE5KRml0Y2NrbEk?oc=5",
+   "time": "2026-12-10T20:08:25+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "1f9f38e375"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "France, China renew call for 'swift, unconditional' reopening of Strait of Hormuz without tolls - TRT World",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSSVJZdTBHbU9NZWJuclp1cnV1SUpuR3B0bHppU3REZkZZWkNGVVVFTUZTeGFEcFNCeEZ6LU4tZVNQZzRjYnFpNGZuTmx2aEpTdFFZOEpCWFc?oc=5",
@@ -1220,24 +1270,6 @@
     "?"
    ],
    "id": "f6af68dfb8"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "WSJ Opinion: The Federal Reserve Raises Rates, Despite Donald Trump’s Objections - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeU81N2lWdU1NSU4xN3NBWVBUMHE1bFVyeVpnRTF0R3lZMl9mWDNSRzkzNUhzMmRoakpUYkM4YUdyX0RtVDQyc0FmWU9SSXpsVzFRNW94dmRRemxLNmZTbC1tV2NzR1VBZGt1ejJTcXljMzQtVVFaSzhHUE5yQzNiWHpnN2FYZUxtT2YxejVud2RpZTZaanNFblRyOXpYMkdBdVdwd1lHN0NxWEVxaktzdmhYOV9uUTlsTFMyS0FjbGtBUTV1S3hWb0l6dFVEd19FM295TzdWNW1OWVZlN3U5MDZZSmQ5QkNQdVlSVTFxUkxDLVE4V3VQa2xSWDQ2STg?oc=5",
-   "time": "2026-12-10T19:14:41+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "1f9f38e375"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1270,36 +1302,6 @@
     "+"
    ],
    "id": "01e8a59b5a"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Morning Business Report: Federal Reserve raises interest rates as FBI warns of accelerating AI cyberattacks - 41NBC News",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1RLODRtQlMzcEFpTVpfSlVkM3BocWJKYXkyQ3A2VjZyNllYMkRWQjFpTklzQXhoMHVfTVo5U0k3QlBSSnNtYWtwckVkcjZpcEMtQjUzMENJX3hRamhWd0FMaVNjYkJTRjZRTkY4UGxjU0pjQUVRV2phb3JnTkg0bHdVRQ?oc=5",
-   "time": "2026-12-10T17:24:56+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "a7d0387e9d"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Raises Rates Again and Plans for More - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
-   "time": "2026-12-10T17:13:00+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی"
-   ],
-   "dirs": [
-    "-"
-   ],
-   "id": "844b39f1ba"
   }
  ],
  "calendar": [
@@ -1587,15 +1589,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (60)",
+  "GoogleNews·banks": "ok (61)",
   "GoogleNews·geopolitics": "ok (25)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (81)",
+  "GoogleNews·trade": "ok (79)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·dollar": "ok (53)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
