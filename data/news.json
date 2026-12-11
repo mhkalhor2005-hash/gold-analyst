@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:33:21.113964+00:00",
+ "updated": "2026-12-11T14:42:42.260192+00:00",
  "items": [
   {
    "src": "GoogleNews·gold",
@@ -973,6 +973,25 @@
    "title_fa": "FDIC تغییرات سازمانی را برای تقویت عملکردهای نظارت و حل و فصل اعلام می کند - شرکت بیمه سپرده فدرال (FDIC) (.gov)"
   },
   {
+   "src": "Investing·commodities",
+   "title": "Oil tumbles 5% to lowest since August as Iran war risk premium fades",
+   "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
+   "time": "2026-12-11T14:18:55+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "339dec38a6",
+   "title_fa": "با کاهش قیمت ریسک جنگ ایران، قیمت نفت 5 درصد سقوط کرد و به پایین‌ترین میزان از اوت از اوت تاکنون رسید"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war - MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbUpqTlplejM1ODlmLW5GUU9EOFZuZThnZEV2QjFuUTNNU3YwRV9rbjdHUVVONFBMNDBaTkxmN1N1X3IzVmdBMnRWSjJpeDRSLW1qaFdwb2hoazZ6OGJQQk8xZFAwaWxSZnBjcDJaSEs2VDR6TE85b1BuejNQREZ0NlVPM3dLVUhxeDVLR0xhUExmVE1rVWlaTEZ3V2JtWjhzZURVRHhobGFyeXJDX1JOTDlyOTVmMmk2aUNVNVdJek1CUWJ4Yko1eWFHTXpEaWpVdV95dlY1eGZPQzhiLWNiZ1dRb2dFQWFG?oc=5",
@@ -1124,8 +1143,7 @@
     "+",
     "?"
    ],
-   "id": "cf45b66ce7",
-   "title_fa": "نیروی دریایی سپاه از برخورد دو نفت‌کش با مین‌های دریایی در شرق تنگه هرمز خبر داد و باعث آتش‌سوزی شد: 5 خروجی چگونه آن را قاب کردند"
+   "id": "cf45b66ce7"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1282,20 +1300,6 @@
     "?"
    ],
    "id": "b5c16e574c"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two Tankers Hit Sea Mines near Strait of Hormuz - Tasnim",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmxGTVVZUl9RQktXTFFTbVdzVWJFQ1huSHVBR0ViLWJfSmJKd0JYcVhvUnhfLThCQ0VlWVFuNjdIaEd2LWNYeDd5b1F6Y0wzVXRTYkkwbEhUUjFqLUFlRzRncE40UFRQa1R5QVZrdndPaDJKRGtDa0x3cDNnc0xrNDhOaU1LOFduWXVvdDJWNG1GbmlmYTBhanB4clV2Y0tDenfSAacBQVVfeXFMT3BNdmlkMkprNTZpLWF2bDQyQXJ1ekcxWUJHeHRtNlg2TVEyRmxvM21GZTQ2SUcxV1ZoNTZ2cGtKRHBBb002UWxjYjRWdFQ3d20yV1ZGTEU5VlcwWmx5RGRIUzlpemNsX3dDSVc2R0VFZkh2dlo3NDI3X1hudjRLRG9kLXdoT3U2ejVGeEVrY2NpVjJwbWtkUHRTSnhuNTBnVHBWT2k5Q1E?oc=5",
-   "time": "2026-12-11T10:49:29+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "dbe8eb4583"
   }
  ],
  "calendar": [
@@ -1584,7 +1588,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (72)",
-  "GoogleNews·geopolitics": "ok (30)",
+  "GoogleNews·geopolitics": "ok (32)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
