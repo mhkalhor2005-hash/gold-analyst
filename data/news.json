@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:41:37.344215+00:00",
+ "updated": "2026-12-11T17:50:58.039654+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -144,6 +144,21 @@
    ],
    "id": "ac8ab7e852",
    "title_fa": "Affirm برنده تاییدیه بانک FDIC است"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC finalizes stablecoin rule for banks under GENIUS Act - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQnBiQkdjdG95VDExcGVfMHprSTVlZV9YWlh4UjhHbnNhcnFyVWRLd3BjRnVYZUZ4ZTM3SGk3RXA3Q1RMOW9GaV9QSWlCRHgxS0lMX3dwSDBFRkNjMFFKaGh0Q2FHcGFZc3FhTDVNTG94VzdoZWRwaEVMeC15SU1tMG5USmNwLUlHTndjU2tTUHl6OHVjX3lfME85Sy0tbmhENnpxb240QQ?oc=5",
+   "time": "2026-12-11T16:17:24+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "fa13d1eff1",
+   "title_fa": "FDIC قانون استیبل کوین را برای بانک ها تحت قانون GENIUS نهایی می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -1021,7 +1036,7 @@
    "src": "GoogleNews·oil",
    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-   "time": "2026-12-11T17:28:38+00:00",
+   "time": "2026-12-11T17:28:47+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -1124,8 +1139,7 @@
     "+",
     "?"
    ],
-   "id": "b5c16e574c",
-   "title_fa": "انفجار و آتش سوزی در دو نفتکش در تنگه هرمز · اخبار خاور نزدیک"
+   "id": "b5c16e574c"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1272,22 +1286,6 @@
     "?"
    ],
    "id": "b70984c97a"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC Navy Says Two Oil Tankers Hit Naval Mines East of Strait of Hormuz, Sparking Fires: how 5 outlets framed it - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX1VFTm5LX2IyOEVYOVRUZkt1TlJKdmtUNVA3NENhMGdWUnVHTEFpRm5VZzFhdmZmZnVuQU8xbGhkazdFSmY5Z2EtYXo2STlPMmY3Z1Y2ZHpzdjQ4YjJIRUxveHpWN3F5YXJPeGdxOGJsZFU4NDdWVlF2WnNDX0lIRXdfOFlXd3JnMkhwTXFMUHl3QnlhRVZvZGVJblZXVVJSREZxUHZvRHJwY3dqSThoSzFiWFN5Y1BMVG14ZEsxdkoyUlhTUWZFLUNwNkhiOTJfNDJkb0RXckJfUHdxcTltQW1POHhLc3RFT2c?oc=5",
-   "time": "2026-12-11T12:20:28+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "cf45b66ce7"
   }
  ],
  "calendar": [
@@ -1583,7 +1581,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (62)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (55)",
+  "GoogleNews·dollar": "ok (54)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
