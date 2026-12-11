@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:14:13.996546+00:00",
+ "updated": "2026-12-11T22:23:33.462640+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -139,21 +139,6 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
-   "time": "2026-12-11T17:49:26+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "63310a66bd",
-   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -661,6 +646,44 @@
   },
   {
    "src": "Investing·commodities",
+   "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+   "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+   "time": "2026-12-11T22:12:56+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "013ec51d82",
+   "title_fa": "نفت به رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و خروج نتانیاهو سقوط کرد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "time": "2026-12-11T22:01:44+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "fb59e26bc9",
+   "title_fa": "نفت به رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و خروج نتانیاهو سقوط کرد"
+  },
+  {
+   "src": "Investing·commodities",
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
    "time": "2026-12-11T21:39:17+00:00",
@@ -827,44 +850,6 @@
    "title_fa": "بحران تنگه هرمز: با ادامه محاصره ایران، آمریکا 170 کشتی را تغییر مسیر داد"
   },
   {
-   "src": "Investing·commodities",
-   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-   "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "time": "2026-12-11T17:42:34+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "cc3cf78beb",
-   "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-   "time": "2026-12-11T17:28:47+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "7523dd50c0",
-   "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says it seized US underwater drone in Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnZ4cHNMM1AtUHVucjlxOWpLU2V1R210M2Y5VWZFUndwME9SQ0tQaG5SMk9lNWJfM0JMQzBWWS01bkwtLWVtV2RWZFVxUTJvWXZ6X3pQWFBrVHBLNEpqakU3RXBTUEE2MXNDWlVzLXNLOTE0b182NlZuYzR4ak9LMzQ0cktmSGJIZDhrcFBVdVF1VUZhN29hMFJCTk81SVE?oc=5",
@@ -987,25 +972,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRHVCaWJLYzBqVncyQU5oVUpHOFoyR0RScGk1cmdXaFhZM2xWYjFYM0l0dE9LZ0FfWnA3WHc5QjNwdmZQNnFjQ0Y1bERWWElBaGZkbEFaT2FpeHAxcjlDRmhxb3BlSWNCZWpBdTEtd2tFOE1ZYnp2eURUYlhvZ3pzdDVQUnJtZTRjTGQtWXVBaC1KYUhKdGRjTkVSRU90U2V4TUVTMEd0bkZRcEREcHR1U1d4bTcyMXA1Z01rUnM2akREMEFjZWpObFBONUdXRHF0WWlrYkdsd1B1dllyWkxtT2JveW5Jb282SXcxa0l6dDdSRy1fNDdfOVFDUjhSQ1NwbWs0aDN3?oc=5",
-   "time": "2026-12-11T14:11:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "36e23e7e62",
-   "title_fa": "به قدرت رسیدن گادی آیزنکوت در اسرائیل باعث کاهش قیمت نفت شده است زیرا معامله گران برای پایان دادن به جنگ ایران شرط بندی می کنند."
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
    "time": "2026-12-11T13:53:36+00:00",
@@ -1107,25 +1073,6 @@
    "title_fa": "ایران می گوید دو نفتکش پس از اصابت مین در تنگه هرمز آتش گرفتند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Plunge as Potential Middle East De-escalation Eases Global Supply Fears - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWpFZWIzMXNpUDhlWUtYaVR3V3lHb09JTWpPLWFCSHRZNlBhVkdtdzROanF3b1Qzc01CTVVINWhoTHZHcHJFcDY0cXgycUNNejBCemJYcFl2aWRpazE2bmlhc1V6VGxGTzBtS1pCNFJBdlh0N0pEOC1zODM4c3VnV1hQa1FlNUJiVkFvS0l0SS1YZmc3aDFIdThhcmUzYXBuUVFKM25walhiLUFvN1JBdXRRWQ?oc=5",
-   "time": "2026-12-11T11:27:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "ab9205e6bd",
-   "title_fa": "سقوط قیمت نفت به دلیل کاهش تنش احتمالی در خاورمیانه که نگرانی ها از عرضه جهانی را کاهش می دهد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Two Tankers Hit Sea Mines near Strait of Hormuz - Tasnim",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmxGTVVZUl9RQktXTFFTbVdzVWJFQ1huSHVBR0ViLWJfSmJKd0JYcVhvUnhfLThCQ0VlWVFuNjdIaEd2LWNYeDd5b1F6Y0wzVXRTYkkwbEhUUjFqLUFlRzRncE40UFRQa1R5QVZrdndPaDJKRGtDa0x3cDNnc0xrNDhOaU1LOFduWXVvdDJWNG1GbmlmYTBhanB4clV2Y0tDenfSAacBQVVfeXFMT3BNdmlkMkprNTZpLWF2bDQyQXJ1ekcxWUJHeHRtNlg2TVEyRmxvM21GZTQ2SUcxV1ZoNTZ2cGtKRHBBb002UWxjYjRWdFQ3d20yV1ZGTEU5VlcwWmx5RGRIUzlpemNsX3dDSVc2R0VFZkh2dlo3NDI3X1hudjRLRG9kLXdoT3U2ejVGeEVrY2NpVjJwbWtkUHRTSnhuNTBnVHBWT2k5Q1E?oc=5",
@@ -1211,7 +1158,8 @@
     "+",
     "-"
    ],
-   "id": "0b466f7b1f"
+   "id": "0b466f7b1f",
+   "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1227,7 +1175,8 @@
     "-",
     "?"
    ],
-   "id": "9ce4952d39"
+   "id": "9ce4952d39",
+   "title_fa": "قیمت طلا به زیر 3700 دلار سقوط کرد زیرا فدرال رزرو نرخ بهره را افزایش داد و سیگنال های افزایش بیشتر در سال آینده را اعلام کرد"
   },
   {
    "src": "GoogleNews·trade",
@@ -1245,7 +1194,8 @@
     "+",
     "?"
    ],
-   "id": "2a337c37bb"
+   "id": "2a337c37bb",
+   "title_fa": "پاتل صندوق چیپ را در روزی که ترامپ توقف تعرفه ها را اعلام کرد خریداری کرد"
   },
   {
    "src": "GoogleNews·trade",
@@ -1352,6 +1302,22 @@
    "id": "1ac8356781"
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "NORTHCOM nominee faces questions on Iran war, deadly Port Shuaiba attack - Military Times",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRkxfYmEtR3QzMzJsTThXWEFvM2JEUEZRRTRZam1EaWFCMEVBVm11ZFY0YkQ0S0FpMGNsY0hOWFd2aFNCczZBQVdPTlEzY2oyTDhIX1I0bThSc1NhZzZIMlUxMFdmZG1ZTXRfOEZWTkstem1TMnVUUG8xODlhelN1NGlwMGZTVmRCZVdnUFRmMS1ySDJ2ZUEyMU1sd1R4NkRSX3VqU1pGQjZMb2wxaGloT1R6ZE1FWkFhY2FhbEtKUVVqOU1yWGRER25maUdESGd3UVE?oc=5",
+   "time": "2026-12-11T21:58:14+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b7fa85f64f"
+  },
+  {
    "src": "Investing·economy",
    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
    "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
@@ -1366,6 +1332,38 @@
     "?"
    ],
    "id": "bb7fb149cc"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - The Detroit News",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdy1Ra1NZNk0yNWlya2VTQmVzcDl4LXVyYUNJMWQ2WVg2b2Y3LWdsYXNuaHJNUzNDY0xBckluYmE3V2M1ci1OLTBvWFlkcER0X2xrOXFnVkR3UU9RTGpLWXJGNG1VVlRyZ3piUEpiSEVXQURKTFhHbHRmVTNjdkIxNGlwN0p0cVZ4OGxMOXB0bGEtWF94ZWtsd1VtR0xXeDRVTlVKcnhXVVZRS3lPN2ZXREF2TWdYSk1JY2ZsaGZuaTlNYk5KNE10N3hFcG5SMkNZOGJV?oc=5",
+   "time": "2026-12-11T21:45:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "6a88b3e2c3"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet - RochesterFirst",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFHc0V2T1FnMXN6eEhlOFBXM0JoR244UTdEeWRKVS1XN19UX1NQQ2NpZV9SZkR0TmVFTlUwMGpyaVNNZnZMSjAxQVhIZVdOdW5tcjQ3YVlER2w3ZWc4aFdDc2pMUGNnRjdFV2tEMUJMd2xQUTVOakYxeW1yc1RiWHpUS09GZnZzZTExcHhkYUUxM29LOVlVOUktaWZqMnh4QkNNb2YxSjdPRTBiZHY1WW9XWWE2cV9rZjlBRXVKQ3FvRi1Ic2JhODVXNFNUYTJSVzliMWZ3?oc=5",
+   "time": "2026-12-11T21:09:25+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "cffb6bedf2"
   }
  ],
  "calendar": [
@@ -1653,15 +1651,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (80)",
+  "GoogleNews·banks": "ok (81)",
   "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (61)",
+  "GoogleNews·trade": "ok (57)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
