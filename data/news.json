@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:08:13.661428+00:00",
+ "updated": "2026-12-11T13:17:54.199577+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -226,6 +226,21 @@
    ],
    "id": "b8de5888b1",
    "title_fa": "FDIC قوانین استیبل کوین بانکی را قبل از شروع ژانویه تعیین می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "US FDIC approves GENIUS Act rules for bank stablecoin issuance - Digital Watch Observatory",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GbjJRV0JGM19Fbm55eTZJOEluQXNPUmd4U3VIcEJGR2l3SDZtbW9PT09TaVpfckJhRVNxQllZMXZLVlVKa1BtckJpZ3RTUTVCSTdnZzJkMkN4TFpFempyaWZuZTQ1TG9RSlE?oc=5",
+   "time": "2026-12-11T09:09:00+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "a830f1ce19",
+   "title_fa": "FDIC ایالات متحده قوانین GENIUS Act برای صدور استیبل کوین بانکی را تأیید می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -970,6 +985,21 @@
    "title_fa": "هیئت FDIC قانون نهایی اجرای قانون GENIUS را تصویب کرد - شرکت بیمه سپرده فدرال (FDIC) (.gov)"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve Raises Interest Rates as Farm Debt Mounts - News Dakota",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTdmUGY4d2RZSFFjVlpiclBNVldVUDdVVTB6Vkk1QlFDU3haUV9VZ21zRGRRS0tOTDdqVTlKMDFETi0zT1RNTDFfa2dxUk5GMnBkWnFITkJzRTFJejk0RXVVQllscUdkanlvVWR6Mm5feVlSVG1ra0ExNVd3RHlYVm5VRi1ibEJubTdJcnpxZWNHMkZZY2l4aGJwVU4?oc=5",
+   "time": "2026-12-11T13:09:37+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "6ee4ddf209",
+   "title_fa": "فدرال رزرو با افزایش بدهی مزارع، نرخ بهره را افزایش می دهد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Plummet on Netanyahu’s Ousting and a House Resolution to Halt the Iran War - International Business Times",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUUk1b3JDYm5fazFoTlJGQVZkNTNNeElKbmh4cWVoQVhSbmk5WDNtSmxsemNuVzg5bFAtZThkYTYxdmVxdnE3ZDhybDN6d1V4aFZkZEJ4TkRxZWpGcWJHWHEtU2dyWmlvV3ZKRFg1dUIzWEFOdnoxQlc1OWlpTDlqUlN3?oc=5",
@@ -1125,8 +1155,7 @@
     "+",
     "+"
    ],
-   "id": "a13b8371e3",
-   "title_fa": "حسین محبی، سخنگوی سپاه پاسداران انقلاب اسلامی: با ادامه محاصره تنگه هرمز، جنگ اقتصادی آمریکا نتیجه معکوس داد."
+   "id": "a13b8371e3"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1144,8 +1173,7 @@
     "+",
     "+"
    ],
-   "id": "cdc2ca2ae3",
-   "title_fa": "آمریکا از مالکان کشتی می‌خواهد در هرمز خطرات بیشتری را متحمل شوند، اما ایران امسال بیش از 130 کشتی را مورد حمله قرار داده است."
+   "id": "cdc2ca2ae3"
   },
   {
    "src": "GoogleNews·oil",
@@ -1282,42 +1310,6 @@
     "-"
    ],
    "id": "339dec38a6"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelJZY1IyeHo0MVVCREoxUW1fSjYyUzRZOGFySjZmeExoMlQxWVdKbUlkTFIwMW9wbUd3VWpsbDVTdEU1TFY0Q1lEczNsWWFYRzdsZHE4ZENrV0ROekp4N0lrQWNfRVdCZEprbG5qYnRtVV9FTmh0ZzZITGoyblJ6dEQ0YkcxOTRvWlJHRVhJTUh5YzVEbkRmRGs5T2hEZl9yQUNhTDJvVEVfd2dPS1JxQ3prZ2Q0SHhxS0wwNGp3?oc=5",
-   "time": "2026-12-11T10:40:49+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "a69b8d7e34"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Crude oil tumbles as stock market rout fuels growth fears and Eisenkot victory raises de-escalation hopes - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQnQ2UFJjZm83c2V4Vkpmd2pWNDlNcWNWdzcxNGg3ejJpTmVkZVV4QW5pMEE2NzhUeW41eUs5ZFpBb2RCdjlQTkdUZ1R5bVh4VTRpajk0NWg0MlZQRHJUZFFpdzd0QkhxVU11OWxRX3U3WTRLT1JKeGtNOEdrWEhaQzByZUhYU0R0SzVhQURlVkI1c0tRSC14aXBNSWs2V21QT1RJNDFlVThEejFoY2czUFBTb2R4WDlLWEIzYXJncVJyLUhhR2s4S2NmSUpzXzRxeFJLMU5ETjAwVnJm?oc=5",
-   "time": "2026-12-11T10:32:17+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "-"
-   ],
-   "id": "d0a43fc348"
   }
  ],
  "calendar": [
@@ -1605,15 +1597,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (68)",
-  "GoogleNews·geopolitics": "ok (30)",
+  "GoogleNews·banks": "ok (69)",
+  "GoogleNews·geopolitics": "ok (31)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (63)",
+  "GoogleNews·trade": "ok (64)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
