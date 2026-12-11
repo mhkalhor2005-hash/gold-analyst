@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:20:32.914444+00:00",
+ "updated": "2026-12-11T15:29:54.533561+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -909,7 +909,7 @@
    "title_fa": "FDIC کاهش بیشتر کارکنان و سرمایه بانکی، قوانین استیبل کوین را تایید می کند"
   },
   {
-   "src": "GoogleNews·banks",
+   "src": "GoogleNews·Fed",
    "title": "FDIC Finalizes Stablecoin Rule; Attention Turns To NCUA, Federal Reserve - CU Today",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnhYaDdkZzFRZDdmNjVYcmtyNWdyOE45VS1IMWdIUFVLQWJmbWNrMVFkYVVwTWdmLWVGYTBrVXVyMl9uTlhqaVJvZVQ5bFozZzhwTXMxbkRTdHIxVEZEeWdTaElxMUR3cUZrQWdGX3YxNHdreWV5cTR5dkdrUG1GY3VnNzRNRXppQUlpbWN2SEpwWmpvWVhOWlZmaWVjcVprRWRxR1V5Qko2UmM?oc=5",
    "time": "2026-12-10T17:58:19+00:00",
@@ -1241,24 +1241,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil Prices Plunge 5% After US Iran War Vote And Netanyahu Ouster - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VZFk1aEVReGhZbnF6aV8tbGQ4N3ZmT0FKRmN2clBHWWJ2S0FzS2JZa2EtWkVvQ0NGRk1RN3AyRDEtWVJhX2NxMWRhSjdsYkg2cXVBYzc3SE1meU1HRUZ3VV9oMDN1TmxMQjRNWmRsS1VCdnc5amtEcV9Ddw?oc=5",
-   "time": "2026-12-11T11:30:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "31283174d0"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Oil Prices Plunge as Potential Middle East De-escalation Eases Global Supply Fears - EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWpFZWIzMXNpUDhlWUtYaVR3V3lHb09JTWpPLWFCSHRZNlBhVkdtdzROanF3b1Qzc01CTVVINWhoTHZHcHJFcDY0cXgycUNNejBCemJYcFl2aWRpazE2bmlhc1V6VGxGTzBtS1pCNFJBdlh0N0pEOC1zODM4c3VnV1hQa1FlNUJiVkFvS0l0SS1YZmc3aDFIdThhcmUzYXBuUVFKM25walhiLUFvN1JBdXRRWQ?oc=5",
    "time": "2026-12-11T11:27:00+00:00",
@@ -1290,6 +1272,24 @@
     "+"
    ],
    "id": "a13b8371e3"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "U.S. Wants Shipowners To Take Greater Risks In Hormuz, But Iran Has Attacked More Than 130 Vessels This Year - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EanpTbG1ud2J0YmFjOEJjbzBaNE1KMmp3VmxrTDZCYlJaZjhQTEU1WnNIWHBTaVczX1luMmFIYmsxSmNJUmxPazRMak5oRXN5UmkwTS1wT0R2OEJ4UURnLUZtckRGWFl3VGFHUnkwVHk2T3RTWUFiblJKTmg4blk?oc=5",
+   "time": "2026-12-11T11:07:02+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "cdc2ca2ae3"
   }
  ],
  "calendar": [
@@ -1578,14 +1578,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (71)",
-  "GoogleNews·geopolitics": "ok (33)",
+  "GoogleNews·geopolitics": "ok (34)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (71)",
+  "GoogleNews·trade": "ok (69)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
