@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:15:52.375869+00:00",
+ "updated": "2026-12-11T11:25:08.751759+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -84,6 +84,21 @@
    ],
    "id": "6c1e1495ef",
    "title_fa": "قیمت نفت 4 درصد سقوط کرد زیرا تغییرات سیاسی در ایالات متحده و اسرائیل امیدها به کاهش تنش در جنگ ایران را افزایش داد."
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Affirm advances bank plans with FDIC approval - FinTech Futures",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk9tY01yTXZ6NGszQWZ3THlqb2V6cGgyQTZIdkNOOXMwWFZmcmJCQ2lGTExGdWJFMkU1YmF0bDZ1bWJSMnJiQzB1S20wTEtRWnNIZHVzNXRkOWZzRExMN05vNlloU1ZzWVpKT0dxN1FERzRMMVRTWHZiRU5tTWZ5U1dUVzR2ZXNIaUpSMzdzVlYzdw?oc=5",
+   "time": "2026-12-11T11:23:50+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "68b80f89a0",
+   "title_fa": "تأیید پیشبرد برنامه های بانکی با تأیید FDIC"
   },
   {
    "src": "GoogleNews·banks",
@@ -602,21 +617,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Affirm Receives FDIC Approval for Proposed Bank - Oz Arab Media",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUzFad3VtQmdhZmJGakpvY2ZMbi1PNm5zM2FqT0g3RVlSS2pQUE1zYjRQY29oR2pQVERlUEdURG80ZTFyX0YtaGl1dGlTamdvOHgyQk13T1g5UnJCY3VHUkFDaDlBd0JIR29hV2hTYURmWDBsS1FWby1IdjNRRmpPOVN5XzlyVFpkOUVKZXlleDZMWUxJWGJwNEYxNGpuQ3hlSWtHU3Vuc0VoejF3bDFDUnRQY3g2SGVXZXpfZ2RWTXl0WExxaFFmcTl5dXJWc2FaQ1JQckxMZ0JOTWtFVE00aHpfMmNBdzVwTENyQmlqaXNSdw?oc=5",
-   "time": "2026-12-10T18:30:34+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "6880b6c477",
-   "title_fa": "Affirm برای بانک پیشنهادی تاییدیه FDIC را دریافت کرد"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "Affirm Wins FDIC Approval for Its Own Bank as Fed Raises Rates - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkhCR0daM0lUTk1uRFlxd0ZON0VPVUR4Vm5zTzFfLVJQM1llTDNRVFI3RGgwZnlpam9GXzQ2d3dfZEFFVWZOX0UwOS1Pb28tclptM2VQaDhaWE9pU01mQ2dySUctWVdIMGtWb2lEQ0VMSldVTFFQZFBhREwzWUtCWTFLOGtKd3A3ZkRxVC04dGRtTWVkaGNTaHg1VExvZVdDOVp2YS1hbnI2bnBiai05RThKR29WalpWWHZIeWFDeWRBNVU?oc=5",
    "time": "2026-12-10T18:27:03+00:00",
@@ -883,6 +883,25 @@
    "title_fa": "روی قیمت نفت حساب نکنید L’Affaire Jensen. بحران تحلیلی جنگ مدرن و RIP Hannes Heer."
   },
   {
+   "src": "Investing·commodities",
+   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+   "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+   "time": "2026-12-11T10:54:40+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "0fe42f7a8b",
+   "title_fa": "پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو، قیمت نفت 5 درصد کاهش یافت"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Explosion and fire on two oil tankers in the Strait of Hormuz · Near East News - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52cTlmazM4eEQ0S0tvOHZjMjQ3dnVxczRraER5X2RXQXhueXdWUnczZzZCTE9ac29mUTJN?oc=5",
@@ -915,29 +934,10 @@
    "title_fa": "برخورد دو نفتکش با مین های دریایی در نزدیکی تنگه هرمز"
   },
   {
-   "src": "Investing·commodities",
-   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
-   "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "time": "2026-12-11T10:48:51+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "0fe42f7a8b",
-   "title_fa": "پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو، قیمت نفت 5 درصد کاهش یافت"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "France and China Call for Unconditional Reopening of Strait of Hormuz - IranWire",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0NaS2tmajRKcm9NRnNxSlF2Y0lSclBPZHB3T09vZkYxUmh3Sml3Z3JGTnlxT0NQOFp4VU5pZ0dzb3BNUDYyUWFCZFNCaEs4SlNSU1JvN2xKeVVwRWtfTGpZaEVFOTc5NVAwSE1mQXBPVVA3czYzTlBSTGEzb3pySTNqQUo1ZFJXT294Z0g3bFdvTk4yWWYtSVd1bVc4V2d5ZGZuSmhBNFl5QQ?oc=5",
-   "time": "2026-12-11T10:47:11+00:00",
+   "time": "2026-12-11T10:46:47+00:00",
    "score": 6,
    "tags": [
     "تنگهٔ هرمز/کشتیرانی",
@@ -1104,6 +1104,25 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Oil falls almost 5% after U.S. House vote to curb Iran war, Netanyahu ouster - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNF9kTzlyNUNWSG1HTERreTh0Ykp2TlpqLTk4Vjl5eUJqSnY3WjdrVUY4NmpzbTZaN2tDeFNjcWRGd09ZZzdHNTdPcUxqSnBOQjBqMm12ckdRQll5dm5Ocmc5NTBmUm9KLVV3cjFKTFZYZnhGbVJBZWhfbE5BY0hsRjl0ZUY4LUMzb2pJZFpJc3BvUHdyb3dsVlZxcDA3Q1N5ZHRDMTFITHJ3TGh2NkhsWnhHbjgyamM?oc=5",
+   "time": "2026-12-11T10:01:28+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "86a163e9c0",
+   "title_fa": "پس از رای مجلس نمایندگان آمریکا به مهار جنگ با ایران و برکناری نتانیاهو، نفت تقریباً 5 درصد کاهش یافت."
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Global Oil Prices Plunge as Iran War Fears and AI Market Concerns Rattle Investors - Kurdistan24",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWFA0c2c0aTVmbm1EaTgyRVdmekw2MVBSOGtqRlNBRHdramZKNkpyR2d5Ym55UlpVMnk1amZ6TWJXdFpydEpuNVBBUFJkdmhHcHRSa0Q2S2VJSUtrdFd5N2lvZXpTN1Z2Z2s3TFNRUU0xVjRwLXo0ZjR3Z2Fwa19oVjc1Wk9pNWVOMVo1QnFlQWlZWjVqWjNoU3Y1N2hMUVdaOHJYcndHY21rWHdBa1pJQzdwWEg1em9VUFZBYk9VVlRVT1U3?oc=5",
    "time": "2026-12-11T09:59:15+00:00",
@@ -1152,8 +1171,7 @@
    "dirs": [
     "?"
    ],
-   "id": "9a642ed7e0",
-   "title_fa": "فدرال رزرو آمریکا با افزایش نرخ تورم، نرخ بهره را افزایش داد"
+   "id": "9a642ed7e0"
   },
   {
    "src": "GoogleNews·oil",
@@ -1172,24 +1190,6 @@
     "-"
    ],
    "id": "54a84e56e8"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil tumbles 5% to lowest since August as Iran war risk premium fades - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSF9Ha2lnRmV1NGs1WmU4c0xEUzdJUVVPVWlKai1td296SDNWQmJ6eFlWcmRwc3pqdms0dmhqZVRQQ0RkVlhuZ0xNN1dyVWc0Wi1PMVRESE5KU0Mza0ZRUU8zcTJ5bmtfbGxIUnVqZ0Y3YV9VUG5mUkxGQ1MxM3ZreWZDWS1wY24yNjY3bGM1bHJiMnhWeWFsZDRFcFFCYlVaNkgyYjBVMWIxZTVqYnZEcmV4SWN0UFRkcFhsc0hGWWt4MklJVEE?oc=5",
-   "time": "2026-12-11T08:37:55+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "cb61e72095"
   },
   {
    "src": "GoogleNews·oil",
@@ -1616,14 +1616,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (64)",
-  "GoogleNews·geopolitics": "ok (27)",
+  "GoogleNews·geopolitics": "ok (25)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (75)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "HTTP 429 (0)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
