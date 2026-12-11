@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-11T17:50:58.039654+00:00",
+ "updated": "2026-12-11T18:00:15.414020+00:00",
  "items": [
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall 6% On Hopes For Iran War De-Escalation - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUTBKWUNRRWN1TXhpbndqTFI5OG9fRmQ4T1dUa1ljeDA2Mlk4Y1BNVGFKUGVKcWhjRkJNaHpBeDI4SVhxSGJkdUtzRDVJWlpuNEY5aFhvSDU1aEdleEItQl9kRGR6UWNUYUVNUFd5c1U5bkFGd3NxallfTXRWM3JtanNYV1M3bzRZWWxCVGxpQkczbVJWMjJVdGJQVEtLSXNrUG9mS0lEWmRZWjRKQlY5eHlnbXl4REQ2WHNPVW91X1E1Y2xwN1A2S0s4UGc5T3lmOVRB?oc=5",
-   "time": "2026-12-11T14:26:18+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "+",
-    "-"
-   ],
-   "id": "6481f43d88",
-   "title_fa": "کاهش 6 درصدی قیمت نفت به دلیل امید به کاهش تنش در جنگ ایران"
-  },
   {
    "src": "GoogleNews·oil",
    "title": "Oil prices fall sharply as U.S. and Israeli political shifts raise hopes of Iran de-escalation - Quartz",
@@ -87,6 +66,21 @@
   },
   {
    "src": "GoogleNews·banks",
+   "title": "Affirm’s charter application gets FDIC approval - Banking Dive",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGtPNHE1NGdzX0RfaUE2aEtWMko5TnlNUTVOWDM5WG0zRk1oT0lvNjhXbC1kOWw4c0VWZmVQSlI4RzVaXzFaSHdqOGZTMVlmSmZZZzR1dVJhcW1SdzQtaklvbjhWUnlwUjIwY0NrME9jVEppbUlSeGlFMGdkZ0xKc1hqcEZ1M3hz?oc=5",
+   "time": "2026-12-11T17:33:39+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "ef40d25856",
+   "title_fa": "برنامه منشور Affirm تأیید FDIC را دریافت می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
    "title": "FDIC cuts budget and staff, finalizes stablecoin rule - Banking Dive",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnBlZjhyaDBIMTdzeUtTa2Q2NDF0cnBXUzlSTnBNdWRuSUdaSktrSlpNeDBUUVphRF84dEVadHhrYUh2VzlndUtoeGoxY0xEWnVodFV2NW8zY3VWS2dLNmV0TGh3Tm5JU2hhOGxZR2VoSmItZ0JaRTZkOGhpNnU2dmJPcEQzQVJaSV8zaGVJV0FqeXdhN1lpUVVVOWlJOWJVWWhPTy1PQmZGQk0zd3VscHltMWdFRDA?oc=5",
    "time": "2026-12-11T17:33:39+00:00",
@@ -99,21 +93,6 @@
    ],
    "id": "0f20a1f448",
    "title_fa": "FDIC بودجه و کارکنان را کاهش می دهد، قانون استیبل کوین را نهایی می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Affirm’s charter application gets FDIC approval - Banking Dive",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGtPNHE1NGdzX0RfaUE2aEtWMko5TnlNUTVOWDM5WG0zRk1oT0lvNjhXbC1kOWw4c0VWZmVQSlI4RzVaXzFaSHdqOGZTMVlmSmZZZzR1dVJhcW1SdzQtaklvbjhWUnlwUjIwY0NrME9jVEppbUlSeGlFMGdkZ0xKc1hqcEZ1M3hz?oc=5",
-   "time": "2026-12-11T17:14:47+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "ef40d25856",
-   "title_fa": "برنامه منشور Affirm تأیید FDIC را دریافت می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -982,42 +961,10 @@
    "title_fa": "در حالی که فدرال رزرو نرخ بهره را افزایش می دهد، تایید FDIC را برای تاسیس بانک خود دریافت کرد"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Approves More Staff Cuts and Bank Capital, Stablecoin Rules - Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY0NMdmJWeGR3ellIX2lVVEZWVEcyMGN0OVl0ZkI5c2pWZ1NIUFdpdnp3b2ZJcVNQOVZYZmZJUTNmZngyei1iZFhUVVl0T3lZTHEyLXM4LTlOOE1SZk5jemhMRjFEazRJZWdHaXY2d0VROVdQSDlySzJDWWNxeHZQMzA3Q2FKa1JQT1VyRlZUSGd4bl9fTmZfczUwbWduNjBLaFpPMmpmbTU?oc=5",
-   "time": "2026-12-10T17:59:00+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "cfea4b9abd",
-   "title_fa": "FDIC کاهش بیشتر کارکنان و سرمایه بانکی، قوانین استیبل کوین را تایید می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Finalizes Stablecoin Rule; Attention Turns To NCUA, Federal Reserve - CU Today",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnhYaDdkZzFRZDdmNjVYcmtyNWdyOE45VS1IMWdIUFVLQWJmbWNrMVFkYVVwTWdmLWVGYTBrVXVyMl9uTlhqaVJvZVQ5bFozZzhwTXMxbkRTdHIxVEZEeWdTaElxMUR3cUZrQWdGX3YxNHdreWV5cTR5dkdrUG1GY3VnNzRNRXppQUlpbWN2SEpwWmpvWVhOWlZmaWVjcVprRWRxR1V5Qko2UmM?oc=5",
-   "time": "2026-12-10T17:58:19+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "7a80a54e28",
-   "title_fa": "FDIC قانون استیبل کوین را نهایی می کند. توجه به NCUA، فدرال رزرو"
-  },
-  {
    "src": "Investing·commodities",
    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "time": "2026-12-11T17:30:37+00:00",
+   "time": "2026-12-11T17:42:34+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -1108,6 +1055,25 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Oil plunges nearly 6% after Iran war powers vote, Netanyahu ouster - Al-Monitor",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZW5mN2F3SC1NUlpDTG5zTkh2NDFJRVp2RDU0aFVvZWFrQkhvbjRTM3lNU3RXdTZodkpOeEMwc3Y3eE1uLUxTT0JQckp3SEZuUnBGY2x3THB3SmJfNjRTRnZxYkxaTnNXU3NESHNHU0RVVnBPM1I2RTVzaTRiN2hLX0JpVndKRWI1dDlDVUwzaVA5X2dTaFFwT2s0aDMxdWxXN0c4Z1JsZGxwb3haTlE?oc=5",
+   "time": "2026-12-11T15:41:27+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "06a26fc7e5",
+   "title_fa": "پس از رای قدرت های جنگی ایران و برکناری نتانیاهو، نفت تقریباً 6 درصد سقوط کرد - المانیتور"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5",
    "time": "2026-12-11T15:36:06+00:00",
@@ -1139,7 +1105,8 @@
     "+",
     "?"
    ],
-   "id": "b5c16e574c"
+   "id": "b5c16e574c",
+   "title_fa": "انفجار و آتش سوزی در دو نفتکش در تنگه هرمز · اخبار خاور نزدیک"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1153,7 +1120,8 @@
    "dirs": [
     "+"
    ],
-   "id": "f49826946c"
+   "id": "f49826946c",
+   "title_fa": "سپاه پاسداران انقلاب اسلامی مدعی شد که دو نفتکش دیگر در تنگه هرمز با مین برخورد کرده اند"
   },
   {
    "src": "Investing·commodities",
@@ -1204,24 +1172,6 @@
     "?"
    ],
    "id": "656f4d7ae3"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Just Erased 78% of the Iran War Premium - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KclgyVGtETFRGc3pZaTZtUldVT3UzcWxrNXAyZHZmU1N0dXFEMUpOQU40SEJOT0xwaWZkZnE4R2NEcXl6bGt2VlVSMVdlUktEMlBzajdqVk80a2FoVkRqMWpsOXJVRmhVNFIwZU1CcXRYanBpVTN4ZjJlQ0I4QQ?oc=5",
-   "time": "2026-12-11T13:22:23+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "4f6b84d433"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1286,6 +1236,52 @@
     "?"
    ],
    "id": "b70984c97a"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Dow Jones drops Thursday after federal reserve raises interest rates amid inflation concerns - KVUE",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaWNsejFMcVV3X3FtNlNLcUtpWVpDRFd5MnEza3p3VFNfQmc5Sl9wd3B5bjAxczRmZ0ZaSWdmMHRNaV9jbVZlVUJhMVQtVG8zb2ZGNG1xNFFtWWp1blQzUk9YdXRyTmdXcjNyR0FPNDhKS09ldXBDYjRfbzFmRlRVV0phenRrQVBCd01WOVZrWmFCYV9lb3hrR1ExcDVmSDRqb2RzTldPYjZaYk1qVUFVZ3VpR2pTaEczTmVxaC1yUXhYNXNyajdDTXBMTFd1bnF1M3dOTWg5WnZDTlJacjBPdFVHOXN0cnlONG5NWHVxMG05SWMtVHc?oc=5",
+   "time": "2026-12-11T12:17:24+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "2ae2741dd3"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Fires break out aboard two oil tankers after they strike naval mines in the Strait of Hormuz - شبكة يافا الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paTVZLTZpa3VUOENkRXJaZW5zc0daSWpkcW5OYUFEMXlJalNieVBpc044NVVkcDNua1EzSXZmanUyVTlEVjdPUFQ0R1dyRlhC?oc=5",
+   "time": "2026-12-11T12:17:11+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "2d5da7c6cc"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC Navy Says Two Oil Tankers Hit Naval Mines East of Strait of Hormuz, Sparking Fires: how 5 outlets framed it - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX1VFTm5LX2IyOEVYOVRUZkt1TlJKdmtUNVA3NENhMGdWUnVHTEFpRm5VZzFhdmZmZnVuQU8xbGhkazdFSmY5Z2EtYXo2STlPMmY3Z1Y2ZHpzdjQ4YjJIRUxveHpWN3F5YXJPeGdxOGJsZFU4NDdWVlF2WnNDX0lIRXdfOFlXd3JnMkhwTXFMUHl3QnlhRVZvZGVJblZXVVJSREZxUHZvRHJwY3dqSThoSzFiWFN5Y1BMVG14ZEsxdkoyUlhTUWZFLUNwNkhiOTJfNDJkb0RXckJfUHdxcTltQW1POHhLc3RFT2c?oc=5",
+   "time": "2026-12-11T12:02:05+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "cf45b66ce7"
   }
  ],
  "calendar": [
@@ -1573,15 +1569,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (78)",
-  "GoogleNews·geopolitics": "ok (40)",
+  "GoogleNews·banks": "ok (79)",
+  "GoogleNews·geopolitics": "ok (39)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (62)",
+  "GoogleNews·trade": "ok (56)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (54)",
+  "GoogleNews·dollar": "ok (53)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
