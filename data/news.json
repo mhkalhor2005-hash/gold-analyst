@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-11T04:59:34.343327+00:00",
+ "updated": "2026-12-11T05:09:14.145529+00:00",
  "items": [
-  {
-   "src": "GoogleNews·gold",
-   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
-   "time": "2026-12-11T00:14:00+00:00",
-   "score": 9,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "9368c8dfbc",
-   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
-  },
   {
    "src": "GoogleNews·oil",
    "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
@@ -335,6 +312,21 @@
    ],
    "id": "e85c041593",
    "title_fa": "Itau Unibanco برزیل از FDIC برای ایجاد چندین بانک در ایالات متحده تأییدیه دریافت کرد"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Approves GENIUS Act Stablecoin Rule: What Changes - OneSafe",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUlJkQ3l2TDA1Z2ZIVTQxeW0wdnRJMXRIRWkxMHJoaFBad09POGs0VUxlbWd2UDRqMER0WS1RbEZiV0R3VzF0TmkzZG1Bel9yUGZWMFpMbVRWMm5PbFZyaXdmWTBkUzJfUlhrZndSOExNa1J1eFJaUlN5NHZ0QlBpSVctdXFPZktpRmZxQXdGMA?oc=5",
+   "time": "2026-12-10T20:17:35+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "a777a9d5f3",
+   "title_fa": "FDIC قانون استیبل کوین قانون GENIUS را تأیید می کند: چه چیزی تغییر می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -699,27 +691,6 @@
    "title_fa": "مرسی ایکه خراب شد: N121 میلیون بعد از فروپاشی بانک هریتیج ناپدید شد"
   },
   {
-   "src": "GoogleNews·dollar",
-   "title": "The US Dollar Index surged before retreating; the FOMC's hawkish dot plot has been released, and the market is awaiting new guidance from the upcoming US CPI data. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0JFcTdlcGlqeFFnYTNzTDFVRXYxRmlKQ2FsX1lYSERfOXVOQzdrUzIxM1ZONjE3MjNWWXU4c3Jndm41ajNMR1FCWE9RaXpua1ZMUDV6dkpCdHhtV2g5R2hiME0tS1ctWjBRQmVFS3RIVkVTMnZlYmZEcVhCeUVIeDUtWWQ3SW5aMXFPdnVnc1lHMlU0aDJDQ2lrdDJuNHhm?oc=5",
-   "time": "2026-12-10T07:34:50+00:00",
-   "score": 7,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا",
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?",
-    "-"
-   ],
-   "id": "1e1698b4e6",
-   "title_fa": "شاخص دلار آمریکا قبل از عقب نشینی افزایش یافت. نمودار نقطه شاهین FOMC منتشر شده است و بازار در انتظار راهنمایی جدید از داده های CPI آینده ایالات متحده است."
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Muslim Network TV",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2NUd3ZuQnRtQUVuUll1azJiemZzUXRGcWo0VnhvN29vOVI5dFpDdjZoRk9jWElEMWktSDh5dFVVa2FiYnFiR1puS0Q4ZG5SbVA5WnZlSk81ajZ5ZGpEMlIzNzlveFRQbmRGZHpoQ2FRT0xQdFZUSk5mbHVaUUx0dnVFWEp5T2pmOUJKOGI0cHdZREdWQ0tCSk55V3M0NU5hQkRPejFVeFRGUQ?oc=5",
@@ -846,9 +817,9 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Fort Worth Star-Telegram",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HUVV3Q2JmRTdMazVjQXpBUU9ZcjJYNElqSFhHMVViVEd3cUhTaGRDOHQtWU1nOHEyTHVhLWxtYW5rdURVek9FQVZCV29yOTRtbTRDVXFRQl9oMDdTSXVNSWFQWjhXeUw2dEF3X0FHLUVDcHM?oc=5",
-   "time": "2026-12-11T02:22:06+00:00",
+   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HdlhJREVzSDJOcXVVaUtjSTlQUzRXZmF5aHFkTUdQTVZxNU16NzY3eGFNR01UdGNBLV91UGU1RUhWM2NkLVpjLUUwZGt6bEtrU2lXM2dUMnI5WHFaU2p2dkd5WTRpT3hiMHYtb1FKREN2OWl0c3dFTF9CUG0?oc=5",
+   "time": "2026-12-11T02:10:00+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -860,8 +831,8 @@
     "+",
     "-"
    ],
-   "id": "3989f607a6",
-   "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو سقوط کرد - فورت ورث استار تلگرام"
+   "id": "d130f7fedb",
+   "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1147,7 +1118,8 @@
     "-",
     "?"
    ],
-   "id": "18547231f1"
+   "id": "18547231f1",
+   "title_fa": "نرخ بهره فدرال رزرو - فدرال رزرو آمریکا در بحبوحه تورم هوش مصنوعی نرخ ها را 0.25 درصد افزایش داد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1290,6 +1262,24 @@
     "+"
    ],
    "id": "495c29a44e"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpTVNsREhjNUo1TDRibkVMd0FxSi1MdXVWT2lPUXc3Y3NZd3ZFN25kZGlGcGVBSUIxNlRsam5KclZ0YlpiUkJObG9FQ1Q0eDYxeUNveHM4clhfN0JsdnZ3QUI5YncycDg?oc=5",
+   "time": "2026-12-10T08:01:39+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "327fba02b3"
   }
  ],
  "calendar": [
@@ -1577,15 +1567,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (58)",
-  "GoogleNews·geopolitics": "ok (18)",
+  "GoogleNews·banks": "ok (59)",
+  "GoogleNews·geopolitics": "ok (20)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (88)",
+  "GoogleNews·trade": "ok (89)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (58)",
+  "GoogleNews·dollar": "ok (59)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
