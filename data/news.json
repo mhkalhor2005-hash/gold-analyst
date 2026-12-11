@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:10:46.236309+00:00",
+ "updated": "2026-12-11T15:20:32.914444+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -170,7 +170,7 @@
    "src": "GoogleNews·banks",
    "title": "Affirm advances bank plans with FDIC approval - FinTech Futures",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk9tY01yTXZ6NGszQWZ3THlqb2V6cGgyQTZIdkNOOXMwWFZmcmJCQ2lGTExGdWJFMkU1YmF0bDZ1bWJSMnJiQzB1S20wTEtRWnNIZHVzNXRkOWZzRExMN05vNlloU1ZzWVpKT0dxN1FERzRMMVRTWHZiRU5tTWZ5U1dUVzR2ZXNIaUpSMzdzVlYzdw?oc=5",
-   "time": "2026-12-11T11:23:50+00:00",
+   "time": "2026-12-11T11:23:57+00:00",
    "score": 7,
    "tags": [
     "بحران بانکی"
@@ -993,7 +993,7 @@
    "src": "GoogleNews·Hormuz",
    "title": "IRGC Claims Two More Tankers Hit Mines in Strait of Hormuz - IranWire",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdV9iUUt0UEF1Vkt3dGdZaWpXcmpja2tzMmtzNktISFlOd3BqcVQtQ1ozOUFYdDRRQlZISnVQdTJZTjJPN1BBbVhVOHNLQ2FsS2cwUGpJVk5Fb0RiR2NRMGdlbnNhejR2TkdhVHREOFV1ajVrY2ZTLTNaWFhQZGxnUmN4VEFJWjVUc0FVSGlEUXJTbkU1WXpkb1N2cw?oc=5",
-   "time": "2026-12-11T14:48:45+00:00",
+   "time": "2026-12-11T14:51:47+00:00",
    "score": 6,
    "tags": [
     "تنگهٔ هرمز/کشتیرانی"
@@ -1043,23 +1043,19 @@
    "title_fa": "به قدرت رسیدن گادی آیزنکوت در اسرائیل باعث کاهش قیمت نفت شده است زیرا معامله گران برای پایان دادن به جنگ ایران شرط بندی می کنند."
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Just Erased 78% of the Iran War Premium - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KclgyVGtETFRGc3pZaTZtUldVT3UzcWxrNXAyZHZmU1N0dXFEMUpOQU40SEJOT0xwaWZkZnE4R2NEcXl6bGt2VlVSMVdlUktEMlBzajdqVk80a2FoVkRqMWpsOXJVRmhVNFIwZU1CcXRYanBpVTN4ZjJlQ0I4QQ?oc=5",
-   "time": "2026-12-11T13:22:23+00:00",
+   "src": "GoogleNews·Fed",
+   "title": "South African rand under pressure as US Federal Reserve raises interest rates - IntelliNews",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOTgzY3JuY2ZBUnQyMFFuZjk1S2d0QTZKWUNRRHdNS2o5YkdoclNBWW50aTBva05UNWc5cVFQaUhjYmJhM2FWUHFiUzcwVVBqbzdxbVdHOGp1NGlSczBRUEw5a2hQQ1U3QWRnZ0FteGhxRHdPODZtZFl5dkVzMzlWOWxHaVpWY2VOal9SNkNDOUdYUnRyZUh1d0ZZSHl4T0ZvNWpVano3dkhjdw?oc=5",
+   "time": "2026-12-11T13:23:26+00:00",
    "score": 6,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
+    "فدرال رزرو"
    ],
    "dirs": [
-    "+",
-    "+",
     "?"
    ],
-   "id": "4f6b84d433",
-   "title_fa": "نفت به تازگی 78 درصد از حق بیمه جنگ ایران را پاک کرده است"
+   "id": "656f4d7ae3",
+   "title_fa": "راند آفریقای جنوبی تحت فشار است زیرا فدرال رزرو آمریکا نرخ بهره را افزایش می دهد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1079,6 +1075,25 @@
    ],
    "id": "eb31bdb518",
    "title_fa": "قیمت نفت به دلیل امید به صلح بین ایران و آمریکا به کمترین میزان از ماه اوت رسیده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Says 2 Oil Tankers Hit Naval Mines in Strait of Hormuz - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXpuYlhzaDRPeG1IRjNFcmZ3YVU0ZXNENUNkMV82alRfSGIzMFp5bVVHOUVwSnhNSXRPRGc3TW1UUmVzdWVnakMyR0xMTjJORHZzMXRSWGNiMkcyUjB6V3EwRTJwdXU1QjBnRFhXRmwyNW1SMWVWbzFDV01JUnpXczEzOFpRNE5JVGJhNzNiSVZvcjBTTzJ1dTZ3?oc=5",
+   "time": "2026-12-11T13:16:37+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "a2e3573167",
+   "title_fa": "ایران از اصابت 2 نفتکش به مین های دریایی در تنگه هرمز - شرق الاوسط فارسی"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1126,8 +1141,7 @@
    "dirs": [
     "?"
    ],
-   "id": "b70984c97a",
-   "title_fa": "پس از اینکه فدرال رزرو نرخ بهره را یک چهارم واحد افزایش داد، سهام سقوط کرد"
+   "id": "b70984c97a"
   },
   {
    "src": "GoogleNews·oil",
@@ -1224,24 +1238,6 @@
     "+"
    ],
    "id": "e32f0f0e87"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Says 2 Oil Tankers Hit Naval Mines in Strait of Hormuz - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXpuYlhzaDRPeG1IRjNFcmZ3YVU0ZXNENUNkMV82alRfSGIzMFp5bVVHOUVwSnhNSXRPRGc3TW1UUmVzdWVnakMyR0xMTjJORHZzMXRSWGNiMkcyUjB6V3EwRTJwdXU1QjBnRFhXRmwyNW1SMWVWbzFDV01JUnpXczEzOFpRNE5JVGJhNzNiSVZvcjBTTzJ1dTZ3?oc=5",
-   "time": "2026-12-11T11:30:46+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "a2e3573167"
   },
   {
    "src": "GoogleNews·oil",
@@ -1581,15 +1577,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (72)",
+  "GoogleNews·banks": "ok (71)",
   "GoogleNews·geopolitics": "ok (33)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (68)",
+  "GoogleNews·trade": "ok (71)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (53)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
