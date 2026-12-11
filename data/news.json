@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:34:57.775742+00:00",
+ "updated": "2026-12-11T03:44:20.507558+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -717,7 +717,7 @@
    "src": "GoogleNews·oil",
    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster By Reuters - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDFWeU5jaXEwdWJIcDYweTFrcW8zc3ZOYnFzYjQ4aEZpN3EzUDdSZTdDb3JVbVNUMVVQR2hycWxIUjZaeDE3Qk05bXp3NzlBZl9Yb3FhQ1pRZ01Mc2d3WFZBSXR0ZjV6NlVfRWZ4ZUJZb3RVWHJXbDQ5amx1eE5XZl80bFJoRklTa3QwRGhCVE1GVW8yM21XcjZtR0V0ZEdETXI1M3NvV0ZtcEE3WEU4V3h4NHpNaFplME5r?oc=5",
-   "time": "2026-12-11T02:29:13+00:00",
+   "time": "2026-12-11T02:26:15+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -1042,6 +1042,23 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "Fed interest rate — US Federal Reserve Raises Rates by 0.25% Amid AI Inflation - The Korea Daily",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TVHZ2ZTNOd0l4WFg1ekQxaHBhREo0LThqazdLa0NTd3hQcVhTSTEtS3ZiN0VmbmlHYzZJMmowU2p1ek1kNXE0dXMxejRsQ1pmVXNIWmlFM3p2RjhMREoyWThxckNnRlZm?oc=5",
+   "time": "2026-12-10T15:14:06+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "18547231f1",
+   "title_fa": "نرخ بهره فدرال رزرو - فدرال رزرو آمریکا در بحبوحه تورم هوش مصنوعی نرخ ها را 0.25 درصد افزایش داد"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "Federal Reserve raises interest rates - KSDK",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWZyTi1IRzhqejVBaFNsZUdZdVRnNXNwdndVcGo0SzlVU2dOSmIwV1F4T09NMjJKa25pS0ZBNW8xaVJFa0V6WUJYMjQxMTVfdUxkNEtpNXdOQ1ZOWXdOd1VrT0pQZFo1cTE5QzVURS1HZjY0SDNFczJKUDFNQWJjaXJ1bGJ0UEM3M21YWTIzZGlsUGt0VDBocmRLa2xDY2VPVi1Fb2JWRUZNM2JXd3F4RTBfU2JYaXYwanc?oc=5",
    "time": "2026-12-10T14:55:38+00:00",
@@ -1118,8 +1135,7 @@
     "?",
     "?"
    ],
-   "id": "73a4b25bd3",
-   "title_fa": "CPI ایالات متحده در ماه نوامبر کاهش یافت، اما فشارهای اصلی تورم بسیار بالاتر از هدف 2٪ فدرال رزرو باقی ماند."
+   "id": "73a4b25bd3"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1182,20 +1198,6 @@
     "?"
    ],
    "id": "6b6859998f"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Pasadena Businesses Face Higher Borrowing Costs as Federal Reserve Raises Interest Rates - Pasadena Now",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2E5ZHItUEwwT04zV0RKR2FDSkcza3hXd0FCOENtNzI2VGRNZHF1ZVZPUUpEQzI5R1c2SUpzdkg3LU9XM0JFWFZuR2NXMU9xd1RqbDJBaVA0QnczNTlKV0tnTVc2d0N0Tnc5dndYNXl5OTRuTF82SjY4MnI1NGkyWDM5M1A5RGVHeU53cU4zajZNSndXV0tNTzJURWx1RmVVUjl4NnJlZGpZTTFmTjVobEFSYk9Mck90ZGVRRW56djNCcFhp?oc=5",
-   "time": "2026-12-10T12:00:37+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "3c441f50bf"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1571,7 +1573,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (87)",
+  "GoogleNews·trade": "ok (88)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (57)",
   "GoogleNews·فارسی": "ok (1)",
