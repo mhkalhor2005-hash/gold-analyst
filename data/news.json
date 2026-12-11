@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:32:19.555914+00:00",
+ "updated": "2026-12-11T01:41:24.224287+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -105,6 +105,21 @@
    ],
    "id": "5d84d1f47b",
    "title_fa": "Affirm Holdings مجوز FDIC را برای تأسیس بانک Affirm دریافت کرد"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Daily Digest: Affirm receives FDIC approval for bank, MTC official, wife charged with corruption - The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb1J2bTBFTmRJVWN5ejI2UktRcG1ZR29nanl4b3hyUE5qb2tSNlA3bVZ4UEp6YUhpQmpkS3Y0a2J6dnduT1EzWUpTWDRtanZXYW9XZEVJQmU3QlhNSk5JUDB5RkdTQjlWSEJNVl9QSzI1M1pyWVRYR1UwV3dpc0RNSlhPbGpVekJOdUhOSlZxaVFrZldJRURONEhIcGlvbXUzUi1qYk91V29VSVJmZWo0Nkl3?oc=5",
+   "time": "2026-12-10T22:11:00+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "d5201cbbbd",
+   "title_fa": "دیلی دایجست: Affirm تاییدیه FDIC را برای بانک، مقام MTC، همسر متهم به فساد دریافت می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -944,9 +959,9 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "time": "2026-12-10T14:52:12+00:00",
+   "title": "Federal Reserve raises interest rates - KSDK",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWZyTi1IRzhqejVBaFNsZUdZdVRnNXNwdndVcGo0SzlVU2dOSmIwV1F4T09NMjJKa25pS0ZBNW8xaVJFa0V6WUJYMjQxMTVfdUxkNEtpNXdOQ1ZOWXdOd1VrT0pQZFo1cTE5QzVURS1HZjY0SDNFczJKUDFNQWJjaXJ1bGJ0UEM3M21YWTIzZGlsUGt0VDBocmRLa2xDY2VPVi1Fb2JWRUZNM2JXd3F4RTBfU2JYaXYwanc?oc=5",
+   "time": "2026-12-10T14:55:38+00:00",
    "score": 6,
    "tags": [
     "فدرال رزرو"
@@ -954,8 +969,8 @@
    "dirs": [
     "?"
    ],
-   "id": "8481d5b9e4",
-   "title_fa": "فدرال رزرو با اشاره به تورم مداوم، نرخ بهره را افزایش می دهد"
+   "id": "1e49fa740b",
+   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1088,21 +1103,6 @@
    ],
    "id": "6b6859998f",
    "title_fa": "با بالا ماندن تورم، فدرال رزرو نرخ بهره را افزایش می دهد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Pasadena Businesses Face Higher Borrowing Costs as Federal Reserve Raises Interest Rates - Pasadena Now",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2E5ZHItUEwwT04zV0RKR2FDSkcza3hXd0FCOENtNzI2VGRNZHF1ZVZPUUpEQzI5R1c2SUpzdkg3LU9XM0JFWFZuR2NXMU9xd1RqbDJBaVA0QnczNTlKV0tnTVc2d0N0Tnc5dndYNXl5OTRuTF82SjY4MnI1NGkyWDM5M1A5RGVHeU53cU4zajZNSndXV0tNTzJURWx1RmVVUjl4NnJlZGpZTTFmTjVobEFSYk9Mck90ZGVRRW56djNCcFhp?oc=5",
-   "time": "2026-12-10T12:00:37+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "3c441f50bf",
-   "title_fa": "با افزایش نرخ بهره توسط فدرال رزرو، کسب و کارهای پاسادنا با هزینه های وام بیشتری مواجه می شوند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1575,16 +1575,16 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (22)",
+  "GoogleNews·banks": "ok (55)",
+  "GoogleNews·geopolitics": "ok (21)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (92)",
+  "GoogleNews·trade": "ok (93)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (62)",
-  "GoogleNews·فارسی": "HTTP 429 (0)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
