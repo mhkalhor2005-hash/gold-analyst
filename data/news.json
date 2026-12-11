@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:11:27.752390+00:00",
+ "updated": "2026-12-11T07:20:37.410182+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -450,23 +450,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Affirm Wins FDIC Approval for Its Own Bank as Fed Raises Rates - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkhCR0daM0lUTk1uRFlxd0ZON0VPVUR4Vm5zTzFfLVJQM1llTDNRVFI3RGgwZnlpam9GXzQ2d3dfZEFFVWZOX0UwOS1Pb28tclptM2VQaDhaWE9pU01mQ2dySUctWVdIMGtWb2lEQ0VMSldVTFFQZFBhREwzWUtCWTFLOGtKd3A3ZkRxVC04dGRtTWVkaGNTaHg1VExvZVdDOVp2YS1hbnI2bnBiai05RThKR29WalpWWHZIeWFDeWRBNVU?oc=5",
-   "time": "2026-12-10T18:27:03+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی",
-    "سیاست پولی انقباضی"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "d3a7a43d2c",
-   "title_fa": "با افزایش نرخ بهره توسط فدرال رزرو، تاییدیه FDIC را برای بانک خود دریافت کرد"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "Affirm to Move Forward As Nevada Chartered Bank Following FDIC Approval for Deposit Insurance - Crowdfund Insider",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXRkMlF4YnlSel8xUGxpdmV0ZFdaSl9DdlZfemFHZ0ptNTZuT3p4d1FjbVhZYWI5Wko4eHI2cFczdmxyYVNhaVdEdFd2Rk1IQVV2aGpDYlZOLWxsR1dXWFV5MWJ1dWFXSVB1bEx2RklOMXNzNVhKU1BDUkVKMUc4UHY2ZER6SXFvMm9IaTB0bjAwbmZ4Vm8tWGc2TEhfNEVRbTgxYkdmRTMzRTlkZ3JNTDMtSWlrVVhfZ2RXbDhiSUZ6SFZOSFg2MjdIUGwwNWFZSjJWN2FrZUpCQQ?oc=5",
    "time": "2026-12-10T18:24:13+00:00",
@@ -799,6 +782,44 @@
    "title_fa": "جنگ ایران تنگه هرمز"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says oil tanker hit sea mine near Strait of Hormuz - Today.Az",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KY1ZUcF9aVW85RTNONjdxREV1MjJobC1peVoxQ3YxUzhEbEZFS2t3dlhyaW1jRGcyUzFfcmtxN0NJbjFCVXNLcnhGUElqcGx2b0VEdDNidUo?oc=5",
+   "time": "2026-12-11T06:00:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "aad37e3963",
+   "title_fa": "ایران می گوید نفتکش با مین دریایی نزدیک تنگه هرمز برخورد کرد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDFWeU5jaXEwdWJIcDYweTFrcW8zc3ZOYnFzYjQ4aEZpN3EzUDdSZTdDb3JVbVNUMVVQR2hycWxIUjZaeDE3Qk05bXp3NzlBZl9Yb3FhQ1pRZ01Mc2d3WFZBSXR0ZjV6NlVfRWZ4ZUJZb3RVWHJXbDQ5amx1eE5XZl80bFJoRklTa3QwRGhCVE1GVW8yM21XcjZtR0V0ZEdETXI1M3NvV0ZtcEE3WEU4V3h4NHpNaFplME5r?oc=5",
+   "time": "2026-12-11T05:48:45+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "1d18ada4b6",
+   "title_fa": "نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Fall 2% After US Vote On Iran War And Netanyahu Ouster - Arise News",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUHRBVGY2QzFxV2ZuZVVOcDA3WUdCTklZUy15WU1WR3puSlpscUVNZlZiY2tTTWcxQ2NuRWtabXZPY1FvYmxKUGZlOUVqZkZLdHRxVUpuVEdXSExRSmYteUJHMWNGc0poXzVfMnVFUFZIQW14T1VzUmNlaU05RjFwN3NjUnBFREtSU1lGTGsyOA?oc=5",
@@ -890,25 +911,6 @@
    "title_fa": "فدرال رزرو نرخ بهره کلیدی را افزایش می‌دهد و نشانه افزایش بیشتر در سال 2027 است"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu’s departure - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTmh4LTliYl9rR3NoM1d0Nm1ndENFTjFhUlRZeWNtZ0ZKVGx0VVdmdU9fSWV5dUFHMGMwTmVVNUdZekVtWWNNTEgwbF9INHdhWThFZXMybVhDc1lCNWZfTGJwdlVPcTVuMmVmWXY0ZEhnRFI5ZnU2V2xidDJwaEVEdGNSZkVMa1RXTTJCNDZxQnRNQVIyMGp4QXU3S0d4S19RZHZ0eGJTUGd6NURqVUZNVWpHU19Ca0RiQmdjaFJwOWg2X1NTOUhBcjVxSGVhOUlWUTktRUVQTjZ2UzkwSU1qMFpBa2pzNFpRczI1Q0hhVzMxYjRuR2djag?oc=5",
-   "time": "2026-12-11T04:27:19+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "beb6048ff4",
-   "title_fa": "قیمت نفت خام امروز: کاهش قیمت نفت برنت در بحبوحه تحولات جنگ ایران و خروج نتانیاهو"
-  },
-  {
    "src": "Investing·commodities",
    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
@@ -928,7 +930,7 @@
    "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·gold desks",
    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
    "time": "2026-12-11T04:07:15+00:00",
@@ -945,6 +947,27 @@
    ],
    "id": "7523dd50c0",
    "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump Signals China Truce Extension, but 178 Tariff Exclusions Still Expire January 9 - CTOL Digital Solutions",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlxVGdEMUQ5dm8zcWU1U2swTWNlYTVUT2JtLVFQcWpQQk8xOWtxeWR2TGlrWWxYclk1ZElBWmJmVWVCaWxpWjdJeDBGZEQ1b21lQ3VHenhvTlZhZE90dUZIa25OSVJMaGVRTUJiemJ3RmtPcXM1TUdiWUVrQ1FqWXJFbklKYVk3YVU0M1NicVBCVEk?oc=5",
+   "time": "2026-12-11T03:59:53+00:00",
+   "score": 6,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "a1ece070fe",
+   "title_fa": "ترامپ از تمدید آتش بس چین خبر می دهد، اما 178 معافیت تعرفه ها هنوز در 9 ژانویه به پایان می رسد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1132,8 +1155,7 @@
     "?",
     "?"
    ],
-   "id": "1f9f38e375",
-   "title_fa": "نظر WSJ: فدرال رزرو با وجود مخالفت های دونالد ترامپ، نرخ بهره را افزایش داد"
+   "id": "1f9f38e375"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1274,22 +1296,6 @@
     "?"
    ],
    "id": "a0e7b4ae4c"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed interest rate — US Federal Reserve Raises Rates by 0.25% Amid AI Inflation - The Korea Daily",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TVHZ2ZTNOd0l4WFg1ekQxaHBhREo0LThqazdLa0NTd3hQcVhTSTEtS3ZiN0VmbmlHYzZJMmowU2p1ek1kNXE0dXMxejRsQ1pmVXNIWmlFM3p2RjhMREoyWThxckNnRlZm?oc=5",
-   "time": "2026-12-10T15:14:06+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "18547231f1"
   }
  ],
  "calendar": [
@@ -1577,13 +1583,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (60)",
-  "GoogleNews·geopolitics": "ok (27)",
+  "GoogleNews·banks": "ok (59)",
+  "GoogleNews·geopolitics": "ok (26)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (82)",
+  "GoogleNews·trade": "ok (83)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (54)",
   "GoogleNews·فارسی": "ok (1)",
