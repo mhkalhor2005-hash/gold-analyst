@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:02:32.000064+00:00",
+ "updated": "2026-12-11T12:11:53.981304+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -1172,24 +1172,6 @@
    "id": "6d5daaed5d"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Tumble Nearly 5% to Four-Month Low as Iran War Risks Ease - kaohoon international",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RR3RVY0l1eWc4VTQ3Yk56LUpOaTExRFdjWXE5V1J1RV9nSVZrX2pUZTF3bzRfMEVoWjlON3h1WWJKelpMOUVzMTFJZWhzdDF5WGhjX0trWEJhSjlUSXdJRA?oc=5",
-   "time": "2026-12-11T10:10:29+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "-"
-   ],
-   "id": "e55f859d1d"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says two oil tankers hit naval mines in Strait of Hormuz - Al Arabiya English",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmZVUEt5Y0w0b1RtUzFGSXQ5MTNrZVNJd1VjbTFDUms0RTUwZzB6bzdwSXQ4Qnh5anpWYmpFRkRsY1RlZG5YZ3RwN2ZrbTdlSFBRcGxVOFZzdzVUT3F1QmxDMk12YmFDMllqdk5mV1gycUZ6NTU2Y2g3WWh0TGdHS3BaWkRTVGc2OFdkYWRJNmZrYmlWcUNtNXFwT0YzdGlOUENUMTdma1VQOFZzX3g0MUlOdTdacjdIaWc40gHAAUFVX3lxTE9uRlJxSzkzV3FGNUFrWTNkclVjNHAzWDNuZzJOWS1aN1BMc2p3Vk5JaFFsaU81V3NsaXFBUnF0SU01cXpQc0xKUHBUWnA0dDJ3M0xEZFRibllUem0wWFRJNTJ0aURUeV81c2hMdW5sdWhZWjNFZ2ZoYzJpV3E3amNjbnppV0haazRPVjJuQlE2RTJqeTdOZU1ZWkxxYTVZUjVmdlRRUW1lNGZoenNNcmZrQXA1aVVfTUZta3lEVzIwcQ?oc=5",
@@ -1324,6 +1306,24 @@
     "+"
    ],
    "id": "9a201509be"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says it captured US MQM-170 Drone Over Strait of Hormuz - AzerNews",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wbGF2cGVadFZhaHhmOFVGWUI4aWRuZ20wd1l4cUlhMWx5eXJNazc1cnVfdkhGNEdvQll2bkR5ZVJFUkdWYkdtcVpMUmNIdXo2eWhNdg?oc=5",
+   "time": "2026-12-11T06:42:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "b866c8545b"
   }
  ],
  "calendar": [
@@ -1612,14 +1612,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (66)",
-  "GoogleNews·geopolitics": "ok (29)",
+  "GoogleNews·geopolitics": "ok (28)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (68)",
+  "GoogleNews·trade": "ok (67)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
