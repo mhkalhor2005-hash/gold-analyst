@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:45:40.771651+00:00",
+ "updated": "2026-12-11T00:54:51.619920+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -14,7 +14,7 @@
     "+"
    ],
    "id": "5d3592bea1",
-   "title_fa": "Affirm wins FDIC approval to set up its own bank - Financial-News.co.uk"
+   "title_fa": "Affirm مجوز FDIC را برای راه‌اندازی بانک خود دریافت کرد - Financial-News.co.uk"
   },
   {
    "src": "GoogleNews·oil",
@@ -111,6 +111,21 @@
    ],
    "id": "5d84d1f47b",
    "title_fa": "Affirm Holdings مجوز FDIC را برای تأسیس بانک Affirm دریافت کرد"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Daily Digest: Affirm receives FDIC approval for bank, MTC official, wife charged with corruption - The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb1J2bTBFTmRJVWN5ejI2UktRcG1ZR29nanl4b3hyUE5qb2tSNlA3bVZ4UEp6YUhpQmpkS3Y0a2J6dnduT1EzWUpTWDRtanZXYW9XZEVJQmU3QlhNSk5JUDB5RkdTQjlWSEJNVl9QSzI1M1pyWVRYR1UwV3dpc0RNSlhPbGpVekJOdUhOSlZxaVFrZldJRURONEhIcGlvbXUzUi1qYk91V29VSVJmZWo0Nkl3?oc=5",
+   "time": "2026-12-10T22:11:00+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "d5201cbbbd",
+   "title_fa": "دیلی دایجست: Affirm تاییدیه FDIC را برای بانک، مقام MTC، همسر متهم به فساد دریافت می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -571,48 +586,6 @@
    "title_fa": "هیئت FDIC قانون نهایی اجرای قانون GENIUS را تصویب کرد - شرکت بیمه سپرده فدرال (FDIC) (.gov)"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices are trading near 90 dollars amid Trump's threats of a new strike on Iran - المتداول العربي",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUgxc1pJM0xka0E5d3U3ZEpKR0RaUTBKalYzQlhOSW51OW9ZRjMwQ2E4RGxxSjJCNGFqeVY4dzBvUFNHNFVaMkxoOVdTbUo3Z2V5MmlDZGdwV3g2NUNEOXRIdEpjSk5tdHlGbWxUR2FXZC1lNFA5ZnhDb1NodXdXNkNYMlFLMEVOc3RCcXVrdFl0ZWJkejBjbENCbklvM3lDZlQteG0zMVhTVHZ1WTJXSnMzZ0p6N2dtNlE3N01IQ05EUFVFSlUxeU9hcEN0TEI5Q2E3Rg?oc=5",
-   "time": "2026-12-10T12:12:21+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "95b75693a4",
-   "title_fa": "در بحبوحه تهدیدات ترامپ مبنی بر حمله جدید به ایران، قیمت نفت نزدیک به 90 دلار معامله می شود"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
-   "time": "2026-12-10T11:02:28+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "4171d4128d",
-   "title_fa": "تفسیر: جنگ ایران خطر شکست پیمان نفتی عربستان و روسیه را به دنبال دارد"
-  },
-  {
    "src": "GoogleNews·banks",
    "title": "FDIC Set to Review Final Stablecoin Regulations for US Banks Under the GENIUS Act Today - CoinGape",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSmNib2E4b3RJNjZ6TkVUMDI3S241R19OMkNnX0ViM2RKOVVXYjFvZDBGRkhTMWQwbHBPdVZBQkpIREJZX1lHZ0ZZRjk0Y29mVmRPTGlBVmkzQWVfak5oX2k0TXoxWmp4eVZYalVzckZBcGlwbFFmTHZBR3VPbVdCTDgwM181ZXg1NlczS0diaUh3SVItSTlKUDFOcThReXZKTzA4NnRn?oc=5",
@@ -641,6 +614,27 @@
    ],
    "id": "7aaaace08b",
    "title_fa": "مرسی ایکه خراب شد: N121 میلیون بعد از فروپاشی بانک هریتیج ناپدید شد"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "The US Dollar Index surged before retreating; the FOMC's hawkish dot plot has been released, and the market is awaiting new guidance from the upcoming US CPI data. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0JFcTdlcGlqeFFnYTNzTDFVRXYxRmlKQ2FsX1lYSERfOXVOQzdrUzIxM1ZONjE3MjNWWXU4c3Jndm41ajNMR1FCWE9RaXpua1ZMUDV6dkpCdHhtV2g5R2hiME0tS1ctWjBRQmVFS3RIVkVTMnZlYmZEcVhCeUVIeDUtWWQ3SW5aMXFPdnVnc1lHMlU0aDJDQ2lrdDJuNHhm?oc=5",
+   "time": "2026-12-10T07:34:50+00:00",
+   "score": 7,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?",
+    "-"
+   ],
+   "id": "1e1698b4e6",
+   "title_fa": "شاخص دلار آمریکا قبل از عقب نشینی افزایش یافت. نمودار نقطه شاهین FOMC منتشر شده است و بازار در انتظار راهنمایی جدید از داده های CPI آینده ایالات متحده است."
   },
   {
    "src": "GoogleNews·dollar",
@@ -710,7 +704,7 @@
     "?"
    ],
    "id": "7be6dc80d7",
-   "title_fa": "Federal Reserve raises benchmark interest rate again"
+   "title_fa": "فدرال رزرو بار دیگر نرخ بهره را افزایش داد"
   },
   {
    "src": "GoogleNews·gold",
@@ -1136,20 +1130,6 @@
    "title_fa": "AI Optimist Warsh وزنه‌ای متضاد در برابر نقاط Hawkish است"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Raises Rates Again and Plans for More - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
-   "time": "2026-12-10T08:22:04+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی"
-   ],
-   "dirs": [
-    "-"
-   ],
-   "id": "844b39f1ba"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpTVNsREhjNUo1TDRibkVMd0FxSi1MdXVWT2lPUXc3Y3NZd3ZFN25kZGlGcGVBSUIxNlRsam5KclZ0YlpiUkJObG9FQ1Q0eDYxeUNveHM4clhfN0JsdnZ3QUI5YncycDg?oc=5",
@@ -1296,6 +1276,24 @@
     "?"
    ],
    "id": "b54e891470"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed's Warsh doesn't want to take on his board, Trump says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+   "time": "2026-12-10T20:39:01+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "4bf3904aa0"
   }
  ],
  "calendar": [
@@ -1583,15 +1581,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·banks": "ok (53)",
   "GoogleNews·geopolitics": "ok (22)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (95)",
+  "GoogleNews·trade": "ok (92)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (62)",
+  "GoogleNews·dollar": "ok (63)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
