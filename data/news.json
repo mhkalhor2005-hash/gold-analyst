@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:35:28.295023+00:00",
+ "updated": "2026-12-11T16:44:58.388806+00:00",
  "items": [
   {
    "src": "GoogleNews·gold",
@@ -128,6 +128,21 @@
    ],
    "id": "4cba6bfa84",
    "title_fa": "نفت بیش از 5 درصد سقوط کرد زیرا تغییرات سیاسی در ایالات متحده و اسرائیل امیدها به کاهش تنش در جنگ ایران را افزایش داد."
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Affirm wins FDIC bank approval - Payments Dive",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VSFN5bTRCd0U3TXp1bmRxU3FJOEZ1d0c3V2o2VHNHT3J2M1VBdmh1UGJoenNmb240eHRhRlZIenFQQ2g3ZlF6VjdDZ05Kam9IX3Rsd3U5Tk5DV25EX1ZXamdZOUtpdkRuVG0tZzhyVzZXcEdwTThZQU1MWXQ?oc=5",
+   "time": "2026-12-11T16:36:40+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "ac8ab7e852",
+   "title_fa": "Affirm برنده تاییدیه بانک FDIC است"
   },
   {
    "src": "GoogleNews·banks",
@@ -1113,41 +1128,6 @@
    "title_fa": "با شرط سرمایه‌گذاران برای کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین حد در چهار ماه گذشته سقوط کرد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil falls to its lowest since August as the House votes to rein in the Iran war - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbWZsYjJVaVVlTkx0YlF5R2dpa0o3dE1qZnpaMXUwQWdEMkhiZXhpTHhFaVBoOXBucTBNaTZ1RHJUZ1hCNlBuSHMzX29oV3VqbnVMdG9hTGNEbTMzUE1JMGxhS3VLYzlsZmNJTzJab09zRnZCSDdfTFplb3VVRTItNzZvLXltN3REV29jS2tpaGlEZEJWaHJ6TGtXcGFZekFUQXlQOE90MkJBeVE?oc=5",
-   "time": "2026-12-11T15:32:29+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "b91c7ba0d0",
-   "title_fa": "با رای مجلس نمایندگان به مهار جنگ با ایران، نفت به پایین‌ترین حد خود از اوت تا کنون سقوط کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Explosion and fire on two oil tankers in the Strait of Hormuz · Near East News - Yakın Doğu Haber",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3lPVjc3YUM0aUFGbDNyODJ5dFpPdk5EZ21kbjhXenY3Y2FvZlVXeHVsdXY2djFXSVRhdFp3SGFBNklLS1pTOWEzby1lQmNDalRBSXVfNHRNUHMxUy1rdDBiYUdfZVBiZXFqWU5TQmVSeFRicTkzNG02bVhnRDZXbXVxMFhMN3ZWTElZaEJMQzBvdUtoY2c?oc=5",
-   "time": "2026-12-11T15:10:59+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "b5c16e574c"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "IRGC Claims Two More Tankers Hit Mines in Strait of Hormuz - IranWire",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdV9iUUt0UEF1Vkt3dGdZaWpXcmpja2tzMmtzNktISFlOd3BqcVQtQ1ozOUFYdDRRQlZISnVQdTJZTjJPN1BBbVhVOHNLQ2FsS2cwUGpJVk5Fb0RiR2NRMGdlbnNhejR2TkdhVHREOFV1ajVrY2ZTLTNaWFhQZGxnUmN4VEFJWjVUc0FVSGlEUXJTbkU1WXpkb1N2cw?oc=5",
@@ -1296,6 +1276,20 @@
     "?"
    ],
    "id": "11f37b6e63"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Stocks fall after Federal Reserve raises interest rates by a quarter point - WHAS11",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRzd2U0FKNWt5NVZWNndVMmk4ald2NExYZHBlMW5zOEIxR3BfNzF2LTIzV1dLNFZuNnRLaTBiWVRiTVJyQktwY2g5V0NwblBEMDNTVEVKMVlEd09OVER1aG5FMUNNdXllcmFLaDYzSE1TbFU3S2RMa3c5d0YtclJPUXN5RzFweXBnUjZiNi12QnM4TXpZRXMwWlpELWV2UUdheVFFYTVDOE14Yi1ldFlKWkpSNVVUeHNUdXRiQU1oZTJiaGxsRGxua1NBWUVyaldsdVdFN1BWT2trQmVDX0dkSkhiS3c5UlVpSEptZkdfR1RGWEc5?oc=5",
+   "time": "2026-12-11T12:53:00+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "b70984c97a"
   }
  ],
  "calendar": [
@@ -1584,12 +1578,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (76)",
-  "GoogleNews·geopolitics": "ok (35)",
+  "GoogleNews·geopolitics": "ok (36)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (68)",
+  "GoogleNews·trade": "ok (65)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (1)",
