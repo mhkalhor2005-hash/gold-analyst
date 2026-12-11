@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-11T15:58:11.652237+00:00",
+ "updated": "2026-12-11T16:07:35.057449+00:00",
  "items": [
-  {
-   "src": "GoogleNews·gold",
-   "title": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
-   "time": "2026-12-11T00:14:00+00:00",
-   "score": 9,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "9368c8dfbc",
-   "title_fa": "BofA می بیند که طلا برای حفظ 4000 دلار تلاش می کند زیرا شوک نفتی جنگ ایران باعث می شود فدرال رزرو جنگ طلب باشد."
-  },
   {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Fall 6% On Hopes For Iran War De-Escalation - The Globe and Mail",
@@ -945,7 +922,7 @@
    "title_fa": "FDIC کاهش بیشتر کارکنان و سرمایه بانکی، قوانین استیبل کوین را تایید می کند"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·banks",
    "title": "FDIC Finalizes Stablecoin Rule; Attention Turns To NCUA, Federal Reserve - CU Today",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnhYaDdkZzFRZDdmNjVYcmtyNWdyOE45VS1IMWdIUFVLQWJmbWNrMVFkYVVwTWdmLWVGYTBrVXVyMl9uTlhqaVJvZVQ5bFozZzhwTXMxbkRTdHIxVEZEeWdTaElxMUR3cUZrQWdGX3YxNHdreWV5cTR5dkdrUG1GY3VnNzRNRXppQUlpbWN2SEpwWmpvWVhOWlZmaWVjcVprRWRxR1V5Qko2UmM?oc=5",
    "time": "2026-12-10T17:58:19+00:00",
@@ -1113,25 +1090,6 @@
    "title_fa": "راند آفریقای جنوبی تحت فشار است زیرا فدرال رزرو آمریکا نرخ بهره را افزایش می دهد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ONnd4TTZnbktDWlp3Q2dwX2VodkNMQlRuNndVbzNlQXR3Y3BaVVRWM0pVek9PX0c3UTNwU011cjRkdFhrdXRZWVBjcWhET21qblJaeUt4Y2s5MjM0d0E?oc=5",
-   "time": "2026-12-11T13:18:58+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "eb31bdb518",
-   "title_fa": "قیمت نفت به دلیل امید به صلح بین ایران و آمریکا به کمترین میزان از ماه اوت رسیده است"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Says 2 Oil Tankers Hit Naval Mines in Strait of Hormuz - ASHARQ AL-AWSAT English",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXpuYlhzaDRPeG1IRjNFcmZ3YVU0ZXNENUNkMV82alRfSGIzMFp5bVVHOUVwSnhNSXRPRGc3TW1UUmVzdWVnakMyR0xMTjJORHZzMXRSWGNiMkcyUjB6V3EwRTJwdXU1QjBnRFhXRmwyNW1SMWVWbzFDV01JUnpXczEzOFpRNE5JVGJhNzNiSVZvcjBTTzJ1dTZ3?oc=5",
@@ -1147,7 +1105,8 @@
     "+",
     "?"
    ],
-   "id": "a2e3573167"
+   "id": "a2e3573167",
+   "title_fa": "ایران از اصابت 2 نفتکش به مین های دریایی در تنگه هرمز - شرق الاوسط فارسی"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1161,25 +1120,22 @@
    "dirs": [
     "?"
    ],
-   "id": "6ee4ddf209"
+   "id": "6ee4ddf209",
+   "title_fa": "فدرال رزرو با افزایش بدهی مزارع، نرخ بهره را افزایش می دهد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Plummet on Netanyahu’s Ousting and a House Resolution to Halt the Iran War - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUUk1b3JDYm5fazFoTlJGQVZkNTNNeElKbmh4cWVoQVhSbmk5WDNtSmxsemNuVzg5bFAtZThkYTYxdmVxdnE3ZDhybDN6d1V4aFZkZEJ4TkRxZWpGcWJHWHEtU2dyWmlvV3ZKRFg1dUIzWEFOdnoxQlc1OWlpTDlqUlN3?oc=5",
-   "time": "2026-12-11T13:00:09+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz - WINNFM 98.9",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1RPR3ozSjVUckhJb0xHd19LZXgzdXFXMmpxRGVQYWRKSl9hVnROZWoxZnNpSVFEWUVQUjU4eHc0LXN2SUgzUEJSaXgwU2VyVWNpeFhQWHN5QVRjcTNzSFRJTEtZSFRTR2kzNGs2MURUa1daSWtFZGdRcUU2d1VWTHpRYVY0M0lQRkpucQ?oc=5",
+   "time": "2026-12-11T12:59:06+00:00",
    "score": 6,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
-    "+",
-    "+",
-    "?"
+    "+"
    ],
-   "id": "11f37b6e63"
+   "id": "043832c069"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1290,6 +1246,42 @@
     "+"
    ],
    "id": "e32f0f0e87"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Plunge as Potential Middle East De-escalation Eases Global Supply Fears - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWpFZWIzMXNpUDhlWUtYaVR3V3lHb09JTWpPLWFCSHRZNlBhVkdtdzROanF3b1Qzc01CTVVINWhoTHZHcHJFcDY0cXgycUNNejBCemJYcFl2aWRpazE2bmlhc1V6VGxGTzBtS1pCNFJBdlh0N0pEOC1zODM4c3VnV1hQa1FlNUJiVkFvS0l0SS1YZmc3aDFIdThhcmUzYXBuUVFKM25walhiLUFvN1JBdXRRWQ?oc=5",
+   "time": "2026-12-11T11:27:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "کاهش تنش",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "ab9205e6bd"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Top Links 1312 Don’t count on oil prices. L’affaire Jensen. The analytical crisis of modern war & RIP Hannes Heer. - Adam Tooze | Substack",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LQjVMMFNqNjNkX2d2OFlYbmNCNG9nRHdNdDRzX29TcXVSemw2a3pVajF1QVp4LXFMcHcyZHhWM295WGZ1NFJ1a0dndGdIM3pfX0NiZklqbm1sem1iWFNkLWk3cDd0M25POW5GbXZkMDJHVEE?oc=5",
+   "time": "2026-12-11T11:01:59+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "cd329bae59"
   }
  ],
  "calendar": [
@@ -1578,22 +1570,22 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (73)",
-  "GoogleNews·geopolitics": "ok (35)",
+  "GoogleNews·geopolitics": "ok (34)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (68)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·gold desks": "ok (100)",
+  "GoogleNews·gold desks": "HTTP 429 (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "HTTP 404 (0)",
+  "FederalReserve": "ok (20)",
   "calendar": "ok (35)"
  }
 }
