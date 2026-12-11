@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:09:14.145529+00:00",
+ "updated": "2026-12-11T05:18:36.493313+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -691,6 +691,27 @@
    "title_fa": "مرسی ایکه خراب شد: N121 میلیون بعد از فروپاشی بانک هریتیج ناپدید شد"
   },
   {
+   "src": "GoogleNews·dollar",
+   "title": "The US Dollar Index surged before retreating; the FOMC's hawkish dot plot has been released, and the market is awaiting new guidance from the upcoming US CPI data. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0JFcTdlcGlqeFFnYTNzTDFVRXYxRmlKQ2FsX1lYSERfOXVOQzdrUzIxM1ZONjE3MjNWWXU4c3Jndm41ajNMR1FCWE9RaXpua1ZMUDV6dkpCdHhtV2g5R2hiME0tS1ctWjBRQmVFS3RIVkVTMnZlYmZEcVhCeUVIeDUtWWQ3SW5aMXFPdnVnc1lHMlU0aDJDQ2lrdDJuNHhm?oc=5",
+   "time": "2026-12-10T07:34:50+00:00",
+   "score": 7,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?",
+    "-"
+   ],
+   "id": "1e1698b4e6",
+   "title_fa": "شاخص دلار آمریکا قبل از عقب نشینی افزایش یافت. نمودار نقطه شاهین FOMC منتشر شده است و بازار در انتظار راهنمایی جدید از داده های CPI آینده ایالات متحده است."
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Muslim Network TV",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2NUd3ZuQnRtQUVuUll1azJiemZzUXRGcWo0VnhvN29vOVI5dFpDdjZoRk9jWElEMWktSDh5dFVVa2FiYnFiR1puS0Q4ZG5SbVA5WnZlSk81ajZ5ZGpEMlIzNzlveFRQbmRGZHpoQ2FRT0xQdFZUSk5mbHVaUUx0dnVFWEp5T2pmOUJKOGI0cHdZREdWQ0tCSk55V3M0NU5hQkRPejFVeFRGUQ?oc=5",
@@ -761,6 +782,27 @@
    ],
    "id": "cc3cf78beb",
    "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump Signals China Truce Extension, but 178 Tariff Exclusions Still Expire January 9 - CTOL Digital Solutions",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlxVGdEMUQ5dm8zcWU1U2swTWNlYTVUT2JtLVFQcWpQQk8xOWtxeWR2TGlrWWxYclk1ZElBWmJmVWVCaWxpWjdJeDBGZEQ1b21lQ3VHenhvTlZhZE90dUZIa25OSVJMaGVRTUJiemJ3RmtPcXM1TUdiWUVrQ1FqWXJFbklKYVk3YVU0M1NicVBCVEk?oc=5",
+   "time": "2026-12-11T03:59:53+00:00",
+   "score": 6,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "a1ece070fe",
+   "title_fa": "ترامپ از تمدید آتش بس چین خبر می دهد، اما 178 معافیت تعرفه ها هنوز در 9 ژانویه به پایان می رسد."
   },
   {
    "src": "GoogleNews·US data",
@@ -1101,8 +1143,7 @@
    "dirs": [
     "?"
    ],
-   "id": "a0e7b4ae4c",
-   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد"
+   "id": "a0e7b4ae4c"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1118,8 +1159,7 @@
     "-",
     "?"
    ],
-   "id": "18547231f1",
-   "title_fa": "نرخ بهره فدرال رزرو - فدرال رزرو آمریکا در بحبوحه تورم هوش مصنوعی نرخ ها را 0.25 درصد افزایش داد"
+   "id": "18547231f1"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1244,42 +1284,6 @@
     "?"
    ],
    "id": "1540e73df2"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "AI Optimist Warsh Is a Dovish Counterweight to Hawkish Dots - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWdTSGZTWDludVltUnlGVXNYMkFMOUFTUTNranRjYW4waDBNUEswTEp3dkh6dTNiVzlsVHlZUDdqZjdDUVVEcDBzRjZNUjY3LXFReWx4Rjd0SVdIeDg3cThIQ0lmbldXRGdKZ0hJSWpWSmp3YWdwaFdiVzRSUU5ZUzEtbnZzc3AzVlhRYmVvMFZFSDNqanpubGp5ZTNBM093LTlmYXZMcXlGbHJqdU5JRng2WVF6UVk?oc=5",
-   "time": "2026-12-10T10:00:17+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "+"
-   ],
-   "id": "495c29a44e"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpTVNsREhjNUo1TDRibkVMd0FxSi1MdXVWT2lPUXc3Y3NZd3ZFN25kZGlGcGVBSUIxNlRsam5KclZ0YlpiUkJObG9FQ1Q0eDYxeUNveHM4clhfN0JsdnZ3QUI5YncycDg?oc=5",
-   "time": "2026-12-10T08:01:39+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "327fba02b3"
   }
  ],
  "calendar": [
