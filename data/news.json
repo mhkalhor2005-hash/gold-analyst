@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T11:34:17.075166+00:00",
+ "updated": "2026-12-11T11:43:35.511507+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-   "time": "2026-12-11T10:38:00+00:00",
+   "time": "2026-12-11T11:39:00+00:00",
    "score": 8,
    "tags": [
     "ژئوپلیتیک",
@@ -84,6 +84,21 @@
    ],
    "id": "6c1e1495ef",
    "title_fa": "قیمت نفت 4 درصد سقوط کرد زیرا تغییرات سیاسی در ایالات متحده و اسرائیل امیدها به کاهش تنش در جنگ ایران را افزایش داد."
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Affirm receives FDIC approval for proposed US banking subsidiary - IBS Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaE5LSGVodFVQNmhJaWFzSTh1eXB6OFVpdWRlMmdXZDNzUm1MalRaR1Uzd1RNd0NvT0oxck9ieU5wUl91cnJyTXo3Vmpfdk5GTzRGMmNoLS12OHZoMGtWT0VFcWU4ZkxkSm5NVGl5RFN5WlVoUHFqNG9ERDl5ZTR5NmlORll2Mi1oT3Y0OXgzTHpQUXpVUElkcWxnak9BLV8wSmJuNXFB?oc=5",
+   "time": "2026-12-11T11:41:39+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "d89919d9e2",
+   "title_fa": "Affirm تأیید FDIC را برای شرکت تابعه بانکی پیشنهادی ایالات متحده دریافت می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -848,7 +863,7 @@
    "src": "GoogleNews·oil",
    "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-   "time": "2026-12-11T11:30:26+00:00",
+   "time": "2026-12-11T11:31:47+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -1009,6 +1024,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Two oil tankers explode after hitting naval mines in Strait of Hormuz, Iran says - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFNVSW80bUZzdkVTRnFza3VfWWVxdFFHaTItYXNFLVBobVN4cXMwTnNtOElLRVM5YWd5VkF6MEJjMEU2cnItejNRMGI2VWt4cXRQbnNleWNtVm5jeFFNVWdEb3lodHM3MlcxTmhBaFFac19PN3V3VTF2Tmd0VkZTZy1XZGVoYW1xOU9FNmpQNldiaDZZQlN2cXFPQ3JUXzUxR3c?oc=5",
+   "time": "2026-12-11T10:27:06+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "570bcb932b",
+   "title_fa": "ایران می گوید دو نفتکش پس از برخورد با مین های دریایی در تنگه هرمز منفجر شدند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "IRGC says two oil tankers hit naval mines in Strait of Hormuz, sparking fires - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0hhLXg0ZnJkY013elo2RWQxWXpZckhzSmtrQVNxV1hZckRpaXltaUo2cXk3aHp5Z2xhaHZxLWhqTGk4Q3NHMmhrSlN1MlNPMFVxdmpzOHVZVzJsMDBCMUdrcFE0Y08wM3dNWHBncVk2WjVIeVl3QzM2aXkyLTF3TGRYZmFpTUxCTjRtcUEtZENmdk5VeTdzbGFzcXFzVGNLMkpNcnR5UW42UTQ0aHB4OUJTT2JYWHFmNzE1VDJLbw?oc=5",
    "time": "2026-12-11T10:26:58+00:00",
@@ -1066,6 +1100,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran Claims Capture of Second US Underwater Drone in Strait of Hormuz| Firstpost Live| 4K - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMzZZYjdnd3F2ZTROdXZHRkFMQmc2cnBUajF1Z2o2bmZWTGtBd2k5NDZRbENWdTBsWUtiak5yYmNBdi1BemcyZmE4aEpkMGlSTU5ISWtMaGw1V2psSHk4QXFheUlLX0pqck44ZTJjaXlVX2dHNHVzS1h1ekFyb3N0NzNBdFVyQnpkd2NFTnlqMWszVlg5aHJDdHlvenpmS01VaHJCZ1BSWjJ1RXpobGhJWGlpdXAxbWRybW1wc1pyeEZQdUwtRWlEM25OZEY5aGt0SXJ5SGU1SHhYQ0tDQXQ40gHkAUFVX3lxTE1RRW1KemNtVnlsUE9TaFV2ekgzUkdJZVdKMHlRR2pRM1N6RHJ6ajJVQ1BDVlB5NmdnMG9tbHU0TUFTWHZnTUlLTDNXZEdRTzJ3OWRGUTZfbXRDR2YtMEtGSW1CWFdUR2tsZHVNbVZvdkhZMnR4TlZvV3pXQnBzTllaOUhIN2FNRFMxTzZZYjhqS1ljbXpxZXRPbHVVMFdiTmFSSWt3cU5NTURKajhnaFdZclpJVVE4SklNLV81cHpjWG5KV1lXdzY3MThWdDZjSEJvTWgxQmhvSS1mVG40MmxKSHJFaA?oc=5",
+   "time": "2026-12-11T10:19:22+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "7d34df098c",
+   "title_fa": "ایران مدعی دستگیری دومین پهپاد زیر آبی آمریکا در تنگه هرمز شد| Firstpost Live| 4K"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Iran Shoots Down US MQM-170 Drone Over Strait of Hormuz Using Electronic Warfare - اسلام تايمز",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0IyQUkwLUx4dFF3UFdXeEVsdldmMG1ZUC0zZERCb1Z1ckZJdFQ2ZEJScjFuZ0J3Qzhwa0xCUEs3eGRVUUNGaFJQbC1pWVBGUmxHVGZmakI5SzMtSTFwb3liaW1TOXpSanM1bVU3TUNzZU9Ya1kyQ283WlIyTWVrbGFaMG81RXQzbVV6MVBsUVdfdFFYYml2engyZloxR3hrelZxS1ZCbTlWMjdqZ04yUkFCUElPc1RWQWszQ1hYYmI?oc=5",
    "time": "2026-12-11T10:19:07+00:00",
@@ -1118,8 +1171,7 @@
     "+",
     "?"
    ],
-   "id": "4fa35e4785",
-   "title_fa": "ایران می گوید دو نفتکش با مین های دریایی در تنگه هرمز برخورد کردند"
+   "id": "4fa35e4785"
   },
   {
    "src": "GoogleNews·oil",
@@ -1137,8 +1189,7 @@
     "+",
     "?"
    ],
-   "id": "3e52f8d8b5",
-   "title_fa": "سقوط قیمت جهانی نفت به دلیل ترس از جنگ ایران و نگرانی بازار هوش مصنوعی سرمایه‌گذاران را سرکوب می‌کند"
+   "id": "3e52f8d8b5"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1152,26 +1203,7 @@
    "dirs": [
     "?"
    ],
-   "id": "9a642ed7e0",
-   "title_fa": "فدرال رزرو آمریکا با افزایش نرخ تورم، نرخ بهره را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster By Reuters - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDFWeU5jaXEwdWJIcDYweTFrcW8zc3ZOYnFzYjQ4aEZpN3EzUDdSZTdDb3JVbVNUMVVQR2hycWxIUjZaeDE3Qk05bXp3NzlBZl9Yb3FhQ1pRZ01Mc2d3WFZBSXR0ZjV6NlVfRWZ4ZUJZb3RVWHJXbDQ5amx1eE5XZl80bFJoRklTa3QwRGhCVE1GVW8yM21XcjZtR0V0ZEdETXI1M3NvV0ZtcEE3WEU4V3h4NHpNaFplME5r?oc=5",
-   "time": "2026-12-11T08:48:45+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "54a84e56e8"
+   "id": "9a642ed7e0"
   },
   {
    "src": "GoogleNews·oil",
@@ -1204,6 +1236,24 @@
     "+"
    ],
    "id": "72850b2a5e"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "DHT Warns Hormuz Attacks Are Slowing Crude Tanker Shipping - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXlmVlR0SldZVS1XNTFvSC00aWZTcEJGOTc1MmoxTzF2RHZtb0tuazRYVHBxbkNuYlJETFlqMUVseDFTVm16UFVWdHROcGNoUmc3Sy15WkVnM25PM2F6SUVJZV9wZTdkLXhHYnRDZE1DTlR0MUF2M2QxSkpVaFR6ZWVxb0h6VFJwV0QxOEkwSEFoOGNpTnF5ZWdwVDgwQQ?oc=5",
+   "time": "2026-12-11T07:34:08+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "9182c29a98"
   },
   {
    "src": "GoogleNews·gold",
@@ -1276,58 +1326,6 @@
     "+"
    ],
    "id": "b866c8545b"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "US Federal Reserve raises rates to 4%-4.25% and projects further increases - Yieh Corp.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHJGdXB6anFWWTFtUWVHSHlsVzVxS0JtbzNPajFzWlNfSVk1VUhwOC10OTZlUWxxOE5ha1VBalFLZlVSRG12blF0Nlg3aGN3TUdWX3NPay1wdkRUMXVhblJJbVQybUFQUjFONUU5V2pranFoOHhtQ0F4NzJiUlJmekxJRjg0UnBwWC1XaEtZZHdBekpoV1Nzak10dWxpTkdETGhwelFR?oc=5",
-   "time": "2026-12-11T06:23:22+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "1999e67013"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Says Oil Tanker Hit Sea Mine Near Strait Of Hormuz - MENAFN.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1ZEMkRMMzk5cGQyYjlRbFpzUDFSWlV0NHpJUFl3bzE1M0cxSEhuT3dPT2pmTVVOZzZia255SGNHRzRodXdaWHNBdzdiLTFEX1UyU2FFSmswRXBWYVFoOU5CVVpmMUVsWGx4bVVKYVhtSXk3bUpqU2k4em9mM1p0X0JhanNFY1dTQ1dyT2Rn?oc=5",
-   "time": "2026-12-11T06:04:06+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "bad068d0a9"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says oil tanker hit sea mine near Strait of Hormuz - AzerNews",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIVHpBNWVJVWhIeHlxQ0NlY1FCTkpRTTYyRUxYZEg3ZXc3M29BOHJuNHlnU0cyVlB0MU1BMmJ3M19OZXZvenpoOFd1cnE3dUdLZEJhMA?oc=5",
-   "time": "2026-12-11T06:00:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "f9f7dcc9d9"
   }
  ],
  "calendar": [
@@ -1615,15 +1613,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (64)",
-  "GoogleNews·geopolitics": "ok (25)",
+  "GoogleNews·banks": "ok (65)",
+  "GoogleNews·geopolitics": "ok (26)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (74)",
+  "GoogleNews·trade": "ok (72)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
