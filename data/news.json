@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:19:18.824778+00:00",
+ "updated": "2026-12-11T18:28:38.386519+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -87,21 +87,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Affirm’s charter application gets FDIC approval - Banking Dive",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGtPNHE1NGdzX0RfaUE2aEtWMko5TnlNUTVOWDM5WG0zRk1oT0lvNjhXbC1kOWw4c0VWZmVQSlI4RzVaXzFaSHdqOGZTMVlmSmZZZzR1dVJhcW1SdzQtaklvbjhWUnlwUjIwY0NrME9jVEppbUlSeGlFMGdkZ0xKc1hqcEZ1M3hz?oc=5",
-   "time": "2026-12-11T17:33:39+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "ef40d25856",
-   "title_fa": "برنامه منشور Affirm تأیید FDIC را دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "FDIC cuts budget and staff, finalizes stablecoin rule - Banking Dive",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnBlZjhyaDBIMTdzeUtTa2Q2NDF0cnBXUzlSTnBNdWRuSUdaSktrSlpNeDBUUVphRF84dEVadHhrYUh2VzlndUtoeGoxY0xEWnVodFV2NW8zY3VWS2dLNmV0TGh3Tm5JU2hhOGxZR2VoSmItZ0JaRTZkOGhpNnU2dmJPcEQzQVJaSV8zaGVJV0FqeXdhN1lpUVVVOWlJOWJVWWhPTy1PQmZGQk0zd3VscHltMWdFRDA?oc=5",
    "time": "2026-12-11T17:33:39+00:00",
@@ -114,6 +99,21 @@
    ],
    "id": "0f20a1f448",
    "title_fa": "FDIC بودجه و کارکنان را کاهش می دهد، قانون استیبل کوین را نهایی می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Affirm’s charter application gets FDIC approval - Banking Dive",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGtPNHE1NGdzX0RfaUE2aEtWMko5TnlNUTVOWDM5WG0zRk1oT0lvNjhXbC1kOWw4c0VWZmVQSlI4RzVaXzFaSHdqOGZTMVlmSmZZZzR1dVJhcW1SdzQtaklvbjhWUnlwUjIwY0NrME9jVEppbUlSeGlFMGdkZ0xKc1hqcEZ1M3hz?oc=5",
+   "time": "2026-12-11T17:33:39+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "ef40d25856",
+   "title_fa": "برنامه منشور Affirm تأیید FDIC را دریافت می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -348,9 +348,9 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "How Trump and Xi went from tariff war to trade truce - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnhURFJ5amlzcHVEU1hCVGRRNVlHQWZDVnBzWTRaQ3ZzSmV2NVczcTZWeExqcXJTbjJVRC1DazMyQTN6UWtSM3EtZWN2MzFUUG84MEY0RmcwSjNjUjBhRERYalhJaGI1RXlaSnp4aG95d1ZtRmdFODB5YVlLSmpKd1lVVmQ5a0ViUzBzRQ?oc=5",
-   "time": "2026-12-11T08:51:55+00:00",
+   "title": "How Trump and Xi went from tariff war to trade truce By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pINjRhMDNDSzNmN3JKRUV1WVItVnJkSkFxLVctQVFtZUdnM2htb0VGOWE4ZW5uYmZwRFBGWmZ6UEQ5bWxfcEk5d2FZTE95ZzJoY0FwWlFhdFdKYjdDSTduQU16cXg1VFhWb1JpLWlsTUZ1bDhXMWl1WTd1bHJTZlBZNS0yNE55UmpGeFRFYkhtWE84RmRjZzRZUXpGWE9vd0cwWU5mUWY5b0dOX2c?oc=5",
+   "time": "2026-12-11T08:58:51+00:00",
    "score": 7,
    "tags": [
     "ژئوپلیتیک",
@@ -364,8 +364,8 @@
     "+",
     "?"
    ],
-   "id": "cda45bc1cb",
-   "title_fa": "چگونه ترامپ و شی از جنگ تعرفه ای به آتش بس تجاری رفتند"
+   "id": "234664a49e",
+   "title_fa": "رویترز چگونه ترامپ و شی از جنگ تعرفه ای به آتش بس تجاری رفتند"
   },
   {
    "src": "GoogleNews·trade",
@@ -584,6 +584,27 @@
    "title_fa": "Affirm برنده FDIC Greenlight برای بانک منشور نوادا، با هدف راه اندازی مالی 2028"
   },
   {
+   "src": "GoogleNews·trade",
+   "title": "Rep. Cleaver Outlines Democrats’ 3 Priorities for Incoming Congressional Majority — End Trump’s Iran War, Eliminate “Tariff Taxes” and Reverse Health Care Cuts - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdDQ3eVEwclZQdmpJVDJwYnVZd2NSbVV5SXhodUpfSHpZU3dBaUVQX1hxVmMzdG9TTGxfV1kxZjd1UW53eFJuTWJTNzBBd3dKLVNhMTRMMVlOLWtjLW5PRTNnUjQyTUFWOXJQYlFBeU5nNHVBUWJRdjdFQ21TTE8xTC1taV8yVDhQN29XZ1VfQWRaOHpZVmZmeF94MFk0V3lEMVlXWXh6WE40djdqUVlkdVRBZktERHhNdG9McXlqVXBCSFNvcXZEcDlQcEFyaTBTaTVWYkFQRFFfM2dqTDluallFU0Z3UWFuYUFUWEtEUXN1Y1EzLUxNTTNoMXViYTM1UnYzZjhHSEpISFl5ajhKLUZzT2RuRXlJdDNaRGVXLWNIWFNVeXJsdm9wVWt6bFNwMm5uTEJMc2llZ1k?oc=5",
+   "time": "2026-12-10T21:48:31+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "4fb3255baa",
+   "title_fa": "نماینده کلیور 3 اولویت دموکرات ها را برای اکثریت آتی کنگره ترسیم می کند - پایان دادن به جنگ ترامپ با ایران، حذف \"مالیات های تعرفه ای\" و معکوس کردن کاهش مراقبت های بهداشتی"
+  },
+  {
    "src": "GoogleNews·banks",
    "title": "FDIC Finalizes Stablecoin Rule for Bank Subsidiaries - Coindoo",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiQm90d1BMdzJzLV9HcVJ4Y1ZINktVX2lxYTdZVm5oN0JaSWZfRHk0MWRmc3dDQzVQZHNvbENYT0VZMmhubzd3TndGbTU4ckxhZU4yMU5UTmNoVGtlVUwtOUFMY2l3b2Z2eW9xbE5SY2lNSGxiN0NsaDhqU25Edw?oc=5",
@@ -627,27 +648,6 @@
    ],
    "id": "cc18c2dcf6",
    "title_fa": "تأیید FDIC Affirm، امکان فرو رفتن عمیق‌تر در بانکداری را فراهم می‌کند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Rep. Cleaver Outlines Democrats’ 3 Priorities for Incoming Congressional Majority — End Trump’s Iran War, Eliminate “Tariff Taxes” and Reverse Health Care Cuts - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdDQ3eVEwclZQdmpJVDJwYnVZd2NSbVV5SXhodUpfSHpZU3dBaUVQX1hxVmMzdG9TTGxfV1kxZjd1UW53eFJuTWJTNzBBd3dKLVNhMTRMMVlOLWtjLW5PRTNnUjQyTUFWOXJQYlFBeU5nNHVBUWJRdjdFQ21TTE8xTC1taV8yVDhQN29XZ1VfQWRaOHpZVmZmeF94MFk0V3lEMVlXWXh6WE40djdqUVlkdVRBZktERHhNdG9McXlqVXBCSFNvcXZEcDlQcEFyaTBTaTVWYkFQRFFfM2dqTDluallFU0Z3UWFuYUFUWEtEUXN1Y1EzLUxNTTNoMXViYTM1UnYzZjhHSEpISFl5ajhKLUZzT2RuRXlJdDNaRGVXLWNIWFNVeXJsdm9wVWt6bFNwMm5uTEJMc2llZ1k?oc=5",
-   "time": "2026-12-10T21:06:06+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "4fb3255baa",
-   "title_fa": "نماینده کلیور 3 اولویت دموکرات ها را برای اکثریت آتی کنگره ترسیم می کند - پایان دادن به جنگ ترامپ با ایران، حذف \"مالیات های تعرفه ای\" و معکوس کردن کاهش مراقبت های بهداشتی"
   },
   {
    "src": "GoogleNews·banks",
@@ -830,98 +830,6 @@
    "title_fa": "Affirm برای بانک پیشنهادی تاییدیه FDIC را دریافت کرد"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Affirm Wins FDIC Approval for Its Own Bank as Fed Raises Rates - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkhCR0daM0lUTk1uRFlxd0ZON0VPVUR4Vm5zTzFfLVJQM1llTDNRVFI3RGgwZnlpam9GXzQ2d3dfZEFFVWZOX0UwOS1Pb28tclptM2VQaDhaWE9pU01mQ2dySUctWVdIMGtWb2lEQ0VMSldVTFFQZFBhREwzWUtCWTFLOGtKd3A3ZkRxVC04dGRtTWVkaGNTaHg1VExvZVdDOVp2YS1hbnI2bnBiai05RThKR29WalpWWHZIeWFDeWRBNVU?oc=5",
-   "time": "2026-12-10T18:27:03+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی",
-    "سیاست پولی انقباضی"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "d3a7a43d2c",
-   "title_fa": "با افزایش نرخ بهره توسط فدرال رزرو، تاییدیه FDIC را برای بانک خود دریافت کرد"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Affirm to Move Forward As Nevada Chartered Bank Following FDIC Approval for Deposit Insurance - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXRkMlF4YnlSel8xUGxpdmV0ZFdaSl9DdlZfemFHZ0ptNTZuT3p4d1FjbVhZYWI5Wko4eHI2cFczdmxyYVNhaVdEdFd2Rk1IQVV2aGpDYlZOLWxsR1dXWFV5MWJ1dWFXSVB1bEx2RklOMXNzNVhKU1BDUkVKMUc4UHY2ZER6SXFvMm9IaTB0bjAwbmZ4Vm8tWGc2TEhfNEVRbTgxYkdmRTMzRTlkZ3JNTDMtSWlrVVhfZ2RXbDhiSUZ6SFZOSFg2MjdIUGwwNWFZSjJWN2FrZUpCQQ?oc=5",
-   "time": "2026-12-10T18:24:13+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "dbaa3e4f0a",
-   "title_fa": "به عنوان بانک گواهی شده نوادا به دنبال تایید FDIC برای بیمه سپرده، حرکت رو به جلو را تایید کنید"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC approves Affirm Bank deposit insurance for Nevada launch - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ21iQkdFSGZtbTRNaWNfeWI5QmNkRlp0dTJuYXJZVDFfVzNCTUxXN0doN09RSTZickkyS2F4eVVkSDNiQjdZaVY4dVZtZk12SnpXaGZiVEJDcFptYm1jbUx4NHpUMFN0QUM1eFJHUHNNaVJDRHZ4TTZkUDNhcHZXdU1feGV3SjlNQXkyWlZXS1E0SUlqNmZqVGUwTlM?oc=5",
-   "time": "2026-12-10T18:23:44+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "db9c928c71",
-   "title_fa": "FDIC بیمه سپرده بانک Affirm را برای راه اندازی نوادا تأیید می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Affirm secures FDIC bank approval - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSDRMTXA1R21ZRFhzUERtMTBCYUptV1U0ZEcyZWQ0MFNZdjBibWlkNGlWay1OYUtBLWtRaUpqR1pTTEV0cWJQSXZJdE1WRm1XckQ4aFZZVkx3ODlTNldtRm5KcVhBT3J6bHJmZUs4VU5Ub0RCdlRiNEZlUEpXbzNMU3dB?oc=5",
-   "time": "2026-12-10T18:21:20+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "9a20fe852c",
-   "title_fa": "Affirm تاییدیه بانک FDIC را تضمین می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Affirm receives FDIC approval to establish Affirm Bank - TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRi1zM0NRUXhwLUZKTlB4bVRxZHhxdjcxZ2tkUjdWWjJuWGwwYmZ2aDJQNE1fZTdERkZqeGxNVnhMcWZyTGdyRjYxbXRNZkpsaGJFMUVCSDI0VkM4Ym5hRXo0WVZuY3Zra1V1c2lTNzFldV8tR0hCbVM5WTZoMXYteGFGQ0l3UUlGa1FtdGhBWlFTa01hQzVFSlhmUHZQekh1dTJtc0J3cw?oc=5",
-   "time": "2026-12-10T18:20:25+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "5b2e69e0a0",
-   "title_fa": "Affirm مجوز FDIC را برای ایجاد Affirm Bank دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC approves Affirm’s deposit insurance application for Affirm Bank - TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdEhWWnROal9pS0VFR2ppWFJDaUZISE9UVFJyaFVFV3hQa2V1bUw4ZWZ5WWJuQW4xVmJwcG1XMmYycGJkQkFMbU1BbjBiNndjN2dDb2VqZGVKRkhHTFA4Wll6NTBKeWZodWlueGtWMmNHalptLXpTMXZISGxlWEJXclJDNTlWYzJJMWpSWmxzeERQdTVZaXNYRTkweWlDQWVwZjI2OFZHcjM1M3BYN3BqTllTUXFQTHd6?oc=5",
-   "time": "2026-12-10T18:20:19+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "8be7dac786",
-   "title_fa": "FDIC درخواست بیمه سپرده Affirm را برای Affirm Bank تأیید می کند"
-  },
-  {
    "src": "MarketWatch",
    "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
    "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
@@ -996,25 +904,6 @@
    ],
    "id": "7523dd50c0",
    "title_fa": "قیمت نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Barkin Warns on Inflation Pressure, Defends Fed Rate Hike Despite Stock Slump - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43d2g2ZThtaGVDZU9xUkZPYl9ZT1NEbE5RTDAzX1RKbEdLSkJkX1hlWDM5UFo2UWExQlpkUFlxdXpuakZtZlZqMm9xQ3ZyaHgteU1JcQ?oc=5",
-   "time": "2026-12-11T17:25:20+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+"
-   ],
-   "id": "707714bfcf",
-   "title_fa": "بارکین در مورد فشار تورم هشدار داد و از افزایش نرخ بهره فدرال رزرو با وجود ریزش سهام دفاع کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1157,7 +1046,8 @@
     "+",
     "-"
    ],
-   "id": "339dec38a6"
+   "id": "339dec38a6",
+   "title_fa": "با کاهش قیمت ریسک جنگ ایران، قیمت نفت 5 درصد سقوط کرد و به پایین‌ترین میزان از اوت از اوت تاکنون رسید"
   },
   {
    "src": "GoogleNews·oil",
@@ -1175,7 +1065,8 @@
     "+",
     "-"
    ],
-   "id": "eb31bdb518"
+   "id": "eb31bdb518",
+   "title_fa": "قیمت نفت به دلیل امید به صلح بین ایران و آمریکا به کمترین میزان از ماه اوت رسیده است"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1189,25 +1080,8 @@
    "dirs": [
     "?"
    ],
-   "id": "656f4d7ae3"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Just Erased 78% of the Iran War Premium - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KclgyVGtETFRGc3pZaTZtUldVT3UzcWxrNXAyZHZmU1N0dXFEMUpOQU40SEJOT0xwaWZkZnE4R2NEcXl6bGt2VlVSMVdlUktEMlBzajdqVk80a2FoVkRqMWpsOXJVRmhVNFIwZU1CcXRYanBpVTN4ZjJlQ0I4QQ?oc=5",
-   "time": "2026-12-11T13:22:23+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "4f6b84d433"
+   "id": "656f4d7ae3",
+   "title_fa": "راند آفریقای جنوبی تحت فشار است زیرا فدرال رزرو آمریکا نرخ بهره را افزایش می دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1225,7 +1099,8 @@
     "+",
     "?"
    ],
-   "id": "a2e3573167"
+   "id": "a2e3573167",
+   "title_fa": "ایران از اصابت 2 نفتکش به مین های دریایی در تنگه هرمز - شرق الاوسط فارسی"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1239,7 +1114,8 @@
    "dirs": [
     "?"
    ],
-   "id": "6ee4ddf209"
+   "id": "6ee4ddf209",
+   "title_fa": "فدرال رزرو با افزایش بدهی مزارع، نرخ بهره را افزایش می دهد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1257,7 +1133,8 @@
     "+",
     "?"
    ],
-   "id": "11f37b6e63"
+   "id": "11f37b6e63",
+   "title_fa": "کاهش قیمت نفت به دلیل برکناری نتانیاهو و قطعنامه مجلس نمایندگان برای توقف جنگ با ایران"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1271,7 +1148,8 @@
    "dirs": [
     "?"
    ],
-   "id": "b70984c97a"
+   "id": "b70984c97a",
+   "title_fa": "پس از اینکه فدرال رزرو نرخ بهره را یک چهارم واحد افزایش داد، سهام سقوط کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1302,6 +1180,142 @@
     "?"
    ],
    "id": "2ae2741dd3"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Fires break out aboard two oil tankers after they strike naval mines in the Strait of Hormuz - شبكة يافا الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paTVZLTZpa3VUOENkRXJaZW5zc0daSWpkcW5OYUFEMXlJalNieVBpc044NVVkcDNua1EzSXZmanUyVTlEVjdPUFQ0R1dyRlhC?oc=5",
+   "time": "2026-12-11T12:17:11+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "2d5da7c6cc"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Two Tankers Catch Fire After Hitting Mines in Strait of Hormuz, Iran Says - Caspian Post",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXVrXzk4ZEUxMWIzcUZzRmwwM0o2RG9WMHZNTmNac1kzYmJUU2RPWnpmUmlwSDNLVko1QXlLQXEyNjlhZ0dxTFdWSVA2eFhoeDRJRzhMMmxYS0hVOVRPSHhLNXRtTDdETXFYbmNiSGx4VjdJYk9RNEpCRUZBcUVGSEs5bHlsQVhXNnJRemM2Mk9aN1REc09ERGJaV1VyWk1iNzFj?oc=5",
+   "time": "2026-12-11T11:45:33+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e32f0f0e87"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Two Tankers Hit Sea Mines near Strait of Hormuz - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmxGTVVZUl9RQktXTFFTbVdzVWJFQ1huSHVBR0ViLWJfSmJKd0JYcVhvUnhfLThCQ0VlWVFuNjdIaEd2LWNYeDd5b1F6Y0wzVXRTYkkwbEhUUjFqLUFlRzRncE40UFRQa1R5QVZrdndPaDJKRGtDa0x3cDNnc0xrNDhOaU1LOFduWXVvdDJWNG1GbmlmYTBhanB4clV2Y0tDenfSAacBQVVfeXFMT3BNdmlkMkprNTZpLWF2bDQyQXJ1ekcxWUJHeHRtNlg2TVEyRmxvM21GZTQ2SUcxV1ZoNTZ2cGtKRHBBb002UWxjYjRWdFQ3d20yV1ZGTEU5VlcwWmx5RGRIUzlpemNsX3dDSVc2R0VFZkh2dlo3NDI3X1hudjRLRG9kLXdoT3U2ejVGeEVrY2NpVjJwbWtkUHRTSnhuNTBnVHBWT2k5Q1E?oc=5",
+   "time": "2026-12-11T10:49:29+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "dbe8eb4583"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "France and China Call for Unconditional Reopening of Strait of Hormuz - IranWire",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0NaS2tmajRKcm9NRnNxSlF2Y0lSclBPZHB3T09vZkYxUmh3Sml3Z3JGTnlxT0NQOFp4VU5pZ0dzb3BNUDYyUWFCZFNCaEs4SlNSU1JvN2xKeVVwRWtfTGpZaEVFOTc5NVAwSE1mQXBPVVA3czYzTlBSTGEzb3pySTNqQUo1ZFJXT294Z0g3bFdvTk4yWWYtSVd1bVc4V2d5ZGZuSmhBNFl5QQ?oc=5",
+   "time": "2026-12-11T10:46:47+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "b02d05984e"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Xi, Trump set for Miami G20 talks as fragile US-China tariff truce nears January expiry - Dailyhunt",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVGpVMWc2WXJhMDZkLThWeTh5YUJuaHcyTFNoSnpVdEduNnVaeE4xZ1BLdGtTYTg2LVN5MDhVUGdrandGeVl5Y3VYcENzY3U2V19QWG5STERZVFJmNm9QNGIyd0M0SkhfTGUtUFpqOXR0aFJnaFBSZGJKUm4yZVM2amZGelh4Sm4wLWFMeXZmd3lKbG9aeFRvVnpiR3h2MjBxNlpvZDR1N0RDVmNIRzFMRHNtSkRPbkVnWk10V2NLTWtONlNmWjRBaFhtaDdmRkZBVDEtQnVOVW9kQkpJQTJyRTVIVFBtMTZxbVg4YWxBWncyTFl0Tkk1dER0UDZDTFBoOE5sNWNB?oc=5",
+   "time": "2026-12-11T10:43:13+00:00",
+   "score": 6,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "1f77bd31a0"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelJZY1IyeHo0MVVCREoxUW1fSjYyUzRZOGFySjZmeExoMlQxWVdKbUlkTFIwMW9wbUd3VWpsbDVTdEU1TFY0Q1lEczNsWWFYRzdsZHE4ZENrV0ROekp4N0lrQWNfRVdCZEprbG5qYnRtVV9FTmh0ZzZITGoyblJ6dEQ0YkcxOTRvWlJHRVhJTUh5YzVEbkRmRGs5T2hEZl9yQUNhTDJvVEVfd2dPS1JxQ3prZ2Q0SHhxS0wwNGp3?oc=5",
+   "time": "2026-12-11T10:40:49+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "a69b8d7e34"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC says two oil tankers hit naval mines in Strait of Hormuz, sparking fires - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0hhLXg0ZnJkY013elo2RWQxWXpZckhzSmtrQVNxV1hZckRpaXltaUo2cXk3aHp5Z2xhaHZxLWhqTGk4Q3NHMmhrSlN1MlNPMFVxdmpzOHVZVzJsMDBCMUdrcFE0Y08wM3dNWHBncVk2WjVIeVl3QzM2aXkyLTF3TGRYZmFpTUxCTjRtcUEtZENmdk5VeTdzbGFzcXFzVGNLMkpNcnR5UW42UTQ0aHB4OUJTT2JYWHFmNzE1VDJLbw?oc=5",
+   "time": "2026-12-11T10:27:48+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "edb1607c19"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says two oil tankers hit naval mines in Strait of Hormuz - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTRoTWU5c004b3JWeDVZYlBSNkJzWWlyRUt3R0JXWExoU25zYTdwbmFuMDJ0WkhvUWJLSzZsQm4xOW1CVjR1MkNwbXZUakxPek9XaGpmc3N3bFFhRVZuNkFmSXZMZkUwcnI5Z1VoeG9FMTVRQmYzVXhGcWViRXAzZFZ3c2xyMHRKdDRLYVdNOFkwV08xcENJZE1reXJELXRsVy03cG9OWGthQQ?oc=5",
+   "time": "2026-12-11T10:21:13+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "cb8245b2d1"
   }
  ],
  "calendar": [
@@ -1589,15 +1603,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (79)",
-  "GoogleNews·geopolitics": "ok (44)",
+  "GoogleNews·banks": "ok (78)",
+  "GoogleNews·geopolitics": "ok (41)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (61)",
+  "GoogleNews·trade": "ok (60)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (53)",
+  "GoogleNews·dollar": "ok (52)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
