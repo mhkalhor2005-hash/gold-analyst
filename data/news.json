@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:08:41.443735+00:00",
+ "updated": "2026-12-11T21:18:01.941201+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -107,6 +107,21 @@
    ],
    "id": "ff174f0e40",
    "title_fa": "کاهش 6 درصدی نفت در حالی که تغییرات سیاسی در آمریکا و اسرائیل امیدها به کاهش تنش در جنگ ایران را افزایش داده است."
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Affirm Secures FDIC Approval to Establish a U.S. Bank - PaymentsJournal",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVRsTnFoWUUtamp0QUVNZ2Z0ajZ5bVZ2X3NWeVB1TGpucHEyQW9BTzRBd3dveEQzcFpwSHpjQXMtaUpiV1dIZlVRaGluUmJTVXhWLWpDWWg4djZiYlVtYjVPMWtJZ1hHd05GVmFQT0NNVFdKZEJuSWlaVjRrVC1kdnJJTzRRUF9Rd0d1UHRVeGc1elHSAZMBQVVfeXFMT1lUbE5xaFlFLWpqdEFFTWdmdGo2eW1Wdl9zVnlQdUxqbnBxMkFvQU80QXd3b3hEM3BacEh6Y0FzLWlKYldXSGZVUWhpblJiU1V4Vi1qQ1loOHY2YmJVbWI1TzFrSWdYR3dORlZhUE9DTVRXSmRCbklpWlY0a1QtZHZySU80UVBfUXdHdVB0VXhnNXpR?oc=5",
+   "time": "2026-12-11T19:00:00+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "019dc38dd5",
+   "title_fa": "تاییدیه تاییدیه FDIC برای تاسیس یک بانک ایالات متحده را تضمین می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -724,19 +739,19 @@
    "title_fa": "FDIC کاهش بودجه و تثبیت نظارت را اعلام می کند"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Affirm’s FDIC approval enables a deeper dive into banking - American Banker",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTVVaZDYxQlJOVzNfMDlPZHNVVm5kbU1DMFAxX2t6ZllTTGNzd2lrYWRxLVhpOHBjRjVJRUllWl90eGxzSFRPMm9OR2dNa1Uwa1JPc1AtNWdQZ1JpeHdTUWlpWUlZaXpfT3U4WXFZNm51bzFRUEhxTU01d1VVWWxWY0VwT2FTOFVnQ1pIYXJtb2plWkxHbFI1U3pJMWNEZTFubFNRRw?oc=5",
-   "time": "2026-12-10T21:12:08+00:00",
-   "score": 7,
+   "src": "GoogleNews·Hormuz",
+   "title": "Iranian Navy Says Tanker Caught Fire After Striking Sea Mine in Eastern Hormuz - اسلام تايمز",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdERBa01aei1HLWVPVlBrcy1hRmNCbGRabDl0amJWLUFqcU5ITEZzMEtTVFFfd0M5S0dOWnhEWnQwUkpfallTa2VILTJhcjl0bW1zb2NWRGJtYnhQdkRmMHJRZktRbjlBN081Z2hBN2xjZHZjM3p2S0NZS25aMDUzSlFSQ3lFQlBfeFJ5d1dsamljbngwTmNSV1FoUl9yczB5cXVzek1vbHpXX1hLWTY4MVY5MDIwZmRNajhyMHJB?oc=5",
+   "time": "2026-12-11T20:57:49+00:00",
+   "score": 6,
    "tags": [
-    "بحران بانکی"
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
     "+"
    ],
-   "id": "cc18c2dcf6",
-   "title_fa": "تأیید FDIC Affirm، امکان فرو رفتن عمیق‌تر در بانکداری را فراهم می‌کند"
+   "id": "6430cfc95f",
+   "title_fa": "نیروی دریایی ایران می گوید نفتکش پس از اصابت مین دریایی در شرق هرمز آتش گرفت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1184,8 +1199,7 @@
     "+",
     "+"
    ],
-   "id": "e32f0f0e87",
-   "title_fa": "ایران می گوید دو نفتکش پس از اصابت مین در تنگه هرمز آتش گرفتند"
+   "id": "e32f0f0e87"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1272,20 +1286,6 @@
     "?"
    ],
    "id": "f82774e698"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises key interest rate, signals more hikes in 2027 - Source ONE News",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdmgwaDdBNERaX0tqY1k5OTRLaW11MXBpUHJvd2Z2RjBBdVF1UDZ3VTI2QS1NcFNNOC1ET0FFdWRyVFB0VzNaQlF2X242cGU2QVFTM3R5NC1sMGFtcXNoUFhwbFl3R3FlU0FNYVhkZmJiZXMtZWVCUnR6NHNJR2tfcnJUaUd2QXpSQk0zdTBBVk5ial9SdVZ3ZldwN2toeXJrOUkycXlLc19FMEc4UlFhUDFZSlh0NTYyUFlGblZVeTh2TDl3dkRVa3FQa09QeUFuYVU2QmE5c3RzQWNxV05Ja25DUkJNTUFKQVp0Y1V6dEZwbDdo?oc=5",
-   "time": "2026-12-11T04:28:00+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "5591525da1"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1643,15 +1643,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (80)",
+  "GoogleNews·banks": "ok (79)",
   "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (62)",
+  "GoogleNews·trade": "ok (65)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
