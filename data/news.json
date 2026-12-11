@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:10:46.191301+00:00",
+ "updated": "2026-12-11T23:20:06.755335+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -140,21 +140,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Affirm’s charter application gets FDIC approval - Banking Dive",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGtPNHE1NGdzX0RfaUE2aEtWMko5TnlNUTVOWDM5WG0zRk1oT0lvNjhXbC1kOWw4c0VWZmVQSlI4RzVaXzFaSHdqOGZTMVlmSmZZZzR1dVJhcW1SdzQtaklvbjhWUnlwUjIwY0NrME9jVEppbUlSeGlFMGdkZ0xKc1hqcEZ1M3hz?oc=5",
-   "time": "2026-12-11T17:33:39+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "ef40d25856",
-   "title_fa": "برنامه منشور Affirm تأیید FDIC را دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "FDIC cuts budget and staff, finalizes stablecoin rule - Banking Dive",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnBlZjhyaDBIMTdzeUtTa2Q2NDF0cnBXUzlSTnBNdWRuSUdaSktrSlpNeDBUUVphRF84dEVadHhrYUh2VzlndUtoeGoxY0xEWnVodFV2NW8zY3VWS2dLNmV0TGh3Tm5JU2hhOGxZR2VoSmItZ0JaRTZkOGhpNnU2dmJPcEQzQVJaSV8zaGVJV0FqeXdhN1lpUVVVOWlJOWJVWWhPTy1PQmZGQk0zd3VscHltMWdFRDA?oc=5",
    "time": "2026-12-11T17:33:39+00:00",
@@ -167,6 +152,21 @@
    ],
    "id": "0f20a1f448",
    "title_fa": "FDIC بودجه و کارکنان را کاهش می دهد، قانون استیبل کوین را نهایی می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Affirm’s charter application gets FDIC approval - Banking Dive",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGtPNHE1NGdzX0RfaUE2aEtWMko5TnlNUTVOWDM5WG0zRk1oT0lvNjhXbC1kOWw4c0VWZmVQSlI4RzVaXzFaSHdqOGZTMVlmSmZZZzR1dVJhcW1SdzQtaklvbjhWUnlwUjIwY0NrME9jVEppbUlSeGlFMGdkZ0xKc1hqcEZ1M3hz?oc=5",
+   "time": "2026-12-11T17:33:39+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "ef40d25856",
+   "title_fa": "برنامه منشور Affirm تأیید FDIC را دریافت می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -717,25 +717,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil plunges nearly 6% after Iran war powers vote, Netanyahu ouster - Al-Monitor",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZW5mN2F3SC1NUlpDTG5zTkh2NDFJRVp2RDU0aFVvZWFrQkhvbjRTM3lNU3RXdTZodkpOeEMwc3Y3eE1uLUxTT0JQckp3SEZuUnBGY2x3THB3SmJfNjRTRnZxYkxaTnNXU3NESHNHU0RVVnBPM1I2RTVzaTRiN2hLX0JpVndKRWI1dDlDVUwzaVA5X2dTaFFwT2s0aDMxdWxXN0c4Z1JsZGxwb3haTlE?oc=5",
-   "time": "2026-12-11T18:34:53+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "06a26fc7e5",
-   "title_fa": "پس از رای قدرت های جنگی ایران و برکناری نتانیاهو، نفت تقریباً 6 درصد سقوط کرد - المانیتور"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war - MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbUpqTlplejM1ODlmLW5GUU9EOFZuZThnZEV2QjFuUTNNU3YwRV9rbjdHUVVONFBMNDBaTkxmN1N1X3IzVmdBMnRWSjJpeDRSLW1qaFdwb2hoazZ6OGJQQk8xZFAwaWxSZnBjcDJaSEs2VDR6TE85b1BuejNQREZ0NlVPM3dLVUhxeDVLR0xhUExmVE1rVWlaTEZ3V2JtWjhzZURVRHhobGFyeXJDX1JOTDlyOTVmMmk2aUNVNVdJek1CUWJ4Yko1eWFHTXpEaWpVdV95dlY1eGZPQzhiLWNiZ1dRb2dFQWFG?oc=5",
    "time": "2026-12-11T18:15:00+00:00",
@@ -981,6 +962,25 @@
    "title_fa": "ایران می گوید دو نفتکش پس از اصابت مین در تنگه هرمز آتش گرفتند"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Plunge as Potential Middle East De-escalation Eases Global Supply Fears - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWpFZWIzMXNpUDhlWUtYaVR3V3lHb09JTWpPLWFCSHRZNlBhVkdtdzROanF3b1Qzc01CTVVINWhoTHZHcHJFcDY0cXgycUNNejBCemJYcFl2aWRpazE2bmlhc1V6VGxGTzBtS1pCNFJBdlh0N0pEOC1zODM4c3VnV1hQa1FlNUJiVkFvS0l0SS1YZmc3aDFIdThhcmUzYXBuUVFKM25walhiLUFvN1JBdXRRWQ?oc=5",
+   "time": "2026-12-11T11:27:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "کاهش تنش",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "ab9205e6bd",
+   "title_fa": "سقوط قیمت نفت به دلیل کاهش تنش احتمالی در خاورمیانه که نگرانی ها از عرضه جهانی را کاهش می دهد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Two Tankers Hit Sea Mines near Strait of Hormuz - Tasnim",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmxGTVVZUl9RQktXTFFTbVdzVWJFQ1huSHVBR0ViLWJfSmJKd0JYcVhvUnhfLThCQ0VlWVFuNjdIaEd2LWNYeDd5b1F6Y0wzVXRTYkkwbEhUUjFqLUFlRzRncE40UFRQa1R5QVZrdndPaDJKRGtDa0x3cDNnc0xrNDhOaU1LOFduWXVvdDJWNG1GbmlmYTBhanB4clV2Y0tDenfSAacBQVVfeXFMT3BNdmlkMkprNTZpLWF2bDQyQXJ1ekcxWUJHeHRtNlg2TVEyRmxvM21GZTQ2SUcxV1ZoNTZ2cGtKRHBBb002UWxjYjRWdFQ3d20yV1ZGTEU5VlcwWmx5RGRIUzlpemNsX3dDSVc2R0VFZkh2dlo3NDI3X1hudjRLRG9kLXdoT3U2ejVGeEVrY2NpVjJwbWtkUHRTSnhuNTBnVHBWT2k5Q1E?oc=5",
@@ -1130,6 +1130,25 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "UN Nuclear Watchdog Chief Calls War With Iran a 'Waste of Time,' Claims it Failed to Set Back Tehran's Program - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0VjM2g3ZmFsUk1JM2dGUjBGSzF4LXVSNHlWLWk4VDctdC11N2pJN0hSVUVtdHZMYVdZZ2pxQll4NnRXYVd4ZVZ6aTYzOTA2QVlIQTNXYXBPSVRKVVN1S0VjWG5aMXU2VWUzSms4a21ldWRqRmNjRF9CY0d4RERHN3ZUbw?oc=5",
+   "time": "2026-12-11T23:10:01+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "753a51550b",
+   "title_fa": "رئیس سازمان ملل متحد جنگ با ایران را «اتلاف وقت» خواند و مدعی شد ایران نتوانسته برنامه تهران را به عقب براند."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "IAEA chief Grossi: War had little impact on Iran’s nuclear program — Jerusalem Post - UA.NEWS",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHY0RnNCeTlDQTY4NVBteS15M1B4T3RlV1o2V05xdDVXeHpaQ2ZqSUxQdjNvZlJ1b0pmSy1jcDB4ZUhlZ00wOENTMlFkZ0wyZmRrcTZoUjBqYXVod1B5MjNOQ3B5YXg0VjE2bFZFQW1jajEzOHVwY0hVOU03aF96dHJCazRuSVVlUEFlTjhOdEtvWVlhdnhHTnJoRGhMQmVPQzYxSkMwbk1qZDROWkFwTW1UVQ?oc=5",
    "time": "2026-12-11T22:50:05+00:00",
@@ -1212,8 +1231,7 @@
     "-",
     "?"
    ],
-   "id": "cffb6bedf2",
-   "title_fa": "\"این بر مصرف کنندگان ما تأثیر می گذارد\": افزایش نرخ بهره فدرال رزرو برای کیف پول شما چه معنایی دارد"
+   "id": "cffb6bedf2"
   },
   {
    "src": "GoogleNews·oil",
@@ -1364,22 +1382,6 @@
     "+"
    ],
    "id": "209168aab1"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "After Netanyahu, Israel's New PM Gadi Eisenkot Inherits Gaza War, Iran Threat and Fragile Coalition - Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTGJqOHVGREZkNnd3eDBUcGFZNUJVaktHbnVGb0JPcVpBRzQ0dUp4NnNYTFdEYjV3UllibUVvVkw1M1pYa3V3RVRZYWFSVER2ekdnWTJrWkg5LUhwUVo5LTFSZ0hUVjlsQk9tZkRQVHUtYlhoTW1ETDU1ZHlnWFBPSkNDdjFOZWR6WUNUSlFfT1BxVVU?oc=5",
-   "time": "2026-12-11T20:07:26+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "8a81bcfdc6"
   }
  ],
  "calendar": [
@@ -1673,7 +1675,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (53)",
+  "GoogleNews·trade": "ok (52)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
