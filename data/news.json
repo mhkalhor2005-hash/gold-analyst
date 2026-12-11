@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:23:00.967585+00:00",
+ "updated": "2026-12-11T01:32:19.555914+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -944,9 +944,9 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates - KSDK",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWZyTi1IRzhqejVBaFNsZUdZdVRnNXNwdndVcGo0SzlVU2dOSmIwV1F4T09NMjJKa25pS0ZBNW8xaVJFa0V6WUJYMjQxMTVfdUxkNEtpNXdOQ1ZOWXdOd1VrT0pQZFo1cTE5QzVURS1HZjY0SDNFczJKUDFNQWJjaXJ1bGJ0UEM3M21YWTIzZGlsUGt0VDBocmRLa2xDY2VPVi1Fb2JWRUZNM2JXd3F4RTBfU2JYaXYwanc?oc=5",
-   "time": "2026-12-10T14:55:38+00:00",
+   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "time": "2026-12-10T14:52:12+00:00",
    "score": 6,
    "tags": [
     "فدرال رزرو"
@@ -954,8 +954,8 @@
    "dirs": [
     "?"
    ],
-   "id": "1e49fa740b",
-   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد"
+   "id": "8481d5b9e4",
+   "title_fa": "فدرال رزرو با اشاره به تورم مداوم، نرخ بهره را افزایش می دهد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1091,6 +1091,21 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "Pasadena Businesses Face Higher Borrowing Costs as Federal Reserve Raises Interest Rates - Pasadena Now",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2E5ZHItUEwwT04zV0RKR2FDSkcza3hXd0FCOENtNzI2VGRNZHF1ZVZPUUpEQzI5R1c2SUpzdkg3LU9XM0JFWFZuR2NXMU9xd1RqbDJBaVA0QnczNTlKV0tnTVc2d0N0Tnc5dndYNXl5OTRuTF82SjY4MnI1NGkyWDM5M1A5RGVHeU53cU4zajZNSndXV0tNTzJURWx1RmVVUjl4NnJlZGpZTTFmTjVobEFSYk9Mck90ZGVRRW56djNCcFhp?oc=5",
+   "time": "2026-12-10T12:00:37+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "3c441f50bf",
+   "title_fa": "با افزایش نرخ بهره توسط فدرال رزرو، کسب و کارهای پاسادنا با هزینه های وام بیشتری مواجه می شوند"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "AI Optimist Warsh Is a Dovish Counterweight to Hawkish Dots - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWdTSGZTWDludVltUnlGVXNYMkFMOUFTUTNranRjYW4waDBNUEswTEp3dkh6dTNiVzlsVHlZUDdqZjdDUVVEcDBzRjZNUjY3LXFReWx4Rjd0SVdIeDg3cThIQ0lmbldXRGdKZ0hJSWpWSmp3YWdwaFdiVzRSUU5ZUzEtbnZzc3AzVlhRYmVvMFZFSDNqanpubGp5ZTNBM093LTlmYXZMcXlGbHJqdU5JRng2WVF6UVk?oc=5",
    "time": "2026-12-10T10:00:17+00:00",
@@ -1124,8 +1139,7 @@
     "+",
     "?"
    ],
-   "id": "327fba02b3",
-   "title_fa": "ایران مدعی شد 2 نفتکش در نزدیکی تنگه هرمز منفجر شده است"
+   "id": "327fba02b3"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1274,24 +1288,6 @@
     "?"
    ],
    "id": "4bf3904aa0"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board' - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObnpWZTNtVjgyRDdXQlZDRGtfTnBkMzhSbzB3b1ZGbkpGMHlLdHJIb0UtYjlBU2xGaXhNaUxkLW5TRzBmelVrQWVrRXBMWjhTYlVJZjQ5bS1Bd0h6MDE1T2twVGF2cE1ObXFNb1F2TWQ5RV95dzNmNTVGLVZRNnFyVU1NcXRIVDA3bExPLV9HZ2lqTFhJTjBwVlJ4VVdrTGVNXzFndUhycGJpdTdHYXlrQXdhRjVnWDDSAbcBQVVfeXFMTm56VmUzbVY4MkQ3V0JWQ0RrX05wZDM4Um8wd29WRm5KRjB5S3RySG9FLWI5QVNsRml4TWlMZC1uU0cwZnpVa0Fla0VwTFo4U2JVSWY0OW0tQXdIejAxNU9rcFRhdnBNTm1xTW9Rdk1kOUVfeXczZjU1Ri1WUTZxclVNTXF0SFQwN2xMTy1fR2dpakxYSU4wcFZSeFVXa0xlTV8xZ3VIcnBiaXU3R2F5a0F3YUY1Z1gw?oc=5",
-   "time": "2026-12-10T20:38:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "ef50a1741f"
   }
  ],
  "calendar": [
@@ -1585,10 +1581,10 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (94)",
+  "GoogleNews·trade": "ok (92)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (62)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
