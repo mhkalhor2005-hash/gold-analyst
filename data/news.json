@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T14:04:25.948069+00:00",
+ "updated": "2026-12-12T14:13:40.421620+00:00",
  "items": [
   {
-   "src": "GoogleNews·geopolitics",
+   "src": "GoogleNews·oil",
    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
    "time": "2026-12-11T17:42:00+00:00",
@@ -149,21 +149,6 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
-   "time": "2026-12-11T17:49:26+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "63310a66bd",
-   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -909,6 +894,25 @@
    "title_fa": "با شرط سرمایه‌گذاران برای کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین حد در چهار ماه گذشته سقوط کرد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Blockade halts Iran’s oil exports to China as Chinese crude imports rise 20% in November - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVnZ0TFBGQ0dwNnZrX3ZsY3Uwd1VXMDVGVjE3VV9FZjJOMzNDOUdob1plS0dLT1l4YTVDVEdiaGlWTldYUHhtU2VrejRIb2JqZWlFMG1sa2xuYzBjS2hBeGl6MzRIa3l0dVhrWFcwQVB1ZkxZUW84ai1mcjh2ODZ4Vm1MZGJDR1BLR2N0M093M3RmdDRlVEN0TEhBc2ItcXJYZXd4aEJLdzUtYzQ?oc=5",
+   "time": "2026-12-12T14:02:10+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "54b4834d97",
+   "title_fa": "محاصره صادرات نفت ایران به چین را متوقف کرد زیرا واردات نفت خام چین در ماه نوامبر ۲۰ درصد افزایش یافت."
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "France’s UN Ambassador Says Iran Has No Right To Control Hormuz, Backs Efforts For Just Peace In Ukraine - Eurasia Review",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWVFXMTVpTXZPZnVXOTQxY3hMdUJQOGlpWWJGY0FaSmJDQXlfRnVWWWJHZHdjQnpLNW95LVVyRERyVWR1ZWM1Y1RfSXdXd1lya2JoWGh3QWFnT3NYVWxVejJXU2xLRnVGZHZNNTRIbGFNMi1FLThDUGRPUVJJRlpTUmM5dEd1WGk0WnRSVnc4UGg0RUR2VUZydVF1cFkwT28yZjFzbF9jTDJlUnp6bG1tODdUWlJVM2lFWDJzSm0yaElNTXVMMVdxdkZ3cTVSX1JrUXoxNGNfQ2Nldw?oc=5",
@@ -988,7 +992,7 @@
    "src": "GoogleNews·trade",
    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
-   "time": "2026-12-11T16:05:51+00:00",
+   "time": "2026-12-11T18:29:48+00:00",
    "score": 5,
    "tags": [
     "ژئوپلیتیک",
@@ -1021,25 +1025,6 @@
    ],
    "id": "b68bf87fde",
    "title_fa": "جنگ تجاری ترامپ به کانادا آسیب می‌زند، اما برنامه خصوصی‌سازی کارنی در حال چرخش است."
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran: IAEA chief must condemn attacks on safeguarded nuclear sites, not praise them - PressTV",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjU2eG1kQVVIMEIxa2ViYm5mcXF6b1JIV2lSWE14RGNxdzdIUjRjZHpEMm9lSlkycThoY3dVc25yY3BTWnpqMkFpdTJvaTFFZm1tenJGVWZTNG5iYVlQN0NocHUwN3VlcS1JazVvX3k5Zl9xYU9PSi1CS1dxakVwcWIzaTdkMGcxaVJPbjN3NEQ1TjBZekRLRTdsR00zcjA1Rm0xai1NUm9ER0V0LWkyTW5TUk4yZC1jNWhwMmRCTVFiUmM?oc=5",
-   "time": "2026-12-12T13:56:05+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "496a6e5f71",
-   "title_fa": "ایران: رئیس آژانس بین‌المللی انرژی اتمی باید حملات به سایت‌های هسته‌ای حفاظت‌شده را محکوم کند، نه اینکه آنها را تحسین کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1233,7 +1218,8 @@
     "+",
     "+"
    ],
-   "id": "2f0396ce1a"
+   "id": "2f0396ce1a",
+   "title_fa": "گروسی به دلیل اینکه حملات به ایران را موفقیت نظامی خواند، با واکنش شدید مواجه شد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1282,38 +1268,6 @@
     "?"
    ],
    "id": "b6a148ed15"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Vessel Targeted by Unknown Missile Near Strait of Hormuz - Kurdistan TV",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwWmQ0Q3RuS1kxNTl0Y3dfY0stSUV3NWk5UkVGMFN1czNZMk5ma01uallKdkNOaGprZ3IzVF9JcDRuZFcxV1FrUEJwZzJ2NnR4bVFNeW1kWlhvWDRQ?oc=5",
-   "time": "2026-12-12T05:41:06+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d81b9bf315"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "US House Passes 4th Resolution to End Iran War as Democrats Prepare to Take Control of Congress - Vision Times",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm5yejdHemNsNUdOam9ha0pHWVd1X1RUR0NpS3doSkJQcENodVNRby1pWV9PUFA5UHNqNGp3WUVQTW8zdWp6QzRRR2pMaVJyblh5UzlMR1hkOUpjSzFXMDdIQjJSdzVyeUt6TG9zUll5ZTBpeDI5NVZheFVRbGc4bjZ0TnljNG1HYm1VLTc3YUZnSVJYazExYjV5U1dEeHB0LWlhN3cyWG9sVnJzU05rdXM2OFM3eFNvUkJNTV91LVJndEdvdXByRS1fLTZhVkZqMWh2MS1B?oc=5",
-   "time": "2026-12-12T04:08:32+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "23be4c8edf"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1380,6 +1334,54 @@
     "?"
    ],
    "id": "0762c05fec"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+   "time": "2026-12-12T01:16:40+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "5544ce8c70"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot warns Israel’s enemies but sees no urgent need to strike Iran - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzOG9YZTM5aEhaN2d5ajVscDBsdHhlM1V0ckNhTDZDWE1ZUGJaM3JuLW9YY1hFNXliUV9PZU1OMEhUSkdPRnJXUDduZnZPVGJDSEE?oc=5",
+   "time": "2026-12-12T00:55:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "9adfc700d3"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI returns and financing costs. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdDYUx3bXVldWNUQlpFOGllMUJMR3JpajVXVGJUT1A3Yk9IY2xFZDhWRXdrYl9FWGhVdUZ5eFpja1pmTUFPLXI5aWNvTEJHVTR3aXJBTG5UcFZEWjM2Z3BZcTBFbzlNeThybm9UQ2tabUxnM0x1VDhtQVFIakpDcmNUdW91RU1YclpBczVBVmtqSEpaRlluMFlzekNzaGl0cU5BUzlrNDg4YW5RMzFKdQ?oc=5",
+   "time": "2026-12-11T23:57:08+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "b16e6db290"
   }
  ],
  "calendar": [
@@ -1668,14 +1670,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (86)",
-  "GoogleNews·geopolitics": "ok (49)",
+  "GoogleNews·geopolitics": "HTTP 429 (0)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (37)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (39)",
+  "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
