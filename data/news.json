@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:33:58.648588+00:00",
+ "updated": "2026-12-12T11:43:17.989824+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -155,21 +155,6 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
-   "time": "2026-12-11T17:49:26+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "63310a66bd",
-   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -386,21 +371,6 @@
    ],
    "id": "6b2433fb0e",
    "title_fa": "FDIC قوانین صدور استیبل کوین را برای شرکت های تابعه بانک ها تأیید می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Affirm receives FDIC approval for proposed US banking subsidiary - IBS Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaE5LSGVodFVQNmhJaWFzSTh1eXB6OFVpdWRlMmdXZDNzUm1MalRaR1Uzd1RNd0NvT0oxck9ieU5wUl91cnJyTXo3Vmpfdk5GTzRGMmNoLS12OHZoMGtWT0VFcWU4ZkxkSm5NVGl5RFN5WlVoUHFqNG9ERDl5ZTR5NmlORll2Mi1oT3Y0OXgzTHpQUXpVUElkcWxnak9BLV8wSmJuNXFB?oc=5",
-   "time": "2026-12-11T11:41:39+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "d89919d9e2",
-   "title_fa": "Affirm تأیید FDIC را برای شرکت تابعه بانکی پیشنهادی ایالات متحده دریافت می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -686,6 +656,23 @@
    ],
    "id": "f7ecba6dd3",
    "title_fa": "UKMTO می گوید: نفتکش در نزدیکی تنگه هرمز با پرتابه ناشناس مورد اصابت قرار گرفته است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker struck by projectile in Strait of Hormuz close to Oman - UKMTO - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nUHVsdVJmQ2Q4WFM1WE5yM05SMHNCSUpyUExBLUhtT2tLVXJYVGF0U2ZjZ0pHSmw5eEh2Y3JCYlVwanc5LXRGUEZ2eGdXWk8zaGxNWXo0RklSdDEwTklRY1RnSHpSRWc?oc=5",
+   "time": "2026-12-12T00:30:35+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "66acd5d1f6",
+   "title_fa": "نفتکش در تنگه هرمز در نزدیکی عمان مورد اصابت گلوله قرار گرفت - UKMTO"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1219,7 +1206,8 @@
     "+",
     "?"
    ],
-   "id": "8b88b7882f"
+   "id": "8b88b7882f",
+   "title_fa": "رافائل گروسی، رئیس آژانس بین‌المللی انرژی اتمی: درگیری ترامپ با ایران اتلاف وقت بود - عاج نیوز"
   },
   {
    "src": "GoogleNews·oil",
@@ -1364,6 +1352,22 @@
     "?"
    ],
    "id": "5544ce8c70"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5",
+   "time": "2026-12-12T01:02:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "2cfcb39656"
   }
  ],
  "calendar": [
@@ -1651,15 +1655,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (84)",
+  "GoogleNews·banks": "ok (85)",
   "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (45)",
+  "GoogleNews·trade": "ok (47)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (38)",
+  "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
