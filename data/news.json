@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:02:22.654222+00:00",
+ "updated": "2026-12-12T20:11:40.454681+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -138,21 +138,23 @@
    "title_fa": "هفته بررسی: افزایش نرخ بهره بانک مرکزی، شکست مذاکرات تسلا و اسپیس ایکس، جلوگیری از تعطیلی"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "UAE residents' update: Houthi missiles at Riyadh, tanker hit near Hormuz and EU-GCC talks - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcU1WcFRNQlAyMUpyRTU5S1NoOVJRVkFmV2VaYmdBVWhsMjRUNU5VUWttTXR4UEo4Nmd2Wk82UEhPdUhfd2I2cTRBdTIxQU41OS1CNEdKaVVISFM3UEVmZzk3RG1QZm1KVTNBam9wYjVpZmVXeFNJaEJQNE4wQnhpQkJfbHp4dWQwN01WTjRFQXAyMFdaeDJfSGFJTUZZZzdnV0lLWm9PZ2kwUVJsUEhmWmZnQ1ROMkNyMjFwRzVBUHI?oc=5",
-   "time": "2026-12-12T15:05:34+00:00",
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Plunge To Lowest Since August As Netanyahu Ouster And House Iran War Vote Drain Risk Premium - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVVyR2ZKaC1iTG80R1gzTVFWLU9YZUNEaHRQLUZzYUdqdnNTSzUySWhyc3N3R0p6dlBwaE1XZXRHSEFOa2xoUDhWWGxoSVBORmNKT1piRUd1clBqV2xSSzhkajNoel9TMERXZ2ZHd0g2TzV5VXFCZ3d4aDU4WGFZdkV3?oc=5",
+   "time": "2026-12-12T15:05:23+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
+    "ایران/خاورمیانه",
+    "نفت"
    ],
    "dirs": [
     "+",
-    "+"
+    "+",
+    "?"
    ],
-   "id": "2c636b7887",
-   "title_fa": "به روز رسانی ساکنان امارات: موشک های حوثی به ریاض، اصابت نفتکش در نزدیکی هرمز و مذاکرات اتحادیه اروپا و شورای همکاری خلیج فارس"
+   "id": "96322f1d8a",
+   "title_fa": "با برکناری نتانیاهو و رای دادن به جنگ در ایران و کاهش ریسک خطر، قیمت نفت به پایین‌ترین سطح از اوت رسیده است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -384,6 +386,25 @@
    "title_fa": "نفت به رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و خروج نتانیاهو سقوط کرد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+   "time": "2026-12-11T21:56:29+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "پروندهٔ هسته‌ای",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b96f5bc8e7",
+   "title_fa": "نفت پس از حمله پهپادها به نیروگاه هسته‌ای امارات به بالاترین حد دو هفته‌ای رسید"
+  },
+  {
    "src": "Investing·commodities",
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
@@ -496,6 +517,59 @@
    "title_fa": "وقتی نفت به زیر صفر رسید وارن بافت اولین بار شورون را خرید - در اینجا ارزش سرمایه گذاری 5000 دلاری را دارد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Why Iran’s Regime Is Openly Admitting to Cyberattacks and Nuclear Weapons Ambitions - National Council of Resistance of Iran - NCRI",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdEZSQ0k2Um9GcTNvcEFQZ2VnOUZZekE0aThoWTNtYzF1NWdHSkRUcllsTWpwcFpZeFJaWGdiSWlnaWhnVDVFRkV5Q1pLdXJLMF96VF9nVDdYa3BkZGw1RU03Qm9IeC1kMU90SnFTbWR2TFhCQzhDZTZOTG5nelBPYXpwWFJmRmdrV3RYWUlMZFBEeG5TTU5ZYUxEZGcxQ3JBYjNhOHROTG9oNU92S3RJeWZ6X2RlbGtUc2Rvb3c0YTBvZw?oc=5",
+   "time": "2026-12-12T19:16:10+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "0bd63e00a8",
+   "title_fa": "چرا رژیم ایران آشکارا به حملات سایبری و جاه طلبی های تسلیحات هسته ای اعتراف می کند - شورای ملی مقاومت ایران"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Tehran: IAEA should not praise the results of US-Israeli aggression · Near East News - Yakın Doğu Haber",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQktIbFZzZ29xR0UxUTk1cW9IbDFTOEVjSlVXZThKbmhfbE5OMWU1RmIzOXF5bWVxV2FEWXJjQm5Oc25kQVFCZGZlQXFWT1Uxb0piam55UFItWVVtRXBfOVVrWjh3bjNMY0ZpTHlsYkNDYS1OM2RwQ1FMeTVsUTFVT1B0RXRMVngtckY3cGVCWC12Sm42TFBwdGpDN1c?oc=5",
+   "time": "2026-12-12T18:51:52+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b78a79c5cb",
+   "title_fa": "تهران: آژانس نباید از نتایج تجاوزات آمریکا و اسرائیل تمجید کند · اخبار خاور نزدیک"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Head of nuclear watchdog calls war with Iran a 'waste of time' - dailyasianage.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0lhektNRFVma1c1OVhpMDlJNUphNzNROUdyNHdlRUZDTU5mb05Oc2dQb1BmUHFXRkZfaXlXRWF0X0drV1dscUo1Y0NiSTU2R2hmZjhvZEVYZlZqQnI4a05WcHdYNnNsRjFqV1g5Z2hObndxUzc2UTNCbW1tUjdOMlN2TUVOMUhXSWFvem1TWnp5NGVMbTVNSkNucGc2SUk?oc=5",
+   "time": "2026-12-12T18:27:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "1b75c2d51f",
+   "title_fa": "رئیس سازمان نظارت بر هسته ای جنگ با ایران را اتلاف وقت خواند"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Slide On Ample Supply, GDP Growth Fears Despite Tanker Attacks - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYXZzc1ZKY3lWT0xrMVdRMUEyYThkWFo5T1RTMVo0UDMtc2FRQnl5bjQ2WmxOaXpuWnlGV0R1cjBVYmdvNUFrOXVMeUYzRmhaYTZyY2EtTm5NODNSZ0tXQkFNMkZsY2dVbnZLSjBRTV96WG40clRRZThxUkNuakxNOWFQMzdQdFZNMlpOUXc4S29GbVNwWU5wV3dvRDFzVlludnFpRFNrQnRPRm52N0xZNVY4LTR5UFZYaVlvZ1dMVlppbGpHME0yX0RxZEg?oc=5",
@@ -511,6 +585,25 @@
    ],
    "id": "86a727e2d0",
    "title_fa": "کاهش قیمت نفت به دلیل عرضه فراوان، نگرانی از رشد تولید ناخالص داخلی با وجود حملات نفتکش ها"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran rebukes Grossi for calling attacks on nuclear facilities a military success - Tehran Times",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVh2cmN0eG1zcVNreWFzYW5uM2tjVEVldDI4UXROdzl5VzlKM0NySlRRVzJ3YkdIVkZXYjhHNlZsRmpVU1JCR2JUUXBHbWVWeUVvcUYya3h2VUMzem5TbXBDWmhXZk5YQ3FtdVVYZ3YtVXhWbUU1TlJ6b3VvaWdLcDFaRFdleF9ScVJUMWlfajVPMy1mMnpYTzVpQ3NER2ZhQW9z?oc=5",
+   "time": "2026-12-12T16:38:10+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "4ff2f1982e",
+   "title_fa": "ایران گروسی را به خاطر اینکه حملات به تاسیسات هسته ای را موفقیت نظامی خواند، سرزنش می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -530,6 +623,61 @@
    "title_fa": "گارد ساحلی یمن یک نفتکش متعلق به \"ناوگان سایه\" ایران را توقیف کرد."
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA chief must condemn aggression, not praise its outcomes: Iran - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWM2N0IzS3I2em9uMkk3cGo1amozY2VOeDNKb005S3h2ZjZESU40bHZDWkNiR2xGek9RRVp2akQxUF8tX1FZdVg4Q3k1NDhxMGFzQTV5Rm9jRW9vSHFERGpvalVrT3R2NjdqTU43RWRPV2VoeFZfRklwRGtBdXRKcEdLM3FzcnBfVDNYYmV3OXJxTFNoQTRCZkVOTmtRcTg?oc=5",
+   "time": "2026-12-12T15:46:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "479961fa15",
+   "title_fa": "رئیس آژانس بین‌المللی انرژی اتمی باید تجاوز را محکوم کند، نه از نتایج آن تمجید کند: ایران"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran condemns IAEA chief's 'irresponsible remarks' praising attacks on its nuclear - thecradle.co",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkl4bXJaOHdSZG9uQ3BIT1BJRXRnOEhwUklRbjlZLVh3RFoyZjFoY2J6R3ZDSmtvanVFWnZ1WnNJMlZfSVNCLWN4TGRjU3NBOTBiVzZUNklFZS1Xdng4cEZ0WVJGQVhLMGlsZ0NBT1hjQkhiaHJMTGtFaGw5ZmRzMDdreXUxMldTTXJic2FYcGF4WDVFczVDT29RSUx2S3ZlbDk5a2U2Y196d1BhM2c?oc=5",
+   "time": "2026-12-12T15:38:41+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "ee05630955",
+   "title_fa": "ایران «اظهارات غیرمسئولانه» رئیس آژانس بین‌المللی انرژی اتمی در تمجید از حملات به هسته‌ای خود را محکوم کرد."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran: Grossi’s remarks on war against Iranian nuclear facilities undermine IAEA credibility, independence - وكالة سبأ",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SaVdIaVNqRmdsbW03ZjQyRlFJU0V4anRwbGF5U2ZkcTc3ZjkzTExHYTVKSWRzdTBsZ1plTThtSXU1RDhUVURjYlk0WVE0eE0?oc=5",
+   "time": "2026-12-12T14:55:14+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "8ee2c1bba2",
+   "title_fa": "ایران: اظهارات گروسی در مورد جنگ علیه تاسیسات هسته ای ایران اعتبار و استقلال آژانس بین المللی انرژی اتمی را تضعیف می کند"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "'We are right to be concerned': Fed chair Kevin Warsh warns of AI's ability to 'disrupt' the financial system after string of outages - MoneyWise.com",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDRVTVhUVmtiM29Ma3VqMlZrNlc5d0JteHRGNHlOaVNqbi02ZE0yX2MwWV9nR0FKLXBCMmVaZS04bEpkcmp2UXY1ekVZVW1SN0FGVTd2QVR1N05na1VJckEzVDVtZlBTazRFaHRocFFMQ2dyTE1Ba3RaUXFHS3d3YjRab2dGMkJXemFoRzNScFVjZw?oc=5",
@@ -547,21 +695,61 @@
    "title_fa": "کوین وارش، رئیس فدرال رزرو، درباره توانایی هوش مصنوعی برای «محل کردن» سیستم مالی پس از یک رشته قطعی هشدار داد: «ما حق داریم نگران باشیم»."
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize - huntingdondailynews.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeFoxaTZZM05fVThzbURJNzlWZmJma0NuOFFFeDBwUmdYc2h4SGNRNnlMb1lURWo1TThqVWZTWDVqWnVub2F4dzFmNGlmS1NxcnRva3lrZFM3ZU42cGFqN090VUZ0SmpvYnZVUlZ2SG9wNUJ5U1MxcGZHdEhMXzMybl81Mk5mY1YtVmRkQ1JCbzdZLVEyWUlqQUJOQTBnX3BObi1pN2E4eGcwZzBUbFBWQzlnektReTA0YWh1S2xKeElpMEE5eUt6b2xpLVhPSnNYUjRaZTRnMFFKODFPMGFMMENPS0ViLVkzVDhXNzl3cTF6RXFoZTg0eVl0VHBNdDhIUmdRRzdJUWM2Nm8?oc=5",
-   "time": "2026-12-12T13:00:00+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iranian Mission to IAEA: Grossi Must Condemn Attacks on Iran’s Nuclear Facilities, Not Praise Their Results - ISNA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zU2ZRS1BGZTZEbTdhRUFNdDJoTFQ4OWdvdnNiNG55QzNpYXlLSDVUeEJPU1RxNW1JdDBkUnZIaUo5LWd1YlBERC1yMlRtUdIBTkFVX3lxTE5zU2ZRS1BGZTZEbTdhRUFNdDJoTFQ4OWdvdnNiNG55QzNpYXlLSDVUeEJPU1RxNW1JdDBkUnZIaUo5LWd1YlBERC1yMlRtUQ?oc=5",
+   "time": "2026-12-12T13:46:33+00:00",
    "score": 4,
    "tags": [
-    "نفت",
-    "ریسک بحران"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
    ],
    "dirs": [
-    "-",
+    "+",
+    "+",
     "+"
    ],
-   "id": "209168aab1",
-   "title_fa": "وال استریت پس از کاهش قیمت نفت و تثبیت سهام هوش مصنوعی، فروش جهانی را متوقف می کند"
+   "id": "830046f941",
+   "title_fa": "هیأت ایران در آژانس: گروسی باید حملات به تاسیسات هسته‌ای ایران را محکوم کند نه اینکه از نتایج آن تمجید کند."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA Chief Grossi: Iran War Was a Waste of Time - Hoodline",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLWtlQzNCMmh3THNfcno0eEY1eExMc1JkdEp4RWg3SndkQlRvbFFOMDQtUks1SWVfOXlOWUNadm1vVWFEdFlhLXJ6bjREdTRuSG1KMi1FV080dGR3Y3V6VzhUVnl4aTJ6VjdPeEF1bTFMazJJc0tmanBKeEhrdF9FSm8xcmhLR181el8xS2RzZzJtSVplazFsclhZd09aLWVmT25B?oc=5",
+   "time": "2026-12-12T13:41:22+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "de4e6f9350",
+   "title_fa": "گروسی، رئیس آژانس بین‌المللی انرژی اتمی: جنگ ایران اتلاف وقت بود"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s Mission to IAEA: Grossi Must Condemn Attacks on Iran’s Nuclear Facilities, Not Praise Their Outcome - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc05WalpFUk9xaDRxWHp4T09OanpuQjFVRHJZbUd1RUg3Z1FRZFhSZXdDME1HVUxyNk5DV3NOeTFrQVhuTmk1U3ZMWlJJc0JvSzVRSi1nQVg3emMyNUdCZWI1ZHl2YUFnbGFsOHdxNUZPZWJWYXNrRkhybkw1NWJpdVBsOG5Hb2VqNDVVOHRhZVpEaFE3NXlOcFlaY2labVoxTmJFVGtqMXlGZjlBcFpQbUpWb2hmeVVWNl82QkVtRQ?oc=5",
+   "time": "2026-12-12T12:00:27+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "28a79ea115",
+   "title_fa": "هیأت ایران در آژانس: گروسی باید حملات به تاسیسات هسته‌ای ایران را محکوم کند نه اینکه نتیجه آن را تحسین کند."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -579,6 +767,42 @@
    ],
    "id": "60b8b9746a",
    "title_fa": "آتش سوزی نفتکش در تنگه هرمز و واشنگتن مسیرهای جایگزینی را برای ده ها کشتی ایجاد می کند."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA Chief Says War Did Not Significantly Set Back Iran’s Nuclear Program - Basnews",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3VXI3dFV0MHotQjNHYVlHaXdOWkpwT3BwRE5HdjZBa2VSVFo2bk80YmZVMWNNMldoV2lOS2hEU0JQRkN5alQwX0gxQzA3TTM1?oc=5",
+   "time": "2026-12-12T11:03:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "350de6377b",
+   "title_fa": "رئیس آژانس بین‌المللی انرژی اتمی می‌گوید جنگ به‌طور قابل توجهی برنامه هسته‌ای ایران را عقب نشینی نکرده است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran: Grossi undermines IAEA's credibility - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZXk2dDdoeE5JajNBYUNHY3Jqb1VSNllHYms4MlFTYjg0Q0s2UGp1dXphT1JfM3ZjeVZwSWxLQWpSWEtxcUY1bVZsQWVtSjQteVB4MXNHQ2NSNnJOSHhvMmtMUkRkOXg1aFBFbjZHMzFzd0RwUGxXOERheVQtRjU0dFJ2bzRNMEFJZGhRMXVEaEQ?oc=5",
+   "time": "2026-12-12T10:27:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e939fd7a0b",
+   "title_fa": "ایران: گروسی اعتبار آژانس بین المللی انرژی اتمی را تضعیف می کند"
   },
   {
    "src": "GoogleNews·gold",
@@ -617,6 +841,40 @@
    "title_fa": "وزیر دفاع جدید اسرائیل طرح سپاه موشکی را احیا کرد"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
+   "time": "2026-12-12T09:45:38+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "ac3977e19f",
+   "title_fa": "سنج ترجیحی فدرال رزرو برای نرخ تورم پیش از افزایش احتمالی نرخ بهره - ABC News"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Maulana Syed Asif Rizvi: If Nuclear Weapons Threaten Humanity, All Countries Should Face Sanctions - ABNA English",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONERHbTZ4dW9sQmhZV2VBekFMUC12ZlMxT3VyZVJXb0Jfd19PbUhuN0VsTzkyNDJZUXl6VHlScXlRNUFwUWxRQW5idkRLbFl4T1ROU3N3MkpPcXhBWWJnam9fQlZGaXA5T20yWTVwel81ajk2V1pzZUU1ZUthaFAxTWxSY3Rxa1dtb0Iza0Z4RVRjeDBoelNCOURwYw?oc=5",
+   "time": "2026-12-12T09:40:00+00:00",
+   "score": 4,
+   "tags": [
+    "پروندهٔ هسته‌ای",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d7c669ebf6",
+   "title_fa": "مولانا سید آصف رضوی: اگر تسلیحات هسته ای بشریت را تهدید می کند، همه کشورها باید تحریم شوند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Security Incident Involving an Oil Tanker in the Strait of Hormuz - خبرگزاری صدای افغان(آوا)",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjFCVDBsSHBPdU5KVzJ4N0IwSnZoNXBhWGFRbTAzUmdSOVVRcEpWZE9LdlcxdkpGdTRoVVNpODVEUFJsRG9ONHlmdFM2RDhPYm5RUzFWejZHU3dpZy1KZ3pCTS1LWTdycTVhTWxvcHlIeFVqRU1uRS11S21nYVVBQ1llU3A0WW93OVBFR2xOOW03OEVCbW90a0NtMDJTNVduSDI5QnNULUE?oc=5",
@@ -632,6 +890,40 @@
    ],
    "id": "1f758fe75a",
    "title_fa": "حادثه امنیتی مربوط به یک نفتکش در تنگه هرمز"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Grossi Gets Backlash for Calling Attacks on Iran A Military Success - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVWp5VmZIaEFIckMwTDctLUlrdmpabU9QTVBrSlh6VVJHZks1OV8zTFFYYjBHUXFvU0dqWGFKcHFCOU1VRmZrZER2Mk9sbjZ3T2YxemFaVlRqUzkwdkotMGNIU2IxNjB6UUVzNzNTYlVUSGpyVzFObDJjX0FTd3U2a05BeHpvTTVRZDEtWl8zYTdURmlueF9STy1RaDBzNXBwQ1k2clBVclJtRXV1Y0syYzVGaUNxdnd5d3FtUNIBwgFBVV95cUxNUldMb0VRYmNXRmF3MlBZUU9ZQU1yOENZX2VhelpGTDZwTHIxVFZuS3Y0bkpyQkpsSWk3STdWNTYwTmZZSm12Sm1ST2paN19KV09rQzF0Vl9KUFhZZi1xYlJwNFAyeHFXN2ZXYTc3M2hSWjhQNTFmaEQ4T0JSQVVYZFQtT2xrcE9DUVBZNVZ3UjVTM2tYdmJyX3FhN0dTTG43ejJlZVNTSllYVDV6VWZRRmRPQnBnVTZpXzJObzFjbnAydw?oc=5",
+   "time": "2026-12-12T09:21:08+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "2f0396ce1a",
+   "title_fa": "گروسی به دلیل اینکه حملات به ایران را موفقیت نظامی خواند، با واکنش شدید مواجه شد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran is already working on a nuclear weapon, lawmaker says - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpSHY4WTM3RUlCbk5kSFhNNlY5a3dzeDFfOE45OU5ycHllaTBUdTNBd3dVZXgtbEVmQWx3NVk2V3lRNkY5UmZicGJzYUF3N056dHc?oc=5",
+   "time": "2026-12-12T08:38:39+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ec0534400a",
+   "title_fa": "قانونگذار می گوید ایران در حال حاضر روی یک سلاح هسته ای کار می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -651,6 +943,23 @@
    "title_fa": "وال استریت پس از کاهش قیمت نفت و تثبیت سهام هوش مصنوعی، حداقل در حال حاضر، فروش جهانی را متوقف می کند"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI - StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlJTNUVXT3o3M3BadnR3ZFBlM0s3ekVDakhKX3dsLTgwLWpRNmFOR1Bza0t2MlJQNkI2QXB5MVdMdUJhb3VBeGdaVWltNlI4MmUxTTVOdXp4Z0lDV2oxc0p5WkR4VE5pZXV2U0JPLURfNzlMUXpEWm9ocmphTXVpU21JR0QxVFV3MXhJcjk5aGtPOUhfY2hBeFJhcHBIQUxCaml4aGxSZkFWeU5UckwxWG9ETUUyZVkzWnZr?oc=5",
+   "time": "2026-12-12T06:05:04+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "b6a148ed15",
+   "title_fa": "سیتی از خرید USD/CAD پس از کاهش BoC و افزایش CPI ایالات متحده حمایت می کند."
+  },
+  {
    "src": "GoogleNews·geopolitics",
    "title": "US House Passes 4th Resolution to End Iran War as Democrats Prepare to Take Control of Congress - Vision Times",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm5yejdHemNsNUdOam9ha0pHWVd1X1RUR0NpS3doSkJQcENodVNRby1pWV9PUFA5UHNqNGp3WUVQTW8zdWp6QzRRR2pMaVJyblh5UzlMR1hkOUpjSzFXMDdIQjJSdzVyeUt6TG9zUll5ZTBpeDI5NVZheFVRbGc4bjZ0TnljNG1HYm1VLTc3YUZnSVJYazExYjV5U1dEeHB0LWlhN3cyWG9sVnJzU05rdXM2OFM3eFNvUkJNTV91LVJndEdvdXByRS1fLTZhVkZqMWh2MS1B?oc=5",
@@ -666,6 +975,57 @@
    ],
    "id": "23be4c8edf",
    "title_fa": "در حالی که دموکرات ها برای کنترل کنگره آماده می شوند، مجلس نمایندگان آمریکا چهارمین قطعنامه پایان جنگ ایران را تصویب کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Scaramucci cites $600 billion Iran war cost as Kalshi odds deal - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXZ3MTN4RzNWbkcyN1dhTjB2QTFRUVhBT2FjYXhUNFZXdXBfUndGVklsWXNhdUFGd3hQYkh5NFI4MjVpeG1ITm9nWnQ1dVlMTVAzbTZHS1dDTU0xLW1sRkx4M2pES0V2MFFaQmJFU1JLZGdnam1HYi13OGpaMTJHQVVFQ3hyOTVnYjFOVFViQmFUZ3dqMXlfWFJsWFh0V2FET3FpUWt0aWpHbFFCR2J1MkU1bw?oc=5",
+   "time": "2026-12-12T03:42:01+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "5df423f990",
+   "title_fa": "اسکاراموچی از هزینه 600 میلیارد دلاری جنگ ایران به عنوان معامله احتمالی کالشی یاد می کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA Says It Has Lost Track of Iran's 60% Enriched Uranium Since June - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMTBCVHA5X0pPUWY1ZjdfOTVwZThkV2NjTU16eVFLcEVYZFY4bWJhTkZ4WWpVMTE2Y29TLUF3TE1vVm5pZzRQRmtROWxFYWVQVGpxR0I2eDZfUWE5OVBfVS1uU1ZNZmxJdGs2LTl4Y1RIeExuUHhhS3lzTlI2T2NIdQ?oc=5",
+   "time": "2026-12-12T03:10:42+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "317299fcd3",
+   "title_fa": "آژانس بین‌المللی انرژی اتمی می‌گوید از ژوئن تاکنون مسیر اورانیوم 60 درصدی ایران را از دست داده است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US House votes to end war with Iran - The Hitavada",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTFSbXNZNkRJMjRZeUpYR0RCSDkzSllabTJjNUVHM01xZ2Q5c0E1SjRmQktwNVo3ZDRKaHJsT005bUFwXzMzSVJxMTRWMEl0azdKNE9MMEJDNmFYa1lUTkRTNHBfS0hVSjVnb0w2OGVHLVR1emRVTm5XWUgzU21IVWpZNUtYcTZ4LW1DTXFBQQ?oc=5",
+   "time": "2026-12-12T03:05:51+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "2bcfe60bcb",
+   "title_fa": "مجلس نمایندگان آمریکا به پایان جنگ با ایران رای داد"
   },
   {
    "src": "GoogleNews·gold",
@@ -721,6 +1081,23 @@
    "title_fa": "نماینده دن مایزر به خبرنگار می گوید پس از تبادل نظر درباره جنگ ایران، \"بمیرید\"."
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot warns Israel’s enemies but sees no urgent need to strike Iran - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzOG9YZTM5aEhaN2d5ajVscDBsdHhlM1V0ckNhTDZDWE1ZUGJaM3JuLW9YY1hFNXliUV9PZU1OMEhUSkdPRnJXUDduZnZPVGJDSEE?oc=5",
+   "time": "2026-12-12T00:55:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "9adfc700d3",
+   "title_fa": "آیزنکوت به دشمنان اسرائیل هشدار می دهد اما نیازی فوری برای حمله به ایران نمی بیند"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI returns and financing costs. - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdDYUx3bXVldWNUQlpFOGllMUJMR3JpajVXVGJUT1A3Yk9IY2xFZDhWRXdrYl9FWGhVdUZ5eFpja1pmTUFPLXI5aWNvTEJHVTR3aXJBTG5UcFZEWjM2Z3BZcTBFbzlNeThybm9UQ2tabUxnM0x1VDhtQVFIakpDcmNUdW91RU1YclpBczVBVmtqSEpaRlluMFlzekNzaGl0cU5BUzlrNDg4YW5RMzFKdQ?oc=5",
@@ -755,6 +1132,42 @@
    "title_fa": "ترسیم شده: تجارت نفت از طریق تنگه هرمز توسط کشور - سرمایه داری بصری"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "UN Nuclear Watchdog Chief Calls War With Iran a 'Waste of Time,' Claims it Failed to Set Back Tehran's Program - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0VjM2g3ZmFsUk1JM2dGUjBGSzF4LXVSNHlWLWk4VDctdC11N2pJN0hSVUVtdHZMYVdZZ2pxQll4NnRXYVd4ZVZ6aTYzOTA2QVlIQTNXYXBPSVRKVVN1S0VjWG5aMXU2VWUzSms4a21ldWRqRmNjRF9CY0d4RERHN3ZUbw?oc=5",
+   "time": "2026-12-11T23:10:01+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "753a51550b",
+   "title_fa": "رئیس سازمان ملل متحد جنگ با ایران را «اتلاف وقت» خواند و مدعی شد ایران نتوانسته برنامه تهران را به عقب براند."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "What Issues Do The US And Iran Need to Resolve for Any Peace Deal? - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXM1MjUyU1dYUko1cVY3eVNralFFLWdTSEdNZkFadnBrMlY0dFc4LUlSek4wZk1HVTU3ZEZjRXRCOFJSWEFPbnQtRGF0SHB4LU52MXJxRUdhZnVmeXhuUU1fVmVSVWs3YVlTa0hYN2lza0JiSTRzX3ZjR2VBTTNzaVZXZGhnclZyT0M0UFhmdE5KZVpVM09VelA5eUY?oc=5",
+   "time": "2026-12-11T23:09:45+00:00",
+   "score": 4,
+   "tags": [
+    "کاهش تنش",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "a0f6c1db5f",
+   "title_fa": "آمریکا و ایران برای هرگونه توافق صلح باید چه مسائلی را حل کنند؟"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Virginia Business",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPclBaeHQ0WmZvaHlNLXFHZDNSV3RSdmdIVGU3WTdwTTdlNUV0ZlA3d19qQi1UZDRtMDBRVVp1X3ZwRkF5NlJUeUJyY1NvRTZ1QzBBcmtRc3FLSFpHLWF4eTdfRjY1SGR0eWxBMHJNVHBuc1Boby1tZEpVdklkNVRSNGF3?oc=5",
@@ -772,6 +1185,61 @@
    "title_fa": "نزدک، اس اند پی 500 با توقف فروش فناوری و کاهش قیمت نفت به پایان رسید"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA chief Grossi: War had little impact on Iran’s nuclear program — Jerusalem Post - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHY0RnNCeTlDQTY4NVBteS15M1B4T3RlV1o2V05xdDVXeHpaQ2ZqSUxQdjNvZlJ1b0pmSy1jcDB4ZUhlZ00wOENTMlFkZ0wyZmRrcTZoUjBqYXVod1B5MjNOQ3B5YXg0VjE2bFZFQW1jajEzOHVwY0hVOU03aF96dHJCazRuSVVlUEFlTjhOdEtvWVlhdnhHTnJoRGhMQmVPQzYxSkMwbk1qZDROWkFwTW1UVQ?oc=5",
+   "time": "2026-12-11T22:50:05+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "92b164b318",
+   "title_fa": "گروسی، رئیس آژانس بین‌المللی انرژی اتمی: جنگ تأثیر کمی بر برنامه هسته‌ای ایران - جروزالم پست داشت"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5",
+   "time": "2026-12-11T22:44:11+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "کاهش تنش",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "+"
+   ],
+   "id": "8e9be8e92d",
+   "title_fa": "منبع می گوید که میانجی ها کانال های کاهش تنش را پیش از مذاکرات ایران و آمریکا ایجاد کردند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Will US and International Sanctions on Iran be Lifted? - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlJzOTF2ZThSem9JTmk3QmtuZWh2UjZGNEttS2FMZjRPSE53bXIyWDVhdWlXV3pXR3hxQ3FSWC02QktDTTBlblgyaTFzblJnMlJaZ0JoRHhDVk1CRm1jRzEwZjU1SlA2aXZQVzVfald5SUJnMnJ5REllOU1XZ3BrU2c5Zkplb2R2MEdpcA?oc=5",
+   "time": "2026-12-11T22:24:17+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "85ad0126da",
+   "title_fa": "آیا تحریم های آمریکا و بین المللی علیه ایران برداشته می شود؟ - اخبار انرژی، سرفصل های برتر، نظرات، ویژگی ها و رویدادها"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzNjVmdWUF8wdU85SEhqbTYtMkw3RnAzRnR6cll2MzdvSjgyX25nX3llZ1c5cXNBY1czOFRTai1HZVllOW1sVGVUS0o5MzhUOVJMWDhMMlhfekNUWWFxQk82MVhXRHRqTTNQZDgzMjgxdHpjdjBqVzFxVTBxUzZvN3gxamxZUWtXS2VEbnhyME1WNEx6aFBHVGFqMGw0eVByNTNmTVoxVGNjTVVtU0xhQ24ydXQ1RGdwTkp1dUJKRzZ0aWxWRWxwbg?oc=5",
@@ -785,8 +1253,7 @@
     "+",
     "?"
    ],
-   "id": "1ac8356781",
-   "title_fa": "پایان هفته: سقوط قیمت نفت به امید صلح در ایران - WTI و برنت بیش از 7 درصد در هفته ضرر کردند"
+   "id": "1ac8356781"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -802,8 +1269,23 @@
     "+",
     "+"
    ],
-   "id": "b7fa85f64f",
-   "title_fa": "نامزد نورث کام با سؤالاتی در مورد جنگ ایران، حمله مرگبار بندر شعیبه مواجه است"
+   "id": "b7fa85f64f"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+   "time": "2026-12-11T21:47:00+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "209168aab1"
   },
   {
    "src": "GoogleNews·Fed",
@@ -819,8 +1301,25 @@
     "-",
     "?"
    ],
-   "id": "cffb6bedf2",
-   "title_fa": "\"این بر مصرف کنندگان ما تأثیر می گذارد\": افزایش نرخ بهره فدرال رزرو برای کیف پول شما چه معنایی دارد"
+   "id": "cffb6bedf2"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA chief: War with Iran has been 'a waste of time and a mistake' - Israel National News",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3aW1KcXU3NHRUVEpLaklrdmpnTnEyVmtzMExGMDh2OFpfQnd4R0xWUFNqYmUzQjhfWUlYTnFuNS00eEtvNFU0V0dJQ2FrZUthQjNPVHZTZWNMUQ?oc=5",
+   "time": "2026-12-11T20:57:09+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "be9bd9980a"
   },
   {
    "src": "GoogleNews·oil",
@@ -836,8 +1335,43 @@
     "?",
     "+"
    ],
-   "id": "474afd8b49",
-   "title_fa": "با افزایش حفاری نفت با وجود کاهش قیمت نفت، تعداد دکل های حفاری ایالات متحده به 608 رسید."
+   "id": "474afd8b49"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA chief calls Iran war 'mistake,' says had little effect on nuclear program - report - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hZE5kdUl4bm9IYjY5czhHXzVjYUNiakc3cjI0TkZvMDJMS3pjNk5LNEMzVVFaMmM0UDJrVi1aNVEwcldSaEh3eHpXb1VrWFRUMlJtZGxGV0QtODV0U05oam8tQ2FLNElYSUE?oc=5",
+   "time": "2026-12-11T20:43:57+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "f422874805"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Gharibabadi Urges IAEA to Condemn Attacks on Iran’s Nuclear Sites - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkxmMVJra0FEdXo3N0FFako5MWF6V0lSRHJ0OGdyZVN4R3VxYW1PU05WYldEcnFEY0FDQjBZclBYU0xKLUt3S3IxbnNjcTJwendrcjgteHVXQVlCdGlxejc2QlBFcTctYlpTbkNPNmlnMnJFYi14a1dUelF2OVlDZDM3V1JQdnJBY2ZONw?oc=5",
+   "time": "2026-12-11T20:43:37+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "3a9241b9f0"
   },
   {
    "src": "GoogleNews·Fed",
@@ -853,8 +1387,7 @@
     "-",
     "?"
    ],
-   "id": "25a3bbb669",
-   "title_fa": "والر فدرال رزرو: FOMC در سیگنال جنگ‌طلب برای افزایش ژانویه قفل شده است، که با حرکت نیم امتیازی مطابقت دارد."
+   "id": "25a3bbb669"
   },
   {
    "src": "GoogleNews·oil",
@@ -870,502 +1403,7 @@
     "?",
     "+"
    ],
-   "id": "d8b1187e86",
-   "title_fa": "ETF های خطوط هوایی با سقوط قیمت نفت بالا می روند: آیا JETS می تواند رشد خود را در سال 2027 حفظ کند؟"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEZReXh0Q19jZ3FuZVFQRE9UVEJTODJxYjdKeHBvd3lGb2lLamkzWjljakRDSHNwMnY5NG51LXhHRlpxa1c4OWtwTDEtdmd1Q0psa01yTjRTZDdEMXdrWThVdC1zZ0wxakF6ZlpUTHdXajA3M0QycHo1ZEl2RXF3cm9OZWFQcGFlaURvY1VDR2RHeDcxLWhoZm5LV0VrR3JiN2Nsd0JyVWdPblpqUkg2UjBRNjhmN3U2TThYTEZUdldGa1R1?oc=5",
-   "time": "2026-12-11T20:27:43+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "212cd7790c",
-   "title_fa": "والر از فدرال رزرو می گوید که از افزایش یک چهارم امتیازی حمایت می کند، با پیش بینی ها که سیگنال شاهین درست را ارسال می کند."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now - WCCB Charlotte",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUptRC1qSGZ4Tk1vMkxmNGpjTDhZZndlWGNtRnI1YnJUZFV5ZEwxelhfZWtISmhuVGd1M2lXVHRidm5ET2FFVW9tNDQ5RHdvcmRCTjc2YXFtQ2xQc1pNSm44enpJVDV3Z1pqVHAwdjZGX1FwVWxIZXhBQlc1QWdESjcxN21vQ2EzZF9tU1M2RUxkZVNNTHdFT1RMM0RKeEV1VzQ5a1BlZ3F2VTZtV1U2TUIxYkVEcW9ZSUphR3hqRlUyTlZmUUhoa2R4SlJzb0xGVTRJQjRPbw?oc=5",
-   "time": "2026-12-11T20:04:49+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "69a25150dd",
-   "title_fa": "وال استریت پس از کاهش قیمت نفت و تثبیت سهام هوش مصنوعی، حداقل در حال حاضر، فروش جهانی را متوقف می کند."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "China and Europe Lead a Global Push for Electrification - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXpXNjlidFg2Q1BWdGJGRjhTU0x1SGJXeTJJQlVIN0FiQW1NbXhfSDU2WXB0RGJtendSNGFVTG9JbWZna0dXUlFlNzJtS0M5bi1SdTRyNWJvUXhSaFJnbVBQUzAyaTNWZFV4V1o3VmVrTGtRNmUzeEtfQkZ6M1pSNktpNFBkZ0FoYzYxbDZiWHVQT3B4RkNxRklZcndyZG9XZENZcFdR0gGrAUFVX3lxTE5GQUJkNWIyWjZmdzVzTldPTVJISDZpdENRUm1rZmlaQjdITXBjUThhTy15V3RfbGFrLU5UUzluQVFpQkh6SUsxWlA0ejZSNlhJaGd6SnAwWjlyYTQ1b3JGZTZfTU0xRkdBeUpWMGdITGwwcTg5bDNvdG05eGl5SnNJTzQ2aEJUNlVzemRhb0duUk5FX01pelZNRzJSV29CbVoxUzVWcm0wWFRsWQ?oc=5",
-   "time": "2026-12-12T20:00:00+00:00",
-   "score": 3,
-   "tags": [
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "4f80fe253f",
-   "title_fa": "چین و اروپا پیشتاز یک فشار جهانی برای برق رسانی هستند"
-  },
-  {
-   "src": "MarketWatch",
-   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "time": "2026-12-12T19:50:00+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b4dbfc75a8",
-   "title_fa": "جنگ ایران برای خانواده‌های آمریکایی ۲۳۴۰ دلار هزینه دارد. افزایش نرخ بهره فدرال رزرو می تواند اوضاع را بدتر کند."
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "How The Fed's Rate Hike Could Affect Wallets In VA - Patch",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGYxYzZMaERJdGpRMzA4R1VGLTRETE42Y0JwTDVyUVU5SHByZFJ3S3ZPZjQ5ZlFGMHc2eDdDZExNcnF3SmtLLXVpb280bURiM2ZpRHJmU2xXNTVadEpPbkU5LXY3S25RN0JabVdFOF92a3haOW5HVGVYZldVWjFKaWRuSG40M2_SAaIBQVVfeXFMTno5OGJrcmJZRTNNYXpsUk5RckkzNVR4ZFVqaXU2MGYtNzFMREtrQnBGT3pYZWxySUZhNkJyYmdPSDYxNVVDdmlyOUsxZ2hpWVFlWVM0QWZJdjBhOTVXQWUtblJUalpraS1yWmVOc1YyYUVGWXFKZmJ6ZHBIWWVzbTdDMllBZldUTVhTRWVJbWFfVkdPRHpST1B5RFlsbWt5Q2pR?oc=5",
-   "time": "2026-12-12T19:06:30+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "2c9a7f03e2",
-   "title_fa": "چگونه افزایش نرخ بهره فدرال رزرو می تواند بر کیف پول ها در VA تأثیر بگذارد"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSS1fR1dvTXJhVFN4Y044a3IwMXAzME5VeUtHYWdHNVA3eGlwT1daV0dIdk93eGZtSndTR1NETF9FTHI3WEw1azFlYTllWEcxSk9ZRTFGSzRvcnlOMEdDaERXWUhlRUQxME9NQ1RnS0JkY1FaM2RsMjRvSXFtT0p6Rldzd2tueEVUSVJPUy1ZNjFDODVHdXFIaA?oc=5",
-   "time": "2026-12-12T18:38:23+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "de35768c9e",
-   "title_fa": "گزارش: ترامپ قصد دارد تعرفه‌های گسترده‌ای را اضافه کند، بدون اینکه شکست میان‌دوره‌ای بازدارنده باشد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzNQRm5hNkhHbEtIZ21wUlNsa0dfWUhaSk5rQms0LXZTQkVsT1pWdm1xRlB0NWlVZzU5TVdlakR0bjJUbjlzT2NUVGRqUXdSWXFELUFBa3p4LXMxMkRnMDlmOENPQWFGVDBMdnl0THEydlF0cmF3blEyQXJLYWpnNDhicmgxal9JMEVtLUpnMk94TkhLUGRuN3NKN2VnTUk1bEJlOWFDeTEycjJGSm1VcFJjZnFXZjA4Z3c?oc=5",
-   "time": "2026-12-12T18:06:59+00:00",
-   "score": 3,
-   "tags": [],
-   "dirs": [],
-   "id": "ff766ebc2c",
-   "title_fa": "پس از افزایش نرخ‌های فدرال‌رزرو، سهام ایالات متحده ثابت ماند، اشاره‌ای به افزایش بیشتر «27»."
-  },
-  {
-   "src": "Investing·economy",
-   "title": "Trump presses Zelenskyy to ’go to Moscow’ for peace deal in tense call-  FT",
-   "link": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
-   "time": "2026-12-12T17:36:01+00:00",
-   "score": 3,
-   "tags": [
-    "کاهش تنش",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "f0413c6449",
-   "title_fa": "ترامپ در تماس پرتنش FT زلنسکی را تحت فشار قرار داد تا برای توافق صلح «به مسکو برود»."
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Families Fear Losing Pledged Gold As Prices Crash. What Borrowers Can Do Now - NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmhKbF8xUFNla2Yza3Ywc0FJOTB2enNNWEkyWkpXNjBnSnpwUWpyOUxfa3I5LVlGOWxvY2xueFhVTjFKeERPdWpkbS1mSWtjSGRXbW15MmZ1N0pyb29iS0tPRjc4YjJoeDhjTUNFR0tvcDM3N1liRmR4UVZZZE5HbkJzNGh0VUEzUTNnQVplQXZZVVM5YnZFT3ZqbXJWSnhwVHZkNUVXcjFGUmZ5N2VkbGhZMWJRMEgwZVJr0gHDAUFVX3lxTFB1bWNfYUljZzB2c25vYWg2ZENLSllNLVhKZEc5MTdoc0JGQ1I3VTZKMmtpVTUxMV9kd1h6QlJZRDc0MXduZkN0VmU4WExadXVKYTJRNGh4dFI4UTBVQVlnZW81Q1U0T0xhVlROMUxXNzFsMGwzSjJ5N19YSXVKZ0FMek1hRF9teTZMeUhsXzAwR3pzY0Q3U2ZyOEJuSXJ5OVVISnFtZEV2XzFDVHc5c1JyQ241Q1hCS3k2WG51ODI3M01KOA?oc=5",
-   "time": "2026-12-12T17:15:29+00:00",
-   "score": 3,
-   "tags": [
-    "طلا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "8b732809ef",
-   "title_fa": "ترس خانواده ها از دست دادن طلای تعهد شده به دلیل سقوط قیمت ها. آنچه وام گیرندگان اکنون می توانند انجام دهند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Kash Patel Made a Killing on Trump’s Tariff Reversal, Then Bought More Chips as FBI Probed Nvidia - Atlanta Black Star",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0tSOFRxajJCaUs4UDF1cElSWnpncjcycXpGUFRJV092TFdsY2V6cDdGc1ZJTUl1czNRV2U2REI5SzJWZ1hVZllMV3lybzlIRG5BREM4QmtVeUVjcFRrdm9qdjI0VF8ySVg2RzlfenJjOTFJM2pYUkF6bUpsZm8zS1BBSl9OSU9EUkFwQVdxNU1qQXExZm5n?oc=5",
-   "time": "2026-12-12T17:07:18+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "f9f51654a6",
-   "title_fa": "کش پاتل با تغییر تعرفه ترامپ قتل عام کرد، سپس تراشه های بیشتری را به عنوان FBI به دنبال Nvidia خریداری کرد."
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Inflation Eased, but the Fed Raised Rates. This Week’s Economic Data Show Why Families Still Feel Squeezed - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3JCN1hacG9zZXBkaXFsZjlEN240cWRoYjdCQ1lLejRmNldESnB1bW1NQi0tN3duN3AxVDVMUE1RMmNySlhqVktYVi1CRngwMkdJR3VJbDR0NTVDNm0za1N6cXZOQ2o2MGE5clFJTkF1UzhlWVBwZFlrWjBNUnFZUVBVSVZSYzhOY3JSNUZPMTJ6d1NhY3QxZEw1NUxGc3RjYTdHRlRzelJZU2tCcGxxMVRKMWo5YWZVeGVZcTdYOTFjaUZnRlJlUFBGNnNGSVlyVnhUZUF2MHliWmNtNlB0Tw?oc=5",
-   "time": "2026-12-12T16:51:00+00:00",
-   "score": 3,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "5f227e4cdc",
-   "title_fa": "تورم کاهش یافت، اما فدرال رزرو نرخ ها را افزایش داد. داده های اقتصادی این هفته نشان می دهد که چرا خانواده ها هنوز احساس فشار می کنند"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "German Foreign Minister Urges China to Press Russia Over Ukraine War During Beijing Visit - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbk12OGZBRF9MOFAwQ2xmN0E4THFIRDA2WURRSVlabGtQdjI5WEFERDdJR1JGcXNCX2dobndrc2NpanVGSXlrNU5vckFBWHdYTVk5cldoYnBOOGFjM1MzRDZSZDFnVkdCUGl6VTBpUFFnN1VjUzVWRzY0M3VzNzlsQXlIbHF0c1IxQ2R0a0JUVnk?oc=5",
-   "time": "2026-12-12T16:45:00+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "روسیه/اوکراین",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "24a15b6ea6",
-   "title_fa": "وزیر خارجه آلمان از چین خواست تا در جریان سفر به پکن، روسیه را در مورد جنگ اوکراین تحت فشار قرار دهد"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Ukraine to Raise Ukrenergo Tariffs from January 1: What Will Happen to Household Electricity Prices in 2027? - Голос Сокальщини",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSkVFWUN1MDMzTFhOSHVjT2dOVWRSdnRzZTYyeVRjSm9NTFpHc2twNEVUYzYtTldISDBONFZzTnhUNjBOWXJrbWFGNXE3TTlYTWtNSUdWWG5YNUY1OFRJRE5idGJDOFVSc3ZZLVFXdHo4MW15SmM4NVg5cnpIdEV0bVdzQm1ZbGxCekcxZ0xuMDNfVmxPVy1RSVlZSWV2NFlwd2RrRTFjelJwOHJYU0czaXBiN1VzLTg3ZXJHNTNoeDkwLU1wSzJTWHlsbWlBay1JWjhzU2prSFJlV0JBUEFtZm1XdUppczVkZFJHQkpMaUVEUQ?oc=5",
-   "time": "2026-12-12T16:31:58+00:00",
-   "score": 3,
-   "tags": [
-    "روسیه/اوکراین",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d2b1283080",
-   "title_fa": "اوکراین تعرفه های Ukrenergo را از اول ژانویه افزایش می دهد: چه اتفاقی برای قیمت برق خانگی در سال 2027 خواهد افتاد؟"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0g2ZWZrWU9SMTNSVWFEZFB0ZHVmUHpVYUJZMm02OFFrVmFxTjNOU1Q2NVphMmNFN1ljOF9aZFJxWVRDTzd0S0FEa3Z3cl9nNDNDVWVqQm8wb3BHbHRNVzFpM1BaZDI0OC03NktRRTVEZTRaV0ZnTExQdVMwLU15UXotaVg5ZFh3dVFUT0ZTdHFDUVhtUTNjYlZRWHRiU3dCUnVWYjJBWEJUZTlBMmZFb2w0d0lhblE?oc=5",
-   "time": "2026-12-12T16:12:00+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "fdd01c5ea0",
-   "title_fa": "قانون جدید تعرفه هواپیماهای بدون سرنشین که می تواند به AeroVironment و Kratos Stock کمک کند"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Bus strikes kill 25 in Ukraine as truce deal takes shape - Taipei Times",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DUURxWm5OV24wUWlpd0ZjRlg3RlhaZ09FdFAyZVpZV0dHMWhkVUl5X0RwTWtJX2FEbGNTVHZDRWprV0lWaXBCb0ptS2llSGhMVDZzMXFmN1U3V1VwOWpqSXB2X1owSU0tdnhKeERyRk8tWm9FQkZsbw?oc=5",
-   "time": "2026-12-12T16:00:00+00:00",
-   "score": 3,
-   "tags": [
-    "کاهش تنش",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "-",
-    "+"
-   ],
-   "id": "f33ae613c2",
-   "title_fa": "اعتصاب اتوبوس ها در اوکراین با شکل گیری توافق آتش بس 25 نفر را کشت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Eric Trump Calls Oil's 25% Drop Since the Midterms “Manipulated” - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVFtcWRaUTNYU0dvSVNNbVBpY2VnUkxpRW15UzdKWG5oYThQUnRqeVZOREFzQWhvbDlaR0l6bDNBbHNxNGJ5UmVpRktsRjVqVGdmRFJlUEFLdENtc29mVUVXQW1EVG13Z1ExZDhyWGl5bXlaRXpIY3FyalBCNUF6QTd5WHJZZGlZ?oc=5",
-   "time": "2026-12-12T15:46:04+00:00",
-   "score": 3,
-   "tags": [
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "5b3c1c5e0d",
-   "title_fa": "اریک ترامپ کاهش 25 درصدی نفت از زمان میان دوره ای را «دستکاری شده» خواند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Customers Allege Walmart Kept $2.9 Billion in Trump Tariff Refunds - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQjhiN1YwN01JQ0lWODBmNTlEMnhsV1hzSnkxaGY0TkFQNkh2OEtWM2F4TEVCeld2aHpCdlg0WnRFZUptamdOXzBISDJYRUgtTUtZSzNoNkF5TG1nRVdheHk1M0ViUjZIVVU3amJxVnlxX3FPakhuVVlkMVREZGpOS2VPcUxsUUZuaGh3NHFpcEh5RHIyVFIySjJTUzlvVUZuZXp5cWd0bWpIVHpQcXA2NWpDMHlmS2o4eENfSGZlSHBRUFhqYmNF?oc=5",
-   "time": "2026-12-12T15:44:12+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "f153165a2e",
-   "title_fa": "مشتریان ادعا می کنند والمارت 2.9 میلیارد دلار بازپرداخت تعرفه ترامپ را نگه داشته است"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
-   "time": "2026-12-12T15:35:00+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "ca4b590792",
-   "title_fa": "والمارت با شکایت جدیدی مبنی بر بازپرداخت 2.9 میلیارد دلاری تعرفه ترامپ روبرو شد"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Do We Want to Wage Nuclear War Over Ukraine? - The New American",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeThpaE51XzFlQThTWDhVUjhmVHFIYU9LLWtsN0d6dTdEUU1UY1JOdm1oZnRpQWVkYW1yV1VHTEFiRHBWYkMtN253LU5iLXNRaVV0M3ZZTFA0d1JrM3U4akpLaktaTW1wMlBzNEl3dHVibEQwX3lRdXlrYXJFS2VYUXc2cFp0SC1XclA0YlRMWkpYcVU?oc=5",
-   "time": "2026-12-12T15:02:46+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "پروندهٔ هسته‌ای",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "ddc42498da",
-   "title_fa": "آیا ما می خواهیم جنگ هسته ای بر سر اوکراین راه اندازی کنیم؟"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "UK downplays China’s suggestions of new military ties: What that means - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1EzZEpjVm5lZUlkSUZvVzRxNldscTFtb0dWbFlMSjBRV3BGQnpucExKbVZrQng3alFWNnFYaUZzMDlEaksxbHR1MFdGVWV1bUJyeWloY2VzMDRGN0U0VUpWdWlGeTlJMTJJMHR0M0ZaTm80TElFSGtTNzhwU3d5YWh3NXFERDJEUE5zc3VRQVZUdEpqSkNvZTFLRm5qekxtVHJHZDJhMVTSAa4BQVVfeXFMT3NUSWU3ZmVmc09UdzF4RmUwXzlWNFNXSnJrWGtNaVo5YnBjVEJRaFNnaGdZN1JNbVlHZmd2alA1aUFHeERHdzloZU81bmdRelRkTmphOVlrN3VpeUJtYXoyTTFpM1dwWjFUMHY0aE50WG1hbFZzdmN5b0ZHZVg4VV9XVGFVYXhaYThadjQwV29QM2hfcE5uZHBFQmR5S1N2QzJ3WU40WWJBZm9OWnR3?oc=5",
-   "time": "2026-12-12T14:01:19+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "51adfa0bc2",
-   "title_fa": "بریتانیا پیشنهادهای چین در مورد روابط نظامی جدید را کم اهمیت می داند: این به چه معناست"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Dollar Index dips from 21-month high as hawkish Fed keeps weekly winning streak intact - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSWdya2NQSzZabmREbjRHcllJOTZka0RvLUFOQXZRR2pULXNjRTZpdVZYQlhRRXJHY2N5UUJPRnhzUklmaEFISVlXRHFuQ05LLW5zMFVUdFlOX0hmeTFnQmNIYXNiMGFDaVBmbF9rT0Y5ajhxZkNxeVVLOEdFeVM1c3JzMi1IOU11NDEzeHpWUEdfc1YzaFVPMGVkQ0VzbUFERmhVcmdYRHo3OWVNaWNCaFdIUFlVY3BLcWdkRWJWZDhyYXNUM3V6Y1BCX2U?oc=5",
-   "time": "2026-12-12T13:38:04+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-",
-    "-"
-   ],
-   "id": "65a7f01315"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Gold steadies near $3,721 as softer dollar offsets hawkish Fed outlook and weekly loss - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc0xtT3BsMl9GemdBWXc0eXdUT21HQkc3c09hT1FSbEhldW1iVlhJSlhoeElSb3hjR1pPTzNJXzB5ZFVrUEN3NkNKd0pMZlU3RXRrSkVCY1QtTG0xdmVPV2dHeWRNbjJTWjZtODBWZkIzdS1QYS1JSnBYTjE0aXBRX2hjN1pPaEtVYm5YVjNCUi1qdVNIdWFXQWxhY0dzalVUb2t1S0VVTUU4YU5nU3RfMmRXLWFxenU5V1dSWDhDMU4tYllMQ3hfSGZB?oc=5",
-   "time": "2026-12-12T13:38:03+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "584750daa5"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Dollar Index Rally Targets 106.50 as Hawkish Fed Shift and Cash Inflows Bolster Demand - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTGlvZ3dnS2t2YXlKSzB4QmM4LUJLbGRTNGNrN2FKUlZNYWtDZzRSdnItRXNralR2U3ZzSm84aUhIV1BDU0ZVUm5POUlkOGNEWW5RWDVMcHpWS25pQUF1SmJKOFdLNHZjcS1xUU9Fc1F0M3AwTUJ3QzhGRFpRZW5JLThMa2ZjeGlfUGthd1BSX2c0WTlCNExPV3NtaVlVZVoxSUhqZEx3ZXkxU2JnQXI2UG9sa2lkZnQ2cGh6R3loNmFYY0M1eV9vdXlxY1E?oc=5",
-   "time": "2026-12-12T13:38:02+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-",
-    "-"
-   ],
-   "id": "0571d8e3a9"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "The Undersea Battle That Could Decide U.S.-China Military Dominance - AMAC — The Association of Mature American Citizens",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54QWh0OW1hT1BkX0JZb21UalJ4TjJRZHY1QjJ1Yk9ZQlp1Ql9Xc2NiM2N3Y0g2VFluNFZDclVlU0pNSnlfOHNDT0dSRmp5REhPQ1VsaVpzTDVnVVctZHA4RkpsQTRHekE3T0xYMGpDZlFzRXFu?oc=5",
-   "time": "2026-12-12T11:07:50+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "3776ed26c6"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Taiwan Formally Accepts First MQ-9B SkyGuardian Surveillance Drones - The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkJoZ2JpRDlxOGpNMy1WZ3I0dmV2b0VibXpxZ2tXNUlQWEY4UG45bWlhTkdmRDNtU2VKakJHZ2l2U2k1TzUzZkNSNnd1empmOE1lOUFCYkhDSmJHU1IyV0JLNlF1YVlyVG5DT2EzTkhCLU1GWVk4V3FiZU9WYzlGejFkXzNqS3RuWWNVejdzV0Z4YV9HdXZqZ05hMkR5OHNXOWgwMl85Zlh2Zw?oc=5",
-   "time": "2026-12-12T10:11:02+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "f4d8d151a4"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Ukraine Says Russian Drone Strikes on Buses Killed 27 in Zaporizhzhia - The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdvS1lCLWktcFpzSWo5UEM3Z196VldaaWFVTUtSNE1Zd2Vzb1lJaFBIcHFqeHFaZjlsN1ZUMFNmc0lpSFNxTG01TG01UzJBS2cyOXRTam1oTE0wbEZyS2dKUl9waUM2TTZ1MkxRVUxDSTdBZFV4RUdscWFMbnZ6Nk9VVXNrcXZQVS1zVElqSlFCOWlQXzlTaUVQZXRmR0h0RkRneE5XVXFnNFY3?oc=5",
-   "time": "2026-12-12T10:09:02+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "f3353954db"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Iran War Could Usher in a New Energy World Order - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
-   "time": "2026-12-12T10:01:04+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "792861bf98"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Taiwan seeks deeper ties with Israel under new government - Taiwan News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yVENsU3hSUWhnY0JBVHdGRm41b21ZVFBjV1dqS0tiYjYwaks2VVNxRWRYV2Zjdk5jeVFwd3doSWVNb0U3bFk3bkxiY1JKaHZYQTcwUFp4Z0o?oc=5",
-   "time": "2026-12-12T09:02:00+00:00",
-   "score": 3,
-   "tags": [
-    "ایران/خاورمیانه",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "cb18985af6"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Insurance Explained: What the $250,000 Limit Covers and How to Check Your Bank - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkRjZjhMVDJNUFJLN3dBOV9RbWtUd3hUMk5kWFBycDFhdm1HRktnTDk5ZHVZTS1PYThUcGpxUkxURkVpMXhPMU9BVG9fNWx6TDdwUEJmTDdMNkx1cmRvSjIxMFlWcWo5SmRjNjJkSmpOMnRvZ21YMkJwRHRyQ0tWZXRwT0ZkOTRfY1FMZQ?oc=5",
-   "time": "2026-12-12T08:15:30+00:00",
-   "score": 3,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "0aa0a88c0c"
-  },
-  {
-   "src": "GoogleNews·central banks",
-   "title": "Gold Rebounds Above 3700 as Fed Rate Hike Divides Analysts - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03OFE0dE1hMWtTUVRib1RMeml6d0M0dEtfV0lrOFBiQlRsX0hncGEwMUF0NHZBWTM2MGI5NkltQ2VHQVRBejJWbTRSb0psejhLVWdDN2xjLWh3VWtyeVdvRWNvZVY?oc=5",
-   "time": "2026-12-12T07:43:09+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "093e123242"
+   "id": "d8b1187e86"
   }
  ],
  "calendar": [
@@ -1653,15 +1691,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (66)",
-  "GoogleNews·geopolitics": "ok (54)",
-  "GoogleNews·US data": "HTTP 429 (0)",
+  "GoogleNews·banks": "ok (64)",
+  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "HTTP 429 (0)",
+  "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (45)",
+  "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
