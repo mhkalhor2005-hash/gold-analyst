@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:41:21.780504+00:00",
+ "updated": "2026-12-12T09:50:34.564380+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -176,6 +176,21 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
+   "time": "2026-12-11T17:49:26+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "63310a66bd",
+   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -960,25 +975,6 @@
    "title_fa": "سفیر فرانسه در سازمان ملل: ایران حق کنترل هرمز را ندارد و از تلاش‌ها برای صلح عادلانه در اوکراین حمایت می‌کند."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Trump's Rate-Cut Email Deleted Unread by Fed Governor as Hawkish Dot Plot Backs Only 25-Basis-Point Hike - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCMmNLdXE1bkVYUDBXZTdlam9VSHVIcTZDc3lUWVRUUFBXdDZydkNPWHJHMF9pWVZqT0hMejVtS0l3LUdnSUY2V2trd2hNLWJSUkdiRHBaNzhtUVlsNVlOR3B0TWVNLWs4YlhuT1dQSnFaTWVZREE?oc=5",
-   "time": "2026-12-11T23:55:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "925230fa65",
-   "title_fa": "ایمیل کاهش نرخ ترامپ توسط رئیس فدرال رزرو خوانده نشده حذف شد زیرا توطئه Hawkish Dot تنها از افزایش 25 امتیازی حمایت می کند"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "THE WORLD BRACES as Trump’s Canada Tariff Stand-Off Escalates: McGeever - EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5",
@@ -1663,7 +1659,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (84)",
+  "GoogleNews·banks": "ok (85)",
   "GoogleNews·geopolitics": "ok (50)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1671,7 +1667,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (46)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
