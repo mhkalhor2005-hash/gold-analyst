@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:22:39.673984+00:00",
+ "updated": "2026-12-12T22:32:22.658903+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -216,23 +216,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "IRGC says two oil tankers hit naval mines in Strait of Hormuz - Trend News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yRTNZeGRQbjNGNEVVZTlOMDBDQTRUVDJLQWw0eWxCSmxLUE85Tm9SNjg1U0JrXzdrUDM3eUR6YzNLanVMcjdBSjhoOTJpMjA?oc=5",
-   "time": "2026-12-12T10:29:10+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "c5b2fc2f55",
-   "title_fa": "سپاه پاسداران از اصابت دو نفتکش به مین های دریایی در تنگه هرمز خبر داد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Explosion, fire on Giant oil tanker South of Strait of Hormuz - وكالة سبأ",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJeDNRNlUtUmJPU25WdV9JQ0tRbHBURFdjWTVlWVJ6X0c0ME93R21RYk80VFpVZHF2VjNWcEhxZWFGVENYd1pVYmxzQXpBSEU?oc=5",
    "time": "2026-12-12T10:24:53+00:00",
@@ -306,6 +289,21 @@
    "title_fa": "توافق ایران و آمریکا امضا شد: تنگه هرمز باز می شود و آتش بس 60 روزه تمدید شد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "US Federal Reserve raises interest rates by 0.25 percentage points - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpncFBQcTB2WEdyWV9VMmNvWl9VYXU1TGRvR192c0YxTXdwSHlaWTduZ2JlSmwyVDZReVc4N1IwM0lUejRwcmhoRjdPQUpGd3J6NEhZTDExS2Itdk1pc3QxRC1OTmMxMkRpREZEY0ZkM1Q2OUVCRS1iY3RSR2plUEpXV0x2Qk9JM2NIRkRFNEpOT0MyLW5J?oc=5",
+   "time": "2026-12-12T01:58:59+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "505a511aec",
+   "title_fa": "فدرال رزرو آمریکا نرخ بهره را 0.25 درصد افزایش داد"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China - NTD News",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRVQtMC1TeVpwQ1Y3X2pydkRUbU9sc0hXZEZRSlBTV3dnSXJsalFuaHVKQTJFNGg5YndZendKSDQ3MlVjTGhtaFhZd2tEbTRnOXVuaUVfOTVBYUtjcUt6XzZIZHFJN1NiSWM2MG5JSWtTUnNJSDJhUXdJTmdrWkhQOHU0Y3FJS0NSQmNWdHpZbm0wRVZ3MktQQnpzMFhGZzZLcndfeE1Kd3NKTGRkbHM3cHhRQmZEVXZFWEJRdm04Z0JpdWJidUI0TTY4OGRjVTdN?oc=5",
@@ -363,6 +361,25 @@
    "title_fa": "پس از رای مجلس نمایندگان آمریکا به محدود کردن دخالت آمریکا در جنگ ایران، قیمت برنت در 11 دسامبر 6 درصد کاهش یافت"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Oil Plunge Eases Inflation Fears; U.S. Treasuries Rally, but Hawkish Fed Comments Lift Dollar Back Into 161 Yen Range - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DZDRKYkJQVlY0dUROZXIzX1NHRXZHSWJpdXM2NGlkb0ZzMHVJdlNpeXR2ek5MbVdwbWlBel9KQlJDQmY2Y2hsX3lnMDk0SGVnRHk2Z1FPSWo5TU51WTNuS09SeS1TdnZrYnRkbGNwRGxzZDVHOUE?oc=5",
+   "time": "2026-12-11T23:05:00+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "8c33f1a394",
+   "title_fa": "سقوط نفت ترس از تورم را کاهش می دهد. خزانه داری ایالات متحده افزایش یافت، اما نظرات فدرال رزرو هاوکی، دلار را به محدوده 161 ین رساند"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "Americans who work full time should be able to afford basic essentials. Between Trump’s Tariff Tax, endless war, and historic corruption, working families continue to feel the pain of this presidency. https://t.co/mtgHDok28K - Forth.News",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmYjBXWGZQaTk1MlpmeGVCdEZXdU5qeGxSNUVkbVFUNXYzSFZfa0JYUWxuSFJhSWlxSGFRbEZjdGI4SjlYMmw2bW83bGZkWTBXdnZER1dZT0c0Q3NtWnZWLTQ3b0JBYUdCNkRYOWdFUGVOWmZiUlE?oc=5",
@@ -418,6 +435,25 @@
    ],
    "id": "2a337c37bb",
    "title_fa": "پاتل صندوق چیپ را در روزی که ترامپ توقف تعرفه ها را اعلام کرد خریداری کرد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed's Hawkish Stance Fails to Deter Buyers as Gold Rebounds Sharply from One-Week Low, Still Down 1.7% for the Week - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tTGdIRFhBQ0VkX2pjSF9jOFNkVzVWOXQxa0szZXJ5Ujk1dFJCcmV1RnZ6aTdpcEdNQWNrVjFsNE1CMGsxWmVHazE0QUpYNFNJcy1GOVp1aTh6RFdneUdIcWowbTdabTh3dVhrSUwta0FTUWFmbWc?oc=5",
+   "time": "2026-12-12T00:25:00+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "88df6aecd9",
+   "title_fa": "موضع هاوکی فدرال رزرو نتوانست خریداران را منصرف کند زیرا طلا به شدت از پایین ترین سطح یک هفته ای خود بازگشت و همچنان 1.7 درصد در هفته کاهش یافت."
   },
   {
    "src": "GoogleNews·Fed",
@@ -511,6 +547,23 @@
    "title_fa": "کره جنوبی به دلیل کاهش قیمت نفت سقف قیمت سوخت را کاهش داد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot not have political motives as Netanyahu for war with Iran - Tabnak",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1lsT1k2V2llUjZSMm5zWm9PS28wUHhVSkNxbmxUVlZ3c0tFZDZfZHdtVjdndVNZMC1McTN6cUNIN0l2M1J6enVHTEh3Y0FfbHJnNnUtaWJXb0czOTNfZDBCODhVdFllS0p0TUlyeVZ0ZklHZlc5dkE0SFB6eFRlbi1kdjkzSjA4dDFtQ045MzZ2UTBhSDJieE9SZF9ma2Qtdmc?oc=5",
+   "time": "2026-12-12T20:04:48+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "1df7dff3b3",
+   "title_fa": "آیزنکوت مانند نتانیاهو انگیزه سیاسی برای جنگ با ایران ندارد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero - Here's what $5,000 Invested Then is Worth - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMzJqa1FlaXJOSi1FcmEyX05YSFNaTjRkbGN6M1ZBdHJIX1BpUzMtT21oaHZBdnR5ODZJY1hJTG1vc1lULVFlZVNMTGt2bkhDZVN3SXBibFdWTlhOTGxET3NyZmVVcnVRbVh3OVRUUWdhZG15dG15X2dnUnV6WFB1RGpIZzNGRkVtNnQ4NFBsckU4M1J0WWk0WTFwQjlHb2UtUDRJSG5SeHlOdm5NNVF0TDZXWk81Y1NNRHdvczlIZnJ4MUt1M3VjQ1N1WVVhcUFxeTZuWERWN0EyelU?oc=5",
@@ -526,23 +579,6 @@
    ],
    "id": "1acd95c8b7",
    "title_fa": "وقتی نفت به زیر صفر رسید وارن بافت اولین بار شورون را خرید - در اینجا ارزش سرمایه گذاری 5000 دلاری را دارد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "AI Debt Bonds Face Pressure After Federal Reserve Rate Hike - Peradaban.id",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TR2JzdlF5a05iYWo1N0ZKMzQ0bXctUlVlTFBuV3UyckpuSk5jNjFmTTMtT0MzbFg3RVJqSTVmX3lTMEVmemhmdl9XWFVHcDliQzBTMEc5OTFOQlBodzZfQQ?oc=5",
-   "time": "2026-12-12T19:36:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "72b6ac9fd1",
-   "title_fa": "اوراق بدهی هوش مصنوعی پس از افزایش نرخ فدرال رزرو با فشار مواجه شد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1196,23 +1232,6 @@
    "title_fa": "نماینده دن مایزر به خبرنگار می گوید پس از تبادل نظر درباره جنگ ایران، \"بمیرید\"."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5",
-   "time": "2026-12-12T01:02:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "2cfcb39656",
-   "title_fa": "افزایش نرخ فدرال رزرو، دیجیتال کاربردی (NASDAQ: APLD) را تحت فشار قرار داد زیرا شرکت در تلاش برای تامین مالی 1.49 میلیارد دلاری از بدهی است."
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Eisenkot warns Israel’s enemies but sees no urgent need to strike Iran - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzOG9YZTM5aEhaN2d5ajVscDBsdHhlM1V0ckNhTDZDWE1ZUGJaM3JuLW9YY1hFNXliUV9PZU1OMEhUSkdPRnJXUDduZnZPVGJDSEE?oc=5",
@@ -1226,8 +1245,7 @@
     "+",
     "+"
    ],
-   "id": "9adfc700d3",
-   "title_fa": "آیزنکوت به دشمنان اسرائیل هشدار می دهد اما نیازی فوری برای حمله به ایران نمی بیند"
+   "id": "9adfc700d3"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1376,22 +1394,6 @@
     "+"
    ],
    "id": "a0f6c1db5f"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Virginia Business",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPclBaeHQ0WmZvaHlNLXFHZDNSV3RSdmdIVGU3WTdwTTdlNUV0ZlA3d19qQi1UZDRtMDBRVVp1X3ZwRkF5NlJUeUJyY1NvRTZ1QzBBcmtRc3FLSFpHLWF4eTdfRjY1SGR0eWxBMHJNVHBuc1Boby1tZEpVdklkNVRSNGF3?oc=5",
-   "time": "2026-12-11T22:59:20+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "eaa48068d2"
   }
  ],
  "calendar": [
@@ -1687,7 +1689,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (52)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (40)",
+  "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
