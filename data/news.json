@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:25:25.751784+00:00",
+ "updated": "2026-12-12T16:34:46.375217+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -152,21 +152,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
-   "time": "2026-12-11T17:49:26+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "63310a66bd",
-   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "FDIC cuts budget and staff, finalizes stablecoin rule - Banking Dive",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnBlZjhyaDBIMTdzeUtTa2Q2NDF0cnBXUzlSTnBNdWRuSUdaSktrSlpNeDBUUVphRF84dEVadHhrYUh2VzlndUtoeGoxY0xEWnVodFV2NW8zY3VWS2dLNmV0TGh3Tm5JU2hhOGxZR2VoSmItZ0JaRTZkOGhpNnU2dmJPcEQzQVJaSV8zaGVJV0FqeXdhN1lpUVVVOWlJOWJVWWhPTy1PQmZGQk0zd3VscHltMWdFRDA?oc=5",
    "time": "2026-12-11T17:33:39+00:00",
@@ -243,23 +228,23 @@
    "title_fa": "Affirm برنده تاییدیه بانک FDIC است"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Elizabeth Warren Asks Whether Trump-Era Regulator Cuts Played a Role in a Nearly $2B Bank Collapse - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYmhVOGlfcVA5TTZzVjU4Nk10c1lYUFBpUFBTT09FRFdOUExpY1dnMlNrcUJtM0VXOWZOMmlJUXhleVVjNlp5WWJMSkMtTC03QzYyRW5QVmc4eE1tYV9zb2JUY1FoQ1laa0F2LXViUks2M1JtTjRONnRkTU9rdTJWelpSYnoycW5xenZ2ZkhfYXpVQlpyWVFFMVFZVlBZTDBWZ2hDZEIycE1ocVZCSWNadW5ieDgwQ2p6VlVrbU5lY1hzUXFVS2c3WVFKeVJHSktTLTQ5WWJYaEpWTTRkeF9XdEJQcDl2clls?oc=5",
-   "time": "2026-12-11T16:26:46+00:00",
-   "score": 7,
+   "src": "GoogleNews·Hormuz",
+   "title": "Strait Of Hormuz Crisis: US Urges Shipowners To Send More Tankers As Attacks Rise And Traffic Stays Depressed - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdJeXdXek5EckZtdDlSemlhRUl1SjRuMGM0Z3o1MlJWNFR3WWlKdExMSDJXRGlvUTlxSWZqNU41U0lXSGhGYU1iT1VsUUxya2xlbkZVTFgyNXgtRzZTdXEydFJHYVR3ZTVWZFk0dXJhUHdjbDRQQ2txWE44QUNPd0I3Zw?oc=5",
+   "time": "2026-12-12T15:06:06+00:00",
+   "score": 6,
    "tags": [
-    "بحران بانکی",
     "ژئوپلیتیک",
-    "ترامپ"
+    "تنگهٔ هرمز/کشتیرانی",
+    "ریسک بحران"
    ],
    "dirs": [
     "+",
     "+",
-    "?"
+    "+"
    ],
-   "id": "a300026841",
-   "title_fa": "الیزابت وارن می‌پرسد آیا کاهش‌های تنظیم‌کننده دوره ترامپ نقشی در سقوط تقریباً ۲ میلیارد دلاری بانک داشته است یا خیر."
+   "id": "2d3e1acc00",
+   "title_fa": "بحران تنگه هرمز: ایالات متحده از مالکان کشتی‌ها می‌خواهد تا با افزایش حملات و کاهش ترافیک، نفتکش‌های بیشتری بفرستند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -360,25 +345,6 @@
    ],
    "id": "c432c214b1",
    "title_fa": "انفجار، آتش سوزی در نفتکش غول پیکر در جنوب تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Falls after US House Vote to Curb Iran War, Netanyahu Ouster - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRzVmlKSFo5akxRUHFPVjM1cVhzNmtuZWNBRlJxQnk2NmNMTWRDVTdPZ09hRV9GakhYV2xQZ0hOWFpGbHp0eUtZQ1ZIWVFuTFh0VE5iU0R1U0tqUDIycmRrRjhzVko1OTZlcEtVQ3hnYldYU3dlQ1hxV3VOREt1dnhBNEwwZXVpWFVPRG5BdzBpRjRNOGljdlVQTmIyampjMm5qY0FtMA?oc=5",
-   "time": "2026-12-12T08:58:54+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "5c01389968",
-   "title_fa": "سقوط نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و برکناری نتانیاهو - الشرق الاوسط انگلیسی"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -521,7 +487,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker struck by projectile in Strait of Hormuz close to Oman - UKMTO - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNOEJUemIyOUVMQUgwbTIxWmV0MEFMZDZkc2t4Y1FfbE55VDducF91VHJBY3E4bWJvZWZ4SDVNNjY0T290LUVSd2czMkFvVDBwZHc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nUHVsdVJmQ2Q4WFM1WE5yM05SMHNCSUpyUExBLUhtT2tLVXJYVGF0U2ZjZ0pHSmw5eEh2Y3JCYlVwanc5LXRGUEZ2eGdXWk8zaGxNWXo0RklSdDEwTklRY1RnSHpSRWc?oc=5",
    "time": "2026-12-12T00:30:35+00:00",
    "score": 6,
    "tags": [
@@ -534,6 +500,25 @@
    ],
    "id": "66acd5d1f6",
    "title_fa": "نفتکش در تنگه هرمز در نزدیکی عمان مورد اصابت گلوله قرار گرفت - UKMTO"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran, Houthis issue fresh attack threats in Hormuz and Saudi Arabia - Riviera Maritime Media",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWW9ObzdwYmoyaDB0NjAta1pHZzM4NVZJOTJvNDRfUVJCX1FiM2JMOVQzX0k4TENadUNPQzgxNmpZcW5JTUJLQXFJM05kWWkwZXV3M0p3S3RZZnVnMGo1YXdxdGdDWGN3RXk0UWdTbEI2ZlBtWXFGNVgyemF3NGhsbW1NX0pKWXpwUlBtQVE4UGZiN2FOZG5GSHNzaGd2a09aUVJ2bDFxWW8wWGU3TFlNdHREdm1PUQ?oc=5",
+   "time": "2026-12-12T00:30:08+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "81365a96ae",
+   "title_fa": "ایران و حوثی ها تهدیدات حمله جدیدی در هرمز و عربستان سعودی صادر می کنند"
   },
   {
    "src": "GoogleNews·oil",
@@ -591,6 +576,25 @@
    ],
    "id": "fb59e26bc9",
    "title_fa": "نفت به رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و خروج نتانیاهو سقوط کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+   "time": "2026-12-11T21:56:29+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "پروندهٔ هسته‌ای",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b96f5bc8e7",
+   "title_fa": "نفت پس از حمله پهپادها به نیروگاه هسته‌ای امارات به بالاترین حد دو هفته‌ای رسید"
   },
   {
    "src": "Investing·commodities",
@@ -1067,23 +1071,6 @@
    "title_fa": "مولانا سید آصف رضوی: اگر تسلیحات هسته ای بشریت را تهدید می کند، همه کشورها باید تحریم شوند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Security Incident Involving an Oil Tanker in the Strait of Hormuz - خبرگزاری صدای افغان(آوا)",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjFCVDBsSHBPdU5KVzJ4N0IwSnZoNXBhWGFRbTAzUmdSOVVRcEpWZE9LdlcxdkpGdTRoVVNpODVEUFJsRG9ONHlmdFM2RDhPYm5RUzFWejZHU3dpZy1KZ3pCTS1LWTdycTVhTWxvcHlIeFVqRU1uRS11S21nYVVBQ1llU3A0WW93OVBFR2xOOW03OEVCbW90a0NtMDJTNVduSDI5QnNULUE?oc=5",
-   "time": "2026-12-12T09:28:52+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1f758fe75a",
-   "title_fa": "حادثه امنیتی مربوط به یک نفتکش در تنگه هرمز"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Grossi Gets Backlash for Calling Attacks on Iran A Military Success - Tasnim",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVWp5VmZIaEFIckMwTDctLUlrdmpabU9QTVBrSlh6VVJHZks1OV8zTFFYYjBHUXFvU0dqWGFKcHFCOU1VRmZrZER2Mk9sbjZ3T2YxemFaVlRqUzkwdkotMGNIU2IxNjB6UUVzNzNTYlVUSGpyVzFObDJjX0FTd3U2a05BeHpvTTVRZDEtWl8zYTdURmlueF9STy1RaDBzNXBwQ1k2clBVclJtRXV1Y0syYzVGaUNxdnd5d3FtUNIBwgFBVV95cUxNUldMb0VRYmNXRmF3MlBZUU9ZQU1yOENZX2VhelpGTDZwTHIxVFZuS3Y0bkpyQkpsSWk3STdWNTYwTmZZSm12Sm1ST2paN19KV09rQzF0Vl9KUFhZZi1xYlJwNFAyeHFXN2ZXYTc3M2hSWjhQNTFmaEQ4T0JSQVVYZFQtT2xrcE9DUVBZNVZ3UjVTM2tYdmJyX3FhN0dTTG43ejJlZVNTSllYVDV6VWZRRmRPQnBnVTZpXzJObzFjbnAydw?oc=5",
@@ -1099,6 +1086,23 @@
    ],
    "id": "2f0396ce1a",
    "title_fa": "گروسی به دلیل اینکه حملات به ایران را موفقیت نظامی خواند، با واکنش شدید مواجه شد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Strait of Hormuz traffic plunges 80% as Iran bans Israel-linked ships - Türkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQandEbXVtVk12SUI5ZEdZUHpZUUpHaE5UZmVJTFpxZW9fNUNieUQ4dzc3bXFoWTlUSTl1VTNOODRxOHg3Qm56bWlQMlplaC1rSjVmcjRfSGFHMWJhd1pET05NQ0JadUdJSDg1Smw3OEE1Vk9saEpQTmpqdk51dEFDTXQyNG9CdU1fbEg5ZzUyc3VFSjFfdlh5MzNiNmxJangtTEFWeEtZSjd0LWNQQ3pXZF9B?oc=5",
+   "time": "2026-12-12T08:39:24+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "39f9600433",
+   "title_fa": "ترافیک تنگه هرمز 80 درصد کاهش یافته است زیرا ایران کشتی‌های مرتبط با اسرائیل را ممنوع می‌کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1270,6 +1274,22 @@
    "id": "5544ce8c70"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5",
+   "time": "2026-12-12T01:02:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "2cfcb39656"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Eisenkot warns Israel’s enemies but sees no urgent need to strike Iran - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzOG9YZTM5aEhaN2d5ajVscDBsdHhlM1V0ckNhTDZDWE1ZUGJaM3JuLW9YY1hFNXliUV9PZU1OMEhUSkdPRnJXUDduZnZPVGJDSEE?oc=5",
@@ -1368,24 +1388,6 @@
     "?"
    ],
    "id": "eaa48068d2"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "IAEA chief Grossi: War had little impact on Iran’s nuclear program — Jerusalem Post - UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHY0RnNCeTlDQTY4NVBteS15M1B4T3RlV1o2V05xdDVXeHpaQ2ZqSUxQdjNvZlJ1b0pmSy1jcDB4ZUhlZ00wOENTMlFkZ0wyZmRrcTZoUjBqYXVod1B5MjNOQ3B5YXg0VjE2bFZFQW1jajEzOHVwY0hVOU03aF96dHJCazRuSVVlUEFlTjhOdEtvWVlhdnhHTnJoRGhMQmVPQzYxSkMwbk1qZDROWkFwTW1UVQ?oc=5",
-   "time": "2026-12-11T22:50:05+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "92b164b318"
   }
  ],
  "calendar": [
@@ -1673,15 +1675,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (86)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·banks": "ok (84)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (49)",
+  "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (40)",
+  "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
