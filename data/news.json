@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:10:37.850475+00:00",
+ "updated": "2026-12-12T07:19:58.044985+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -65,6 +65,21 @@
    ],
    "id": "172332316f",
    "title_fa": "در بحبوحه امیدها به کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین سطح از اوت رسیده است"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Sets $5 Million Capital Floor For State Banks Issuing Stablecoins Effective January 18, 2027 - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZWFMZFdvUlloVmhmRkZzMXFjZkpxYmhvLXV3VUV1QlAxZWxsTjRRMFRyUG0wTjhvVXN5SWlzUjJBOWNJbWRaMmlVdk91UE1JYWxOYjZwb1R5dkpMZWk2dmNPT05mQ0JnM3JRTWpYMXZFWDFoR3cwZmxlWDdUWTV6elFpNlIxWFY5OVJqTFlqSjNaYXNtelVtNDJ3NEl3YlNxRDRlRDh6R3lQVExpVjl3X2xtX2xtbFlqYV9wTHYyRzBORlZSaERTdk5lS2UzWXlW?oc=5",
+   "time": "2026-12-12T06:40:14+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "0497684ab8",
+   "title_fa": "FDIC کف سرمایه 5 میلیون دلاری را برای بانک های دولتی صادر کننده استیبل کوین تعیین می کند که از 18 ژانویه 2027 اجرایی می شود."
   },
   {
    "src": "GoogleNews·banks",
@@ -146,21 +161,6 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
-   "time": "2026-12-11T17:49:26+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "63310a66bd",
-   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -827,6 +827,25 @@
    "title_fa": "نیروی دریایی ایران می گوید نفتکش پس از اصابت مین دریایی در شرق هرمز آتش گرفت"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Sink, Brent Hits 4-Month Low As US Moves To Halt Iran War - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGRaejFtWmpWUnRuTjU2cUlwaXBzaDA4cEljWFE2OVJRLVZXNi1zaVJvcXZCQ05oRWYySGduR1JaRFRfaXFKOWNSNjB2ZFZqend5YWVkTEdTUUczSHJHVmhQZlYwem42b1VBV1QzX0ROeHFzT0dobTJCcTBfclRjSVZaY1pkMkdfVF9pX1lvS2lrUzZhX1pmQi1n?oc=5",
+   "time": "2026-12-11T20:44:25+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5511d0fa78",
+   "title_fa": "قیمت نفت کاهش می‌یابد، برنت به پایین‌ترین حد در 4 ماه گذشته می‌رسد، زیرا ایالات متحده برای توقف جنگ ایران تلاش می‌کند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports - The Maritime Executive",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1JGRHg1VEhiYUliNlpUV0pjN2JodFd0TVNLN2ZjNmYzZjRPTDNPWFlWYUp1enMwd05QRGM2YUFjMmlxbFMxeDlSRXg4QWlleGxzbG92ZkxQRDluUjZ5d0E3d3AzdFF6WW1SNG1idUxSWTBzUzZtMGE0ek1EZVRhZzBmeXJQYVBOLU9KZHlhMlBsandZeFdKMjVnbmZIVmhBSUM0dEhkaXBCVFBsTFE?oc=5",
@@ -882,25 +901,6 @@
    ],
    "id": "18ff12dd35",
    "title_fa": "به قدرت رسیدن گادی آیزنکوت در اسرائیل، قیمت نفت را کاهش داد زیرا معامله گران برای پایان دادن به جنگ ایران شرط بندی کردند."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz crisis: US redirects 170 ships as blockade of Iran continues - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3R6Vm5sZDlxZ052NXRIazZSVGJWaGxKNzMzMnJFOWhCVVRCQUtORzRXR1F2Sy1yM3RYZllNMVRyb3NTd0pVbzgxM1dCN1RESlVCVko5TUt2N2ZiSnE5RHktYW9uUzZfbTBVUU5LOWQ2Qks5UWROUFlpNlI4YnY0dFlVNHhQUXg1RS1vVGpNVGdjNzJuTGYzR3V3SFlVMjJGOHAyU2R1aF9jQ3BCVHF2WDBDT2QyS0VDcTF1OdIBzwFBVV95cUxNRFBUWU8wRFMwNUpMN3UwM0JURFM4RTBWeGxYSGFyZ0ZKdGxoMklGRW9QRGYyOTh0cVMyczRQZlotd2lvckp2NWV5Q3VDUFY5OE14Y21VdlZJc1NYeE9wMkhvVjdoSXEtckhUT3dWZDhjVllDWmVFMzZiZVEyaVJyYzZMUmxiWlVqUHdBQ2pZZV84aE02bUJ5SmhTM1BZQlZkY3ZYT2FmdVBDMFJUbURnY0hOVW8zVTltZE1KQVMyNHg1MVkxTlN0UmN1a1pvblk?oc=5",
-   "time": "2026-12-11T18:13:01+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "690f8d24da",
-   "title_fa": "بحران تنگه هرمز: با ادامه محاصره ایران، آمریکا 170 کشتی را تغییر مسیر داد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1088,7 +1088,7 @@
    "src": "GoogleNews·trade",
    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
-   "time": "2026-12-11T18:29:48+00:00",
+   "time": "2026-12-11T16:05:51+00:00",
    "score": 5,
    "tags": [
     "ژئوپلیتیک",
@@ -1661,13 +1661,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (81)",
+  "GoogleNews·banks": "ok (82)",
   "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·trade": "ok (55)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (1)",
