@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:13:23.090489+00:00",
+ "updated": "2026-12-12T06:23:27.572946+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -146,21 +146,6 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
-   "time": "2026-12-11T17:49:26+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "63310a66bd",
-   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -565,6 +550,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90M3JxeTFnOHBITERwaDFTcS1CUkxoclQtakVSMVpWTlJJSkh1Mi0yM1lSQ0tCUS1sWVJsR2JPX0Qwbk5lYUVDNzhSSFBaWVFGdmJaZ1dWbTdUNjl3?oc=5",
+   "time": "2026-12-12T06:16:08+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "7e0877a7da",
+   "title_fa": "UKMTO می گوید نفتکش در نزدیکی ورودی تنگه هرمز با پرتابه ناشناس مورد اصابت قرار گرفته است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHNUMXVqM2IxYnlFcHhWbjlkY3dGck5OWlFncHdyQUhaQUlvSU9SR1kwTkdCUDRmRF92SnlwTEY3N0NoUk5XaUlLRmxMUzN3ci1kcTE2V25Ta0UybFN3RmVaUXNuVDJvV3VBcmdsWmNvbmhTOEF2LUxWbXdmSGVheVhrbU5UVjVNck1QaldLdXdSM0k3OVpaVVdCMm15ZUsxVlcxeWpyYTNrSTZCLWNwNE5kZDVGdk56VGhrbkd2SXlTUQ?oc=5",
    "time": "2026-12-12T01:57:25+00:00",
@@ -772,6 +774,25 @@
    "title_fa": "نیروی دریایی ایران می گوید نفتکش پس از اصابت مین دریایی در شرق هرمز آتش گرفت"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Sink, Brent Hits 4-Month Low As US Moves To Halt Iran War - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGRaejFtWmpWUnRuTjU2cUlwaXBzaDA4cEljWFE2OVJRLVZXNi1zaVJvcXZCQ05oRWYySGduR1JaRFRfaXFKOWNSNjB2ZFZqend5YWVkTEdTUUczSHJHVmhQZlYwem42b1VBV1QzX0ROeHFzT0dobTJCcTBfclRjSVZaY1pkMkdfVF9pX1lvS2lrUzZhX1pmQi1n?oc=5",
+   "time": "2026-12-11T20:44:25+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5511d0fa78",
+   "title_fa": "قیمت نفت کاهش می‌یابد، برنت به پایین‌ترین حد در 4 ماه گذشته می‌رسد، زیرا ایالات متحده برای توقف جنگ ایران تلاش می‌کند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports - The Maritime Executive",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1JGRHg1VEhiYUliNlpUV0pjN2JodFd0TVNLN2ZjNmYzZjRPTDNPWFlWYUp1enMwd05QRGM2YUFjMmlxbFMxeDlSRXg4QWlleGxzbG92ZkxQRDluUjZ5d0E3d3AzdFF6WW1SNG1idUxSWTBzUzZtMGE0ek1EZVRhZzBmeXJQYVBOLU9KZHlhMlBsandZeFdKMjVnbmZIVmhBSUM0dEhkaXBCVFBsTFE?oc=5",
@@ -958,25 +979,6 @@
    "title_fa": "قیمت نفت به دلیل امید به صلح بین ایران و آمریکا به کمترین میزان از ماه اوت رسیده است"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Plunge as Potential Middle East De-escalation Eases Global Supply Fears - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWpFZWIzMXNpUDhlWUtYaVR3V3lHb09JTWpPLWFCSHRZNlBhVkdtdzROanF3b1Qzc01CTVVINWhoTHZHcHJFcDY0cXgycUNNejBCemJYcFl2aWRpazE2bmlhc1V6VGxGTzBtS1pCNFJBdlh0N0pEOC1zODM4c3VnV1hQa1FlNUJiVkFvS0l0SS1YZmc3aDFIdThhcmUzYXBuUVFKM25walhiLUFvN1JBdXRRWQ?oc=5",
-   "time": "2026-12-11T11:27:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "ab9205e6bd",
-   "title_fa": "سقوط قیمت نفت به دلیل کاهش تنش احتمالی در خاورمیانه که نگرانی ها از عرضه جهانی را کاهش می دهد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Two Tankers Hit Sea Mines near Strait of Hormuz - Tasnim",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmxGTVVZUl9RQktXTFFTbVdzVWJFQ1huSHVBR0ViLWJfSmJKd0JYcVhvUnhfLThCQ0VlWVFuNjdIaEd2LWNYeDd5b1F6Y0wzVXRTYkkwbEhUUjFqLUFlRzRncE40UFRQa1R5QVZrdndPaDJKRGtDa0x3cDNnc0xrNDhOaU1LOFduWXVvdDJWNG1GbmlmYTBhanB4clV2Y0tDenfSAacBQVVfeXFMT3BNdmlkMkprNTZpLWF2bDQyQXJ1ekcxWUJHeHRtNlg2TVEyRmxvM21GZTQ2SUcxV1ZoNTZ2cGtKRHBBb002UWxjYjRWdFQ3d20yV1ZGTEU5VlcwWmx5RGRIUzlpemNsX3dDSVc2R0VFZkh2dlo3NDI3X1hudjRLRG9kLXdoT3U2ejVGeEVrY2NpVjJwbWtkUHRTSnhuNTBnVHBWT2k5Q1E?oc=5",
@@ -1052,7 +1054,7 @@
    "src": "GoogleNews·trade",
    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
-   "time": "2026-12-11T16:05:51+00:00",
+   "time": "2026-12-11T18:29:48+00:00",
    "score": 5,
    "tags": [
     "ژئوپلیتیک",
@@ -1104,25 +1106,6 @@
    ],
    "id": "59c383094a",
    "title_fa": "خرید ETF تراشه سه اهرمی Kash Patel در روز توقف تعرفه ترامپ فرود آمد، FBI می گوید که او \"کاملاً مطابقت دارد\""
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump announces 25 percent tariff on countries trading with Iran - Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0tXQnRfbjVyTUhoWkg2dVFjWkFvdWl4Q0VBTTR0d21jZWNkVUV2Si1haE55TFc1RFBqTjlsNTJoeldYMnA0Yk9KeDBRRF9GampoZ1Fubjl3Q2F2WXFja01IZ1VuSG4xZy1FM2NJMk4zbFpXTnJWRkVMZl9pNE1TOTdwbWsyTG5nekd1V0hRY2JNSFE1aks2V2x3WlZwd3k3UWhRVkc3Mm1tTzh0NmxzSlBod0FtTU9Ua25LQmVR?oc=5",
-   "time": "2026-12-11T08:41:11+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "840d706bdb",
-   "title_fa": "ترامپ از تعرفه ۲۵ درصدی بر کشورهای تجارت با ایران خبر داد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1223,7 +1206,8 @@
     "?",
     "?"
    ],
-   "id": "0762c05fec"
+   "id": "0762c05fec",
+   "title_fa": "رشد طلا با سقوط نفت و کاهش بازده اوراق قرضه، دلار"
   },
   {
    "src": "Investing·economy",
@@ -1372,6 +1356,22 @@
     "+"
    ],
    "id": "b7fa85f64f"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+   "time": "2026-12-11T21:47:00+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "209168aab1"
   }
  ],
  "calendar": [
@@ -1659,13 +1659,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (82)",
+  "GoogleNews·banks": "ok (81)",
   "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (56)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (1)",
