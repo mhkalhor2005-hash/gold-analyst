@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:49:56.715595+00:00",
+ "updated": "2026-12-12T17:59:16.499018+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -115,21 +115,6 @@
    "title_fa": "FDIC به ایتاو اجازه می دهد تا یک بانک در میامی برای مشتریان ثروتمند آمریکای لاتین افتتاح کند"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Affirm Gets FDIC Approval for Bank - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xTWRLRjNmQzIwYzRXSUxOWV9ZY0F2RHFWVnBSN3FaVUhQWDR4SFpuY0FqQjJNajRwNTNLSXlfUkxueWt3NkVMLWRNdWtXekdNVDY0NVczeVJmdkF2OF9qT1QxdVI1NHcyS2xXYm9IWnV3dkhScXZLQlhSalUyOEk?oc=5",
-   "time": "2026-12-11T17:55:00+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "a0199fe1b9",
-   "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
-  },
-  {
    "src": "Investing·economy",
    "title": "Iran widens shipping attacks beyond Hormuz to Fujairah anchorage",
    "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
@@ -147,6 +132,21 @@
    ],
    "id": "b6458dff64",
    "title_fa": "ایران حملات کشتیرانی را فراتر از هرمز به لنگرگاه فجیره گسترش می دهد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGNKV0FLallqTDE1aXFmeURESjVYbGhjNzBtWno3Y21tUzR0M3pzOEFLYmtldUx4S1NMUFAtclR1Z2VVLWc2Vy0ydWg2Q1ZZcGlFR3EySVp0STMtSGhqMVJVdWlfMFdUY0QtbmlOMTV6bkF3Y0NyRG9zeVViM3hqSWZTTGFPdEpXc0k1VU9mb1Mtcnh6V2t4NWNmbU9ORVF6LTBEX3B2T1g0eWZ4Wlp1SVh30gGyAUFVX3lxTE5kY0pXQUtqWWpMMTVpcWZ5RERKNVhsaGM3MG1aejdjbW1TNHQzenM4QUtia2V1THhLU0xQUC1yVHVnZVUtZzZXLTJ1aDZDVllwaUVHcTJJWnRJMy1IaGoxUlV1aV8wV1RjRC1uaU4xNXpuQXdjQ3JEb3N5VWIzeGpJZlNMYU90SldzSTVVT2ZvUy1yeHpXa3g1Y2ZtT05FUXotMERfcHZPWDR5ZnhaWnVJWHc?oc=5",
+   "time": "2026-12-12T16:13:00+00:00",
+   "score": 6,
+   "tags": [
+    "ریسک مالی/سیاسی آمریکا"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "8d5ba04849",
+   "title_fa": "هفته بررسی: افزایش نرخ بهره بانک مرکزی، شکست مذاکرات تسلا و اسپیس ایکس، جلوگیری از تعطیلی"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -356,23 +356,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Tanker hit by unknown projectile while exiting Strait of Hormuz — UK maritime agency - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOXzJEY3Q4WGh2S2xjRmstNGhMREZoOTFob0ZKR1VaYVJsU3dSSS01aGdvaXdZMzc1NFNkMzY4Sm9neEY0dkJabldxYTBYa3FrcWFyZGR6a29RbHJXc0otTF9SZHdjYWVoR0xSWWc0NzNXM25QRnU5U0ZidkJZRkRrVTdOQmVKS05tNTQwRGtSRm12SXZkaEJCcFEyN3dmeXhyajU4RjZ3c21wd0NGczlmQjBjemVYbkItM1daaGJ3T09LeDFmeE9z?oc=5",
-   "time": "2026-12-12T00:47:15+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "341b30daea",
-   "title_fa": "نفتکش هنگام خروج از تنگه هرمز مورد اصابت گلوله ناشناس قرار گرفت - آژانس دریایی بریتانیا"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says - Middle East Eye",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTlYQks4QzRPcllWVldOQThqVjFpdXRzb2RIV0NnSmNsWDBBSDRUeHk2RVVHc290dVQ2SU1sTEFlMWk1bkZ5dUJidGtQN2hlY0tEeklnaTZXRW1JaGRBREhpc2MwOE5mWjhHMTZjdnR3bXNwOU4xeFczdmFBekxlQWdtTkQ0ZTQzZ0Z1akIyUkowTElvOWNsMFIyenJyVHRUTUpMYmszTVo5OGFzZmw1bGNuSjJzSWQwbWVV?oc=5",
    "time": "2026-12-12T00:45:00+00:00",
@@ -389,7 +372,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker struck by projectile in Strait of Hormuz close to Oman - UKMTO - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nUHVsdVJmQ2Q4WFM1WE5yM05SMHNCSUpyUExBLUhtT2tLVXJYVGF0U2ZjZ0pHSmw5eEh2Y3JCYlVwanc5LXRGUEZ2eGdXWk8zaGxNWXo0RklSdDEwTklRY1RnSHpSRWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNOEJUemIyOUVMQUgwbTIxWmV0MEFMZDZkc2t4Y1FfbE55VDducF91VHJBY3E4bWJvZWZ4SDVNNjY0T290LUVSd2czMkFvVDBwZHc?oc=5",
    "time": "2026-12-12T00:30:35+00:00",
    "score": 6,
    "tags": [
@@ -1245,7 +1228,8 @@
     "+",
     "+"
    ],
-   "id": "85ad0126da"
+   "id": "85ad0126da",
+   "title_fa": "آیا تحریم های آمریکا و بین المللی علیه ایران برداشته می شود؟ - اخبار انرژی، سرفصل های برتر، نظرات، ویژگی ها و رویدادها"
   },
   {
    "src": "GoogleNews·oil",
@@ -1396,6 +1380,22 @@
     "?"
    ],
    "id": "25a3bbb669"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOHpGZmtEVDVNR093dWotTXdZY3J1UTFlVTNNd1pYbHJIb0lVaTZhX3cyS19NVVFmbWdvcFhmbHRpVl9WbFZSUm4wV2RyUjlVTnhkUUpUcEtzQzc5VmtEejhyUTlISVRKSkJPdDlkTGZWS3BKelQzMEdSM25WNms5RW1VT2hXTXVfZEprSkhKVDlnWUpJeWVsWE5xV2dZcGhQS2l3SzlDTURjanV3MEJvVTlPVUJVOHZfZU1mNm5LZzEzdUdVSnhmLVR5eEE1dw?oc=5",
+   "time": "2026-12-11T20:28:05+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "d8b1187e86"
   }
  ],
  "calendar": [
