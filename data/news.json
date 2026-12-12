@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:46:47.818926+00:00",
+ "updated": "2026-12-12T10:56:25.011665+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -155,6 +155,21 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
+   "time": "2026-12-11T17:49:26+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "63310a66bd",
+   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -424,21 +439,104 @@
    "title_fa": "چگونه ترامپ و شی از جنگ تعرفه ای به آتش بس تجاری رفتند"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Stablecoins Are Not FDIC Insured, Final Rule Confirms: Issuer Reserves Share One $250,000 Limit - Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWVlXYTQtWGR3d3VPOS1pYzRZRkU1WHl2NThZeFlidnJBc2ZRUjVjWXgzX3BHRmFTLUhZRHhZRGU0cGdZSEdnWVZwck9JUEVJYS05NHRTUDgwTktfNHdaUzlDM21GZ21lT0Y4YkROSnczMzNrZ0RnSUZ6c1ZQWFZ1bUZNTWp4Q0dFRXBLTTZkMy1uSFRKaWtuNGtHRTNyVWtjVHgxYlJTZF9iYW43aUxldXdhLTZBLUhrZnA2SExkcW1SWGJGbVhLenFFY3JRcGlGZDRybUMtWHVqR3pJQ0Zr?oc=5",
-   "time": "2026-12-11T10:47:30+00:00",
-   "score": 7,
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran War Strait of Hormuz - Bluefield Daily Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONXVKVWxlczdOLXdQUzk0VVlEZ2Q5OUQ0TzA0X2ktbHA4c1lPTFhFT1ZUbFpvd1JsTk9SZld2NmtSXzAxY1hwa05pYmZPWUFLdWRZdlpaMVdaNG9RUml5emM2a2RFQTZ0bjBjb2pLWWpsbnlQMDRtUVpZVUZVVmV2QnViVEw3TmpSUkY5MzlIRjFmaGY3Z0RwcEo1MlcybzRHS0VkbjVKR0tad1NqQWxhVUk2ZTVZd2No?oc=5",
+   "time": "2026-12-12T10:37:45+00:00",
+   "score": 6,
    "tags": [
-    "بحران بانکی",
-    "خرید بانک‌های مرکزی"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
     "+",
+    "+",
     "+"
    ],
-   "id": "85c10c40a1",
-   "title_fa": "استیبل کوین ها بیمه FDIC نیستند، قانون نهایی تایید می کند: ذخایر صادرکننده یک محدودیت 250000 دلاری را به اشتراک می گذارد"
+   "id": "d5e986199e",
+   "title_fa": "جنگ ایران تنگه هرمز"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC says two oil tankers hit naval mines in Strait of Hormuz - Trend News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yRTNZeGRQbjNGNEVVZTlOMDBDQTRUVDJLQWw0eWxCSmxLUE85Tm9SNjg1U0JrXzdrUDM3eUR6YzNLanVMcjdBSjhoOTJpMjA?oc=5",
+   "time": "2026-12-12T10:29:10+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "c5b2fc2f55",
+   "title_fa": "سپاه پاسداران از اصابت دو نفتکش به مین های دریایی در تنگه هرمز خبر داد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Explosion, fire on Giant oil tanker South of Strait of Hormuz - وكالة سبأ",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJeDNRNlUtUmJPU25WdV9JQ0tRbHBURFdjWTVlWVJ6X0c0ME93R21RYk80VFpVZHF2VjNWcEhxZWFGVENYd1pVYmxzQXpBSEU?oc=5",
+   "time": "2026-12-12T10:24:53+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "c432c214b1",
+   "title_fa": "انفجار، آتش سوزی در نفتکش غول پیکر در جنوب تنگه هرمز"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "time": "2026-12-12T09:45:38+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "dcda0accd7",
+   "title_fa": "فدرال رزرو بار دیگر نرخ بهره را افزایش داد و انتظار می رود دو افزایش دیگر در سال 2027 افزایش یابد - ABC News"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says - Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlZ1c0dLZlhfZDFpOERDNjBKRF8zRWZkZFYxdzZxaXpQWERETEdKdFduMVFwTVlIQTRSdGw1NWFRSkJ5ZEw1WWFLLU13WlVlZW44NS1KalEwQmZOdGlUWlhLZUN0RmxoU2JqbDlDaDkycDk2ejI3VzlOcDJZQ3RmNUV5bFFyRzYzZU8tUEQtbU9iSlZzdHg5MWxiMzJhUC1sR2dPbTV1VFkycnNvbGlhbGJpb2xuZW00V3FR0gHAAUFVX3lxTE1zd3hMUlJaZ25Kd2JCU0xzM3VXUGd3RnBsRVRVdnhaQVF4Z3FQcFVMVEU1Y0NTVzFvY0dmN29kSzMyQzZyb2llTTdydEJKSExQZXZ0clhKMHhyY1B1S3lZVm83Rk53VG9XdWxPTTM5TlVXLURCb0dWYmRLd0RaV2dXNEw3cmVMS2k4SmpoZkt4MzNmcjFIYnV3LUxVRTY5WS1FcVFMMXhXLWpCNnMxMnowVjRYYUcwMXVnU2duNDJVdw?oc=5",
+   "time": "2026-12-12T08:10:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "3ce975da1b",
+   "title_fa": "UKMTO می گوید: نفتکش در نزدیکی تنگه هرمز با پرتابه ناشناس مورد اصابت قرار گرفته است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "UKMTO : Tanker Struck by Unidentified Projectile Near Strait of Hormuz - Yemen Online",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43T2dnS2Q1ME15enBmMTItSnl6Vm1rY3lfNkhXdHVEMk1UOWZmUXFkdHJrV0k3YUdhX3h1c1JFblo2WTlBWnJkOWpUcDZRRE9E?oc=5",
+   "time": "2026-12-12T07:10:06+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "a855af5c5d",
+   "title_fa": "UKMTO: تانکر مورد اصابت پرتابه ناشناس در نزدیکی تنگه هرمز"
   },
   {
    "src": "GoogleNews·oil",
@@ -479,6 +577,53 @@
    "title_fa": "جنگ ایران کشتیرانی خلیج فارس را تهدید می کند زیرا تهران محدودیت های هرمز را تشدید می کند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90M3JxeTFnOHBITERwaDFTcS1CUkxoclQtakVSMVpWTlJJSkh1Mi0yM1lSQ0tCUS1sWVJsR2JPX0Qwbk5lYUVDNzhSSFBaWVFGdmJaZ1dWbTdUNjl3?oc=5",
+   "time": "2026-12-12T06:16:08+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "7e0877a7da",
+   "title_fa": "UKMTO می گوید نفتکش در نزدیکی ورودی تنگه هرمز با پرتابه ناشناس مورد اصابت قرار گرفته است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHNUMXVqM2IxYnlFcHhWbjlkY3dGck5OWlFncHdyQUhaQUlvSU9SR1kwTkdCUDRmRF92SnlwTEY3N0NoUk5XaUlLRmxMUzN3ci1kcTE2V25Ta0UybFN3RmVaUXNuVDJvV3VBcmdsWmNvbmhTOEF2LUxWbXdmSGVheVhrbU5UVjVNck1QaldLdXdSM0k3OVpaVVdCMm15ZUsxVlcxeWpyYTNrSTZCLWNwNE5kZDVGdk56VGhrbkd2SXlTUQ?oc=5",
+   "time": "2026-12-12T01:57:25+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "726512f5da",
+   "title_fa": "اصابت گلوله ناشناس به نفتکش در تنگه هرمز: آژانس دریایی بریتانیا"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "UK reports tanker hit by unknown projectile in Hormuz - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFlaZ0t2TmltQmZVdW45Nlc5Y3VfRkpBUkhSVFVJN2JzbExWYXZ1XzN5UXVGVklXM1JPOXB2SGx0eW9vSHhQMDY0X0plMHRVUXRGQU9fUWVUUUs1dzJ2V1p4ck9KYWh2LVlvNDJlclFYemh2T2M1QUVwOTNXVjl2dWx0cUtOOG9UalNDWFVzRXBzU19FUHRYTHczamVqSE0?oc=5",
+   "time": "2026-12-12T01:19:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "7a7aad85da",
+   "title_fa": "انگلیس از اصابت گلوله ناشناس به نفتکش در هرمز خبر داد"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "Xi Confirms G20 Trip as Trump Extends Tariff Pause; Expert: 9,000 US Medicines Dependent on China - NTD News",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRVQtMC1TeVpwQ1Y3X2pydkRUbU9sc0hXZEZRSlBTV3dnSXJsalFuaHVKQTJFNGg5YndZendKSDQ3MlVjTGhtaFhZd2tEbTRnOXVuaUVfOTVBYUtjcUt6XzZIZHFJN1NiSWM2MG5JSWtTUnNJSDJhUXdJTmdrWkhQOHU0Y3FJS0NSQmNWdHpZbm0wRVZ3MktQQnpzMFhGZzZLcndfeE1Kd3NKTGRkbHM3cHhRQmZEVXZFWEJRdm04Z0JpdWJidUI0TTY4OGRjVTdN?oc=5",
@@ -498,6 +643,57 @@
    ],
    "id": "657f1b91e3",
    "title_fa": "شی جین پینگ سفر G20 را با تمدید توقف تعرفه ها توسط ترامپ تایید کرد. کارشناس: 9000 داروی ایالات متحده وابسته به چین"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker hit by unknown projectile while exiting Strait of Hormuz — UK maritime agency - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOXzJEY3Q4WGh2S2xjRmstNGhMREZoOTFob0ZKR1VaYVJsU3dSSS01aGdvaXdZMzc1NFNkMzY4Sm9neEY0dkJabldxYTBYa3FrcWFyZGR6a29RbHJXc0otTF9SZHdjYWVoR0xSWWc0NzNXM25QRnU5U0ZidkJZRkRrVTdOQmVKS05tNTQwRGtSRm12SXZkaEJCcFEyN3dmeXhyajU4RjZ3c21wd0NGczlmQjBjemVYbkItM1daaGJ3T09LeDFmeE9z?oc=5",
+   "time": "2026-12-12T00:47:15+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "341b30daea",
+   "title_fa": "نفتکش هنگام خروج از تنگه هرمز مورد اصابت گلوله ناشناس قرار گرفت - آژانس دریایی بریتانیا"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says - Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTlYQks4QzRPcllWVldOQThqVjFpdXRzb2RIV0NnSmNsWDBBSDRUeHk2RVVHc290dVQ2SU1sTEFlMWk1bkZ5dUJidGtQN2hlY0tEeklnaTZXRW1JaGRBREhpc2MwOE5mWjhHMTZjdnR3bXNwOU4xeFczdmFBekxlQWdtTkQ0ZTQzZ0Z1akIyUkowTElvOWNsMFIyenJyVHRUTUpMYmszTVo5OGFzZmw1bGNuSjJzSWQwbWVV?oc=5",
+   "time": "2026-12-12T00:45:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "f7ecba6dd3",
+   "title_fa": "UKMTO می گوید: نفتکش در نزدیکی تنگه هرمز با پرتابه ناشناس مورد اصابت قرار گرفته است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran, Houthis issue fresh attack threats in Hormuz and Saudi Arabia - Riviera Maritime Media",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWW9ObzdwYmoyaDB0NjAta1pHZzM4NVZJOTJvNDRfUVJCX1FiM2JMOVQzX0k4TENadUNPQzgxNmpZcW5JTUJLQXFJM05kWWkwZXV3M0p3S3RZZnVnMGo1YXdxdGdDWGN3RXk0UWdTbEI2ZlBtWXFGNVgyemF3NGhsbW1NX0pKWXpwUlBtQVE4UGZiN2FOZG5GSHNzaGd2a09aUVJ2bDFxWW8wWGU3TFlNdHREdm1PUQ?oc=5",
+   "time": "2026-12-12T00:30:08+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "81365a96ae",
+   "title_fa": "ایران و حوثی ها تهدیدات حمله جدیدی در هرمز و عربستان سعودی صادر می کنند"
   },
   {
    "src": "GoogleNews·oil",
@@ -576,6 +772,21 @@
    "title_fa": "به دلیل کاهش حق بیمه خطر جنگ ایران، قیمت نفت 6 درصد سقوط کرد و به پایین‌ترین حد خود از اوت تا کنون رسید"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iranian Navy Says Tanker Caught Fire After Striking Sea Mine in Eastern Hormuz - اسلام تايمز",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdERBa01aei1HLWVPVlBrcy1hRmNCbGRabDl0amJWLUFqcU5ITEZzMEtTVFFfd0M5S0dOWnhEWnQwUkpfallTa2VILTJhcjl0bW1zb2NWRGJtYnhQdkRmMHJRZktRbjlBN081Z2hBN2xjZHZjM3p2S0NZS25aMDUzSlFSQ3lFQlBfeFJ5d1dsamljbngwTmNSV1FoUl9yczB5cXVzek1vbHpXX1hLWTY4MVY5MDIwZmRNajhyMHJB?oc=5",
+   "time": "2026-12-11T20:57:49+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "6430cfc95f",
+   "title_fa": "نیروی دریایی ایران می گوید نفتکش پس از اصابت مین دریایی در شرق هرمز آتش گرفت"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Sink, Brent Hits 4-Month Low As US Moves To Halt Iran War - MarketForces Africa",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGRaejFtWmpWUnRuTjU2cUlwaXBzaDA4cEljWFE2OVJRLVZXNi1zaVJvcXZCQ05oRWYySGduR1JaRFRfaXFKOWNSNjB2ZFZqend5YWVkTEdTUUczSHJHVmhQZlYwem42b1VBV1QzX0ROeHFzT0dobTJCcTBfclRjSVZaY1pkMkdfVF9pX1lvS2lrUzZhX1pmQi1n?oc=5",
@@ -593,6 +804,25 @@
    ],
    "id": "5511d0fa78",
    "title_fa": "قیمت نفت کاهش می‌یابد، برنت به پایین‌ترین حد در 4 ماه گذشته می‌رسد، زیرا ایالات متحده برای توقف جنگ ایران تلاش می‌کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports - The Maritime Executive",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1JGRHg1VEhiYUliNlpUV0pjN2JodFd0TVNLN2ZjNmYzZjRPTDNPWFlWYUp1enMwd05QRGM2YUFjMmlxbFMxeDlSRXg4QWlleGxzbG92ZkxQRDluUjZ5d0E3d3AzdFF6WW1SNG1idUxSWTBzUzZtMGE0ek1EZVRhZzBmeXJQYVBOLU9KZHlhMlBsandZeFdKMjVnbmZIVmhBSUM0dEhkaXBCVFBsTFE?oc=5",
+   "time": "2026-12-11T19:00:31+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "711ac155c7",
+   "title_fa": "ایران تهدید هرمز را تشدید می‌کند و شامل کشتی‌هایی می‌شود که در بنادر اسرائیل تردد می‌کنند"
   },
   {
    "src": "GoogleNews·oil",
@@ -631,6 +861,63 @@
    ],
    "id": "18ff12dd35",
    "title_fa": "به قدرت رسیدن گادی آیزنکوت در اسرائیل، قیمت نفت را کاهش داد زیرا معامله گران برای پایان دادن به جنگ ایران شرط بندی کردند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says it seized US underwater drone in Strait of Hormuz - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUjN6UXRyZ0kzUlczUTVxa1ZIYVpiZ2k0eHpIcDUwWTNvX19DTkxuUEROOFZnblpyZXBRTnphdmRDY2xrS1kxWnNwWWxkV3FKUlp4emQ5dUlUcXZQME9vbGRHZ0ZNY1RWZ1MyekxvQlRTU3lQS2hZTkhGRmdiRS1QUW9xekctTWJlZzNXWDJnaHUxMHBKT1V1TFBB?oc=5",
+   "time": "2026-12-11T17:22:51+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "9300044119",
+   "title_fa": "ایران می گوید پهپاد زیر آبی آمریکا را در تنگه هرمز توقیف کرده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says it seized US underwater drone in Strait of Hormuz - A News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNy1xa29ZcXA4aGlKQ1ZsYWFaSS1ZNVFwbVpWVGNXY3NhSEVNOHdtZUh6WDVxSTJ5alp4cFZ2QUhSMDJzcmt0LXBXMEg2NkI0S0RqMW5kUGk3US0yNElwTm5XY0JYVjYxVDF5YU04Ym4zaC1EdWZ5U19GMkxvZGM2U2NCTmdNdzk5OE5zZTBoU09KcVRlQlpEVU1WeTdLNnR6SXVN?oc=5",
+   "time": "2026-12-11T17:14:44+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "cd47c42b1e",
+   "title_fa": "ایران می گوید پهپاد زیر آبی آمریکا را در تنگه هرمز توقیف کرده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says it seized US underwater drone in Strait of Hormuz - US Muslims",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVElDVHVZMVdYS1ZxYnFidjRBbHBHTllERDUwV1RoRW05WUxGeWxobTEweDdUTmtfcDM3MnBpMVBudjZzb0w4MFhaRi1kNUFmVEVZMGV5cHVmaWRYVkdSdHB5eGhSUlgzeHgzZlVLMk9Zd296dzB6NGFtbXJmWUJ0c2M2a3NSYU9kWExDZlMtWW8teFJsYVFSRXV4Ujd3VWFQVGxWYTl5N3lnNGdKUXfSAa4BQVVfeXFMTVRJQ1R1WTFXWEtWcWJxYnY0QWxwR05ZREQ1MFdUaEVtOVlMRnlsaG0xMHg3VE5rX3AzNzJwaTFQbnY2c29MODBYWkYtZDVBZlRFWTBleXB1ZmlkWFZHUnRweXhoUlJYM3h4M2ZVSzJPWXdvencwejRhbW1yZllCdHNjNmtzUmFPZFhMQ2ZTLVlvLXhSbGFRUkV1eFI3d1VhUFRsVmE5eTd5ZzRnSlF3?oc=5",
+   "time": "2026-12-11T16:59:14+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "cafe472219",
+   "title_fa": "ایران می گوید پهپاد زیر آبی آمریکا را در تنگه هرمز توقیف کرده است"
   },
   {
    "src": "GoogleNews·oil",
@@ -731,7 +1018,7 @@
    "src": "GoogleNews·trade",
    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
-   "time": "2026-12-11T16:05:51+00:00",
+   "time": "2026-12-11T18:29:48+00:00",
    "score": 5,
    "tags": [
     "ژئوپلیتیک",
@@ -783,6 +1070,23 @@
    ],
    "id": "59c383094a",
    "title_fa": "خرید ETF تراشه سه اهرمی Kash Patel در روز توقف تعرفه ترامپ فرود آمد، FBI می گوید که او \"کاملاً مطابقت دارد\""
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Daily Life Strait of Hormuz - Bluefield Daily Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUks5Uy0yWC1ibWpWTDBrWHFJd216ZzZ1RUNlajA3d3JpbUJPMmdLUWpNNTJPUEdsQTE5NTZfN2tfV1gxdXBYT1JSSEtycEhXWEp0MlpHU2FvaTdKVEJpNVlOMzA0Nnc3Ni03U3Nrdnh0V1MxYWlyU0tlbDh0amtQbTVGNUJDek0zNndsTnlQTUVhazJ5X3N1NHE2U0JhREhfN2xYUGt6aVhmcjRja3hVQno5dkNyb0pxVFlvNmNHTkx1UQ?oc=5",
+   "time": "2026-12-12T10:37:47+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ddb24fd2ca",
+   "title_fa": "زندگی روزمره ایران تنگه هرمز"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -838,6 +1142,25 @@
    "title_fa": "گروسی به دلیل اینکه حملات به ایران را موفقیت نظامی خواند، با واکنش شدید مواجه شد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump’s Iran Conflict Was a Waste of Time, Says IAEA Chief Rafael Grossi - Aaj News - Aaj TV",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pQUJsUVpvYjNuZ1duQkRkbldOalJhMW12TGRfZ1JGWGxJamFKTDZXem1vZExZOGlac3J0MngwQkhMS3RCMTRYaGpsMFDSAUxBVV95cUxOaUFCbFFab2IzbmdXbkJEZG5XTmpSYTFtdkxkX2dSRlhsSWphSkw2V3ptb2RMWThpWnNydDJ4MEJITEt0QjE0WGhqbDBQ?oc=5",
+   "time": "2026-12-12T09:07:04+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "8b88b7882f",
+   "title_fa": "رافائل گروسی، رئیس آژانس بین‌المللی انرژی اتمی: درگیری ترامپ با ایران اتلاف وقت بود - عاج نیوز"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Wall Street halts global sell-off after oil prices drop and AI stocks stabilize, at least for now - Jackson Hole News&Guide",
    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcWVOcDRxUV8zdTV2VUdNeEl6ejdtbXJHQ3hBbGxtemF0N1hySmk5cVdRLWVoMWtuekF4TTdaVnV2WUdCNVJzMUZJelRnU3U2dHJEcWRLSldQb0p1ZWNWdE5jNE1kUEZpNGM2NkpPLU1nRHlNZ3phYUxvZEtCazlBdUtSdUdJYkhTTnNjcDZFaGg5ZGJQVlN0RC1QSHlxVDNuNXZGWEpDZ1JZYUNfSWFRZUNVTEJSbnZPalF4S0Y3WlppanlVQUlZeHJRb213ODkyRGxGb0tYS2R1emt2OWpLYzBURHZpWFBUMllOekN1VHNiSnpCZXgzUUFJcXNnUWdTblpobm5vMGp6UEZmc1J5alZBc0hpamQzY1NN?oc=5",
@@ -853,6 +1176,23 @@
    ],
    "id": "87e13beb22",
    "title_fa": "وال استریت پس از کاهش قیمت نفت و تثبیت سهام هوش مصنوعی، حداقل در حال حاضر، فروش جهانی را متوقف می کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Vessel Targeted by Unknown Missile Near Strait of Hormuz - Kurdistan TV",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwWmQ0Q3RuS1kxNTl0Y3dfY0stSUV3NWk5UkVGMFN1czNZMk5ma01uallKdkNOaGprZ3IzVF9JcDRuZFcxV1FrUEJwZzJ2NnR4bVFNeW1kWlhvWDRQ?oc=5",
+   "time": "2026-12-12T05:41:06+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d81b9bf315",
+   "title_fa": "کشتی مورد هدف موشک ناشناس در نزدیکی تنگه هرمز"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -885,8 +1225,7 @@
     "+",
     "+"
    ],
-   "id": "317299fcd3",
-   "title_fa": "آژانس بین‌المللی انرژی اتمی می‌گوید از ژوئن تاکنون مسیر اورانیوم 60 درصدی ایران را از دست داده است"
+   "id": "317299fcd3"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -902,8 +1241,21 @@
     "+",
     "+"
    ],
-   "id": "2bcfe60bcb",
-   "title_fa": "مجلس نمایندگان آمریکا به پایان جنگ با ایران رای داد"
+   "id": "2bcfe60bcb"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Unidentified projectile strikes tanker in Strait of Hormuz — Anadolu Agency - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY2tqUDdiaEV2X2lQb2R3Q3F6SldIUkhfWjhySVFQeUxNc0tBc2c5VmlDbzgyQUZ4Y0lGSWcwYkhJdEFJSktlZThtU1RWYUpvTGJnZFlUWUpqVjBMSEVxYl9nd0x4Mk81TlprRjdyQXZzbFhnNE1VWTlrMzZjd3I2bVAya0VnYklNQUp1aWVjZ2tObk05bjVGR2l5OHJBWjlxR0VMUkR0Z1ZjdVU?oc=5",
+   "time": "2026-12-12T02:29:48+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "b8d1072006"
   },
   {
    "src": "GoogleNews·gold",
@@ -921,11 +1273,10 @@
     "?",
     "?"
    ],
-   "id": "0762c05fec",
-   "title_fa": "رشد طلا با سقوط نفت و کاهش بازده اوراق قرضه، دلار"
+   "id": "0762c05fec"
   },
   {
-   "src": "GoogleNews·gold desks",
+   "src": "GoogleNews·oil",
    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
    "time": "2026-12-12T01:16:40+00:00",
@@ -938,8 +1289,23 @@
     "+",
     "?"
    ],
-   "id": "5544ce8c70",
-   "title_fa": "نزدک، اس اند پی 500 با توقف فروش فناوری و کاهش قیمت نفت به پایان رسید"
+   "id": "5544ce8c70"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5",
+   "time": "2026-12-12T01:02:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "2cfcb39656"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -955,8 +1321,7 @@
     "+",
     "+"
    ],
-   "id": "9adfc700d3",
-   "title_fa": "آیزنکوت به دشمنان اسرائیل هشدار می دهد اما نیازی فوری برای حمله به ایران نمی بیند"
+   "id": "9adfc700d3"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -974,8 +1339,7 @@
     "+",
     "+"
    ],
-   "id": "0621d3b240",
-   "title_fa": "ایران از رئیس آژانس بین‌المللی انرژی اتمی می‌خواهد که حملات به سایت هسته‌ای را محکوم کند و عاملان آن را پاسخگو نگه دارد"
+   "id": "0621d3b240"
   },
   {
    "src": "GoogleNews·Fed",
@@ -991,8 +1355,7 @@
     "-",
     "?"
    ],
-   "id": "b16e6db290",
-   "title_fa": "انقباض تهاجمی فدرال رزرو، نقدینگی وال استریت را \"تخلیه\" کرده است! سهام ایالات متحده با چالش دوگانه بازدهی هوش مصنوعی و هزینه های تامین مالی روبرو هستند."
+   "id": "b16e6db290"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1010,388 +1373,7 @@
     "+",
     "+"
    ],
-   "id": "753a51550b",
-   "title_fa": "رئیس سازمان ملل متحد جنگ با ایران را «اتلاف وقت» خواند و مدعی شد ایران نتوانسته برنامه تهران را به عقب براند."
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "IAEA chief Grossi: War had little impact on Iran’s nuclear program — Jerusalem Post - UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHY0RnNCeTlDQTY4NVBteS15M1B4T3RlV1o2V05xdDVXeHpaQ2ZqSUxQdjNvZlJ1b0pmSy1jcDB4ZUhlZ00wOENTMlFkZ0wyZmRrcTZoUjBqYXVod1B5MjNOQ3B5YXg0VjE2bFZFQW1jajEzOHVwY0hVOU03aF96dHJCazRuSVVlUEFlTjhOdEtvWVlhdnhHTnJoRGhMQmVPQzYxSkMwbk1qZDROWkFwTW1UVQ?oc=5",
-   "time": "2026-12-11T22:50:05+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "92b164b318",
-   "title_fa": "گروسی، رئیس آژانس بین‌المللی انرژی اتمی: جنگ تأثیر کمی بر برنامه هسته‌ای ایران - جروزالم پست داشت"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US Treasury Secretary Accuses Iran's Rulers of Mismanaging Funds on Terror, Nuclear Ambitions - المنتصف نت",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xYmxyZV9pRVV3MTl2dm44cFVVOUdycHBXVTEtZllLVzh5cWZSNGotRm1kZ1FXN1Rfd0lXYmQ4QnYzTWx3dEZ0alNzOFppaXZuT2J4TQ?oc=5",
-   "time": "2026-12-11T22:30:20+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "da3c514ab2",
-   "title_fa": "وزیر خزانه داری آمریکا حاکمان ایران را به سوء مدیریت بودجه در زمینه ترور و جاه طلبی های هسته ای متهم کرد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzNjVmdWUF8wdU85SEhqbTYtMkw3RnAzRnR6cll2MzdvSjgyX25nX3llZ1c5cXNBY1czOFRTai1HZVllOW1sVGVUS0o5MzhUOVJMWDhMMlhfekNUWWFxQk82MVhXRHRqTTNQZDgzMjgxdHpjdjBqVzFxVTBxUzZvN3gxamxZUWtXS2VEbnhyME1WNEx6aFBHVGFqMGw0eVByNTNmTVoxVGNjTVVtU0xhQ24ydXQ1RGdwTkp1dUJKRzZ0aWxWRWxwbg?oc=5",
-   "time": "2026-12-11T21:59:42+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1ac8356781",
-   "title_fa": "پایان هفته: سقوط قیمت نفت به امید صلح در ایران - WTI و برنت بیش از 7 درصد در هفته ضرر کردند"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
-   "time": "2026-12-11T21:47:00+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "+"
-   ],
-   "id": "209168aab1",
-   "title_fa": "وال استریت پس از کاهش قیمت نفت و تثبیت سهام هوش مصنوعی، حداقل در حال حاضر، فروش جهانی را متوقف می کند"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "‘That impacts our consumers’: What the Federal Reserve interest rate hike means for your wallet - RochesterFirst",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWFWTTBHUUNQb091dURHMVRBTW0zTTd1cEltSHRRX1V6LThBMklCWXFuY25HMWlfLUxVYTk4anduWlhUa0huSkNtWnZHYjlhMGgtS1BqMWJQVTBRR3BycEs5blhSX21MZThnTm9xWV9LQ0hXSHN4Wkh1ZllMNEtxVXRoSTJZNjlWZ1FvYWdYQ2NrdS1rV2hlU0VSV29yd0VaNW94ZnRFSDFBSW13Zmd2SlAzX1pWc1VmTVdCZ2taTHJIQVVJUl94S9IBzgFBVV95cUxPUmF1LUZVaW41al9vNlhTR2JPa0RfRmF6WkxjUmtDSGYzbWhBUU1HZHRXZDhsSkxsQ3I3ejJBUkRuOXg0UE5Cd3YxTTJfU0ZtMGp0Smx3QjBKUndZYVViRE9WekNIYUZEZXNsQXRWNmFmblIwRGI4SXFPam90NVJ5bzdyeGxIVnROU0ZndUJIaGhXWDhwZEQ2MnFOQTdSMUZSSERvcXFST1Q5VEdsS084OGprT3I0Z0M2V0lTY1R4alZPMV9UVUUwWlpHZHhHdw?oc=5",
-   "time": "2026-12-11T21:11:08+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "cffb6bedf2",
-   "title_fa": "\"این بر مصرف کنندگان ما تأثیر می گذارد\": افزایش نرخ بهره فدرال رزرو برای کیف پول شما چه معنایی دارد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5",
-   "time": "2026-12-11T21:00:58+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "f021563292",
-   "title_fa": "نزدک، اس اند پی 500 با توقف فروش فناوری و کاهش قیمت نفت به پایان رسید"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "IAEA chief: War with Iran has been 'a waste of time and a mistake' - Israel National News",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3aW1KcXU3NHRUVEpLaklrdmpnTnEyVmtzMExGMDh2OFpfQnd4R0xWUFNqYmUzQjhfWUlYTnFuNS00eEtvNFU0V0dJQ2FrZUthQjNPVHZTZWNMUQ?oc=5",
-   "time": "2026-12-11T20:57:09+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "be9bd9980a",
-   "title_fa": "رئیس آژانس بین‌المللی انرژی اتمی: جنگ با ایران اتلاف وقت و اشتباه بوده است"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "U.S. Rig Count Climbs to 608 as Oil Drilling Expands Despite Crude Price Selloff - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMW8xbzV4RXp2YUx4a2NjdFlTazVJUGxiVUVZVVUxVU51bjZiSWozcWVnVGNtbDZndTN3OTJCX1lkS3I2R0o0a2JHNGhMV1Bndk1qLVZFNEllcE1hdFJGaFI4MEN1VHE5Q0xPSDU5Sl9OYWxUSkVXZnJVSUVfeTJUSmV6ckduRUt1ZXpHUjFIa2RyRzl2cWU3VzloUC1Wek1HekVfbHg2SmY1Ty0zdWJZ?oc=5",
-   "time": "2026-12-11T20:44:56+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "474afd8b49",
-   "title_fa": "با افزایش حفاری نفت با وجود کاهش قیمت نفت، تعداد دکل های حفاری ایالات متحده به 608 رسید."
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "IAEA chief calls Iran war 'mistake,' says had little effect on nuclear program - report - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hZE5kdUl4bm9IYjY5czhHXzVjYUNiakc3cjI0TkZvMDJMS3pjNk5LNEMzVVFaMmM0UDJrVi1aNVEwcldSaEh3eHpXb1VrWFRUMlJtZGxGV0QtODV0U05oam8tQ2FLNElYSUE?oc=5",
-   "time": "2026-12-11T20:43:57+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "f422874805",
-   "title_fa": "رئیس آژانس بین‌المللی انرژی اتمی جنگ ایران را \"اشتباه\" خواند و گفت: تاثیر کمی بر برنامه هسته‌ای داشت - گزارش"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Gharibabadi Urges IAEA to Condemn Attacks on Iran’s Nuclear Sites - WANA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkxmMVJra0FEdXo3N0FFako5MWF6V0lSRHJ0OGdyZVN4R3VxYW1PU05WYldEcnFEY0FDQjBZclBYU0xKLUt3S3IxbnNjcTJwendrcjgteHVXQVlCdGlxejc2QlBFcTctYlpTbkNPNmlnMnJFYi14a1dUelF2OVlDZDM3V1JQdnJBY2ZONw?oc=5",
-   "time": "2026-12-11T20:43:37+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "3a9241b9f0",
-   "title_fa": "غریب آبادی: آژانس بین المللی انرژی اتمی حملات به سایت های هسته ای ایران را محکوم کند"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRkVPRHJ5U2VBRThGakdCSEI2a0drSnRrNWZrRjVXcHdydUdfQ1BKZkVVV29zYkpTTzN4bTlmSUZ0d2RrenBwZmZhU0lkaDV5OE5PZGVtSENSLV9na0t5aS0zS0Q3bHpfZXMySm9TRFhQTWxWVC1OSlNQWUE0aTlSaHVlUDFwblhWT2tWTzFvWDRlSTBpS2tBczdneWlMMUdzb0RjM1JLeDRuNy16ck83VnhfTWZFVVFnUFhkUGxSSk83N1RPc0dzQ05aeEZQcWg4MWc2Sks5TzkxT1ZQYXoxc1Vidw?oc=5",
-   "time": "2026-12-11T20:41:28+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "25a3bbb669",
-   "title_fa": "والر فدرال رزرو: FOMC در سیگنال جنگ‌طلب برای افزایش ژانویه قفل شده است، که با حرکت نیم امتیازی مطابقت دارد."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOHpGZmtEVDVNR093dWotTXdZY3J1UTFlVTNNd1pYbHJIb0lVaTZhX3cyS19NVVFmbWdvcFhmbHRpVl9WbFZSUm4wV2RyUjlVTnhkUUpUcEtzQzc5VmtEejhyUTlISVRKSkJPdDlkTGZWS3BKelQzMEdSM25WNms5RW1VT2hXTXVfZEprSkhKVDlnWUpJeWVsWE5xV2dZcGhQS2l3SzlDTURjanV3MEJvVTlPVUJVOHZfZU1mNm5LZzEzdUdVSnhmLVR5eEE1dw?oc=5",
-   "time": "2026-12-11T20:28:05+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "d8b1187e86",
-   "title_fa": "ETF های خطوط هوایی با سقوط قیمت نفت بالا می روند: آیا JETS می تواند رشد خود را در سال 2027 حفظ کند؟"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEZReXh0Q19jZ3FuZVFQRE9UVEJTODJxYjdKeHBvd3lGb2lLamkzWjljakRDSHNwMnY5NG51LXhHRlpxa1c4OWtwTDEtdmd1Q0psa01yTjRTZDdEMXdrWThVdC1zZ0wxakF6ZlpUTHdXajA3M0QycHo1ZEl2RXF3cm9OZWFQcGFlaURvY1VDR2RHeDcxLWhoZm5LV0VrR3JiN2Nsd0JyVWdPblpqUkg2UjBRNjhmN3U2TThYTEZUdldGa1R1?oc=5",
-   "time": "2026-12-11T20:27:43+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "212cd7790c"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now - The News-Item",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRVl2UU9LRWROWTRFNk92dV9NdmZaMnNPcDhnMFd4d2ZJaGN5ZEwyb3NIQm4xN2lqNDU5azJJRnhSR19BSGpjeXkxNng5N3UwTDJrdUVpc3RxaVdOdE95Z2xHMmxLbTBzSlA5ajRSc1o5NnYzYlg5blVuRVEyNmRRd2NKb0dDS1I2NG9FMlo2bV9zMEI0cWEtNElfSnlKLVV1Q1EzZnNCQVNpQWRIYkgxem92UVE1cXNfenEzbDdvMGF0TlpNbTlSOVNvc3BTTV9BMW1maFRqQl9KMjJXSXoxUGNuVlRiSlJLa2haZVZEeGRUS0dybUFUbjhDUmc?oc=5",
-   "time": "2026-12-11T20:25:39+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "69a25150dd"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "After Netanyahu, Israel's New PM Gadi Eisenkot Inherits Gaza War, Iran Threat and Fragile Coalition - Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTGJqOHVGREZkNnd3eDBUcGFZNUJVaktHbnVGb0JPcVpBRzQ0dUp4NnNYTFdEYjV3UllibUVvVkw1M1pYa3V3RVRZYWFSVER2ekdnWTJrWkg5LUhwUVo5LTFSZ0hUVjlsQk9tZkRQVHUtYlhoTW1ETDU1ZHlnWFBPSkNDdjFOZWR6WUNUSlFfT1BxVVU?oc=5",
-   "time": "2026-12-11T20:07:26+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "8a81bcfdc6"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "U.S. Oil Drilling Inches Up Just as Prices Crash - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUGVNM0lPeXg3T0RBM2ViX21UMHRtNUNqcHgzQzNnRmtwWXdZYS12YXp2RnY0eGg0amRtZ0VCQVhfSlFsSm1xWG50TE5WbnNncElIc2RmSEFXZy1lTWhFVkNpT2lQNkNUQlY3LTYzeld3YURHOTdTY0ZGU0JPd1A0RGJBeDFVOWNkT0lSVEVqcWxfQkNOWXBjWTlJUE1VWU5faHVjbNIBqgFBVV95cUxQTW5DRGVvNXIwMmw1anh6QWxlVEZfQVNjenFOek5rbDJVSFFnTzh1X2VkNXFMU2FCSVJfX29uYS1sdFJXNEtwdjhTUzJPWXZHYVFuRE1Tb2FOUXNZZ1dmZUFIT29zV1ZYNlRvRFZqZjFfcGpLTU42djVCRTUxelFyX1NKOVBJMW9BR3BrQ0Z0ZFdvRE5fN0NEOXpYZEVOZGhjLWFwdTVjVXRBQQ?oc=5",
-   "time": "2026-12-11T19:30:00+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "07d530ab1a"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump Has Bombed Iran's Nuclear Program, but the UN Nuclear Watchdog Says the New War Has Been 'a Waste of Time and a Mistake' - National Security Journal",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbG9RQlpUbERPN3kzWXhha2xTTFhGRzdTQUwyRXZKc1N4TFJ4RUFsMXgyWGt3ek1NOUIxeEN0VkNsY05wS3hEZFNKU2tNYjUtSmlDT1pLbDBmQmhJLXpjUC1QVTZ6UEdOazRYaHYzaHI2VjdYNEUwVWtWaElVM2VjZ05JWEdyelA1ZlE0VEx5MHVPR2tLWGhvLXNkN21KQUR2RXZ5UGE4TG5TQzRfWnYzRTJwd3kwaXZWU0didnljWU5JQWN6Y0xWU3F0NkFlV1dDQTJHbG42MW9qTEhLbWlfQVIxY2ViTkV3MG8yS3hfQ0c?oc=5",
-   "time": "2026-12-11T19:26:40+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "7b612275df"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "“Waste of time”: Grossi says US-‘Israeli’ war on Iran failed to weaken nuclear program - Roya News",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zaUwteEFza2o3U0RTLWNkUmRpUzB1T2lJRjNmU29PWjRqa2FtVklwSEVlcWhfRllFTndwNTVoYzZnSU41cE1hUA?oc=5",
-   "time": "2026-12-11T18:21:17+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "987928b5e7"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "U.S. Oil Rig Count Inches Up Just as Prices Crash - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWNVeGFjeWFUcTVfcFh5emtUU2R3WVljTGlXNzRmRUNhUHk1VVRGNjdUTWFkRG9MRUpXNG02azhsYnB1bHJmakFTR2ROZlYySTB1TlBjTW9zQm9TTk9CN05pVHVFeWRiQ1FreGx4OFJsSjYzTjZSN3pOdFJ2N3Y5N2tCM0FKX2dsMEVjR1JkME1TWkxZZnI3ejBR0gGfAUFVX3lxTE40SnJQckh2b3ZnMnBfc3dtVm5IaUsyOGlYMUtfeXgxMHpUcU0wa2J5WUF1QnZRbnRZSzhTT0EteDJXSXZYalBEYllJcHoyVDFYQzBnNDN6QkVXNTFxOHBTS1hGSWd1aEdNY0dZYk80MUVPR1ptZ01wMUhDa3ZMLWk3QzVqMHBIb1VaaVo5QUJHWnpGclhRYkZ2Q0N6V3NGOA?oc=5",
-   "time": "2026-12-11T18:14:00+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "b5e2094de4"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping. - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LVzlJcjN6d2JCZDN4TGxBdFVGNDVmUlZ4WXlZb0dKbElYTEhxQjNOT2pKNV93RWRFVUg2andkLTFnTFF5UGNwU080RndWa3d1WW1Wd3YtS0dGRkZseDR0cld6MW5GMzdwY1k1SE1LVEhzWmxTLWFXSzlMWjA?oc=5",
-   "time": "2026-12-11T18:01:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "f9d78298e7"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Tariffs Are Raising Car Repair Bills: Here’s What That Means If You’re in a Crash - The Ritz Herald",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkNTUEpWbkNwQVBYQ0lyd1d4WHR1Sk56UUtmdHhxZzJSVTF6TU1QbXE0enB3QnIwY1prSzBxUzlKbzQtUXpFR19CSW9LNE1FMnlGVFN4OUdDMnd5REhETERnYVlFczd6Y2lpNEptNlphbm9uMm9IOTZRU2x3U2lyWjhnblptM2JZM1dUU2lZMnhvSXQ2WkhWY3VNaFgwTUVYQkdmYg?oc=5",
-   "time": "2026-12-11T17:43:18+00:00",
-   "score": 4,
-   "tags": [
-    "جنگ تجاری",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "8caa47c488"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "IAEA chief calls US war against Iran a mistake and waste of time - 24NewsHD",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHFaOWR3UzdVQk5LdWFKa21JVW5ySlM1WThjMzdDaUw3Q29Rc0U4UmpydVJHUm1xUlVURjFSNGRhNnJ4aFlhemsyb2Z2STFFQ0doRExHeUl3VWp1QVpVYVRVS0c2blRTbjJ2QTFxbUdubVFaeWFMWDFHVVRXVmZsYXlaZWJnYWVVbXg4?oc=5",
-   "time": "2026-12-11T17:39:37+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "2d5d589ded"
+   "id": "753a51550b"
   }
  ],
  "calendar": [
@@ -1679,13 +1661,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (83)",
+  "GoogleNews·banks": "ok (84)",
   "GoogleNews·geopolitics": "HTTP 429 (0)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
-  "GoogleNews·Hormuz": "HTTP 429 (0)",
+  "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (45)",
+  "GoogleNews·trade": "ok (47)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (1)",
