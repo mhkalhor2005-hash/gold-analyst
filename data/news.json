@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:30:17.589941+00:00",
+ "updated": "2026-12-12T20:39:36.870427+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -333,7 +333,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker struck by projectile in Strait of Hormuz close to Oman - UKMTO - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNOEJUemIyOUVMQUgwbTIxWmV0MEFMZDZkc2t4Y1FfbE55VDducF91VHJBY3E4bWJvZWZ4SDVNNjY0T290LUVSd2czMkFvVDBwZHc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nUHVsdVJmQ2Q4WFM1WE5yM05SMHNCSUpyUExBLUhtT2tLVXJYVGF0U2ZjZ0pHSmw5eEh2Y3JCYlVwanc5LXRGUEZ2eGdXWk8zaGxNWXo0RklSdDEwTklRY1RnSHpSRWc?oc=5",
    "time": "2026-12-12T00:30:35+00:00",
    "score": 6,
    "tags": [
@@ -441,6 +441,25 @@
    ],
    "id": "54aee65e50",
    "title_fa": "به دلیل کاهش حق بیمه خطر جنگ ایران، قیمت نفت 6 درصد سقوط کرد و به پایین‌ترین حد خود از اوت تا کنون رسید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Sink, Brent Hits 4-Month Low As US Moves To Halt Iran War - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGRaejFtWmpWUnRuTjU2cUlwaXBzaDA4cEljWFE2OVJRLVZXNi1zaVJvcXZCQ05oRWYySGduR1JaRFRfaXFKOWNSNjB2ZFZqend5YWVkTEdTUUczSHJHVmhQZlYwem42b1VBV1QzX0ROeHFzT0dobTJCcTBfclRjSVZaY1pkMkdfVF9pX1lvS2lrUzZhX1pmQi1n?oc=5",
+   "time": "2026-12-11T20:44:25+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5511d0fa78",
+   "title_fa": "قیمت نفت کاهش می‌یابد، برنت به پایین‌ترین حد در 4 ماه گذشته می‌رسد، زیرا ایالات متحده برای توقف جنگ ایران تلاش می‌کند"
   },
   {
    "src": "GoogleNews·trade",
@@ -1117,23 +1136,6 @@
    "title_fa": "نماینده دن مایزر به خبرنگار می گوید پس از تبادل نظر درباره جنگ ایران، \"بمیرید\"."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5",
-   "time": "2026-12-12T01:02:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "2cfcb39656",
-   "title_fa": "افزایش نرخ فدرال رزرو، دیجیتال کاربردی (NASDAQ: APLD) را تحت فشار قرار داد زیرا شرکت در تلاش برای تامین مالی 1.49 میلیارد دلاری از بدهی است."
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Eisenkot warns Israel’s enemies but sees no urgent need to strike Iran - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzOG9YZTM5aEhaN2d5ajVscDBsdHhlM1V0ckNhTDZDWE1ZUGJaM3JuLW9YY1hFNXliUV9PZU1OMEhUSkdPRnJXUDduZnZPVGJDSEE?oc=5",
@@ -1697,9 +1699,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (53)",
+  "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
