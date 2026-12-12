@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:47:52.944562+00:00",
+ "updated": "2026-12-12T07:57:44.014130+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -65,6 +65,21 @@
    ],
    "id": "172332316f",
    "title_fa": "در بحبوحه امیدها به کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین سطح از اوت رسیده است"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Sets $5 Million Capital Floor For State Banks Issuing Stablecoins Effective January 18, 2027 - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZWFMZFdvUlloVmhmRkZzMXFjZkpxYmhvLXV3VUV1QlAxZWxsTjRRMFRyUG0wTjhvVXN5SWlzUjJBOWNJbWRaMmlVdk91UE1JYWxOYjZwb1R5dkpMZWk2dmNPT05mQ0JnM3JRTWpYMXZFWDFoR3cwZmxlWDdUWTV6elFpNlIxWFY5OVJqTFlqSjNaYXNtelVtNDJ3NEl3YlNxRDRlRDh6R3lQVExpVjl3X2xtX2xtbFlqYV9wTHYyRzBORlZSaERTdk5lS2UzWXlW?oc=5",
+   "time": "2026-12-12T06:40:14+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "0497684ab8",
+   "title_fa": "FDIC کف سرمایه 5 میلیون دلاری را برای بانک های دولتی صادر کننده استیبل کوین تعیین می کند که از 18 ژانویه 2027 اجرایی می شود."
   },
   {
    "src": "GoogleNews·banks",
@@ -146,21 +161,6 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
-   "time": "2026-12-11T17:49:26+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "63310a66bd",
-   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -827,6 +827,25 @@
    "title_fa": "نیروی دریایی ایران می گوید نفتکش پس از اصابت مین دریایی در شرق هرمز آتش گرفت"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Sink, Brent Hits 4-Month Low As US Moves To Halt Iran War - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGRaejFtWmpWUnRuTjU2cUlwaXBzaDA4cEljWFE2OVJRLVZXNi1zaVJvcXZCQ05oRWYySGduR1JaRFRfaXFKOWNSNjB2ZFZqend5YWVkTEdTUUczSHJHVmhQZlYwem42b1VBV1QzX0ROeHFzT0dobTJCcTBfclRjSVZaY1pkMkdfVF9pX1lvS2lrUzZhX1pmQi1n?oc=5",
+   "time": "2026-12-11T20:44:25+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5511d0fa78",
+   "title_fa": "قیمت نفت کاهش می‌یابد، برنت به پایین‌ترین حد در 4 ماه گذشته می‌رسد، زیرا ایالات متحده برای توقف جنگ ایران تلاش می‌کند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports - The Maritime Executive",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1JGRHg1VEhiYUliNlpUV0pjN2JodFd0TVNLN2ZjNmYzZjRPTDNPWFlWYUp1enMwd05QRGM2YUFjMmlxbFMxeDlSRXg4QWlleGxzbG92ZkxQRDluUjZ5d0E3d3AzdFF6WW1SNG1idUxSWTBzUzZtMGE0ek1EZVRhZzBmeXJQYVBOLU9KZHlhMlBsandZeFdKMjVnbmZIVmhBSUM0dEhkaXBCVFBsTFE?oc=5",
@@ -958,21 +977,6 @@
    ],
    "id": "342811c86d",
    "title_fa": "با شرط سرمایه‌گذاران برای کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین حد در چهار ماه گذشته سقوط کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC Claims Two More Tankers Hit Mines in Strait of Hormuz - IranWire",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdV9iUUt0UEF1Vkt3dGdZaWpXcmpja2tzMmtzNktISFlOd3BqcVQtQ1ozOUFYdDRRQlZISnVQdTJZTjJPN1BBbVhVOHNLQ2FsS2cwUGpJVk5Fb0RiR2NRMGdlbnNhejR2TkdhVHREOFV1ajVrY2ZTLTNaWFhQZGxnUmN4VEFJWjVUc0FVSGlEUXJTbkU1WXpkb1N2cw?oc=5",
-   "time": "2026-12-11T14:51:47+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "f49826946c",
-   "title_fa": "سپاه پاسداران انقلاب اسلامی مدعی شد که دو نفتکش دیگر در تنگه هرمز با مین برخورد کرده اند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1659,7 +1663,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (82)",
+  "GoogleNews·banks": "ok (83)",
   "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1667,7 +1671,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (56)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
