@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:38:06.125056+00:00",
+ "updated": "2026-12-12T23:47:35.490981+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -62,6 +62,25 @@
    ],
    "id": "24aa8d5fac",
    "title_fa": "با افزایش نرخ بهره توسط فدرال رزرو، تاییدیه FDIC را برای بانک خود دریافت کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Begins Attacking Tankers Beyond the Strait of Hormuz - SFG Media",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVNhclpFMEFaUjI2QWJNWUdZbXpuZmlLbnZJeHpvMHhlejNpbjAxdDNUcHVLQXB4SU5ON3NDS05IZk9zMWpWUlQ3SFNpSmJITi02aThabWIzRXdPZTV5YjRwb1E3a2VxMzBZQWp5STBYU3ZJbTBkMV9xQm8zeXZRYy0zZHF6LVpz?oc=5",
+   "time": "2026-12-12T19:49:40+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "539150a688",
+   "title_fa": "ایران شروع به حمله به نفتکش ها در آن سوی تنگه هرمز کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -149,25 +168,6 @@
    ],
    "id": "3e678870bd",
    "title_fa": "ژاپن روابط نفتی خاورمیانه را در بحبوحه خطرات جنگ با ایران تعمیق می دهد | گلف تایمز"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Brent Plunges to $85, WTI to $77 After US Vote on Iran War - HDFC Sky",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVNJbzlLSTQ2SXZnbjkyY3ljb3BQZ3NMTXZyeVNhRXdOLVhELXNQVTRDd0tRU0pCWnptTG5VbTNUbERCWVFlVWpTeUJvemZ2TTl1WV9YbFBGaGJJM0E4bld3V3Y3elRPektHc3lQN2NkQU1tRnNGYkp3a0ppWHA0QlBKWkJNUWFPVzU2bU5HU3c5dmd1eUx0U1BrQXJFV1p3R1RXNjNDdmJaTWZUVWdyZ2hxcWswYWJSYkxqSjhuWmtOTkpXN3I4V2J5ODk5VEl5UldvTFhLUQ?oc=5",
-   "time": "2026-12-12T14:50:18+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "9fca94835b",
-   "title_fa": "پس از رای آمریکا به جنگ ایران، برنت به 85 دلار و WTI به 77 دلار سقوط کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -323,23 +323,23 @@
    "title_fa": "با کاهش خطر حمله یکجانبه ایران توسط دولت جدید اسرائیل، قیمت نفت کاهش یافت"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US-Iran Deal Signed: Strait of Hormuz to Reopen, Ceasefire Extended 60 Days - Maritime Gateway",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeU9KeDRTX043X3drSXJCZXFxU1FKeXRjNWI2ekh6RWZuRl93aW50SFJDTGpuZUZOTU9fZFhyWEVkZUNmdVg1ZmZCb0U0SWdjdjgwRUF3eVNSVVh3ZG9UN1pFN3ZEak9DQVc4SHg0bGFZa3JLTllPaThYS3EtZWdhanQ4dkR4d04waDJQY1oyaGFUaTE2ZVYzSE0wcU9Xc01HWl9hQWNhR3MxUUJtTEdZ?oc=5",
-   "time": "2026-12-12T04:04:38+00:00",
+   "src": "GoogleNews·oil",
+   "title": "Crude oil prices dip 6%, hit lowest levels since August on hopes of de-escalation. Where are prices headed - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNVHk1OTh0WVhxbFQyeWEwSmRuc2x6Qk1zSGwycFNrZFpZTmhnLVRMQm5wZW9uM0JOcEY0TXpTbGVaSEE5NzhDVmhtdXhDOUswbTg1ZGFqX3dLbEl2Tk5aRjAyS1Y2eVRvRGxDQVNVRlFzeWZ6Y1EtYnE1RGtyNTg2VTB0bG9RcmhvZU9BVFRjR2duZmN2dXBTQzB6VVZVd29QUnBGX2w2X2lDSndVQmJKelRMQ0Q1aDl2LW1uMlB4dkVUcDNwbFBKTll1NmctSVBNNkdKdzV1QlVUNEpEZUxwZ2NaVTdUdlcxLXBwcUV4bkx0Tl9SSko1Ym04MWxQVWhDQTdiUGVPOGRFNS1Ua3dfbngzSDBnc2Z6R3pqY9IBogJBVV95cUxNZTViUFZOeGt5MmRud1ZXS3N3NVZtdHhxTTlScUJFeHhLd3BfVy1JZFlmTGNid0drV0JkXzhaR2k0Zlp1UTVuNThyS3J5VWp1Q05BanVqQ25mcFp2ZjdNRjFKV2lYNlU0VjFMdzRsTVNPUy1BVzZDZ1QwbElFZWF4Wl9LdHlsTXYxR2VtREFyTGcwREZCTTN2cUp4QVY1RDFrcFlnZUp5RFlYdklWbnBHUlZ2Y1h0dmJpdUoyOVl6QWg1VjJHYlUwTU9qNWJSVUhCZDlYTGhDMGlzeUZxSDY2cDE1V2xKazFHSG1rTlRLNkJIaG83NTBXTlRHSjYtUnVXNW1SdG9mSFQ1eEJZVm5ZMkVQNmhuRDZMNUV0ZzRsT0FCQQ?oc=5",
+   "time": "2026-12-12T04:42:23+00:00",
    "score": 6,
    "tags": [
+    "ژئوپلیتیک",
     "کاهش تنش",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
+    "نفت"
    ],
    "dirs": [
+    "+",
     "-",
-    "-",
-    "-"
+    "?"
    ],
-   "id": "932bf71403",
-   "title_fa": "توافق ایران و آمریکا امضا شد: تنگه هرمز باز می شود و آتش بس 60 روزه تمدید شد"
+   "id": "a522a105d5",
+   "title_fa": "قیمت نفت خام 6 درصد کاهش یافت و به دلیل کاهش تنش به پایین ترین سطح از اوت رسید. قیمت ها به کجا می روند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -378,21 +378,21 @@
    "title_fa": "شی جین پینگ سفر G20 را با تمدید توقف تعرفه ها توسط ترامپ تایید کرد. کارشناس: 9000 داروی ایالات متحده وابسته به چین"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Tanker struck by projectile in Strait of Hormuz close to Oman - UKMTO - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nUHVsdVJmQ2Q4WFM1WE5yM05SMHNCSUpyUExBLUhtT2tLVXJYVGF0U2ZjZ0pHSmw5eEh2Y3JCYlVwanc5LXRGUEZ2eGdXWk8zaGxNWXo0RklSdDEwTklRY1RnSHpSRWc?oc=5",
-   "time": "2026-12-12T00:30:35+00:00",
+   "src": "GoogleNews·US data",
+   "title": "Fed Raises Interest Rates as Inflation Persists. Wall Street Tumbles and the US Dollar Strengthens - ActionForex",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOWFhZVRKSFY0TDJSS2laMHMzazdnNUljV0tSZm9ibzItcExqUjhWbUxzMXNUYW9sS0dTU3FzdGVvUzRkeHpzTnJHVm5TMTV3T180ejV0WHd5SndmTVoxZHJwSDlfdC1ZNHZlclBmNXdnYTloSDBkM1JOc3E4WGhuSkU5dVRLRnZyZmJNejlueVg3OC03S3RIVXBsS3E2b0xRSUN4ZzAyQTFKZzM5MnFCXzBUai12a01hOWtzeDN5UF9ZX3FfOW5oWWFqdC14YWRkMHJXeTAtbHJrZ05yVkRpRDZpQTFySjRxZ29kdGhnOWpuSnJTT21kU28xRQ?oc=5",
+   "time": "2026-12-12T00:49:18+00:00",
    "score": 6,
    "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
    ],
    "dirs": [
-    "+",
-    "+"
+    "?",
+    "-"
    ],
-   "id": "66acd5d1f6",
-   "title_fa": "نفتکش در تنگه هرمز در نزدیکی عمان مورد اصابت گلوله قرار گرفت - UKMTO"
+   "id": "fbdf860e75",
+   "title_fa": "فدرال رزرو با تداوم تورم نرخ بهره را افزایش داد. وال استریت سقوط کرد و دلار آمریکا تقویت شد"
   },
   {
    "src": "GoogleNews·trade",
@@ -452,25 +452,6 @@
    "title_fa": "پیام Hawkish فدرال رزرو باعث افزایش دلار و فروش بازار شد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Hawkish Stance Triggers Dollar Rally and Market Sell-Off - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1aGVPLTZ1ZkEtT1NaUndfZHNWaUZ3S3hjbEVnaUNmR2tWdEpHdnNtRmE4RGxTSDNleVVFZEp4VlpKdV91OFd1LUJ5eUNuMGplUXFjYWFHcDhORVdIRldGOFFrUjlOUEhXS09kZA?oc=5",
-   "time": "2026-12-12T04:09:07+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دلار جهانی",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "+"
-   ],
-   "id": "b9bdcea44b",
-   "title_fa": "موضع هاوکیش فدرال باعث افزایش دلار و فروش بازار می شود"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Patel Bought Chip Fund the Day Trump Announced a Tariff Pause - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDJRMjBKenhRZURzcm8ycFpjaVVJa1hjaENMSUtkck1UaEtRbnAzX1puU3gtRHp5dElIZUlmWDJ6RVl1dzdWLTNYSjVNeEg3WVBOOUNGMi1XbzMxU2Q1eG9GSm5KSnFNZThNajVZVm1lWG9tdXZrNXJ0Z0VaZ2Z4eVFVVmoxM2lTMFIwZnozUFFfV2lLdkFDcWJrWS1FRGlQSnJZTWpn?oc=5",
@@ -488,6 +469,25 @@
    ],
    "id": "2a337c37bb",
    "title_fa": "پاتل صندوق چیپ را در روزی که ترامپ توقف تعرفه ها را اعلام کرد خریداری کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "France’s UN Ambassador Says Iran Has No Right To Control Hormuz, Backs Efforts For Just Peace In Ukraine - Eurasia Review",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWVFXMTVpTXZPZnVXOTQxY3hMdUJQOGlpWWJGY0FaSmJDQXlfRnVWWWJHZHdjQnpLNW95LVVyRERyVWR1ZWM1Y1RfSXdXd1lya2JoWGh3QWFnT3NYVWxVejJXU2xLRnVGZHZNNTRIbGFNMi1FLThDUGRPUVJJRlpTUmM5dEd1WGk0WnRSVnc4UGg0RUR2VUZydVF1cFkwT28yZjFzbF9jTDJlUnp6bG1tODdUWlJVM2lFWDJzSm0yaElNTXVMMVdxdkZ3cTVSX1JrUXoxNGNfQ2Nldw?oc=5",
+   "time": "2026-12-12T02:12:28+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "روسیه/اوکراین"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "b01fb4f87c",
+   "title_fa": "سفیر فرانسه در سازمان ملل: ایران حق کنترل هرمز را ندارد و از تلاش‌ها برای صلح عادلانه در اوکراین حمایت می‌کند."
   },
   {
    "src": "GoogleNews·Fed",
@@ -543,6 +543,25 @@
    ],
    "id": "dfb470f58b",
    "title_fa": "ساعت هسته ای ایران قابل اندازه گیری است. ساعت شیمیایی آن چطور؟"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Head of nuclear watchdog calls war with Iran a 'waste of time' - https://dailyasianage.com/",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0lhektNRFVma1c1OVhpMDlJNUphNzNROUdyNHdlRUZDTU5mb05Oc2dQb1BmUHFXRkZfaXlXRWF0X0drV1dscUo1Y0NiSTU2R2hmZjhvZEVYZlZqQnI4a05WcHdYNnNsRjFqV1g5Z2hObndxUzc2UTNCbW1tUjdOMlN2TUVOMUhXSWFvem1TWnp5NGVMbTVNSkNucGc2SUk?oc=5",
+   "time": "2026-12-12T23:31:06+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "9f39547ce6",
+   "title_fa": "رئیس سازمان نظارت بر هسته ای جنگ با ایران را اتلاف وقت خواند"
   },
   {
    "src": "GoogleNews·oil",
@@ -683,23 +702,6 @@
    "title_fa": "وقتی نفت به زیر صفر رسید وارن بافت اولین بار شورون را خرید - در اینجا ارزش سرمایه گذاری 5000 دلاری را دارد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "AI Debt Bonds Face Pressure After Federal Reserve Rate Hike - Peradaban.id",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TR2JzdlF5a05iYWo1N0ZKMzQ0bXctUlVlTFBuV3UyckpuSk5jNjFmTTMtT0MzbFg3RVJqSTVmX3lTMEVmemhmdl9XWFVHcDliQzBTMEc5OTFOQlBodzZfQQ?oc=5",
-   "time": "2026-12-12T19:36:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "72b6ac9fd1",
-   "title_fa": "اوراق بدهی هوش مصنوعی پس از افزایش نرخ فدرال رزرو با فشار مواجه شد"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Why Iran’s Regime Is Openly Admitting to Cyberattacks and Nuclear Weapons Ambitions - National Council of Resistance of Iran - NCRI",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdEZSQ0k2Um9GcTNvcEFQZ2VnOUZZekE0aThoWTNtYzF1NWdHSkRUcllsTWpwcFpZeFJaWGdiSWlnaWhnVDVFRkV5Q1pLdXJLMF96VF9nVDdYa3BkZGw1RU03Qm9IeC1kMU90SnFTbWR2TFhCQzhDZTZOTG5nelBPYXpwWFJmRmdrV3RYWUlMZFBEeG5TTU5ZYUxEZGcxQ3JBYjNhOHROTG9oNU92S3RJeWZ6X2RlbGtUc2Rvb3c0YTBvZw?oc=5",
@@ -732,44 +734,6 @@
    ],
    "id": "b78a79c5cb",
    "title_fa": "تهران: آژانس نباید از نتایج تجاوزات آمریکا و اسرائیل تمجید کند · اخبار خاور نزدیک"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Head of nuclear watchdog calls war with Iran a 'waste of time' - https://dailyasianage.com/",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0lhektNRFVma1c1OVhpMDlJNUphNzNROUdyNHdlRUZDTU5mb05Oc2dQb1BmUHFXRkZfaXlXRWF0X0drV1dscUo1Y0NiSTU2R2hmZjhvZEVYZlZqQnI4a05WcHdYNnNsRjFqV1g5Z2hObndxUzc2UTNCbW1tUjdOMlN2TUVOMUhXSWFvem1TWnp5NGVMbTVNSkNucGc2SUk?oc=5",
-   "time": "2026-12-12T18:27:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "9f39547ce6",
-   "title_fa": "رئیس سازمان نظارت بر هسته ای جنگ با ایران را اتلاف وقت خواند"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Dollar gains as hawkish Fed and core inflation unsettle equities, driving safe-haven Treasury demand - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMk5NMmo2V1VObFBJUC16c3lCcDFqems2elJpRGRaS0k1QjZqZFhUOWN0THlGaGpNZUR1RDg1U01ENk1STDdsT2pSSTZhV2ZNLThCV1RsNEJyRlNCSHBLRFNHRWhoNjFqOVlDbUdFenNTaWg2bDZ2RlhTWGo5LVp3c0pKQzlrZE05M3lVUlAzLUpWWGpycFJ5SGd4dEVEc1gwb21kM0pQMWNlSHg3TUUtY3dBQmk3UmdORjI2bjBCQkxiR2hKS2g5MjdaOUR4WW1hMkFXSmoxanU4MDJ2cXc?oc=5",
-   "time": "2026-12-12T18:15:07+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دلار جهانی",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "904671e141",
-   "title_fa": "افزایش دلار در حالی که فدرال رزرو و تورم اصلی بازارهای سهام را به هم ریخته و تقاضای امن خزانه داری را افزایش می دهد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1245,7 +1209,8 @@
     "+",
     "+"
    ],
-   "id": "23be4c8edf"
+   "id": "23be4c8edf",
+   "title_fa": "در حالی که دموکرات ها برای کنترل کنگره آماده می شوند، مجلس نمایندگان آمریکا چهارمین قطعنامه پایان جنگ ایران را تصویب کرد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1261,7 +1226,8 @@
     "+",
     "+"
    ],
-   "id": "5df423f990"
+   "id": "5df423f990",
+   "title_fa": "اسکاراموچی از هزینه 600 میلیارد دلاری جنگ ایران به عنوان معامله احتمالی کالشی یاد می کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1294,22 +1260,6 @@
     "+"
    ],
    "id": "2bcfe60bcb"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "US drone tariffs, Pentagon task force signal major defense shift - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0pEb0k0aUJFTTFjM19VbmlEYzZESDJfbElEdDNHWjh5V2gyN0hQNzlyQ2xmN01aVC1Kc19LUGhCZ1FETEg1VWdxVWJ2d3VuTkpoVVY2bnBBbEEzTXhMZHVIMzVaZnhkRWhKX0h0djRkbkV6TXB6cGlkdlVfY1Y0YUZ6M094RTNfRDMtbjZUaHViY0hKbDZpTmtVQmJVY0UxYk94V2xnT1hRUmtCWHZVV1l5SUpjSkNSWTE4dnR0MTE?oc=5",
-   "time": "2026-12-12T01:59:57+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b2bc820905"
   },
   {
    "src": "GoogleNews·gold",
@@ -1392,6 +1342,56 @@
     "?"
    ],
    "id": "2cfcb39656"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot warns Israel’s enemies but sees no urgent need to strike Iran - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzOG9YZTM5aEhaN2d5ajVscDBsdHhlM1V0ckNhTDZDWE1ZUGJaM3JuLW9YY1hFNXliUV9PZU1OMEhUSkdPRnJXUDduZnZPVGJDSEE?oc=5",
+   "time": "2026-12-12T00:55:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "9adfc700d3"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "US: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVhtYmdoQzJMZkZBRzRtZHlBd19TZTZxT3hqYVdxNktzMVgtV0ZjTHF5eTZVaTJDUTFXRnItcE5BT0RxVnVaajJJcUJxeGJqZXpNaHNwc3RUUGV1bTZkOWdNQVZOMjlZNmlrY3Qzd2QwYk5xM1VuaDQyTVpvMjNQaTRoZWs5LTF3NkdlNkRIMmFFMS1OQi03SmdaQ3NOa2lSU2NxNllqWTc5WmFzNFE?oc=5",
+   "time": "2026-12-12T00:13:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "91d70ad9bd"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran urges IAEA chief to condemn nuclear site attacks, hold perpetrators accountable - PressTV",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDA5N09sTmMwcTJERlNZT3UzSVo0R0tMdWttU0pEaEtIX0otSUl3a2hNcjV2aDMzN1V1eXpZemQ2RHVBVEV0VzBhTE5mSmF5T0dQZVdSV0tvd3JxRS01RjUtaWhzVVJEcDlZY1FyWjZyZ1VlQ2JzbzYzbHN2QjJlRWo5OXVPN01KMUhnUS1wQmc1b2hFdnpTTnlzZWtadzFpWUNDX05JczVhc1RfWklVUV9ZVnRuYWMyUklTcWVrUnhOaERIcU5TcEtsOU5rbjA?oc=5",
+   "time": "2026-12-11T23:59:27+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "0621d3b240"
   }
  ],
  "calendar": [
@@ -1680,14 +1680,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (51)",
+  "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
