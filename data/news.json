@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T14:13:40.421620+00:00",
+ "updated": "2026-12-12T14:23:18.133010+00:00",
  "items": [
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·geopolitics",
    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
    "time": "2026-12-11T17:42:00+00:00",
@@ -152,6 +152,21 @@
   },
   {
    "src": "GoogleNews·banks",
+   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
+   "time": "2026-12-11T17:49:26+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "63310a66bd",
+   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
+  },
+  {
+   "src": "GoogleNews·banks",
    "title": "FDIC cuts budget and staff, finalizes stablecoin rule - Banking Dive",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnBlZjhyaDBIMTdzeUtTa2Q2NDF0cnBXUzlSTnBNdWRuSUdaSktrSlpNeDBUUVphRF84dEVadHhrYUh2VzlndUtoeGoxY0xEWnVodFV2NW8zY3VWS2dLNmV0TGh3Tm5JU2hhOGxZR2VoSmItZ0JaRTZkOGhpNnU2dmJPcEQzQVJaSV8zaGVJV0FqeXdhN1lpUVVVOWlJOWJVWWhPTy1PQmZGQk0zd3VscHltMWdFRDA?oc=5",
    "time": "2026-12-11T17:33:39+00:00",
@@ -290,21 +305,6 @@
    ],
    "id": "1703d05a41",
    "title_fa": "FDIC قوانین استیبل کوین بانک قانون GENIUS را نهایی می کند، از 18 ژانویه 2027 لازم الاجرا می شود."
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC consolidates bank supervision and resolution in two divisions - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaEJmM0ZxdENyTXBUZnVKV2d1dW9WYnkzS05Jd3kzWkp5RzRVXzJ4QWNzdjZiMnpFOHJDNDZmcVdaTkU1a1lHbzcxaW1KWGFKUWxfWVJiR2VsMTlwODNCU3JRRUlVa0drbHgzZjlKdFZ4NGVySWQ4U2MtUHNxelNqNWJCblFZYk1OV1F2LWF1NV8?oc=5",
-   "time": "2026-12-11T14:18:45+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "fa63958f9a",
-   "title_fa": "FDIC نظارت و حل و فصل بانک را در دو بخش ادغام می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -617,7 +617,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker struck by projectile in Strait of Hormuz close to Oman - UKMTO - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNOEJUemIyOUVMQUgwbTIxWmV0MEFMZDZkc2t4Y1FfbE55VDducF91VHJBY3E4bWJvZWZ4SDVNNjY0T290LUVSd2czMkFvVDBwZHc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nUHVsdVJmQ2Q4WFM1WE5yM05SMHNCSUpyUExBLUhtT2tLVXJYVGF0U2ZjZ0pHSmw5eEh2Y3JCYlVwanc5LXRGUEZ2eGdXWk8zaGxNWXo0RklSdDEwTklRY1RnSHpSRWc?oc=5",
    "time": "2026-12-12T00:30:35+00:00",
    "score": 6,
    "tags": [
@@ -706,6 +706,25 @@
    ],
    "id": "fb59e26bc9",
    "title_fa": "نفت به رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و خروج نتانیاهو سقوط کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+   "time": "2026-12-11T21:56:29+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "پروندهٔ هسته‌ای",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b96f5bc8e7",
+   "title_fa": "نفت پس از حمله پهپادها به نیروگاه هسته‌ای امارات به بالاترین حد دو هفته‌ای رسید"
   },
   {
    "src": "Investing·commodities",
@@ -856,25 +875,6 @@
    "title_fa": "ایران می گوید پهپاد زیر آبی آمریکا را در تنگه هرمز توقیف کرده است"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says it seized US underwater drone in Strait of Hormuz - US Muslims",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVElDVHVZMVdYS1ZxYnFidjRBbHBHTllERDUwV1RoRW05WUxGeWxobTEweDdUTmtfcDM3MnBpMVBudjZzb0w4MFhaRi1kNUFmVEVZMGV5cHVmaWRYVkdSdHB5eGhSUlgzeHgzZlVLMk9Zd296dzB6NGFtbXJmWUJ0c2M2a3NSYU9kWExDZlMtWW8teFJsYVFSRXV4Ujd3VWFQVGxWYTl5N3lnNGdKUXfSAa4BQVVfeXFMTVRJQ1R1WTFXWEtWcWJxYnY0QWxwR05ZREQ1MFdUaEVtOVlMRnlsaG0xMHg3VE5rX3AzNzJwaTFQbnY2c29MODBYWkYtZDVBZlRFWTBleXB1ZmlkWFZHUnRweXhoUlJYM3h4M2ZVSzJPWXdvencwejRhbW1yZllCdHNjNmtzUmFPZFhMQ2ZTLVlvLXhSbGFRUkV1eFI3d1VhUFRsVmE5eTd5ZzRnSlF3?oc=5",
-   "time": "2026-12-11T16:59:14+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "cafe472219",
-   "title_fa": "ایران می گوید پهپاد زیر آبی آمریکا را در تنگه هرمز توقیف کرده است"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5",
@@ -930,25 +930,6 @@
    ],
    "id": "b01fb4f87c",
    "title_fa": "سفیر فرانسه در سازمان ملل: ایران حق کنترل هرمز را ندارد و از تلاش‌ها برای صلح عادلانه در اوکراین حمایت می‌کند."
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump's Rate-Cut Email Deleted Unread by Fed Governor as Hawkish Dot Plot Backs Only 25-Basis-Point Hike - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCMmNLdXE1bkVYUDBXZTdlam9VSHVIcTZDc3lUWVRUUFBXdDZydkNPWHJHMF9pWVZqT0hMejVtS0l3LUdnSUY2V2trd2hNLWJSUkdiRHBaNzhtUVlsNVlOR3B0TWVNLWs4YlhuT1dQSnFaTWVZREE?oc=5",
-   "time": "2026-12-11T23:55:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "925230fa65",
-   "title_fa": "ایمیل کاهش نرخ ترامپ توسط رئیس فدرال رزرو خوانده نشده حذف شد زیرا توطئه Hawkish Dot تنها از افزایش 25 امتیازی حمایت می کند"
   },
   {
    "src": "GoogleNews·trade",
@@ -1025,25 +1006,6 @@
    ],
    "id": "b68bf87fde",
    "title_fa": "جنگ تجاری ترامپ به کانادا آسیب می‌زند، اما برنامه خصوصی‌سازی کارنی در حال چرخش است."
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "IAEA Chief Grossi: Iran War Was a Waste of Time - Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLWtlQzNCMmh3THNfcno0eEY1eExMc1JkdEp4RWg3SndkQlRvbFFOMDQtUks1SWVfOXlOWUNadm1vVWFEdFlhLXJ6bjREdTRuSG1KMi1FV080dGR3Y3V6VzhUVnl4aTJ6VjdPeEF1bTFMazJJc0tmanBKeEhrdF9FSm8xcmhLR181el8xS2RzZzJtSVplazFsclhZd09aLWVmT25B?oc=5",
-   "time": "2026-12-12T13:41:22+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "de4e6f9350",
-   "title_fa": "گروسی، رئیس آژانس بین‌المللی انرژی اتمی: جنگ ایران اتلاف وقت بود"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1235,7 +1197,8 @@
     "+",
     "+"
    ],
-   "id": "ec0534400a"
+   "id": "ec0534400a",
+   "title_fa": "قانونگذار می گوید ایران در حال حاضر روی یک سلاح هسته ای کار می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1251,7 +1214,8 @@
     "-",
     "+"
    ],
-   "id": "87e13beb22"
+   "id": "87e13beb22",
+   "title_fa": "وال استریت پس از کاهش قیمت نفت و تثبیت سهام هوش مصنوعی، حداقل در حال حاضر، فروش جهانی را متوقف می کند"
   },
   {
    "src": "GoogleNews·US data",
@@ -1268,6 +1232,22 @@
     "?"
    ],
    "id": "b6a148ed15"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "US House Passes 4th Resolution to End Iran War as Democrats Prepare to Take Control of Congress - Vision Times",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm5yejdHemNsNUdOam9ha0pHWVd1X1RUR0NpS3doSkJQcENodVNRby1pWV9PUFA5UHNqNGp3WUVQTW8zdWp6QzRRR2pMaVJyblh5UzlMR1hkOUpjSzFXMDdIQjJSdzVyeUt6TG9zUll5ZTBpeDI5NVZheFVRbGc4bjZ0TnljNG1HYm1VLTc3YUZnSVJYazExYjV5U1dEeHB0LWlhN3cyWG9sVnJzU05rdXM2OFM3eFNvUkJNTV91LVJndEdvdXByRS1fLTZhVkZqMWh2MS1B?oc=5",
+   "time": "2026-12-12T04:08:32+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "23be4c8edf"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1350,6 +1330,22 @@
     "?"
    ],
    "id": "5544ce8c70"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5",
+   "time": "2026-12-12T01:02:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "2cfcb39656"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1669,15 +1665,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (86)",
-  "GoogleNews·geopolitics": "HTTP 429 (0)",
+  "GoogleNews·banks": "ok (85)",
+  "GoogleNews·geopolitics": "ok (50)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (37)",
+  "GoogleNews·trade": "ok (42)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (40)",
+  "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
