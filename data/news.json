@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:11:40.454681+00:00",
+ "updated": "2026-12-12T20:20:56.171073+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -136,25 +136,6 @@
    ],
    "id": "8d5ba04849",
    "title_fa": "هفته بررسی: افزایش نرخ بهره بانک مرکزی، شکست مذاکرات تسلا و اسپیس ایکس، جلوگیری از تعطیلی"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Plunge To Lowest Since August As Netanyahu Ouster And House Iran War Vote Drain Risk Premium - International Business Times Australia",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVVyR2ZKaC1iTG80R1gzTVFWLU9YZUNEaHRQLUZzYUdqdnNTSzUySWhyc3N3R0p6dlBwaE1XZXRHSEFOa2xoUDhWWGxoSVBORmNKT1piRUd1clBqV2xSSzhkajNoel9TMERXZ2ZHd0g2TzV5VXFCZ3d4aDU4WGFZdkV3?oc=5",
-   "time": "2026-12-12T15:05:23+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "96322f1d8a",
-   "title_fa": "با برکناری نتانیاهو و رای دادن به جنگ در ایران و کاهش ریسک خطر، قیمت نفت به پایین‌ترین سطح از اوت رسیده است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -314,7 +295,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker struck by projectile in Strait of Hormuz close to Oman - UKMTO - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nUHVsdVJmQ2Q4WFM1WE5yM05SMHNCSUpyUExBLUhtT2tLVXJYVGF0U2ZjZ0pHSmw5eEh2Y3JCYlVwanc5LXRGUEZ2eGdXWk8zaGxNWXo0RklSdDEwTklRY1RnSHpSRWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNOEJUemIyOUVMQUgwbTIxWmV0MEFMZDZkc2t4Y1FfbE55VDducF91VHJBY3E4bWJvZWZ4SDVNNjY0T290LUVSd2czMkFvVDBwZHc?oc=5",
    "time": "2026-12-12T00:30:35+00:00",
    "score": 6,
    "tags": [
@@ -1253,7 +1234,8 @@
     "+",
     "?"
    ],
-   "id": "1ac8356781"
+   "id": "1ac8356781",
+   "title_fa": "پایان هفته: سقوط قیمت نفت به امید صلح در ایران - WTI و برنت بیش از 7 درصد در هفته ضرر کردند"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1404,6 +1386,22 @@
     "+"
    ],
    "id": "d8b1187e86"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEZReXh0Q19jZ3FuZVFQRE9UVEJTODJxYjdKeHBvd3lGb2lLamkzWjljakRDSHNwMnY5NG51LXhHRlpxa1c4OWtwTDEtdmd1Q0psa01yTjRTZDdEMXdrWThVdC1zZ0wxakF6ZlpUTHdXajA3M0QycHo1ZEl2RXF3cm9OZWFQcGFlaURvY1VDR2RHeDcxLWhoZm5LV0VrR3JiN2Nsd0JyVWdPblpqUkg2UjBRNjhmN3U2TThYTEZUdldGa1R1?oc=5",
+   "time": "2026-12-11T20:27:43+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "212cd7790c"
   }
  ],
  "calendar": [
@@ -1691,15 +1689,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (64)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·banks": "ok (63)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (51)",
+  "GoogleNews·trade": "ok (52)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
