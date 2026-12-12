@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:19:58.044985+00:00",
+ "updated": "2026-12-12T07:29:19.112776+00:00",
  "items": [
   {
    "src": "GoogleNews·gold desks",
@@ -65,21 +65,6 @@
    ],
    "id": "172332316f",
    "title_fa": "در بحبوحه امیدها به کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین سطح از اوت رسیده است"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Sets $5 Million Capital Floor For State Banks Issuing Stablecoins Effective January 18, 2027 - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZWFMZFdvUlloVmhmRkZzMXFjZkpxYmhvLXV3VUV1QlAxZWxsTjRRMFRyUG0wTjhvVXN5SWlzUjJBOWNJbWRaMmlVdk91UE1JYWxOYjZwb1R5dkpMZWk2dmNPT05mQ0JnM3JRTWpYMXZFWDFoR3cwZmxlWDdUWTV6elFpNlIxWFY5OVJqTFlqSjNaYXNtelVtNDJ3NEl3YlNxRDRlRDh6R3lQVExpVjl3X2xtX2xtbFlqYV9wTHYyRzBORlZSaERTdk5lS2UzWXlW?oc=5",
-   "time": "2026-12-12T06:40:14+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "0497684ab8",
-   "title_fa": "FDIC کف سرمایه 5 میلیون دلاری را برای بانک های دولتی صادر کننده استیبل کوین تعیین می کند که از 18 ژانویه 2027 اجرایی می شود."
   },
   {
    "src": "GoogleNews·banks",
@@ -161,6 +146,21 @@
    ],
    "id": "a0199fe1b9",
    "title_fa": "Affirm تأیید FDIC را برای بانک دریافت می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Truist reiterates Affirm stock Buy on FDIC bank charter approval - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNIUmFHVGtVLUJKV1k5Tk9oekJIanNlSldnbTNvdVdQbmlrU3BTMnFsb3FtQXBmcnU0YzJpLTJIRVk0N0otRGJvN1duNnVoLVJENjBxc09NaGFQbW0tUDRpelZGX3dONjB1TWNkR2pJWmY2dTV3QUVmOW82UXV0YklzWjhubWZFUFoxMGoycXdpeGNlSXR2NDJMNzRjcEJSUVNXbS1jeWY0Zmw1b3JfSlJac3VvZW9mdlhOMFUyMDNrdw?oc=5",
+   "time": "2026-12-11T17:49:26+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "63310a66bd",
+   "title_fa": "Truist مجدداً تأیید می کند که سهام را با تأیید منشور بانک FDIC خریداری کنید"
   },
   {
    "src": "GoogleNews·banks",
@@ -1661,7 +1661,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (82)",
+  "GoogleNews·banks": "ok (81)",
   "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
