@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:39:23.319658+00:00",
+ "updated": "2026-12-13T07:48:38.118970+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -59,6 +59,21 @@
    ],
    "id": "f8ea942689",
    "title_fa": "FDIC فقط Affirm Bank را تایید کرد. یک رشد دهنده 35 درصد با درآمد 11.5 برابری معامله می کند."
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Sets $5 Million Capital Floor For State Banks Issuing Stablecoins - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXJwWGk3SXRGUGs1S0NhaXh3OUt3dTBKay1BS2RNN3M2aFI1SE13dmFFbVU0RElQVnI5d1pCbzJQZ25idm5WTGVnSXdmXzN0R3B1WkZfS0RjMzM1LVdXODc1cVFJa194QWFlLWd3VWVLM3BYdFZmdkFqRWFSQWVhRGtNN3hVcERYbEJWT2Nnb3Y3RGxERlV1bXQ3LWliMFlPV2Z5ZEwzQkJqa2hzSVE?oc=5",
+   "time": "2026-12-12T12:03:39+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "0497684ab8",
+   "title_fa": "FDIC کف سرمایه 5 میلیون دلاری را برای بانک های دولتی صادرکننده استیبل کوین تعیین می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -208,38 +223,23 @@
    "title_fa": "فدرال رزرو آمریکا نرخ بهره را 0.25 درصد افزایش داد"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Begins Attacking Tankers Beyond the Strait of Hormuz - SFG Media",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVNhclpFMEFaUjI2QWJNWUdZbXpuZmlLbnZJeHpvMHhlejNpbjAxdDNUcHVLQXB4SU5ON3NDS05IZk9zMWpWUlQ3SFNpSmJITi02aThabWIzRXdPZTV5YjRwb1E3a2VxMzBZQWp5STBYU3ZJbTBkMV9xQm8zeXZRYy0zZHF6LVpz?oc=5",
-   "time": "2026-12-12T19:49:40+00:00",
+   "src": "GoogleNews·Fed",
+   "title": "AI Debt Selloff Deepens After Federal Reserve Rate Hike - bsinews.id",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMDhTbS1xUG82ajg1VWZvc0pyMG9DMVJMRHhkZE5hQVhrOUw2d0dOM2EtQV9zSllZc1g5Ym9CNEtSSUlJX0c1dFowR2FIRHg0WE02YTN1YTRDT1MycFducQ?oc=5",
+   "time": "2026-12-12T19:36:00+00:00",
    "score": 6,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "ریسک بحران"
    ],
    "dirs": [
-    "+",
-    "+",
+    "-",
+    "?",
     "+"
    ],
-   "id": "539150a688",
-   "title_fa": "ایران شروع به حمله به نفتکش ها در آن سوی تنگه هرمز کرد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rate’s impact on North Texas housing market - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRk9SdXRlN0xvVUpBNF9jdXpkRWl5VmlKTUZ3TTFuM254UThsYXRvYS01UEVxR2haa2gySkozMVAzSnBENEcxUEpyakRodlRBVFp6WEVtR0JOQ3MxcnlIVjJsdE5iMm91TVBfTW9FeG42WXdhQ0ZjcWg5SUxWN0RSNFNXX0xzak9PdkFqWWRHZ1BuZjFYWjk2UWZFTDZrVmg0Z2VxQnFRUElVNkNKTDQ3VEN1Zk9fUzFtNzUtQzdYekRDMWNWUXc?oc=5",
-   "time": "2026-12-12T19:01:02+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "784cd651bf",
-   "title_fa": "فدرال رزرو تاثیر نرخ بهره بر بازار مسکن تگزاس شمالی را افزایش داد"
+   "id": "bdd1308191",
+   "title_fa": "Selloff بدهی هوش مصنوعی پس از افزایش نرخ فدرال رزرو عمیق تر می شود"
   },
   {
    "src": "GoogleNews·Fed",
@@ -289,25 +289,6 @@
    ],
    "id": "3e678870bd",
    "title_fa": "ژاپن روابط نفتی خاورمیانه را در بحبوحه خطرات جنگ با ایران تعمیق می دهد | گلف تایمز"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Brent Plunges to $85, WTI to $77 After US Vote on Iran War - HDFC Sky",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVNJbzlLSTQ2SXZnbjkyY3ljb3BQZ3NMTXZyeVNhRXdOLVhELXNQVTRDd0tRU0pCWnptTG5VbTNUbERCWVFlVWpTeUJvemZ2TTl1WV9YbFBGaGJJM0E4bld3V3Y3elRPektHc3lQN2NkQU1tRnNGYkp3a0ppWHA0QlBKWkJNUWFPVzU2bU5HU3c5dmd1eUx0U1BrQXJFV1p3R1RXNjNDdmJaTWZUVWdyZ2hxcWswYWJSYkxqSjhuWmtOTkpXN3I4V2J5ODk5VEl5UldvTFhLUQ?oc=5",
-   "time": "2026-12-12T14:50:18+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "9fca94835b",
-   "title_fa": "پس از رای آمریکا به جنگ ایران، برنت به 85 دلار و WTI به 77 دلار سقوط کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -391,6 +372,23 @@
    "title_fa": "دو نفتکش با مین های دریایی در تنگه هرمز برخورد کردند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran’s Revolutionary Guards say supertanker hit mine in Strait of Hormuz - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5teE9xOF9mNHZwOHFfSHczYV9uM1V2OVB1bkpGalRnMVJURWNGNURsNUZ5TVpvbmJPd2FYQ2I2eUlxaWsxWHBZTjU4MHktTkc4U0E?oc=5",
+   "time": "2026-12-12T10:50:18+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f4007c46ab",
+   "title_fa": "سپاه پاسداران ایران می گوید یک ابر نفتکش با مین در تنگه هرمز برخورد کرد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Falls after US House Vote to Curb Iran War, Netanyahu Ouster - ASHARQ AL-AWSAT English",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRzVmlKSFo5akxRUHFPVjM1cVhzNmtuZWNBRlJxQnk2NmNMTWRDVTdPZ09hRV9GakhYV2xQZ0hOWFpGbHp0eUtZQ1ZIWVFuTFh0VE5iU0R1U0tqUDIycmRrRjhzVko1OTZlcEtVQ3hnYldYU3dlQ1hxV3VOREt1dnhBNEwwZXVpWFVPRG5BdzBpRjRNOGljdlVQTmIyampjMm5qY0FtMA?oc=5",
@@ -467,21 +465,21 @@
    "title_fa": "محاصره صادرات نفت ایران به چین را متوقف کرد زیرا واردات نفت خام چین در ماه نوامبر ۲۰ درصد افزایش یافت."
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "A new standoff in the Strait of Hormuz: Washington encourages tanker transit, while Tehran threatens those who violate its terms - صوت الإمارات",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTg1N2ZyS2xxd3pnMVg1XzIySTZvNGVPcGpraXB3VWtRQXlrM3g0S05YYlVVNFhONFJCbE1rTEgtc2U1R3kxdTkzRFVlNm01N2JRbmlmSHRhUTNLcGkyd2c1eTBuSEVrVjdpZE95Tlcxa1pHSjJVQnZDaE5KbzZXand2RHlabjVQVUxBNktHR2h5WG8wbjNUU2kyMEZUVDBKNWRyZWlSTXBfOVRPSElCUmRXN1dEOTUwazZDRDU4S3otSWwwdUhlZzdZY1lfRVNjRVFzdm90eXZWRmQ2dktnWVUtWDRHdWlrY1d1RW5VcXpBTjRtYTl6VkxZUTlQTTd6UmhycUJLTTZHdw?oc=5",
-   "time": "2026-12-13T06:32:23+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran to Grossi: Condemn Military Aggression, Not Praise Its Results - www.taghribnews.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFCVUdRVVI1Q1pNVEJOZGZHNXY3S0t5WUp0d3EybVZKbFFreHU4TUdyYU94eXFHUFhMZi1tNmlON1VhWm1La2EyWUUwelhsOEZYQzJQQlZvQ3lRcGhNRXo0bXgwbjZTakNveC1KNnkzUHd3MWFQcXB4a2ZHZEFTbE5UMkszNmFLT01iQnd1cGRMamFEcEgyblJHQmJxWFJkQ25faUItLXVEZjVt?oc=5",
+   "time": "2026-12-13T07:46:46+00:00",
    "score": 4,
    "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
    ],
    "dirs": [
     "+",
     "+"
    ],
-   "id": "56c6610c57",
-   "title_fa": "بن‌بست جدید در تنگه هرمز: واشنگتن ترانزیت نفت‌کش‌ها را تشویق می‌کند، در حالی که تهران کسانی را که شرایط آن را نقض می‌کنند، تهدید می‌کند."
+   "id": "61c378b7e7",
+   "title_fa": "ایران به گروسی: تجاوز نظامی را محکوم کنید، نه اینکه نتایج آن را تحسین کنید"
   },
   {
    "src": "GoogleNews·oil",
@@ -1086,40 +1084,6 @@
    "title_fa": "چین ذخایر طلا را افزایش می دهد: نقش رو به رشد بانک های مرکزی"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "Israel’s New Defense Minister Revives Plan for Missile Corps - The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1ZScFJfYUZiMmJtRDR6TmVVcFhvOVJ4U2FvaXh5VXZnRXkzVnY0Zm15a25sTHl5TEE1SFJaaURyS2JTcW16MnBzSnNXUTZFcVFZaGhQakNRNXdVU2VzUF90eUh3d3VXaHNlaTcwNmh6N2lOSzk4aWZQTHNuT2x4dzNad3IwOFpJa19VTUJNVFZKT21GTk03a0hPclZkSWc?oc=5",
-   "time": "2026-12-12T10:08:02+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7a36ff9c9a",
-   "title_fa": "وزیر دفاع جدید اسرائیل طرح سپاه موشکی را احیا کرد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Nasdaq, S&P 500 rise as tech selloff pauses and oil prices fall - FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON205a2t2ajRGd3dfWjJXT1hNWm95cnRkOTUxTmV4VkxfZ1pPTVhLUHVmY3kwWWFPcEtBT3BxYnFSdmw4bU5tYnV4RGNOb0VaaElCa3BVS1hibEpOSFQxZ2dBc3VRV0VuWHY3VUptTDk5WkZsa2ZnbmR2TXdUNjE5VE92MzB4OU9YYThVTHBVLURzZw?oc=5",
-   "time": "2026-12-12T09:56:45+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "+"
-   ],
-   "id": "074b7c6265",
-   "title_fa": "نزدک، S&P 500 با توقف فروش فناوری و کاهش قیمت نفت افزایش یافت"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Maulana Syed Asif Rizvi: If Nuclear Weapons Threaten Humanity, All Countries Should Face Sanctions - ABNA English",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONERHbTZ4dW9sQmhZV2VBekFMUC12ZlMxT3VyZVJXb0Jfd19PbUhuN0VsTzkyNDJZUXl6VHlScXlRNUFwUWxRQW5idkRLbFl4T1ROU3N3MkpPcXhBWWJnam9fQlZGaXA5T20yWTVwel81ajk2V1pzZUU1ZUthaFAxTWxSY3Rxa1dtb0Iza0Z4RVRjeDBoelNCOURwYw?oc=5",
@@ -1235,7 +1199,8 @@
     "+",
     "+"
    ],
-   "id": "172a0d3f47"
+   "id": "172a0d3f47",
+   "title_fa": "ژاپن موشک های دوربرد نوع 25 را در هوکایدو در نزدیکی روسیه مستقر کرد"
   },
   {
    "src": "GoogleNews·US data",
@@ -1251,7 +1216,8 @@
     "-",
     "?"
    ],
-   "id": "3f4ae77a38"
+   "id": "3f4ae77a38",
+   "title_fa": "بانک مرکزی اروپا سال پر فراز و نشیب را با افزایش نرخ سوم به پایان خواهد رساند"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1380,6 +1346,38 @@
     "?"
    ],
    "id": "7f7cfe4d61"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump Administration Opens National Security Probe Into Imported Batteries, Signaling Possible Tariff Expansion - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mUUVidFRjaXlqdndHQ05NR3drYlRrN0RucHJLTmJWSGFRQnVwRlJ6aGRTZHpZN1JnY0VWNzQ5dC1IN3ViclVZRE1kanRlRGdtcTJlZzBkamFuWFo0cW5OTl9pclZhTkwwcm83cms0UWI0c1ZLZlE?oc=5",
+   "time": "2026-12-12T22:05:00+00:00",
+   "score": 3,
+   "tags": [
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "6fb56de184"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2wxZVlzQ2FlMkI5dy1sejJ5ZWo1dVh2V1RhZDZoc01Vay1ZTnQ1cHJRT1dwaFIxQTlTVEtmbTVBNUlWRUFkc2VwbF9qQWhQWkJKak9aQTE2aDZPalhzdjBlNktrVUxCaEduWDhiUG9UeFBWMEtyWDlQbEtETHZtMVU3UkFmWVFSMENTaXUzcDZWVzFqM1lkc2NlNzNnSlN6OVVJTGpB?oc=5",
+   "time": "2026-12-12T21:36:15+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "سیاست پولی انقباضی"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "c34514e775"
   }
  ],
  "calendar": [
@@ -1660,7 +1658,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (36)",
+  "GoogleNews·geopolitics": "ok (33)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
