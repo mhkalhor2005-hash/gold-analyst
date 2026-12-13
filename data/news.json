@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:06:31.214433+00:00",
+ "updated": "2026-12-13T00:15:50.195647+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -494,6 +494,23 @@
    ],
    "id": "88df6aecd9",
    "title_fa": "موضع هاوکی فدرال رزرو نتوانست خریداران را منصرف کند زیرا طلا به شدت از پایین ترین سطح یک هفته ای خود بازگشت و همچنان 1.7 درصد در هفته کاهش یافت."
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
+   "time": "2026-12-13T00:05:05+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "dc42a9c05e",
+   "title_fa": "دموکرات‌ها بر سر تصمیم برای تصویب لایحه هزینه‌های بدون محدودیت در جنگ ایران دچار اختلاف شدند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1230,8 +1247,7 @@
     "+",
     "+"
    ],
-   "id": "317299fcd3",
-   "title_fa": "آژانس بین‌المللی انرژی اتمی می‌گوید از ژوئن تاکنون مسیر اورانیوم 60 درصدی ایران را از دست داده است"
+   "id": "317299fcd3"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1300,22 +1316,6 @@
    "id": "5544ce8c70"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "Rep. Dan Meuser tells reporter to 'drop dead' after exchange about Iran war - NBC 15 WPMI",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTDA5Ym5XaTkzSGFzUmVCWk9WeEg5WkR1cGVmTWJiWDlBc29kZU9hRTRVV3ZvTmVlUFFjSlc0amUyNm0xa3d3YmFfWklSRG1uUHc2TFRJTWtQV2tadU9MTDh0WVlGaDNTR0g0R3owVHVFU20xcFpNQ0JfUkw4M29lbUtvLXdlNG9IWERZYjJ3Z1Z1VWpPeDRnUVVKTUlvalZPemRyUmgwTHNOMGpPTEh5M1JZU0xUQkdEVllNTWRMOTJPMkxGNUVPZE1KNFAwZTE2cjJEeU9Ja0VMc3RnOWZ5bExUTS1SOUU?oc=5",
-   "time": "2026-12-12T01:10:03+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "64366592fa"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5",
@@ -1348,40 +1348,6 @@
    "id": "9adfc700d3"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "US: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVhtYmdoQzJMZkZBRzRtZHlBd19TZTZxT3hqYVdxNktzMVgtV0ZjTHF5eTZVaTJDUTFXRnItcE5BT0RxVnVaajJJcUJxeGJqZXpNaHNwc3RUUGV1bTZkOWdNQVZOMjlZNmlrY3Qzd2QwYk5xM1VuaDQyTVpvMjNQaTRoZWs5LTF3NkdlNkRIMmFFMS1OQi03SmdaQ3NOa2lSU2NxNllqWTc5WmFzNFE?oc=5",
-   "time": "2026-12-12T00:13:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "91d70ad9bd"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Zelensky addresses relationship with Trump amid tensions over war with Russia - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUNhcHdENHVMdnBsa3pscnF2d3MxSl9icXk1QWdzNHhPcW16YjFTN1dZbXJqQU9KWUVsc2JHaVdtdHlTNlhPSzRZeHN4M3FmVnRaN3h5akJ3M25BNzJMTzNqRG9NRlU1bGJ6UDJYekZMNm5QOVJFVm85NnNFbmwxZ1RKTVpvWXAycE1LeUd5ZU9YVjVBakRfa2M4aUJUVy1EYXJ3UmhNRjE2S2NSakMtR01PMkhwTEU?oc=5",
-   "time": "2026-12-12T23:20:52+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "روسیه/اوکراین",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "8e88afd8df"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Grammy-Winning Singer Refuses to Back Down After Donald Trump Verbally Attacked Him and His Wife - Atlanta Black Star",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRkdkNFp5ODdMODl0QTVTTGF1YVZob0YwQUNWVjdfa3lpeEtabVcyQ2FvZ2ljTW5zQTdqZUpTSmpJS1hPMDV3TWpiV1hldU5xOF9SN3lLMDF2cUs1YUVjRVJ4MWkzbVNuR2s1Z1JFbTlEUWVsQWZVWDRvODdjajZnWW82cEpmZ1VrdjZ2VEppeElMSnNjelVOaUhfSndUQ09MV0JKRnd4dXdsMHRDeFNWeGtZTS1DTVdOX2puRVdtbmtYalZPY19LY01pTXBldEVOZkUw?oc=5",
@@ -1396,6 +1362,38 @@
     "?"
    ],
    "id": "ca11d140b7"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGZvTDVYRFBtSnQ0a1FXNlM1WDF3UTRJMkg3emtheHplRVBINjM1V01ldE05NW5Ta21valRPZjhSZ1JFaWotbVpsNUJQLUtQZGdRajMxelFPZFVGRjJRbXptU28zXzAwNlAzN1JzUkxVeDJ4VkxlempLeEFQVWdFNGlQR2JMZjYzRWY0MzNfNFRWVVZDUmFBQnE1Z0RNd1N2ZEc4eXJQTzlvdHludkJEWEJqcnQ0OV82VnFEUjFud1N4YnZOSUN1Z053?oc=5",
+   "time": "2026-12-12T22:08:27+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "62faa0a9c8"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - The Mirror US",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVy00WFp1aTJxaHFsS0NOc2FKZ0VNdmlhTHBmU1ZFNEZfUmdVUU4tTG40aG1fV2lqcmkyZW5DM2J3MkFiaWs2NWVva2U1RUVwajBUUW8tdVVIOTVJVnVsTXk2Vl9MMTlWRzhYMVk3MFFQTzlIejExZzVOdHdkTDg1VVZaTHnSAYoBQVVfeXFMTmkwdUJnc3RPMGVvbklzMWtJU1IwekhYU1VrclNtTURDemJrbjY4aWZtRWdPa1kybWtMalFtRE82S2x1RE9HX0RCZFY0MUlXZnlrNXdjcWdrLXEtYzVDay1NNFdnUHVLVUdPSXZBbklnYnFxWGltTVpXSVhBMElFWjBRSEVpN3V6cTZ3?oc=5",
+   "time": "2026-12-12T22:07:00+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "7f7cfe4d61"
   }
  ],
  "calendar": [
@@ -1684,12 +1682,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (49)",
+  "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
