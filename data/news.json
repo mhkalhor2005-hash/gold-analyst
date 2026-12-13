@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:56:29.696592+00:00",
+ "updated": "2026-12-13T14:05:52.471007+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -664,25 +664,6 @@
    "title_fa": "آمریکایی هایی که تمام وقت کار می کنند باید بتوانند از پس هزینه های اولیه برآیند. بین مالیات تعرفه ترامپ، جنگ بی پایان و فساد تاریخی، خانواده های کارگر همچنان درد این ریاست جمهوری را احساس می کنند. https://t.co/mtgHDok28K"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Blockade halts Iran’s oil exports to China as Chinese crude imports rise 20% in November - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVnZ0TFBGQ0dwNnZrX3ZsY3Uwd1VXMDVGVjE3VV9FZjJOMzNDOUdob1plS0dLT1l4YTVDVEdiaGlWTldYUHhtU2VrejRIb2JqZWlFMG1sa2xuYzBjS2hBeGl6MzRIa3l0dVhrWFcwQVB1ZkxZUW84ai1mcjh2ODZ4Vm1MZGJDR1BLR2N0M093M3RmdDRlVEN0TEhBc2ItcXJYZXd4aEJLdzUtYzQ?oc=5",
-   "time": "2026-12-12T14:02:10+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "54b4834d97",
-   "title_fa": "محاصره صادرات نفت ایران به چین را متوقف کرد زیرا واردات نفت خام چین در ماه نوامبر ۲۰ درصد افزایش یافت."
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran: Three Tankers on Fire in the Strait of Hormuz - www.dukagjini.com",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TaEd5WTFmaTczUWtpYUxRSHVRVUUyMXFaR2NWRnNJaEkzSmliYjhSdmhTNFJhNldXTmdmdENkb2xIUnVHQW8taWZhWU5YMTRiUHZfdHMwbi1ia3F0WnpNcWV0TllXcEd0aWxBTmxYMlZtUQ?oc=5",
@@ -1241,7 +1222,8 @@
     "?",
     "?"
    ],
-   "id": "a97818288b"
+   "id": "a97818288b",
+   "title_fa": "کاهش تقاضای نفت چین می تواند قیمت جهانی نفت خام، عرضه و صادرکنندگان عمده نفت را تغییر دهد"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1384,6 +1366,22 @@
     "?"
    ],
    "id": "b3b683835d"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "‘We are right to be concerned’: Fed Chair Kevin Warsh warns AI could disrupt US financial system - MEAWW News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORk42UTkzc2RxSUFTUDZMMHFxVnF6MGxmYjBqMGxFbXR6OWd0TWdCbUxNbkhPQXRHSVBqUUtqcVFOR2k4b0VIb01kekk5bkd2WXZwNE95RTdpQ25hQ0N3MnJZa1hpb04yaFc1LXdZdkJodE1uRHo4SFZyQXM1S05oeVBJUGhSOUhBNmkyUy1teVRTcVBUWElfeXhvTEZpZklOMTgwbEsxY0J4SGxJTlhMcHA3eHlmUk0?oc=5",
+   "time": "2026-12-13T09:21:59+00:00",
+   "score": 3,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "a452153a46"
   }
  ],
  "calendar": [
@@ -1662,16 +1660,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (94)",
-  "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (35)",
+  "GoogleNews·Fed": "ok (93)",
+  "GoogleNews·banks": "ok (51)",
+  "GoogleNews·geopolitics": "ok (34)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
