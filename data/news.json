@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:28:40.938962+00:00",
+ "updated": "2026-12-13T02:37:58.171615+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -494,23 +494,6 @@
    "title_fa": "ایران رئیس آژانس بین‌المللی انرژی اتمی را به دلیل توصیف حملات آمریکا و اسرائیل به سایت‌های هسته‌ای \"موفقیت نظامی\" محکوم کرد."
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
-   "time": "2026-12-13T01:41:13+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "dc42a9c05e",
-   "title_fa": "دموکرات‌ها بر سر تصمیم برای تصویب لایحه هزینه‌های بدون محدودیت در جنگ ایران دچار اختلاف شدند"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "US Wants More Oil Tankers Through Strait Of Hormuz - gCaptain",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vdE4wdkJfUkdDSUNnOXczMzQzVldNckRjZ3QyQXlya3ZtU2t5NncweTdHRmlldmFvR1NzcFM1bEI1RFpJZnVPZklVa0tSaHEyRFcwcUR6Mnh4dVhZUkJVTHF0cDBjMjUxYjVhVDNQMVI2UEh1NHltOFBhajI?oc=5",
@@ -526,6 +509,23 @@
    ],
    "id": "cd4685f11f",
    "title_fa": "آمریکا خواهان تانکرهای نفتی بیشتر از طریق تنگه هرمز است"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
+   "time": "2026-12-13T01:17:37+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "dc42a9c05e",
+   "title_fa": "دموکرات‌ها بر سر تصمیم برای تصویب لایحه هزینه‌های بدون محدودیت در جنگ ایران دچار اختلاف شدند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -717,6 +717,23 @@
    ],
    "id": "1acd95c8b7",
    "title_fa": "وقتی نفت به زیر صفر رسید وارن بافت اولین بار شورون را خرید - در اینجا ارزش سرمایه گذاری 5000 دلاری را دارد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "AI Debt Bonds Face Pressure After Federal Reserve Rate Hike - Peradaban.id",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TR2JzdlF5a05iYWo1N0ZKMzQ0bXctUlVlTFBuV3UyckpuSk5jNjFmTTMtT0MzbFg3RVJqSTVmX3lTMEVmemhmdl9XWFVHcDliQzBTMEc5OTFOQlBodzZfQQ?oc=5",
+   "time": "2026-12-12T19:36:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "72b6ac9fd1",
+   "title_fa": "اوراق بدهی هوش مصنوعی پس از افزایش نرخ فدرال رزرو با فشار مواجه شد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1228,8 +1245,7 @@
     "+",
     "+"
    ],
-   "id": "23be4c8edf",
-   "title_fa": "در حالی که دموکرات ها برای کنترل کنگره آماده می شوند، مجلس نمایندگان آمریکا چهارمین قطعنامه پایان جنگ ایران را تصویب کرد"
+   "id": "23be4c8edf"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1345,9 +1361,9 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UellhYk9sVmRtNDdibWQ2UmZuTlhTU0RRVUFUZ0V6WWhPbWVFTDlGR2k5Zk1zcnJlUnh0T21rdEtfeGVpTzhFYk0wdWZPWEJTOHZxQWlkTWFMV003R3ppTDRXc3ZnaWVYenFsSHprQlpNdWVNNGd5dUVvbm05Zw?oc=5",
-   "time": "2026-12-12T22:07:59+00:00",
+   "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGZvTDVYRFBtSnQ0a1FXNlM1WDF3UTRJMkg3emtheHplRVBINjM1V01ldE05NW5Ta21valRPZjhSZ1JFaWotbVpsNUJQLUtQZGdRajMxelFPZFVGRjJRbXptU28zXzAwNlAzN1JzUkxVeDJ4VkxlempLeEFQVWdFNGlQR2JMZjYzRWY0MzNfNFRWVVZDUmFBQnE1Z0RNd1N2ZEc4eXJQTzlvdHludkJEWEJqcnQ0OV82VnFEUjFud1N4YnZOSUN1Z053?oc=5",
+   "time": "2026-12-12T22:08:27+00:00",
    "score": 3,
    "tags": [
     "سیاست پولی انبساطی",
@@ -1357,7 +1373,7 @@
     "+",
     "?"
    ],
-   "id": "1c78229376"
+   "id": "62faa0a9c8"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1374,22 +1390,6 @@
     "?"
    ],
    "id": "7f7cfe4d61"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump Administration Opens National Security Probe Into Imported Batteries, Signaling Possible Tariff Expansion - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mUUVidFRjaXlqdndHQ05NR3drYlRrN0RucHJLTmJWSGFRQnVwRlJ6aGRTZHpZN1JnY0VWNzQ5dC1IN3ViclVZRE1kanRlRGdtcTJlZzBkamFuWFo0cW5OTl9pclZhTkwwcm83cms0UWI0c1ZLZlE?oc=5",
-   "time": "2026-12-12T22:05:00+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6fb56de184"
   }
  ],
  "calendar": [
