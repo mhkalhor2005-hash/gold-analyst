@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:31:50.897180+00:00",
+ "updated": "2026-12-13T12:41:10.841737+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -46,19 +46,25 @@
    "title_fa": "قیمت نفت به دلیل کاهش نگرانی‌های مربوط به جنگ ایران، 6 درصد کاهش یافت و به پایین‌ترین حد خود از اوت تاکنون رسید"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "The FDIC Just Approved Affirm Bank. A 35% Grower Trades at 11.5x Earnings. - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42RUZtR0k5S0hESlE4S0ViMlc2UFZkaHVsS0w2Z1lvUmZ6clRoMThfU2x4Q1VvU0NJdncw?oc=5",
-   "time": "2026-12-12T21:03:02+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran claims three US oil tankers hit naval mines in Strait of Hormuz - RBC-Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHdPZ1UybkRXeGkwQm1pM1RDNUFJSDNZVVJCMm55UnpxcVV4NVQya2tfRTA0eUp6cE8wTVFNaG9zQi0wbUNKTnVDaFFaUmYyTXlLUDFfa3pUS3IxTHd2emFlZGpJLVo2VUZCUGpOOHRtcXRJQmJyLXcwSDc2dEpoaDN4YlRielVYREpnbXRsOXcwYzhG?oc=5",
+   "time": "2026-12-13T12:27:49+00:00",
    "score": 7,
    "tags": [
-    "بحران بانکی"
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت",
+    "روسیه/اوکراین"
    ],
    "dirs": [
+    "+",
+    "+",
+    "?",
     "+"
    ],
-   "id": "f8ea942689",
-   "title_fa": "FDIC فقط Affirm Bank را تایید کرد. یک رشد دهنده 35 درصد با درآمد 11.5 برابری معامله می کند."
+   "id": "95c4055359",
+   "title_fa": "ایران مدعی است که سه نفتکش آمریکایی به مین های دریایی در تنگه هرمز برخورد کرده اند - RBC-Ukraine"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -164,6 +170,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran says three tankers hit naval mines in Strait of Hormuz - Gulf Today",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUdBclQ4NnJOLVpjd284WlFmR1Q1R2dHSFhpN0Y0RHNSZnllU280WHloRnlmZ0pDdzlXY0tYLVpkeVdlc2ZZQUhaN29fXzVtSjdobE4xUW1KX2RKdUZUWjg1WHVBVVlzVGJtWVV4bng4YldtLXFBZDZLVDRlbW1XZ3l4NktHeGtOR3kxU3lpOEJqMG5VQXFrRWJMTXlCWFVKY2c?oc=5",
+   "time": "2026-12-13T10:24:09+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "81e3914217",
+   "title_fa": "ایران می گوید سه نفتکش با مین های دریایی در تنگه هرمز برخورد کردند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "IRGC: Three Oil Tankers Explode in Strait of Hormuz Despite US Escort - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWVRS3dEcEtVVml3X19vaFNvbkVUUzFmQkJSTDBNYXFmMEFQQS1hNHRsVkZ2QURZdGFJR3c4YVI0QzF6cUN2LWFPb0RmZnpuMUlnVll5bFFhbERYU1l1a214MXVFRlpGZXdQb3BGNXV2YmlLVFdtME5CNzJicUp4RzQ0UDZLcFp5ZVkxUDlMWFM3dw?oc=5",
    "time": "2026-12-13T10:11:09+00:00",
@@ -178,23 +201,6 @@
    ],
    "id": "47404dbdb0",
    "title_fa": "سپاه: سه نفتکش با وجود اسکورت آمریکا در تنگه هرمز منفجر شد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says three tankers hit naval mines in Strait of Hormuz - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEdOZzVRTFFLeVNscmJnWG1LV2w3Y2h6cXBjaThNT0tBOS1jb0hVRVUyaFVtVTU0bjdWYnNDQzRmS2R1ZFl0bm9GNEpXb2JmWWdYSGN5alR5Y0R6ckJHT0ZRVXROOGgxSEJEaGh4MHhYNUtMbUpPZ0tLemtrRzMwbjlRZnRBWDBReVFjN290WnpWeU5GS09VMlNNbHN6OEhtTUptVkJTYw?oc=5",
-   "time": "2026-12-13T09:55:17+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "45b0ca83ed",
-   "title_fa": "ایران می گوید سه نفتکش با مین های دریایی در تنگه هرمز برخورد کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -490,6 +496,21 @@
    ],
    "id": "bdd1308191",
    "title_fa": "Selloff بدهی هوش مصنوعی پس از افزایش نرخ فدرال رزرو عمیق تر می شود"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve raises interest rate’s impact on North Texas housing market - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRk9SdXRlN0xvVUpBNF9jdXpkRWl5VmlKTUZ3TTFuM254UThsYXRvYS01UEVxR2haa2gySkozMVAzSnBENEcxUEpyakRodlRBVFp6WEVtR0JOQ3MxcnlIVjJsdE5iMm91TVBfTW9FeG42WXdhQ0ZjcWg5SUxWN0RSNFNXX0xzak9PdkFqWWRHZ1BuZjFYWjk2UWZFTDZrVmg0Z2VxQnFRUElVNkNKTDQ3VEN1Zk9fUzFtNzUtQzdYekRDMWNWUXc?oc=5",
+   "time": "2026-12-12T19:01:02+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "784cd651bf",
+   "title_fa": "فدرال رزرو تاثیر نرخ بهره بر بازار مسکن تگزاس شمالی را افزایش داد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1228,8 +1249,7 @@
     "-",
     "?"
    ],
-   "id": "76d3cb293d",
-   "title_fa": "سینوپک می‌گوید مصرف نفت چین احتمالاً در سال 2025 به اوج خود رسیده است، پیش‌بینی کاهش 8 درصدی در سال 2026: 5 شعبه در مقایسه با یکدیگر"
+   "id": "76d3cb293d"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1374,22 +1394,6 @@
     "?"
    ],
    "id": "a72a42be6c"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Analysis | Praising Iran’s nuclear facilities destruction: Grossi’s dangerous shift - Pars Today",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVEdyNmZ3VTZ1U2VhTjBDTHBLZWFRekJHU3ktY1RWekxNeWZZcFhKWGpXV25fRXBXYTh4VE43d0p0NWFwdUdXUS1rQkptYm9kS1Vud3lwOUpPLTZxR3pLekhheElMSWpBNmJSVVJsdXVFQ2FNN0VJVi1PZ001ZGY1UW9mNTJpY0lhenV4M0ZNNUZGXzN6cmw2eWQ0SFhIZU1wVjE4cFh3YUNnTEhGaS1ia1hnMm10M3hjeUZTQl95WUMxcjB0UkFhZ2Q1NzFvSy13Q1lFdw?oc=5",
-   "time": "2026-12-13T07:29:00+00:00",
-   "score": 3,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "75a85f29fe"
   }
  ],
  "calendar": [
@@ -1668,17 +1672,17 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (92)",
-  "GoogleNews·banks": "ok (43)",
+  "GoogleNews·Fed": "ok (91)",
+  "GoogleNews·banks": "HTTP 429 (0)",
   "GoogleNews·geopolitics": "ok (37)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (100)",
+  "GoogleNews·Iran nuclear": "ok (99)",
   "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
-  "GoogleNews·فارسی": "HTTP 429 (0)",
+  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
