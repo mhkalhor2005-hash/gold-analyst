@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:38:46.643790+00:00",
+ "updated": "2026-12-13T10:48:33.107384+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -204,23 +204,6 @@
    ],
    "id": "ce3a57d5c4",
    "title_fa": "ایران می گوید سه نفتکش در تنگه هرمز با مین برخورد کردند و آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Explosions and fires strike three oil tankers in the Strait of Hormuz - صوت الإمارات",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnptWDVUbGk4T09wSkFna05BUDlLeVJyWjhWaW5TLUlVNzZhSlk3Q0NfQVhPa1JLS3ZaUG5tSXpUZXJyMWtnNXNocVhKMmhnMTUtaWRhYzl2SXNFa3RnSHljMkk1dGJTb1ptQUNlTnoxcWNaXzU5YW5Fd1FuT1VOOVJ1U0FpSktId2g3TEdfYXNubVdGRjlnc0MxemNiODdacnllc2FXczdyU2h5d0hBU1JoQWNvZDBvdHVRRzVwNHVkTEk?oc=5",
-   "time": "2026-12-13T09:05:54+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "f9b8776005",
-   "title_fa": "انفجار و آتش سوزی در سه نفتکش در تنگه هرمز رخ داد"
   },
   {
    "src": "GoogleNews·oil",
@@ -431,6 +414,25 @@
    "title_fa": "فدرال رزرو آمریکا نرخ بهره را 0.25 درصد افزایش داد"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Begins Attacking Tankers Beyond the Strait of Hormuz - SFG Media",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVNhclpFMEFaUjI2QWJNWUdZbXpuZmlLbnZJeHpvMHhlejNpbjAxdDNUcHVLQXB4SU5ON3NDS05IZk9zMWpWUlQ3SFNpSmJITi02aThabWIzRXdPZTV5YjRwb1E3a2VxMzBZQWp5STBYU3ZJbTBkMV9xQm8zeXZRYy0zZHF6LVpz?oc=5",
+   "time": "2026-12-12T19:49:40+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "539150a688",
+   "title_fa": "ایران شروع به حمله به نفتکش ها در آن سوی تنگه هرمز کرد"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "AI Debt Selloff Deepens After Federal Reserve Rate Hike - bsinews.id",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMDhTbS1xUG82ajg1VWZvc0pyMG9DMVJMRHhkZE5hQVhrOUw2d0dOM2EtQV9zSllZc1g5Ym9CNEtSSUlJX0c1dFowR2FIRHg0WE02YTN1YTRDT1MycFducQ?oc=5",
@@ -553,25 +555,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil prices fall after Trump announces Iran deal, end of Naval blockade - GhanaWeb",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa095Ums0S0pjTkpYREswLW9sd0JGRUhvVFRZMVI3SzBxOGxTTlBLb1JpcXVwSkZDemRqdEJaYmJRRkpkYWRBSGRJRW1XOVprMUVGUU5jV0RVQWxYUVFFZDZ4STl0WWJ5WGZVQS1NZllKZWV0U1p0UU8zbzJxelhGUVdadG9Xb0o5dEVsSFp1T2UzUklMcE9pUF9ISWVWblhhRUlRem5aSjk1aU4zM2FNbmNvNTRrLWxURkFwbDZJMjlxaUlZM0ZNajM2dmlsNTVU?oc=5",
-   "time": "2026-12-12T15:26:16+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "1e9d4577a5",
-   "title_fa": "قیمت نفت پس از اعلام توافق ترامپ با ایران و پایان محاصره دریایی کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Blockade halts Iran’s oil exports to China as Chinese crude imports rise 20% in November - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVnZ0TFBGQ0dwNnZrX3ZsY3Uwd1VXMDVGVjE3VV9FZjJOMzNDOUdob1plS0dLT1l4YTVDVEdiaGlWTldYUHhtU2VrejRIb2JqZWlFMG1sa2xuYzBjS2hBeGl6MzRIa3l0dVhrWFcwQVB1ZkxZUW84ai1mcjh2ODZ4Vm1MZGJDR1BLR2N0M093M3RmdDRlVEN0TEhBc2ItcXJYZXd4aEJLdzUtYzQ?oc=5",
    "time": "2026-12-12T14:02:10+00:00",
@@ -658,23 +641,6 @@
    ],
    "id": "dcac6e43dd",
    "title_fa": "سپاه پاسداران ایران مدعی سرنگونی پهپاد آمریکایی در جنوب بوشهر شد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "A new standoff in the Strait of Hormuz: Washington encourages tanker transit, while Tehran threatens those who violate its terms - صوت الإمارات",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTg1N2ZyS2xxd3pnMVg1XzIySTZvNGVPcGpraXB3VWtRQXlrM3g0S05YYlVVNFhONFJCbE1rTEgtc2U1R3kxdTkzRFVlNm01N2JRbmlmSHRhUTNLcGkyd2c1eTBuSEVrVjdpZE95Tlcxa1pHSjJVQnZDaE5KbzZXand2RHlabjVQVUxBNktHR2h5WG8wbjNUU2kyMEZUVDBKNWRyZWlSTXBfOVRPSElCUmRXN1dEOTUwazZDRDU4S3otSWwwdUhlZzdZY1lfRVNjRVFzdm90eXZWRmQ2dktnWVUtWDRHdWlrY1d1RW5VcXpBTjRtYTl6VkxZUTlQTTd6UmhycUJLTTZHdw?oc=5",
-   "time": "2026-12-13T06:32:23+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "56c6610c57",
-   "title_fa": "بن‌بست جدید در تنگه هرمز: واشنگتن ترانزیت نفت‌کش‌ها را تشویق می‌کند، در حالی که تهران کسانی را که شرایط آن را نقض می‌کنند، تهدید می‌کند."
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -832,23 +798,6 @@
    ],
    "id": "42b4a4ec57",
    "title_fa": "اسرائیل نطنز و دیگر سایت های هسته ای ایران را هدف قرار می دهد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran: Controlling the nuclear program – possible, but with challenges - World Today News - Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkRURnV3R1FzTDBUUWVMLXNOVEJtR2Ric0g5dTdrbVdyV29uT09yNFpSYmUtaE1Yb0lSMkNValJzTDBuUVBUR25pS3FMSkx2czVOc0FEa0VFbUJobWFFY1VWaFVRcGxIZGZjTFJnbkRoYkNIQ0dlNWVhbWgyaEZnUjR1NVBJcVZfa3gtOFQwQWtQTmFiaW1DQUZtYXVXS3ZDSWprTXBoNnVwd0I3?oc=5",
-   "time": "2026-12-12T22:32:29+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "a32ff552ac",
-   "title_fa": "ایران: کنترل برنامه هسته‌ای - ممکن، اما با چالش - اخبار جهانی امروز"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1237,7 +1186,8 @@
     "+",
     "+"
    ],
-   "id": "86e68d664d"
+   "id": "86e68d664d",
+   "title_fa": "ایران از رئیس آژانس بین‌المللی انرژی اتمی می‌خواهد تجاوز آمریکا و اسرائیل را محکوم کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1255,7 +1205,8 @@
     "+",
     "+"
    ],
-   "id": "28a79ea115"
+   "id": "28a79ea115",
+   "title_fa": "هیأت ایران در آژانس: گروسی باید حملات به تاسیسات هسته‌ای ایران را محکوم کند نه اینکه نتیجه آن را تحسین کند."
   },
   {
    "src": "GoogleNews·oil",
@@ -1271,7 +1222,8 @@
     "-",
     "+"
    ],
-   "id": "1617d2bab7"
+   "id": "1617d2bab7",
+   "title_fa": "با کاهش قیمت نفت و تثبیت سهام هوش مصنوعی، فروش جهانی متوقف می شود"
   },
   {
    "src": "GoogleNews·central banks",
@@ -1308,6 +1260,24 @@
     "+"
    ],
    "id": "350de6377b"
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Russia’s central bank purchased a record 8.8mn ounces of gold in 2018 - IntelliNews",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjhpLUVLbmNGU1dIdjZ0bmRKbkM0TGU4blZobTZlTVg0MjJFTHV4QXFzekZucVc3TWc2RTJBRF9BUzg5dEJ6NjZYS0E5cW5mYXV3eUV0dVJZcWZ4SU1RRE1ZZHRtMXdnN1FwS2ZGdWFVWVZYSkdzZ3BsMWNodkVYLWw0Q2o0bUVnVkdvSHdIMUUtMmhtUURGX0hSV05NRERRY0huLVNUMA?oc=5",
+   "time": "2026-12-12T10:52:32+00:00",
+   "score": 4,
+   "tags": [
+    "روسیه/اوکراین",
+    "خرید بانک‌های مرکزی",
+    "طلا"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "4901706959"
   },
   {
    "src": "Investing·economy",
@@ -1388,6 +1358,38 @@
     "?"
    ],
    "id": "75d2e2d0b3"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "‘We are right to be concerned’: Fed Chair Kevin Warsh warns AI could disrupt US financial system - MEAWW News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORk42UTkzc2RxSUFTUDZMMHFxVnF6MGxmYjBqMGxFbXR6OWd0TWdCbUxNbkhPQXRHSVBqUUtqcVFOR2k4b0VIb01kekk5bkd2WXZwNE95RTdpQ25hQ0N3MnJZa1hpb04yaFc1LXdZdkJodE1uRHo4SFZyQXM1S05oeVBJUGhSOUhBNmkyUy1teVRTcVBUWElfeXhvTEZpZklOMTgwbEsxY0J4SGxJTlhMcHA3eHlmUk0?oc=5",
+   "time": "2026-12-13T09:00:24+00:00",
+   "score": 3,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "a452153a46"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "China offers Iran a lifeline but no escape from US blockade - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hNVFKYWF3T01mT096WXdodEhKNG53TnVPa0NwZGNqRUU2QVEyaFlkeWYxNHE2TzdKZFJucHZOaXU2UmpmNG5CUDNOREtJcVBPV3c?oc=5",
+   "time": "2026-12-13T08:32:02+00:00",
+   "score": 3,
+   "tags": [
+    "ایران/خاورمیانه",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "11b8093273"
   }
  ],
  "calendar": [
@@ -1666,16 +1668,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (96)",
-  "GoogleNews·banks": "ok (44)",
+  "GoogleNews·Fed": "ok (95)",
+  "GoogleNews·banks": "ok (43)",
   "GoogleNews·geopolitics": "ok (35)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (46)",
+  "GoogleNews·trade": "ok (45)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (54)",
+  "GoogleNews·dollar": "ok (52)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
