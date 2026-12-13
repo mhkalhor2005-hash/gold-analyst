@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:43:38.962728+00:00",
+ "updated": "2026-12-13T14:52:55.247959+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -116,7 +116,7 @@
    "title_fa": "ایران می‌گوید سه نفت‌کش در تنگه هرمز در اثر لغزش نفت خام به مین‌های تنگه هرمز برخورد کردند"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·Fed",
    "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power - Fox Business",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
    "time": "2026-12-13T14:00:00+00:00",
@@ -422,23 +422,6 @@
    ],
    "id": "410e5121aa",
    "title_fa": "برخورد سه نفتکش با مین های دریایی در تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says three tankers struck mines and caught fire in Strait of Hormuz - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnZhOWo1OXBuWXBibE1qdm5iamtNYXFRY2NYMUZmV0liMXhpZEhSbktBVkpoSjJzeERBbTJkeDVsREV5R3dQMDVWNkNaSTluRTJXaTNkdkgyZDRRdE85MjJCS1lRV1Framh3VEJEbmV6VFgyTERFNlBmSERnOTMwb1dZZmE0Qkw3SjB0endTN2l1VmhkOWREdklVNElYVVZiN09MVjIzODFIUQ?oc=5",
-   "time": "2026-12-13T09:30:56+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "beb2859859",
-   "title_fa": "ایران می‌گوید سه نفتکش در تنگه هرمز مین‌خورده و دچار آتش‌سوزی شده‌اند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1237,7 +1220,8 @@
     "+",
     "+"
    ],
-   "id": "b78a79c5cb"
+   "id": "b78a79c5cb",
+   "title_fa": "تهران: آژانس نباید از نتایج تجاوزات آمریکا و اسرائیل تمجید کند · اخبار خاور نزدیک"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1392,6 +1376,16 @@
     "?"
    ],
    "id": "787266c6e7"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT0pweVZfNGpsUWhxQ2MtQVlPTXh0NHVlTmFoNjk4QzVGMnJ0NWlTSlptSzM5NWpKVEQwalVCRDVHZHdXU0tQMVFlSlRkNTBtNXlRUW9GdkUtc1BKcmNkM2VEWUplWGRqdXhyVkRlVW84TS01bHZFdFkxQi15QklNVE5JcjU4V0oyUXVZVzJlRnBMWFZVc2lmMVlNRUlPSjFRYlljcGZrUEFGMkVsNmhLZkM2UEUxOV9Fb2hBNGg1bGRRNTZSSUNvMXVSZHFuSGNkd2E5alVlNU9fNm03RXRxXzZwSS1mdmo1QTI5QlliRlBKOTI5ck40?oc=5",
+   "time": "2026-12-13T13:35:13+00:00",
+   "score": 3,
+   "tags": [],
+   "dirs": [],
+   "id": "c0fc3af57d"
   }
  ],
  "calendar": [
@@ -1677,9 +1671,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (57)",
+  "GoogleNews·trade": "ok (56)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
@@ -1687,7 +1681,7 @@
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "HTTP 404 (0)",
+  "FederalReserve": "ok (20)",
   "calendar": "ok (34)"
  }
 }
