@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:20:58.590991+00:00",
+ "updated": "2026-12-13T04:30:48.632136+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -120,25 +120,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "AI Debt Selloff Deepens After Federal Reserve Rate Hike - bsinews.id",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMDhTbS1xUG82ajg1VWZvc0pyMG9DMVJMRHhkZE5hQVhrOUw2d0dOM2EtQV9zSllZc1g5Ym9CNEtSSUlJX0c1dFowR2FIRHg0WE02YTN1YTRDT1MycFducQ?oc=5",
-   "time": "2026-12-12T19:36:00+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+"
-   ],
-   "id": "bdd1308191",
-   "title_fa": "Selloff بدهی هوش مصنوعی پس از افزایش نرخ فدرال رزرو عمیق تر می شود"
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "Federal Reserve raises interest rates, ratcheting up inflation fight - KVNU News Talk",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFB2Zlk2aWNLM0NleUNleC10T1VWQjhoOEs5SFctUXhoNGpQOVpZb3ZBLWNRU2dpR2l6ZVNZMUlqVVlDaHJhbW5ROVJ2dkpiRW9HVFBBdWVxbm90bFltWFVYV2M3dTdDUlNlV1dCTmpXWkRxVWRQVHhvVkJnc3B3UHBsajR6ZFQ4S2JxX2hmb1lISlk?oc=5",
    "time": "2026-12-12T16:53:01+00:00",
@@ -166,6 +147,25 @@
    ],
    "id": "8d5ba04849",
    "title_fa": "هفته بررسی: افزایش نرخ بهره بانک مرکزی، شکست مذاکرات تسلا و اسپیس ایکس، جلوگیری از تعطیلی"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Brent Plunges to $85, WTI to $77 After US Vote on Iran War - HDFC Sky",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVNJbzlLSTQ2SXZnbjkyY3ljb3BQZ3NMTXZyeVNhRXdOLVhELXNQVTRDd0tRU0pCWnptTG5VbTNUbERCWVFlVWpTeUJvemZ2TTl1WV9YbFBGaGJJM0E4bld3V3Y3elRPektHc3lQN2NkQU1tRnNGYkp3a0ppWHA0QlBKWkJNUWFPVzU2bU5HU3c5dmd1eUx0U1BrQXJFV1p3R1RXNjNDdmJaTWZUVWdyZ2hxcWswYWJSYkxqSjhuWmtOTkpXN3I4V2J5ODk5VEl5UldvTFhLUQ?oc=5",
+   "time": "2026-12-12T14:50:18+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "9fca94835b",
+   "title_fa": "پس از رای آمریکا به جنگ ایران، برنت به 85 دلار و WTI به 77 دلار سقوط کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -286,6 +286,25 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Hoping for better times: Oil falls to lowest since Aug as US House votes to curb Iran war - The Star",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdE14T21SQldhVGNidU43ak1HWTlYZW1MVlBtcERiTm1RRk5DZ1JTd1oxb2I5MkdUTFNqZTd4RG5lMnN0NTVRWGU3WG5mQlZmc0hVM0RvMUVITnpoeWp2TGV6T0tYejdrdGk1TFZCcmlScUhIam9USzNZcTcyVFdtU3AtNTUwb1BHVVgxcDhRMGJOVGRRbmNLaUpTWTZQYktIeHhobXNFa01feWNXVXlPUllhbHNiV2d0NjFEVFZmSF8tOU5nWkZ6NU4yYWNxTlZ6MHlCYkFEMy1pVWY3Y3BfV0NxLUV4UQ?oc=5",
+   "time": "2026-12-12T09:55:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "422d502f9f",
+   "title_fa": "به امید روزهای بهتر: با رای مجلس نمایندگان آمریکا به مهار جنگ با ایران، قیمت نفت به پایین‌ترین حد خود از ماه آگوست رسیده است"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Oil Falls after US House Vote to Curb Iran War, Netanyahu Ouster - ASHARQ AL-AWSAT English",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRzVmlKSFo5akxRUHFPVjM1cVhzNmtuZWNBRlJxQnk2NmNMTWRDVTdPZ09hRV9GakhYV2xQZ0hOWFpGbHp0eUtZQ1ZIWVFuTFh0VE5iU0R1U0tqUDIycmRrRjhzVko1OTZlcEtVQ3hnYldYU3dlQ1hxV3VOREt1dnhBNEwwZXVpWFVPRG5BdzBpRjRNOGljdlVQTmIyampjMm5qY0FtMA?oc=5",
    "time": "2026-12-12T08:58:54+00:00",
@@ -321,25 +340,6 @@
    ],
    "id": "8bb6a32b9e",
    "title_fa": "با کاهش خطر حمله یکجانبه ایران توسط دولت جدید اسرائیل، قیمت نفت کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Crude oil prices dip 6%, hit lowest levels since August on hopes of de-escalation. Where are prices headed - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNVHk1OTh0WVhxbFQyeWEwSmRuc2x6Qk1zSGwycFNrZFpZTmhnLVRMQm5wZW9uM0JOcEY0TXpTbGVaSEE5NzhDVmhtdXhDOUswbTg1ZGFqX3dLbEl2Tk5aRjAyS1Y2eVRvRGxDQVNVRlFzeWZ6Y1EtYnE1RGtyNTg2VTB0bG9RcmhvZU9BVFRjR2duZmN2dXBTQzB6VVZVd29QUnBGX2w2X2lDSndVQmJKelRMQ0Q1aDl2LW1uMlB4dkVUcDNwbFBKTll1NmctSVBNNkdKdzV1QlVUNEpEZUxwZ2NaVTdUdlcxLXBwcUV4bkx0Tl9SSko1Ym04MWxQVWhDQTdiUGVPOGRFNS1Ua3dfbngzSDBnc2Z6R3pqY9IBogJBVV95cUxNZTViUFZOeGt5MmRud1ZXS3N3NVZtdHhxTTlScUJFeHhLd3BfVy1JZFlmTGNid0drV0JkXzhaR2k0Zlp1UTVuNThyS3J5VWp1Q05BanVqQ25mcFp2ZjdNRjFKV2lYNlU0VjFMdzRsTVNPUy1BVzZDZ1QwbElFZWF4Wl9LdHlsTXYxR2VtREFyTGcwREZCTTN2cUp4QVY1RDFrcFlnZUp5RFlYdklWbnBHUlZ2Y1h0dmJpdUoyOVl6QWg1VjJHYlUwTU9qNWJSVUhCZDlYTGhDMGlzeUZxSDY2cDE1V2xKazFHSG1rTlRLNkJIaG83NTBXTlRHSjYtUnVXNW1SdG9mSFQ1eEJZVm5ZMkVQNmhuRDZMNUV0ZzRsT0FCQQ?oc=5",
-   "time": "2026-12-12T04:42:23+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "a522a105d5",
-   "title_fa": "قیمت نفت خام 6 درصد کاهش یافت و به دلیل کاهش تنش به پایین ترین سطح از اوت رسید. قیمت ها به کجا می روند"
   },
   {
    "src": "GoogleNews·trade",
@@ -378,25 +378,6 @@
    ],
    "id": "9a555fd405",
    "title_fa": "آمریکایی هایی که تمام وقت کار می کنند باید بتوانند از پس هزینه های اولیه برآیند. بین مالیات تعرفه ترامپ، جنگ بی پایان و فساد تاریخی، خانواده های کارگر همچنان درد این ریاست جمهوری را احساس می کنند. https://t.co/mtgHDok28K"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices fall after Trump announces Iran deal, end of Naval blockade - GhanaWeb",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa095Ums0S0pjTkpYREswLW9sd0JGRUhvVFRZMVI3SzBxOGxTTlBLb1JpcXVwSkZDemRqdEJaYmJRRkpkYWRBSGRJRW1XOVprMUVGUU5jV0RVQWxYUVFFZDZ4STl0WWJ5WGZVQS1NZllKZWV0U1p0UU8zbzJxelhGUVdadG9Xb0o5dEVsSFp1T2UzUklMcE9pUF9ISWVWblhhRUlRem5aSjk1aU4zM2FNbmNvNTRrLWxURkFwbDZJMjlxaUlZM0ZNajM2dmlsNTVU?oc=5",
-   "time": "2026-12-12T15:26:16+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "1e9d4577a5",
-   "title_fa": "قیمت نفت پس از اعلام توافق ترامپ با ایران و پایان محاصره دریایی کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -594,6 +575,23 @@
    "title_fa": "نیویورک تایمز. . از زمانی که بنیامین نتانیاهو اولین دوره نخست وزیری خود را در سال 1996 آغاز کرد، تلاش کرد تا روسای جمهور ایالات متحده را متقاعد کند که علیه ایران اقدام نظامی انجام دهند. تا دور دوم ریاست جمهوری ترامپ موفق نشد. پیتر بیکر، خبرنگار ارشد ما در واشنگتن توضیح می دهد که چگونه فشار نتانیاهو برای جنگ با ایران روابط اسرائیل با ایالات متحده را شکل داده است."
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "CNN: Iran is three years away from a nuclear bomb - Bota Sot",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdExOYTFsSHc5UnAxVzY5UTZhQVJ5NkR6VFdWRHhfX0VuZzBjY0dmemlHbXo2YlUyem8zdWd4ZzUzU3AzMFIxUlVVd19vUk9OdHlYMlc4cWhoanV6ZFFTYkpUX244eVFQbG9hWWFEZW9XS0MtQk5sbVpLUFpvUEdRaGVLNmE4QUVITkRlM09ra1BiVVN1X2c?oc=5",
+   "time": "2026-12-12T21:31:45+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6d268129d6",
+   "title_fa": "سی ان ان: ایران سه سال با بمب هسته ای فاصله دارد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Update, December 12, 2026 - Institute for the Study of War",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMENkMGk3bVRzWExsZkJyUHJvRkRUX3JhUkdyVkFPeE1uVDR3Z0hNQk5WNE82NzB0dkFobUR2a1lsMU1ERE9xSFctV2s2Ukx6OHBWVERyVFdlUU9kLU9vSjd2VEY2VlBrVU9DWGVXd0daanhncGxsbk00Qzc0WTdMaUJWbDQxZw?oc=5",
@@ -728,25 +726,6 @@
    ],
    "id": "b78a79c5cb",
    "title_fa": "تهران: آژانس نباید از نتایج تجاوزات آمریکا و اسرائیل تمجید کند · اخبار خاور نزدیک"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Dollar gains as hawkish Fed and core inflation unsettle equities, driving safe-haven Treasury demand - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMk5NMmo2V1VObFBJUC16c3lCcDFqems2elJpRGRaS0k1QjZqZFhUOWN0THlGaGpNZUR1RDg1U01ENk1STDdsT2pSSTZhV2ZNLThCV1RsNEJyRlNCSHBLRFNHRWhoNjFqOVlDbUdFenNTaWg2bDZ2RlhTWGo5LVp3c0pKQzlrZE05M3lVUlAzLUpWWGpycFJ5SGd4dEVEc1gwb21kM0pQMWNlSHg3TUUtY3dBQmk3UmdORjI2bjBCQkxiR2hKS2g5MjdaOUR4WW1hMkFXSmoxanU4MDJ2cXc?oc=5",
-   "time": "2026-12-12T18:15:07+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دلار جهانی",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "904671e141",
-   "title_fa": "افزایش دلار در حالی که فدرال رزرو و تورم اصلی بازارهای سهام را به هم ریخته و تقاضای امن خزانه داری را افزایش می دهد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1239,7 +1218,8 @@
     "?",
     "?"
    ],
-   "id": "8e48bd50db"
+   "id": "8e48bd50db",
+   "title_fa": "ترامپ فدرال رزرو را به کشتن بازار متهم کرد"
   },
   {
    "src": "GoogleNews·gold",
@@ -1384,6 +1364,22 @@
     "?"
    ],
    "id": "53329bad0e"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "How The Fed's Rate Hike Could Affect Wallets In MD - Patch",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2tBVWQ1b3hYa2NpZGFQbVR0WHdsNDhVaUI2TjBORXV5RHlyQXNTMnJXZmhqYVJOWUtYMUFtRkRCb29GZnJrQW5wXzFINmc2SGdOSGR0UGc1LUFTZGtoLXYtVXBma1h6OUxWek9HMy1POENqVzdCTkpkY3hsWDQ3ZG1GNDFNU1nSAaIBQVVfeXFMTTJ6aDN4RXRkcVpVbzdmX1RkZEJNOXpBMHRMTmNobTJmQ0I5aGtMYjNhSlRtOS02WWd4bmlWMVI4Q19lU1dCMkRnb3N6UXYtdks0ckdrVlNyY3RxQklEZEJfTzM3eGZsazZHTl90clQ3QXJPRm1XZzZuXzFuQjl6S0c1ZklJeTFkZnlCa2hqSVJMWGFyRUljTHFfckZlV1Azc3F3?oc=5",
+   "time": "2026-12-12T19:06:06+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "a1adc27de4"
   }
  ],
  "calendar": [
@@ -1677,10 +1673,10 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (45)",
+  "GoogleNews·trade": "ok (44)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (48)",
-  "GoogleNews·فارسی": "HTTP 429 (0)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
