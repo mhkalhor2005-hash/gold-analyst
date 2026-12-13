@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:41:10.841737+00:00",
+ "updated": "2026-12-13T12:50:44.884019+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -65,6 +65,38 @@
    ],
    "id": "95c4055359",
    "title_fa": "ایران مدعی است که سه نفتکش آمریکایی به مین های دریایی در تنگه هرمز برخورد کرده اند - RBC-Ukraine"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "The FDIC Just Approved Affirm Bank. A 35% Grower Trades at 11.5x Earnings. - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42RUZtR0k5S0hESlE4S0ViMlc2UFZkaHVsS0w2Z1lvUmZ6clRoMThfU2x4Q1VvU0NJdncw?oc=5",
+   "time": "2026-12-12T21:03:02+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "f8ea942689",
+   "title_fa": "FDIC فقط Affirm Bank را تایید کرد. یک رشد دهنده 35 درصد با درآمد 11.5 برابری معامله می کند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Shafaq News..IRGC: Three oil tankers hit naval mines in Strait of Hormuz - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25mSzdsd0Z0b01WTHUzTnVfa0pSc2lyQkhObnplbGZnRVRoc19nVzZBZzhaQVBHYnRjTVRxRlFPQlFTc0dfZkJsN1h4Q3EzZjdPRlFNYVVnajU5dVpscGdrbFB5RDdzdk9xbEhDV28zRUxOM3I0OGwzaXBrUXlwSVRQSVhTQkZrcTRjb3hjby1nRGtQRk5R?oc=5",
+   "time": "2026-12-13T12:27:57+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "8ebb2efc4e",
+   "title_fa": "شفق نیوز..سپاه: اصابت سه نفتکش به مین های نیروی دریایی در تنگه هرمز"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -170,23 +202,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran says three tankers hit naval mines in Strait of Hormuz - Gulf Today",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUdBclQ4NnJOLVpjd284WlFmR1Q1R2dHSFhpN0Y0RHNSZnllU280WHloRnlmZ0pDdzlXY0tYLVpkeVdlc2ZZQUhaN29fXzVtSjdobE4xUW1KX2RKdUZUWjg1WHVBVVlzVGJtWVV4bng4YldtLXFBZDZLVDRlbW1XZ3l4NktHeGtOR3kxU3lpOEJqMG5VQXFrRWJMTXlCWFVKY2c?oc=5",
-   "time": "2026-12-13T10:24:09+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "81e3914217",
-   "title_fa": "ایران می گوید سه نفتکش با مین های دریایی در تنگه هرمز برخورد کردند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "IRGC: Three Oil Tankers Explode in Strait of Hormuz Despite US Escort - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWVRS3dEcEtVVml3X19vaFNvbkVUUzFmQkJSTDBNYXFmMEFQQS1hNHRsVkZ2QURZdGFJR3c4YVI0QzF6cUN2LWFPb0RmZnpuMUlnVll5bFFhbERYU1l1a214MXVFRlpGZXdQb3BGNXV2YmlLVFdtME5CNzJicUp4RzQ0UDZLcFp5ZVkxUDlMWFM3dw?oc=5",
    "time": "2026-12-13T10:11:09+00:00",
@@ -201,6 +216,42 @@
    ],
    "id": "47404dbdb0",
    "title_fa": "سپاه: سه نفتکش با وجود اسکورت آمریکا در تنگه هرمز منفجر شد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’ - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDcyb2J0TXpqSlctc3JYM0tld1A1SDZUdTFFa0VjcUc4M1NtekdQaHlpcEVtMDhzNm1HTzVwQTZrazB0dkxhZk1wdWVERWhLM3RWdnduRzRFajdyQmVpV2R6VUJlX1U0SEZ6cEFqQmlWYm55c0lsS0JTV2dkTjQ5cVN4TloxVlB4M3RFS0dVU0RUQ2hxRnVJSHQzMTdRcDRkVlA1R2pMYzFBblJrUGU4N0dsbm10d1lYSlZ5enUyTkgxdw?oc=5",
+   "time": "2026-12-13T10:02:03+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "236b29ea6e",
+   "title_fa": "ایران می گوید 3 نفتکش به مین های دریایی در تنگه هرمز اصابت کرد، پهپاد ارتش آمریکا «مفقود شد»"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says three tankers hit naval mines in Strait of Hormuz - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEdOZzVRTFFLeVNscmJnWG1LV2w3Y2h6cXBjaThNT0tBOS1jb0hVRVUyaFVtVTU0bjdWYnNDQzRmS2R1ZFl0bm9GNEpXb2JmWWdYSGN5alR5Y0R6ckJHT0ZRVXROOGgxSEJEaGh4MHhYNUtMbUpPZ0tLemtrRzMwbjlRZnRBWDBReVFjN290WnpWeU5GS09VMlNNbHN6OEhtTUptVkJTYw?oc=5",
+   "time": "2026-12-13T09:55:17+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "45b0ca83ed",
+   "title_fa": "ایران می گوید سه نفتکش با مین های دریایی در تنگه هرمز برخورد کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -250,25 +301,6 @@
    ],
    "id": "beb2859859",
    "title_fa": "ایران می‌گوید سه نفتکش در تنگه هرمز مین‌خورده و دچار آتش‌سوزی شده‌اند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’ - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDcyb2J0TXpqSlctc3JYM0tld1A1SDZUdTFFa0VjcUc4M1NtekdQaHlpcEVtMDhzNm1HTzVwQTZrazB0dkxhZk1wdWVERWhLM3RWdnduRzRFajdyQmVpV2R6VUJlX1U0SEZ6cEFqQmlWYm55c0lsS0JTV2dkTjQ5cVN4TloxVlB4M3RFS0dVU0RUQ2hxRnVJSHQzMTdRcDRkVlA1R2pMYzFBblJrUGU4N0dsbm10d1lYSlZ5enUyTkgxdw?oc=5",
-   "time": "2026-12-13T09:15:38+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "236b29ea6e",
-   "title_fa": "ایران می گوید 3 نفتکش به مین های دریایی در تنگه هرمز اصابت کرد، پهپاد ارتش آمریکا «مفقود شد»"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -604,6 +636,23 @@
    "title_fa": "ایران گروسی را به خاطر اینکه حملات به تاسیسات هسته ای را موفقیت نظامی خواند، سرزنش می کند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC spokesperson mocks US military loses in Strait of Hormuz - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTWdKVllXd05CYUxNbHlENGxhUlpMdERDN0dTMjFaUnliNVlSVVo0RjYySDlxZnNILXlTbkpsOFNxX0tDbW5VMFk3NlMwYVcyYmtkNjFqRDJCMDE2VGJwdXkwS1NLQUdLY3JvWmRkQjNPZFphZ0ZoaVBwbjVlWnNlWHJuQkE4VEozb0oteTZ4emJybmdDVm1aWUE2ZV8?oc=5",
+   "time": "2026-12-13T09:57:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "75ea2fd481",
+   "title_fa": "سخنگوی سپاه پاسداران انقلاب اسلامی شکست‌های نظامی آمریکا در تنگه هرمز را به سخره گرفت"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Israel refocuses Iran policy on nuclear risk - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTFTVjlEaDUwTFo2ejBGOWR0dEhIUGJuN1liNGZkdFpJc2xZMmdyZHJkYUl3eFFlS3N0QzE1WHF5UVZySnRCRmE2RkstazNDaTgtWUozMER4THRPdUw5anRXUi1sVi1CZ1kyUk9WU0RNbXhNOGh1V1J6N3REbUNSc0c0aWRhUVpmR1Y5M3dEVkhPU1gzcXVOdw?oc=5",
@@ -865,23 +914,6 @@
    ],
    "id": "8a4bfe7eb4",
    "title_fa": "نیویورک تایمز. . از زمانی که بنیامین نتانیاهو اولین دوره نخست وزیری خود را در سال 1996 آغاز کرد، تلاش کرد تا روسای جمهور ایالات متحده را متقاعد کند که علیه ایران اقدام نظامی انجام دهند. تا دور دوم ریاست جمهوری ترامپ موفق نشد. پیتر بیکر، خبرنگار ارشد ما در واشنگتن توضیح می دهد که چگونه فشار نتانیاهو برای جنگ با ایران روابط اسرائیل با ایالات متحده را شکل داده است."
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "CNN: Iran is three years away from a nuclear bomb - Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdExOYTFsSHc5UnAxVzY5UTZhQVJ5NkR6VFdWRHhfX0VuZzBjY0dmemlHbXo2YlUyem8zdWd4ZzUzU3AzMFIxUlVVd19vUk9OdHlYMlc4cWhoanV6ZFFTYkpUX244eVFQbG9hWWFEZW9XS0MtQk5sbVpLUFpvUEdRaGVLNmE4QUVITkRlM09ra1BiVVN1X2c?oc=5",
-   "time": "2026-12-12T21:31:45+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "6d268129d6",
-   "title_fa": "سی ان ان: ایران سه سال با بمب هسته ای فاصله دارد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1151,21 +1183,21 @@
    "title_fa": "گروسی، رئیس آژانس بین‌المللی انرژی اتمی: جنگ ایران اتلاف وقت بود"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran calls on IAEA chief to condemn US-Israeli aggression - Mehr News Agency",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUV3dUplY0lXV1J4RlNDZzFoVkpIb1hVeVUzenNGaHZmQ1VQbmRaaHU1b01BWVU1SVEtME56RXhCTE9Ed01MeG01ZzdfQnpNclZKTFR6Q1B6UmFBaV9sNWxySk1Icl82Nld3QXZuRlphWUJGTHdVZ3FsWGY1am9xbjZkS3o5UFl5Y0R5STgyMVk1enVfd1ptYg?oc=5",
-   "time": "2026-12-12T12:43:00+00:00",
-   "score": 4,
+   "src": "GoogleNews·Fed",
+   "title": "'Why don’t we audit the Federal Reserve?': Texas buys $500M in gold to hedge against a 'debased' dollar. Are you ready? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWprUWdHZmMzdTQyRGRkdUVjTnF3N29YMExzMjdGbFJiMm9ab0V1VVF3SHQ5NHlpVHk5aE9FVkZIT1lXRXlub3VZcE1fR2daNUNwOTlrTTFYbV9NNF9VUXViVWMySzl5Y0JMS0lFdjltSlhtWjZDUFNfa3dLSEhPMHg4QU5STHNKQmIzc29xeTI2dw?oc=5",
+   "time": "2026-12-13T12:30:00+00:00",
+   "score": 3,
    "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
+    "فدرال رزرو",
+    "طلا"
    ],
    "dirs": [
-    "+",
-    "+"
+    "?",
+    "?"
    ],
-   "id": "86e68d664d",
-   "title_fa": "ایران از رئیس آژانس بین‌المللی انرژی اتمی می‌خواهد تجاوز آمریکا و اسرائیل را محکوم کند"
+   "id": "62ad353c93",
+   "title_fa": "\"چرا فدرال رزرو را حسابرسی نمی کنیم؟\": تگزاس 500 میلیون دلار طلا می خرد تا در برابر دلار \"تحقیر شده\" محافظت کند. آیا شما آماده اید؟"
   },
   {
    "src": "GoogleNews·oil",
@@ -1183,23 +1215,6 @@
    ],
    "id": "55dfd1e515",
    "title_fa": "سینوپک می گوید تقاضای نفت چین در سال 2025 به اوج خود رسید و شاهد کاهش 8 درصدی رکورد بود"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Documents proving Japanese invasion released at Hunan memorial hall - China Daily",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lXzRVNUtraEF6Q2dub1gzbDR3WVllcUxoNjhjZUZXSDBTU203VVZhTmtWYkhJX1pJdUtmSkVZeHVYUDZfQk8wems3OTAycWNfcV9YcFVKM21nNVBlRkZPNzVuTmtaVmRwR2t3VHEzZ1k3UFJCTi1EbG94d1k0dw?oc=5",
-   "time": "2026-12-13T12:20:25+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "60963be8de",
-   "title_fa": "اسناد تهاجم ژاپنی ها در سالن یادبود هونان منتشر شد"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1232,8 +1247,7 @@
     "+",
     "?"
    ],
-   "id": "40c93fa775",
-   "title_fa": "چین جنگ شناختی را برای تضعیف تایوان و ژاپن تشدید می کند"
+   "id": "40c93fa775"
   },
   {
    "src": "GoogleNews·oil",
@@ -1378,22 +1392,6 @@
     "?"
    ],
    "id": "11b8093273"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "ECB set to close year with another rate hike amid higher inflation - Daily Sabah",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHd0VkRUbWluVFJBbVEwcE10aGZyNWRseU9rdzdzZUdUVDZ0c1owR0RVUVhUWF83VnpqRWxfQkNKNHV6MXkteTgwN3d3Vjc5Y2dRVmZmQ29INmk0VHVCdHFZRjJFUXhaWjR4WlVzOWhRcm5ZOTB6OTFRNEF2Q25ua05NYy1Sbm10UFpXMWV5OUF6VkxNUmpIMHZxLXpyeUtDclZ3UkNoMHB6V3Mtc2dv?oc=5",
-   "time": "2026-12-13T08:29:00+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "بانک‌های مرکزی دیگر"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "a72a42be6c"
   }
  ],
  "calendar": [
@@ -1672,16 +1670,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (91)",
-  "GoogleNews·banks": "HTTP 429 (0)",
-  "GoogleNews·geopolitics": "ok (37)",
+  "GoogleNews·Fed": "ok (93)",
+  "GoogleNews·banks": "ok (42)",
+  "GoogleNews·geopolitics": "ok (36)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (99)",
-  "GoogleNews·trade": "ok (50)",
+  "GoogleNews·trade": "ok (52)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
