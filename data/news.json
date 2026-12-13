@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:41:36.953945+00:00",
+ "updated": "2026-12-13T01:51:13.231665+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -119,25 +119,6 @@
    "title_fa": "ایران شروع به حمله به نفتکش ها در آن سوی تنگه هرمز کرد"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Hormuz mine crisis: Iran says 2mn-barrel tanker ablaze - DNE Africa",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iSU9SX3pmYjcwcFhraXJOMkt3cXk5dEN4SkVPRnlJTFNjam5vS3l2SEs1UEtDRVN4UnVqWnhnV3ZQclBQd0lxSHZ4QWpmUHJ1YVRQcEtzMzlsTmp4Wmo1VklHTFVPUGF5Q3VlS0Nia3k?oc=5",
-   "time": "2026-12-12T18:35:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "25abc4a857",
-   "title_fa": "بحران معدن هرمز: ایران می گوید نفتکش 2 میلیون بشکه ای در آتش سوخت"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "Federal Reserve raises interest rates, ratcheting up inflation fight - KVNU News Talk",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFB2Zlk2aWNLM0NleUNleC10T1VWQjhoOEs5SFctUXhoNGpQOVpZb3ZBLWNRU2dpR2l6ZVNZMUlqVVlDaHJhbW5ROVJ2dkpiRW9HVFBBdWVxbm90bFltWFVYV2M3dTdDUlNlV1dCTmpXWkRxVWRQVHhvVkJnc3B3UHBsajR6ZFQ4S2JxX2hmb1lISlk?oc=5",
@@ -223,6 +204,25 @@
    ],
    "id": "9fca94835b",
    "title_fa": "پس از رای آمریکا به جنگ ایران، برنت به 85 دلار و WTI به 77 دلار سقوط کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Hormuz mine crisis: Iran says 2mn-barrel tanker ablaze - DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iSU9SX3pmYjcwcFhraXJOMkt3cXk5dEN4SkVPRnlJTFNjam5vS3l2SEs1UEtDRVN4UnVqWnhnV3ZQclBQd0lxSHZ4QWpmUHJ1YVRQcEtzMzlsTmp4Wmo1VklHTFVPUGF5Q3VlS0Nia3k?oc=5",
+   "time": "2026-12-12T13:51:20+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "25abc4a857",
+   "title_fa": "بحران معدن هرمز: ایران می گوید نفتکش 2 میلیون بشکه ای در آتش سوخت"
   },
   {
    "src": "GoogleNews·oil",
@@ -361,6 +361,25 @@
    "title_fa": "با کاهش خطر حمله یکجانبه ایران توسط دولت جدید اسرائیل، قیمت نفت کاهش یافت"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US-Iran Deal Signed: Strait of Hormuz to Reopen, Ceasefire Extended 60 Days - Maritime Gateway",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeU9KeDRTX043X3drSXJCZXFxU1FKeXRjNWI2ekh6RWZuRl93aW50SFJDTGpuZUZOTU9fZFhyWEVkZUNmdVg1ZmZCb0U0SWdjdjgwRUF3eVNSVVh3ZG9UN1pFN3ZEak9DQVc4SHg0bGFZa3JLTllPaThYS3EtZWdhanQ4dkR4d04waDJQY1oyaGFUaTE2ZVYzSE0wcU9Xc01HWl9hQWNhR3MxUUJtTEdZ?oc=5",
+   "time": "2026-12-12T04:04:38+00:00",
+   "score": 6,
+   "tags": [
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "-"
+   ],
+   "id": "932bf71403",
+   "title_fa": "توافق ایران و آمریکا امضا شد: تنگه هرمز باز می شود و آتش بس 60 روزه تمدید شد"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "Sen. Gillibrand Blames Trump’s “Tariff Tax,” “Endless War” and “Historic Corruption” As New Study Finds Half of of Full-Time Workers Earn a Living Wage - NewsBreak: Local News & Alerts",
    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmFjLWRGVk5NTDAwSHVZVzNldGJTeXF4SEtlRVVkUG5FcTVxaDJRVXlCMkxKQ25TSzFyY2l3UE00bE9UYzV3ZEd4SzkyZjJDQlVzajlzZF81RG1OdFZMakJkSXJxNVpMRHUzY1l6YkhBZEJDcGNVRjUtX3BoNVo1OTEybHFiQjBic0JTWnFkRHpmbF91akNwNXQ5cUZiNWpkMWxUUlFEVU82aVNsY3AwNWh6b3FsVVBrSnNxczRTdDYzQVVoeHh5QjhUa1FSTTdrazdhaW10NTBhMGVaXzlzYVV3eUcyX2FYV0s4WHlnWkRwS0RQNmpWQ2lUWWxJQndJVFBuUmRaVFp3QVpGMnJWMmNCTC0xaHJuTWVwME9ZYkVKVmN4bnlLSTNtN2psVUE?oc=5",
@@ -459,7 +478,7 @@
    "src": "GoogleNews·geopolitics",
    "title": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
-   "time": "2026-12-13T01:17:37+00:00",
+   "time": "2026-12-13T01:41:13+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1224,11 +1243,10 @@
     "+",
     "?"
    ],
-   "id": "7fd6413f1d",
-   "title_fa": "دموکرات‌ها پیشنهادهایی را برای لغو برخی از تعرفه‌های ترامپ و محدود کردن اختیارات ریاست‌جمهوری آماده می‌کنند: 8 رسانه با هم مقایسه شدند"
+   "id": "7fd6413f1d"
   },
   {
-   "src": "GoogleNews·dollar",
+   "src": "GoogleNews·Fed",
    "title": "U.S. Treasury Yields Choppy After Fed Rate Hike - WSJ",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
    "time": "2026-12-13T00:02:01+00:00",
@@ -1370,22 +1388,6 @@
     "?"
    ],
    "id": "a1adc27de4"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSS1fR1dvTXJhVFN4Y044a3IwMXAzME5VeUtHYWdHNVA3eGlwT1daV0dIdk93eGZtSndTR1NETF9FTHI3WEw1azFlYTllWEcxSk9ZRTFGSzRvcnlOMEdDaERXWUhlRUQxME9NQ1RnS0JkY1FaM2RsMjRvSXFtT0p6Rldzd2tueEVUSVJPUy1ZNjFDODVHdXFIaA?oc=5",
-   "time": "2026-12-12T18:38:23+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "de35768c9e"
   }
  ],
  "calendar": [
@@ -1673,8 +1675,8 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (48)",
+  "GoogleNews·banks": "ok (46)",
+  "GoogleNews·geopolitics": "ok (44)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
