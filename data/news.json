@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-13T05:36:11.074724+00:00",
+ "updated": "2026-12-13T05:46:02.034409+00:00",
  "items": [
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices slump 6% to lowest since August on easing Iran war concerns - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWlZSR3NQZWlCMk5aQ3c1U3BURTNRMVV2Tlg0dDEyeUJ1OExtOXQ1b1RWWHllalhPQWxKc0hTdEk2dzEtSExfSVFkX0dhUHpVVm16RnBhU0NDQVRITDIwcjRXS0ZqTEVvbUlybDFaUnlacDhxNWlqd3BieE1jdFl2b3lPQkFaeVhPMjh4WTItbHEwdlMyS3BsT0ZYSEg5LWZKaUQ1b3BoYVVPZE9Nc0pRbGVHNk9SOFR3dThyTklvc1NuZDZzd1JQQnhKOGFPNVpWVUl1eGowei1VSFlXMTlrTNIB4AFBVV95cUxNWlZSR3NQZWlCMk5aQ3c1U3BURTNRMVV2Tlg0dDEyeUJ1OExtOXQ1b1RWWHllalhPQWxKc0hTdEk2dzEtSExfSVFkX0dhUHpVVm16RnBhU0NDQVRITDIwcjRXS0ZqTEVvbUlybDFaUnlacDhxNWlqd3BieE1jdFl2b3lPQkFaeVhPMjh4WTItbHEwdlMyS3BsT0ZYSEg5LWZKaUQ1b3BoYVVPZE9Nc0pRbGVHNk9SOFR3dThyTklvc1NuZDZzd1JQQnhKOGFPNVpWVUl1eGowei1VSFlXMTlrTA?oc=5",
-   "time": "2026-12-13T03:48:06+00:00",
-   "score": 8,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "1ab6ef4968",
-   "title_fa": "قیمت نفت به دلیل کاهش نگرانی‌های مربوط به جنگ ایران، 6 درصد کاهش یافت و به پایین‌ترین حد خود از اوت تاکنون رسید"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - صحيفة مال",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0ZISHIwcWtKSFhkRW0xWHQ5Nl9xOTJlUzZhNlNDeTBtdGtpN1FYTkZDelRTWml5ZHFqa2JNTmdOQXZnd3ZiLUhJS3lBbWwyLXVzZHNJUEVCQ1ZrTWNyc2N1dXlDS0JwLVJGRVVuSXNkRU9fSUNRbjZUVFV4RlJwbjl1MUluNXZVT0kzVTRINjRDNGRvVEFGcg?oc=5",
-   "time": "2026-12-12T07:33:27+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "+",
-    "-"
-   ],
-   "id": "172332316f",
-   "title_fa": "در بحبوحه امیدها به کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین سطح از اوت رسیده است"
-  },
   {
    "src": "GoogleNews·banks",
    "title": "The FDIC Just Approved Affirm Bank. A 35% Grower Trades at 11.5x Earnings. - Howl.Link",
@@ -106,6 +64,23 @@
    "title_fa": "واسطه‌های مالی - FDIC قوانین و فرم‌های گزارش‌دهی قانون GENIUS را برای PPSIs تصویب می‌کند."
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "US Federal Reserve raises rates again and signals more increases - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHJ3bE5jZXlPT0lpYUpmOUR6VzJOX21OWG1taXpsVENoYjRNMU8wRjdsOXlEZm1HNG9MaVNMakdJYWQ2b3pfSmZQeFhON2lzN1VNWGJDVHFqQlhvVjdERl9EbW5ocW5HMW8tQ0ZSakFWOVRxeV84cmxsOTFhX2J1QkN1QzhxMHNkWmRucVhWR3Y1bDAxMUhhbjloSUMzTmU3aDlsazVPbk9VMGc5SVZrSld3?oc=5",
+   "time": "2026-12-13T05:31:21+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "620ec5d2d4",
+   "title_fa": "فدرال رزرو آمریکا دوباره نرخ بهره را افزایش داد و سیگنال افزایش بیشتر را نشان داد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Supertanker carrying 2 million barrels struck sea mine in Strait of Hormuz - ABNA English",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMENWckRoUE9jb1BiM2JWRk5fb1VkZkdjQWZ6WGJjbkdJdlBLN1MxYnFTWENsWFBncmZSeklfQmNLZC1KUnZtQy00UXdqU0diUlA5ZXNia210R3ZJTEdGRTVBZDFYVXlvLW9VdHFYT2h6SHExRi02VVF0amRya0o1STE5a1E3MVJudnFaZWxJOGV0dDVXV0FCd2FHRXljS2tK?oc=5",
@@ -121,40 +96,6 @@
    "title_fa": "نفتکش حامل 2 میلیون بشکه در تنگه هرمز با مین دریایی برخورد کرد"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "Fed Raises Rates to 4.25%, Signals Two More Hikes in 2027 - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTZ2picW5vcUs4LU8ydXRWQVFIWDh4U24yUU9tdkhzNGhhQVRveHlyUi1GcWhMclFGdnc2cjNiQVBNU3NyUnZuTzRUdm5WOGZ5elh1YmJRMmlZRWFvZFN6NVg4aTJ2TzNsN0xCMkVPTHcyOVpaVXZmVQ?oc=5",
-   "time": "2026-12-13T03:28:39+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی"
-   ],
-   "dirs": [
-    "-"
-   ],
-   "id": "369c2e3158",
-   "title_fa": "فدرال رزرو نرخ بهره را به 4.25 درصد افزایش می دهد، نشان دهنده دو افزایش دیگر در سال 2027 است"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Qatar Tribune",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeU1Kd3ZHRkdfWUJ0U0pJNnlINV9xSE8ydkpGeEJLNkp0YmVBMFRzODFpMVlfU2VYcmJSVFJ6Ujd4SS1kY1ZrMndSdy1HMjdwbGJ4M1NsUktydU9hb3RmcnFqWUdqSllrMDFPUTJxQWNBN2o2NF9ySXdaaUNUeEw4WVZFT19RVk5EZm1VYW9ycGkyX2NYZlVuc25DNXNYXzBtN0ExLWNDcXZGWmtjZ09qeU1VYkRYcUd6?oc=5",
-   "time": "2026-12-13T00:53:10+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "3c6eda249e",
-   "title_fa": "نفت به رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و خروج نتانیاهو سقوط کرد"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "US Federal Reserve raises interest rates by 0.25 percentage points - News On AIR",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpncFBQcTB2WEdyWV9VMmNvWl9VYXU1TGRvR192c0YxTXdwSHlaWTduZ2JlSmwyVDZReVc4N1IwM0lUejRwcmhoRjdPQUpGd3J6NEhZTDExS2Itdk1pc3QxRC1OTmMxMkRpREZEY0ZkM1Q2OUVCRS1iY3RSR2plUEpXV0x2Qk9JM2NIRkRFNEpOT0MyLW5J?oc=5",
@@ -168,44 +109,6 @@
    ],
    "id": "505a511aec",
    "title_fa": "فدرال رزرو آمریکا نرخ بهره را 0.25 درصد افزایش داد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil falls over 5pc after US House vote to curb Iran war, Netanyahu ouster - Herald.co.zw",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0U4bldRTS1ObS1VOHZqdGZCdTZvQms4REhWaFZUVVZwX0NxVkRCOFotTjk4LUtMbmtxNlpENXdJWFhacm5TN3VkLWMyR0hXazhQRERTZlc3dEVVTnJ0Q2ItRHduSHhpSzhzMXZ6Y1pIMW92SHdXU0h4V1dvSEhJdC1CVXpyd1hBXzB4VVBRTHFVTUt6dnNNcVNoQjQyU25OTll2ZWFyTQ?oc=5",
-   "time": "2026-12-12T22:01:47+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "b480fdc065",
-   "title_fa": "پس از رای مجلس نمایندگان آمریکا برای مهار جنگ با ایران و برکناری نتانیاهو، قیمت نفت بیش از 5 درصد کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "AI Debt Selloff Deepens After Federal Reserve Rate Hike - bsinews.id",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMDhTbS1xUG82ajg1VWZvc0pyMG9DMVJMRHhkZE5hQVhrOUw2d0dOM2EtQV9zSllZc1g5Ym9CNEtSSUlJX0c1dFowR2FIRHg0WE02YTN1YTRDT1MycFducQ?oc=5",
-   "time": "2026-12-12T19:36:00+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+"
-   ],
-   "id": "bdd1308191",
-   "title_fa": "Selloff بدهی هوش مصنوعی پس از افزایش نرخ فدرال رزرو عمیق تر می شود"
   },
   {
    "src": "GoogleNews·Fed",
@@ -254,12 +157,12 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Strait Of Hormuz Crisis: US Urges Shipowners To Send More Tankers As Attacks Rise And Traffic Stays Depressed - International Business Times Australia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdJeXdXek5EckZtdDlSemlhRUl1SjRuMGM0Z3o1MlJWNFR3WWlKdExMSDJXRGlvUTlxSWZqNU41U0lXSGhGYU1iT1VsUUxya2xlbkZVTFgyNXgtRzZTdXEydFJHYVR3ZTVWZFk0dXJhUHdjbDRQQ2txWE44QUNPd0I3Zw?oc=5",
-   "time": "2026-12-12T15:06:06+00:00",
+   "title": "Hormuz mine crisis: Iran says 2mn-barrel tanker ablaze - DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iSU9SX3pmYjcwcFhraXJOMkt3cXk5dEN4SkVPRnlJTFNjam5vS3l2SEs1UEtDRVN4UnVqWnhnV3ZQclBQd0lxSHZ4QWpmUHJ1YVRQcEtzMzlsTmp4Wmo1VklHTFVPUGF5Q3VlS0Nia3k?oc=5",
+   "time": "2026-12-12T13:51:20+00:00",
    "score": 6,
    "tags": [
-    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
     "تنگهٔ هرمز/کشتیرانی",
     "ریسک بحران"
    ],
@@ -268,49 +171,11 @@
     "+",
     "+"
    ],
-   "id": "2d3e1acc00",
-   "title_fa": "بحران تنگه هرمز: ایالات متحده از مالکان کشتی‌ها می‌خواهد تا با افزایش حملات و کاهش ترافیک، نفتکش‌های بیشتری بفرستند"
+   "id": "25abc4a857",
+   "title_fa": "بحران معدن هرمز: ایران می گوید نفتکش 2 میلیون بشکه ای در آتش سوخت"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Plunge To Lowest Since August As Netanyahu Ouster And House Iran War Vote Drain Risk Premium - International Business Times Australia",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVVyR2ZKaC1iTG80R1gzTVFWLU9YZUNEaHRQLUZzYUdqdnNTSzUySWhyc3N3R0p6dlBwaE1XZXRHSEFOa2xoUDhWWGxoSVBORmNKT1piRUd1clBqV2xSSzhkajNoel9TMERXZ2ZHd0g2TzV5VXFCZ3d4aDU4WGFZdkV3?oc=5",
-   "time": "2026-12-12T15:05:23+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "96322f1d8a",
-   "title_fa": "با برکناری نتانیاهو و رای دادن به جنگ در ایران و کاهش ریسک خطر، قیمت نفت به پایین‌ترین سطح از اوت رسیده است."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall as US House Moves to Curb Iran War and Eisenkot Replaces Netanyahu - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNU5nSzBCX202a3NPTy1fd2RRa3MxUm1vWURRQ2RCRHBPVFBxTGpGN3Jpc2N2blM0R0QweHdibkdYT185VkFmZDVZcUNaekh4RkFMa2ZOSkhpaVJ0cWVmb2RvcDFrTkktVmM1MFZZYnVaV1B3Wl84dWJtUkRnNmZaS0c1c0pBQ1h5cldWS1lsQXFWNWtDanpmTHl5QkJTNnVNSnlHQTJyZUo5X2M?oc=5",
-   "time": "2026-12-12T12:23:17+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "4a91b4a89f",
-   "title_fa": "با تلاش مجلس نمایندگان آمریکا برای مهار جنگ با ایران و جایگزینی آیزنکوت جایگزین نتانیاهو، قیمت نفت کاهش یافت."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·Iran nuclear",
    "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency - The Express Tribune",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5",
    "time": "2026-12-12T12:08:29+00:00",
@@ -389,44 +254,6 @@
    "title_fa": "سپاه پاسداران ایران می گوید یک ابر نفتکش با مین در تنگه هرمز برخورد کرد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Falls after US House Vote to Curb Iran War, Netanyahu Ouster - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRzVmlKSFo5akxRUHFPVjM1cVhzNmtuZWNBRlJxQnk2NmNMTWRDVTdPZ09hRV9GakhYV2xQZ0hOWFpGbHp0eUtZQ1ZIWVFuTFh0VE5iU0R1U0tqUDIycmRrRjhzVko1OTZlcEtVQ3hnYldYU3dlQ1hxV3VOREt1dnhBNEwwZXVpWFVPRG5BdzBpRjRNOGljdlVQTmIyampjMm5qY0FtMA?oc=5",
-   "time": "2026-12-12T08:58:54+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "5c01389968",
-   "title_fa": "سقوط نفت پس از رای مجلس نمایندگان آمریکا برای مهار جنگ ایران و برکناری نتانیاهو - الشرق الاوسط انگلیسی"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5",
-   "time": "2026-12-12T06:55:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "-"
-   ],
-   "id": "8bb6a32b9e",
-   "title_fa": "با کاهش خطر حمله یکجانبه ایران توسط دولت جدید اسرائیل، قیمت نفت کاهش یافت"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Sen. Gillibrand Blames Trump’s “Tariff Tax,” “Endless War” and “Historic Corruption” As New Study Finds Half of of Full-Time Workers Earn a Living Wage - NewsBreak: Local News & Alerts",
    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmFjLWRGVk5NTDAwSHVZVzNldGJTeXF4SEtlRVVkUG5FcTVxaDJRVXlCMkxKQ25TSzFyY2l3UE00bE9UYzV3ZEd4SzkyZjJDQlVzajlzZF81RG1OdFZMakJkSXJxNVpMRHUzY1l6YkhBZEJDcGNVRjUtX3BoNVo1OTEybHFiQjBic0JTWnFkRHpmbF91akNwNXQ5cUZiNWpkMWxUUlFEVU82aVNsY3AwNWh6b3FsVVBrSnNxczRTdDYzQVVoeHh5QjhUa1FSTTdrazdhaW10NTBhMGVaXzlzYVV3eUcyX2FYV0s4WHlnWkRwS0RQNmpWQ2lUWWxJQndJVFBuUmRaVFp3QVpGMnJWMmNCTC0xaHJuTWVwME9ZYkVKVmN4bnlLSTNtN2psVUE?oc=5",
@@ -463,25 +290,6 @@
    ],
    "id": "9a555fd405",
    "title_fa": "آمریکایی هایی که تمام وقت کار می کنند باید بتوانند از پس هزینه های اولیه برآیند. بین مالیات تعرفه ترامپ، جنگ بی پایان و فساد تاریخی، خانواده های کارگر همچنان درد این ریاست جمهوری را احساس می کنند. https://t.co/mtgHDok28K"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Blockade halts Iran’s oil exports to China as Chinese crude imports rise 20% in November - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVnZ0TFBGQ0dwNnZrX3ZsY3Uwd1VXMDVGVjE3VV9FZjJOMzNDOUdob1plS0dLT1l4YTVDVEdiaGlWTldYUHhtU2VrejRIb2JqZWlFMG1sa2xuYzBjS2hBeGl6MzRIa3l0dVhrWFcwQVB1ZkxZUW84ai1mcjh2ODZ4Vm1MZGJDR1BLR2N0M093M3RmdDRlVEN0TEhBc2ItcXJYZXd4aEJLdzUtYzQ?oc=5",
-   "time": "2026-12-12T14:02:10+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "54b4834d97",
-   "title_fa": "محاصره صادرات نفت ایران به چین را متوقف کرد زیرا واردات نفت خام چین در ماه نوامبر ۲۰ درصد افزایش یافت."
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -590,23 +398,6 @@
    "title_fa": "ساعت هسته ای ایران قابل اندازه گیری است. ساعت شیمیایی آن چطور؟"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil price crash raises prospects of cheaper petrol - Punch Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uNkkwOGd4ME5LN2gwVU5hOHZTblczS1lWZDhvZW5CQXFzUkVyX0pJLU5DWGZqeGIzbXFvSzlOV0hydlFfNlpUb2NxWmJRQ1pyYzBJRUVBOVVneFVqam8zYWxoTDRxOHFpaThZY2lDU3JqYi1FVnVqbk5PUQ?oc=5",
-   "time": "2026-12-12T23:23:25+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "813e600b62",
-   "title_fa": "سقوط قیمت نفت چشم انداز ارزان تر شدن بنزین را افزایش می دهد"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Video: MP says Iran is already developing a nuclear weapon - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11NUtzN2tFcVJudXlzUzB3NXB2WWl2ZVJ3dEFaTWxrTFFDRmdiNjMxQURhdGV4VC1lNFZQZ2g1VjExMENuS1lIbXhKUmZoTFYyZEE?oc=5",
@@ -660,6 +451,23 @@
    "title_fa": "نیویورک تایمز. . از زمانی که بنیامین نتانیاهو اولین دوره نخست وزیری خود را در سال 1996 آغاز کرد، تلاش کرد تا روسای جمهور ایالات متحده را متقاعد کند که علیه ایران اقدام نظامی انجام دهند. تا دور دوم ریاست جمهوری ترامپ موفق نشد. پیتر بیکر، خبرنگار ارشد ما در واشنگتن توضیح می دهد که چگونه فشار نتانیاهو برای جنگ با ایران روابط اسرائیل با ایالات متحده را شکل داده است."
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Update, December 12, 2026 - Institute for the Study of War",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMENkMGk3bVRzWExsZkJyUHJvRkRUX3JhUkdyVkFPeE1uVDR3Z0hNQk5WNE82NzB0dkFobUR2a1lsMU1ERE9xSFctV2s2Ukx6OHBWVERyVFdlUU9kLU9vSjd2VEY2VlBrVU9DWGVXd0daanhncGxsbk00Qzc0WTdMaUJWbDQxZw?oc=5",
+   "time": "2026-12-12T21:29:35+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "bed02d9d32",
+   "title_fa": "ایران آپدیت، 12 دسامبر 2026"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran's Nuclear Program Under Scrutiny as Strikes Raise Questions - وردنا",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUFNSGdBUEZVSnN1WUppdER3VUM5MEZzRTF0dm9ZV1p1Qmgya0tUd2JQUUtoWkhvMFNaNmt2U01TWVJ5T0tqeE5FMm91dWhwYjVQNkYzVmtlZktFSWVscFp1TFZWZ0xvaFNRMzlLMndRam9xWGc3c3M4eDZsTWx3Nm9CZDhjTm51VzFETlRmc01WWGNweUdTc19CNUFLZHdFZlhtQ2E3YkNOU2M?oc=5",
@@ -677,40 +485,6 @@
    "title_fa": "برنامه هسته‌ای ایران در حالی که حملات زیر ذره بین قرار می‌گیرد پرسش‌هایی را ایجاد می‌کند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "South Korea cuts fuel price caps amid easing oil prices - Borneo Bulletin",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUZMSVFjVWtVbVl0eE5mQ1V4WlJVdkVTME9hOHlGdEtsUWNjN1hCLTRfMDczUTV4ZjROem1GcUNvT2RfYV9FUnI5TlpaOElPSUc5OXNJb1hjV203ZkVjQlJDTFNoOFZtakJWZ0ttYmJrcHdqSDJmT3FmbEI2S0o1V2V6Zm1XRDd0OFQ3MEQ2NA?oc=5",
-   "time": "2026-12-12T21:11:33+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "5deb800825",
-   "title_fa": "کره جنوبی به دلیل کاهش قیمت نفت سقف قیمت سوخت را کاهش داد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall 6% After Netanyahu Ouster, House Iran Vote - Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLUpYNndzSHNQUThtdXBIT0o0QWNsam1fUUtaUUdLU1FwYUNrT1JDaUV3enBZNG1fb0IweFhfQWpSc25BeUpDSUt1NTdCcWpRN2M2eHNJTEhXVUZIYk95b0hNVzJId2VvNml5NUc4bGEwNm4xWVp6UkdtZ3ljX3hhVllHU0E1NER6cjE4RnRHeWNTWDJlaXBmOGYxQ1I?oc=5",
-   "time": "2026-12-12T20:15:06+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "05d0158230",
-   "title_fa": "پس از برکناری نتانیاهو در مجلس نمایندگان ایران، قیمت نفت 6 درصد کاهش یافت"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Eisenkot not have political motives as Netanyahu for war with Iran - Tabnak",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1lsT1k2V2llUjZSMm5zWm9PS28wUHhVSkNxbmxUVlZ3c0tFZDZfZHdtVjdndVNZMC1McTN6cUNIN0l2M1J6enVHTEh3Y0FfbHJnNnUtaWJXb0czOTNfZDBCODhVdFllS0p0TUlyeVZ0ZklHZlc5dkE0SFB6eFRlbi1kdjkzSjA4dDFtQ045MzZ2UTBhSDJieE9SZF9ma2Qtdmc?oc=5",
@@ -726,23 +500,6 @@
    ],
    "id": "1df7dff3b3",
    "title_fa": "آیزنکوت مانند نتانیاهو انگیزه سیاسی برای جنگ با ایران ندارد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero - Here's what $5,000 Invested Then is Worth - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMzJqa1FlaXJOSi1FcmEyX05YSFNaTjRkbGN6M1ZBdHJIX1BpUzMtT21oaHZBdnR5ODZJY1hJTG1vc1lULVFlZVNMTGt2bkhDZVN3SXBibFdWTlhOTGxET3NyZmVVcnVRbVh3OVRUUWdhZG15dG15X2dnUnV6WFB1RGpIZzNGRkVtNnQ4NFBsckU4M1J0WWk0WTFwQjlHb2UtUDRJSG5SeHlOdm5NNVF0TDZXWk81Y1NNRHdvczlIZnJ4MUt1M3VjQ1N1WVVhcUFxeTZuWERWN0EyelU?oc=5",
-   "time": "2026-12-12T19:49:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1acd95c8b7",
-   "title_fa": "وقتی نفت به زیر صفر رسید وارن بافت اولین بار شورون را خرید - در اینجا ارزش سرمایه گذاری 5000 دلاری را دارد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -796,24 +553,26 @@
    "title_fa": "تهران: آژانس نباید از نتایج تجاوزات آمریکا و اسرائیل تمجید کند · اخبار خاور نزدیک"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil tanker carrying 19 Indians targeted in Strait of Hormuz, all crew members escape unharmed - Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSE9zX1FmemZVSUQ3RWxxTkdyOUVMR28waGVmaWpyR19kSkdPd1hmazR3V0c4RWxNMThSX3NWTzlJelliTlFkcjJRYVlrZ1BwRHltQmlGbDdhbGdHRjNkV0taZk1WV3lMUW1wVGEzQXhvdEE2T2h1czMxdXNGNE9jeUJ1dWhpTzlNMHFxV1pGOWpub2I4T3EzempNUGpQQmMyWXJPYkJBVFc3VHBrcGVXVXRXVG5yRjZ6dTdZMXpjRUZqWXFlX3ZJWE5SUmRSNklJNVd4QdIB2gFBVV95cUxOQy0zTWpPNW5jdmkwSDd2a2Roa2pQQnIybWZrdmRMNWMwNGhlaEx3emJsbGUtNG8zd1MzNjhZelloM0otSG1ZT3h1LUVuS3VsWWtMeUhtSkhubC01b2h0cUVYZ3htZTIxR2M4TjBGTGxKRWJVbDNxbmJheGYxZlhsWDI0T2F5VGRFOFZwS0NWdS1nR3FJRFZtdFdNeExlV3J3WkJmMms1eEdkcmRkdzdJZV9TZFdMUE9BT3Q3bjZnR1NsaWp0VWFmUlpJaW41QmpPUEdVak1xN1Uzdw?oc=5",
-   "time": "2026-12-12T17:15:28+00:00",
+   "src": "GoogleNews·US data",
+   "title": "Dollar gains as hawkish Fed and core inflation unsettle equities, driving safe-haven Treasury demand - VT Markets",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMk5NMmo2V1VObFBJUC16c3lCcDFqems2elJpRGRaS0k1QjZqZFhUOWN0THlGaGpNZUR1RDg1U01ENk1STDdsT2pSSTZhV2ZNLThCV1RsNEJyRlNCSHBLRFNHRWhoNjFqOVlDbUdFenNTaWg2bDZ2RlhTWGo5LVp3c0pKQzlrZE05M3lVUlAzLUpWWGpycFJ5SGd4dEVEc1gwb21kM0pQMWNlSHg3TUUtY3dBQmk3UmdORjI2bjBCQkxiR2hKS2g5MjdaOUR4WW1hMkFXSmoxanU4MDJ2cXc?oc=5",
+   "time": "2026-12-12T18:15:07+00:00",
    "score": 4,
    "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
+    "سیاست پولی انقباضی",
+    "دلار جهانی",
+    "طلا"
    ],
    "dirs": [
-    "+",
+    "-",
+    "-",
     "?"
    ],
-   "id": "81111402e1",
-   "title_fa": "نفتکش حامل 19 هندی در تنگه هرمز هدف قرار گرفت، همه خدمه نجات یافتند"
+   "id": "904671e141",
+   "title_fa": "افزایش دلار در حالی که فدرال رزرو و تورم اصلی بازارهای سهام را به هم ریخته و تقاضای امن خزانه داری را افزایش می دهد."
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil Prices Slide On Ample Supply, GDP Growth Fears Despite Tanker Attacks - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYXZzc1ZKY3lWT0xrMVdRMUEyYThkWFo5T1RTMVo0UDMtc2FRQnl5bjQ2WmxOaXpuWnlGV0R1cjBVYmdvNUFrOXVMeUYzRmhaYTZyY2EtTm5NODNSZ0tXQkFNMkZsY2dVbnZLSjBRTV96WG40clRRZThxUkNuakxNOWFQMzdQdFZNMlpOUXc4S29GbVNwWU5wV3dvRDFzVlludnFpRFNrQnRPRm52N0xZNVY4LTR5UFZYaVlvZ1dMVlppbGpHME0yX0RxZEg?oc=5",
    "time": "2026-12-12T17:15:04+00:00",
@@ -961,23 +720,6 @@
    "title_fa": "گروسی، رئیس آژانس بین‌المللی انرژی اتمی: جنگ ایران اتلاف وقت بود"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027? - Longbridge",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RWkIwTXRmSmNHZ0RWSlRtN05waXo3RkR0UTdQMl9VOTBQTmp2NzFnVnB4Yjg2akR3XzFxWkUxTUR1OEd3Sk1HOVZpVzg2Q0VhN1E?oc=5",
-   "time": "2026-12-12T13:01:33+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "d8b1187e86",
-   "title_fa": "ETF های خطوط هوایی با سقوط قیمت نفت بالا می روند: آیا JETS می تواند رشد خود را در سال 2027 حفظ کند؟"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran calls on IAEA chief to condemn US-Israeli aggression - Mehr News Agency",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUV3dUplY0lXV1J4RlNDZzFoVkpIb1hVeVUzenNGaHZmQ1VQbmRaaHU1b01BWVU1SVEtME56RXhCTE9Ed01MeG01ZzdfQnpNclZKTFR6Q1B6UmFBaV9sNWxySk1Icl82Nld3QXZuRlphWUJGTHdVZ3FsWGY1am9xbjZkS3o5UFl5Y0R5STgyMVk1enVfd1ptYg?oc=5",
@@ -1012,6 +754,23 @@
    ],
    "id": "28a79ea115",
    "title_fa": "هیأت ایران در آژانس: گروسی باید حملات به تاسیسات هسته‌ای ایران را محکوم کند نه اینکه نتیجه آن را تحسین کند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker fire in the Strait of Hormuz and Washington imposes alternative routes for dozens of ships - جريدة القدس",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHplZEozcDNNN3VCbFdZbU1HRUIwak1qVnR4ZjdTaFRYRTdULUlQMFR6QWIyQmtRc21JYnQyNXV4eUtPRW0yQm1mSElUbnBwaU1JUUFNb1NOWFJ2SHFzR3Z2d0FkU2lRX0ZPbVpncWRWdjhBRTkzajREZkJvOEplRVFERF9IVTlVUGh0WFR5SG1SUlVFTlNoODFDdFZ1TS04U0lRRFhKRnh6V2pIZXc?oc=5",
+   "time": "2026-12-12T11:35:43+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "60b8b9746a",
+   "title_fa": "آتش سوزی نفتکش در تنگه هرمز و واشنگتن مسیرهای جایگزینی را برای ده ها کشتی ایجاد می کند."
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1120,57 +879,6 @@
    "title_fa": "گروسی به دلیل اینکه حملات به ایران را موفقیت نظامی خواند، با واکنش شدید مواجه شد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - The Morning Call",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwandRTVBDSDdLSnk2QTlHcVphaWdpWUtuVTNJbVZQMUpyOG5HMWNkWEJfN2o3dmY0ejhWUHRhX2ZoQW1HWDJ0UlVpRGMtMk8zaFpPZnhoN1ZMLUNKdHJoX2hGNFVoUzFPTzJhbURmdw?oc=5",
-   "time": "2026-12-12T09:16:13+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "-",
-    "+"
-   ],
-   "id": "209168aab1",
-   "title_fa": "وال استریت پس از کاهش قیمت نفت و تثبیت سهام هوش مصنوعی، حداقل در حال حاضر، فروش جهانی را متوقف می کند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWWUyekFKazFFOTgyZnFXYXd3dmFneHBlRG5nY1U4ci05SFhkd1A1djV6LUlhQjY2V1JtVnVnN2drZ0hKa19MSlN1R0t6RFRFTnRtaGo5MFhIVmJTSzJISk5wRnMxZHNOLWZYYlYwOW90YUVvdXROd3BqREdFQm5QdU05blRKQmpEQ08ycWhEWS1JeEc2Vk1Hcm5Na3lnT3hKem42WTVBQThSellNT1dJZUNVNmVwb3V4WXUxYW00T2JIV2g2OVFv?oc=5",
-   "time": "2026-12-12T08:42:24+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1ac8356781",
-   "title_fa": "پایان هفته: سقوط قیمت نفت به امید صلح در ایران - WTI و برنت بیش از 7 درصد در هفته ضرر کردند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz traffic plunges 80% as Iran bans Israel-linked ships - Türkiye Today",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQandEbXVtVk12SUI5ZEdZUHpZUUpHaE5UZmVJTFpxZW9fNUNieUQ4dzc3bXFoWTlUSTl1VTNOODRxOHg3Qm56bWlQMlplaC1rSjVmcjRfSGFHMWJhd1pET05NQ0JadUdJSDg1Smw3OEE1Vk9saEpQTmpqdk51dEFDTXQyNG9CdU1fbEg5ZzUyc3VFSjFfdlh5MzNiNmxJangtTEFWeEtZSjd0LWNQQ3pXZF9B?oc=5",
-   "time": "2026-12-12T08:39:24+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "39f9600433",
-   "title_fa": "ترافیک تنگه هرمز 80 درصد کاهش یافته است زیرا ایران کشتی‌های مرتبط با اسرائیل را ممنوع می‌کند"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran is already working on a nuclear weapon, lawmaker says - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpSHY4WTM3RUlCbk5kSFhNNlY5a3dzeDFfOE45OU5ycHllaTBUdTNBd3dVZXgtbEVmQWx3NVk2V3lRNkY5UmZicGJzYUF3N056dHc?oc=5",
@@ -1186,23 +894,6 @@
    ],
    "id": "ec0534400a",
    "title_fa": "قانونگذار می گوید ایران در حال حاضر روی یک سلاح هسته ای کار می کند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iraq, Saudi Arabia, and UAE expand oil pipelines to bypass Strait of Hormuz - IraqiNews",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSVFUTURjaWNGcmV4TzQ5N2pVUVEtU0t3MlRQSG54ZnFLMU9KTm0wdW52NjhwRTJXbS0wNFEzMVZZZmYxZkNod3hWcVlKcjNmS2hVM18ySkVWZjc0UnQya0tnbHV4X2FfUXU4cVNLVlFPdUs1T3U4Yi1GaFBZMDJNVVVMMXZGWmxCSUh3Rm1qcFV0SzhYbnp1OE02QkFxNVUtNTlaY3V1Zk1mUmsxUVRjTFVuNk9jRkFk?oc=5",
-   "time": "2026-12-12T08:24:19+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "cd6907977a",
-   "title_fa": "عراق، عربستان سعودی و امارات خطوط لوله نفت را برای دور زدن تنگه هرمز گسترش می دهند"
   },
   {
    "src": "GoogleNews·US data",
@@ -1235,12 +926,13 @@
     "+",
     "+"
    ],
-   "id": "720d08fffa"
+   "id": "720d08fffa",
+   "title_fa": "ایالات متحده در بحبوحه فشارهای سیاسی میان مدت، مفاد فن آوری نظامی طرفدار اسرائیل را از لایحه دفاعی حذف می کند"
   },
   {
    "src": "GoogleNews·US data",
    "title": "ECB set to close tumultuous year with third rate hike - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMTlEZHVfTnJLam1vcEFWQU5zQVBjaGpyRjA1NHJzSFZHNDludlhlbnBQd3ZHS1luemM2VTU4T2ZYVkZZcUhMaGNxWDJnajdQVUh2c21tWEh4bDNtWC1keERMLXRMdWJqeWk5Z2Joek82eF90X3ZQalpwU29mbm9vbjlJc1V0VlFRYVZGSUctMjhBV3pnLUNJN01VakZnaHVTVWs2cUdMT2xzNHlHM3VsR0xvZUxDTnM20gG4AUFVX3lxTE0xOURkdV9OcktqbW9wQVZBTnNBUGNoanJGMDU0cnNIVkc0OW52WGVucFB3dkdLWW56YzZVNThPZlhWRllxSExoY3FYMmdqN1BVSHZzbW1YSHhsM21YLWR4REwtdEx1Ymp5aTlnYmh6TzZ4X3RfdlBqWnBTb2Zub29uOUlzVXRWUVFhVkZJRy0yOEFXemctQ0k3TVVqRmdodVNVazZxR0xPbHM0eUczdWxHTG9lTENOczY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTY3MUlsbmk1eDQ5S1pqSXhMMWJWbl83YnVKODljbzZFUUpaVmRuMlJvZlcwcFk3UXlVUmp6ODIxZnRsQ0FxZldiLV9ZY2VwSVBDeHRicGNmMXZNZHlkRG9yQVk4cUJLb3dURHBsZFZqUC1mM3NnQzFoNDVTMzRZOXlwQ3pvdVlzblRCNFNxMng3ei1LQTlhRzNWR1ZrSHA3YzVSQmln0gG4AUFVX3lxTE0xOURkdV9OcktqbW9wQVZBTnNBUGNoanJGMDU0cnNIVkc0OW52WGVucFB3dkdLWW56YzZVNThPZlhWRllxSExoY3FYMmdqN1BVSHZzbW1YSHhsM21YLWR4REwtdEx1Ymp5aTlnYmh6TzZ4X3RfdlBqWnBTb2Zub29uOUlzVXRWUVFhVkZJRy0yOEFXemctQ0k3TVVqRmdodVNVazZxR0xPbHM0eUczdWxHTG9lTENOczY?oc=5",
    "time": "2026-12-13T04:46:51+00:00",
    "score": 3,
    "tags": [
@@ -1251,7 +943,8 @@
     "-",
     "?"
    ],
-   "id": "3f4ae77a38"
+   "id": "3f4ae77a38",
+   "title_fa": "بانک مرکزی اروپا سال پر فراز و نشیب را با افزایش نرخ سوم به پایان خواهد رساند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1267,7 +960,8 @@
     "+",
     "?"
    ],
-   "id": "6d9b12b98f"
+   "id": "6d9b12b98f",
+   "title_fa": "ترامپ برای توافق با ایران یا تغییر رژیم عجله ندارد"
   },
   {
    "src": "GoogleNews·gold",
@@ -1283,39 +977,8 @@
     "+",
     "?"
    ],
-   "id": "19a01c79da"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "ECB set to close tumultuous year with third rate hike - Bangladesh Sangbad Sangstha (BSS)",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YTkhjekFVLWdLRDkyT0JNUkV1N092cjRySWk1TEFRb1JuN3JQeENNRm9GZlVPTDF4a3BQcGU4VTc5aEdMeDFndXAtdDNvX0pD?oc=5",
-   "time": "2026-12-13T03:18:21+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "بانک‌های مرکزی دیگر"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "d0f25509cf"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump accuses Federal Reserve of ‘killing the market’ - The Hawk",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaFE4ZFNkbHBqWVFmUWVTQk12ZkozNEF0bGZOYVJTb244UUVnT2FiZlN5LXctSFkyeENWV2dMTjZWdUFIT2l3RldhaDhfYlBTa2hXeUNoemh1b1lzV3JDU0FsRzlFTjJzOG81S2wyZ1RwX1lOTWtWcjRRVTgxajRoN3FYOF9FUG1ZSGdHUEczY1Y3MllTOF9Baw?oc=5",
-   "time": "2026-12-13T03:18:10+00:00",
-   "score": 3,
-   "tags": [
-    "فدرال رزرو",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "8e48bd50db"
+   "id": "19a01c79da",
+   "title_fa": "حرکت بعدی طلا به چه چیزی بستگی دارد؟ تحلیلگران درباره علائمی که باید مراقب آنها بود هشدار می دهند"
   },
   {
    "src": "GoogleNews·gold",
@@ -1331,7 +994,8 @@
     "?",
     "+"
    ],
-   "id": "fff746484a"
+   "id": "fff746484a",
+   "title_fa": "پیش‌بینی قیمت طلا: پیتر اسپینا پیش‌بینی می‌کند در صورت خرابی سیستم‌های رایانه‌ای ضروری، طلا فوراً قیمت گذاری می‌شود."
   },
   {
    "src": "GoogleNews·trade",
@@ -1347,7 +1011,8 @@
     "+",
     "?"
    ],
-   "id": "7fd6413f1d"
+   "id": "7fd6413f1d",
+   "title_fa": "دموکرات‌ها پیشنهادهایی را برای لغو برخی از تعرفه‌های ترامپ و محدود کردن اختیارات ریاست‌جمهوری آماده می‌کنند: 8 رسانه با هم مقایسه شدند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1363,7 +1028,8 @@
     "-",
     "?"
    ],
-   "id": "2d78786e85"
+   "id": "2d78786e85",
+   "title_fa": "بازدهی خزانه داری ایالات متحده پس از افزایش نرخ بهره توسط فدرال رزرو"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1379,289 +1045,593 @@
     "+",
     "?"
    ],
-   "id": "1c78229376"
+   "id": "1c78229376",
+   "title_fa": "والر، رئیس فدرال رزرو می گوید که او ایمیل ترامپ را که خواستار کاهش نرخ بهره بود، «حذف کرده است»."
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - The Mirror US",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVy00WFp1aTJxaHFsS0NOc2FKZ0VNdmlhTHBmU1ZFNEZfUmdVUU4tTG40aG1fV2lqcmkyZW5DM2J3MkFiaWs2NWVva2U1RUVwajBUUW8tdVVIOTVJVnVsTXk2Vl9MMTlWRzhYMVk3MFFQTzlIejExZzVOdHdkTDg1VVZaTHnSAYoBQVVfeXFMTmkwdUJnc3RPMGVvbklzMWtJU1IwekhYU1VrclNtTURDemJrbjY4aWZtRWdPa1kybWtMalFtRE82S2x1RE9HX0RCZFY0MUlXZnlrNXdjcWdrLXEtYzVDay1NNFdnUHVLVUdPSXZBbklnYnFxWGltTVpXSVhBMElFWjBRSEVpN3V6cTZ3?oc=5",
+   "time": "2026-12-12T22:07:00+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "7f7cfe4d61",
+   "title_fa": "والر، رئیس فدرال رزرو می گوید که او ایمیل ترامپ را که خواستار کاهش نرخ بهره بود، «حذف کرده است»."
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump Administration Opens National Security Probe Into Imported Batteries, Signaling Possible Tariff Expansion - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mUUVidFRjaXlqdndHQ05NR3drYlRrN0RucHJLTmJWSGFRQnVwRlJ6aGRTZHpZN1JnY0VWNzQ5dC1IN3ViclVZRE1kanRlRGdtcTJlZzBkamFuWFo0cW5OTl9pclZhTkwwcm83cms0UWI0c1ZLZlE?oc=5",
+   "time": "2026-12-12T22:05:00+00:00",
+   "score": 3,
+   "tags": [
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "6fb56de184",
+   "title_fa": "دولت ترامپ تحقیقات امنیت ملی را روی باتری‌های وارداتی باز می‌کند و نشانه‌ای از افزایش احتمالی تعرفه است"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2wxZVlzQ2FlMkI5dy1sejJ5ZWo1dVh2V1RhZDZoc01Vay1ZTnQ1cHJRT1dwaFIxQTlTVEtmbTVBNUlWRUFkc2VwbF9qQWhQWkJKak9aQTE2aDZPalhzdjBlNktrVUxCaEduWDhiUG9UeFBWMEtyWDlQbEtETHZtMVU3UkFmWVFSMENTaXUzcDZWVzFqM1lkc2NlNzNnSlN6OVVJTGpB?oc=5",
+   "time": "2026-12-12T21:36:15+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "سیاست پولی انقباضی"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "c34514e775",
+   "title_fa": "پیش‌بینی دلار آمریکا: فدرال‌رزرو قصد دارد نرخ بهره را افزایش دهد؟"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "time": "2026-12-12T19:50:00+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b4dbfc75a8",
+   "title_fa": "جنگ ایران برای خانواده‌های آمریکایی ۲۳۴۰ دلار هزینه دارد. افزایش نرخ بهره فدرال رزرو می تواند اوضاع را بدتر کند."
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Trump says Federal Reserve is 'absolutely killing the market' - Yahoo News Canada",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV195b3lObnVycklQUWdkRGg0bzBsQnFKb0E3WU9NNHFId0lKcFFDUlpPbGRySXhpRFByU2xTX1hZMldlZVlSWWs4cExjRlk0bXpPX2tuNks5elFnTmFJOU9DSHEwUHVZcU9ncy1OTmNrRlpZejYzb1dvdUd3RE4yeV9mTUU?oc=5",
+   "time": "2026-12-12T19:38:03+00:00",
+   "score": 3,
+   "tags": [
+    "فدرال رزرو",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "53329bad0e",
+   "title_fa": "ترامپ: فدرال رزرو به طور مطلق بازار را می کشد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "How The Fed's Rate Hike Could Affect Wallets In MD - Patch",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2tBVWQ1b3hYa2NpZGFQbVR0WHdsNDhVaUI2TjBORXV5RHlyQXNTMnJXZmhqYVJOWUtYMUFtRkRCb29GZnJrQW5wXzFINmc2SGdOSGR0UGc1LUFTZGtoLXYtVXBma1h6OUxWek9HMy1POENqVzdCTkpkY3hsWDQ3ZG1GNDFNU1nSAaIBQVVfeXFMTTJ6aDN4RXRkcVpVbzdmX1RkZEJNOXpBMHRMTmNobTJmQ0I5aGtMYjNhSlRtOS02WWd4bmlWMVI4Q19lU1dCMkRnb3N6UXYtdks0ckdrVlNyY3RxQklEZEJfTzM3eGZsazZHTl90clQ3QXJPRm1XZzZuXzFuQjl6S0c1ZklJeTFkZnlCa2hqSVJMWGFyRUljTHFfckZlV1Azc3F3?oc=5",
+   "time": "2026-12-12T19:06:06+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "a1adc27de4",
+   "title_fa": "چگونه افزایش نرخ بهره فدرال رزرو می تواند بر کیف پول ها در MD تأثیر بگذارد"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSS1fR1dvTXJhVFN4Y044a3IwMXAzME5VeUtHYWdHNVA3eGlwT1daV0dIdk93eGZtSndTR1NETF9FTHI3WEw1azFlYTllWEcxSk9ZRTFGSzRvcnlOMEdDaERXWUhlRUQxME9NQ1RnS0JkY1FaM2RsMjRvSXFtT0p6Rldzd2tueEVUSVJPUy1ZNjFDODVHdXFIaA?oc=5",
+   "time": "2026-12-12T18:38:23+00:00",
+   "score": 3,
+   "tags": [
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "de35768c9e",
+   "title_fa": "گزارش: ترامپ قصد دارد تعرفه‌های گسترده‌ای را اضافه کند، بدون اینکه شکست میان‌دوره‌ای بازدارنده باشد"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "Dollar Index dips from 21-month high as hawkish Fed keeps weekly winning streak intact - VT Markets",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkdiTDhzOTVLT1R4Nk9YNWRGM1NmazhpUzZZTC1kRXZ4LUxZMFJkdHBGalRaeHVDN25DU2JtTkgzVm1GZFRoM3JnTDhaMHBMM0o1X0RXcHRPcjZGazk2R2lobVhsX1NSb05KVndhNlNlWDg2czgtOWV5NUdfd2VwNHB2V29oVUdzdmFEMUEzZzJlb2VRcDZQQmZGTTA1SnBMalk2dG9jVmZoVVpKR1o2LXdFdEo5UGJQMWsxSEZreVhLcXpZN2c2U2lsVzQ?oc=5",
+   "time": "2026-12-12T18:15:08+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "65a7f01315",
+   "title_fa": "شاخص دلار از بالاترین سطح 21 ماهه سقوط کرد زیرا فدرال رزرو جنگ‌طلب روند بردهای هفتگی را دست نخورده نگه داشت"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "Gold steadies near $3,721 as softer dollar offsets hawkish Fed outlook and weekly loss - VT Markets",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRlBISEhqX256ODI4a0ZjQTVaWjh6OFpTVXloRmdPZDROT0FCVzRxN1p3VVpnRzlXVE9NMndBcXc5NnpFVUU1SWg3cUdXSU9vM2ZYVS1yMjAzVmdqTHBuZnRibHZRLUR2eFhVWGNzUFNwWW5VM2ZnRERmRG92VElRazJHdXA0UU9nTDZUMmp2cW5OZ21hdnppTmx6LUtvaEE3Zmd6RHZoenV1YVA0dUpxYnQzem9RN1dBYmY0VTJib1N0dXN5TWY5aUl3?oc=5",
+   "time": "2026-12-12T18:15:08+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "584750daa5",
+   "title_fa": "طلا در نزدیکی 3721 دلار ثابت ماند زیرا کاهش ارزش دلار چشم انداز بد فدرال رزرو و ضرر هفتگی را جبران کرد."
+  },
+  {
+   "src": "Investing·economy",
+   "title": "Trump presses Zelenskyy to ’go to Moscow’ for peace deal in tense call-  FT",
+   "link": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
+   "time": "2026-12-12T17:36:01+00:00",
+   "score": 3,
+   "tags": [
+    "کاهش تنش",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "f0413c6449"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "Families Fear Losing Pledged Gold As Prices Crash. What Borrowers Can Do Now - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmhKbF8xUFNla2Yza3Ywc0FJOTB2enNNWEkyWkpXNjBnSnpwUWpyOUxfa3I5LVlGOWxvY2xueFhVTjFKeERPdWpkbS1mSWtjSGRXbW15MmZ1N0pyb29iS0tPRjc4YjJoeDhjTUNFR0tvcDM3N1liRmR4UVZZZE5HbkJzNGh0VUEzUTNnQVplQXZZVVM5YnZFT3ZqbXJWSnhwVHZkNUVXcjFGUmZ5N2VkbGhZMWJRMEgwZVJr0gHDAUFVX3lxTFB1bWNfYUljZzB2c25vYWg2ZENLSllNLVhKZEc5MTdoc0JGQ1I3VTZKMmtpVTUxMV9kd1h6QlJZRDc0MXduZkN0VmU4WExadXVKYTJRNGh4dFI4UTBVQVlnZW81Q1U0T0xhVlROMUxXNzFsMGwzSjJ5N19YSXVKZ0FMek1hRF9teTZMeUhsXzAwR3pzY0Q3U2ZyOEJuSXJ5OVVISnFtZEV2XzFDVHc5c1JyQ241Q1hCS3k2WG51ODI3M01KOA?oc=5",
+   "time": "2026-12-12T17:15:29+00:00",
+   "score": 3,
+   "tags": [
+    "طلا",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "8b732809ef"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Kash Patel Made a Killing on Trump’s Tariff Reversal, Then Bought More Chips as FBI Probed Nvidia - Atlanta Black Star",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0tSOFRxajJCaUs4UDF1cElSWnpncjcycXpGUFRJV092TFdsY2V6cDdGc1ZJTUl1czNRV2U2REI5SzJWZ1hVZllMV3lybzlIRG5BREM4QmtVeUVjcFRrdm9qdjI0VF8ySVg2RzlfenJjOTFJM2pYUkF6bUpsZm8zS1BBSl9OSU9EUkFwQVdxNU1qQXExZm5n?oc=5",
+   "time": "2026-12-12T17:07:18+00:00",
+   "score": 3,
+   "tags": [
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "f9f51654a6"
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Gold Price Outlook 2027: Central Banks Buy as US Debt Tops $40.9T - Discovery Alert",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMU1lM0ZsQzR2T252MF9WS0pVX2RNajQ3M19ZREVnNURjLWRvbVF0bk02bTQ0aHlpcHEyUXhfdWFJcmJMdU1yUURzNncwTUgyS2JnRWd5ZkZlU2d3d2NzUHU1Y3FlOHlaVHBxU1N2TkRPWGFLNGdUX2dOUmtWZUFwaUVpd1ZCM0Z0anZ3bk5yUFNFdw?oc=5",
+   "time": "2026-12-12T16:59:23+00:00",
+   "score": 3,
+   "tags": [
+    "خرید بانک‌های مرکزی",
+    "طلا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "7de01ef734"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Inflation Eased, but the Fed Raised Rates. This Week’s Economic Data Show Why Families Still Feel Squeezed - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3JCN1hacG9zZXBkaXFsZjlEN240cWRoYjdCQ1lLejRmNldESnB1bW1NQi0tN3duN3AxVDVMUE1RMmNySlhqVktYVi1CRngwMkdJR3VJbDR0NTVDNm0za1N6cXZOQ2o2MGE5clFJTkF1UzhlWVBwZFlrWjBNUnFZUVBVSVZSYzhOY3JSNUZPMTJ6d1NhY3QxZEw1NUxGc3RjYTdHRlRzelJZU2tCcGxxMVRKMWo5YWZVeGVZcTdYOTFjaUZnRlJlUFBGNnNGSVlyVnhUZUF2MHliWmNtNlB0Tw?oc=5",
+   "time": "2026-12-12T16:51:00+00:00",
+   "score": 3,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "5f227e4cdc"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Ukraine to Raise Ukrenergo Tariffs from January 1: What Will Happen to Household Electricity Prices in 2027? - Голос Сокальщини",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSkVFWUN1MDMzTFhOSHVjT2dOVWRSdnRzZTYyeVRjSm9NTFpHc2twNEVUYzYtTldISDBONFZzTnhUNjBOWXJrbWFGNXE3TTlYTWtNSUdWWG5YNUY1OFRJRE5idGJDOFVSc3ZZLVFXdHo4MW15SmM4NVg5cnpIdEV0bVdzQm1ZbGxCekcxZ0xuMDNfVmxPVy1RSVlZSWV2NFlwd2RrRTFjelJwOHJYU0czaXBiN1VzLTg3ZXJHNTNoeDkwLU1wSzJTWHlsbWlBay1JWjhzU2prSFJlV0JBUEFtZm1XdUppczVkZFJHQkpMaUVEUQ?oc=5",
+   "time": "2026-12-12T16:31:58+00:00",
+   "score": 3,
+   "tags": [
+    "روسیه/اوکراین",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d2b1283080"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Takaichi's record military spending plan amid domestic woes highlights dangerous remilitarization drive: Chinese expert - China Military Online",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1US2VBRE1nbldlTVJUenVuVnRFQUFZZjZUQUROSDlzYW1zVUF3bEZjMmtoM3kwb3FKdHNqTEpCWHZXUlp3U3BjY3pHTW80N0FSdmV3Y1d3RzJFRXNyc1hCNVRRd1k3YTA?oc=5",
+   "time": "2026-12-12T16:19:29+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0f441575c7"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot may back removing Iran's uranium, keep strikes on table - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45WTNMOWZMMm1XaEM3VmVGNjNRTVZZOERLOURKMm84ZGUwd01lSDQ5Y3FJNTdoUEJLTWxYcFd0SG9Kcmx3ZGhNd2tXUU4zel9Genc?oc=5",
+   "time": "2026-12-12T16:12:00+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ed287d71ba"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0g2ZWZrWU9SMTNSVWFEZFB0ZHVmUHpVYUJZMm02OFFrVmFxTjNOU1Q2NVphMmNFN1ljOF9aZFJxWVRDTzd0S0FEa3Z3cl9nNDNDVWVqQm8wb3BHbHRNVzFpM1BaZDI0OC03NktRRTVEZTRaV0ZnTExQdVMwLU15UXotaVg5ZFh3dVFUT0ZTdHFDUVhtUTNjYlZRWHRiU3dCUnVWYjJBWEJUZTlBMmZFb2w0d0lhblE?oc=5",
+   "time": "2026-12-12T16:12:00+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "fdd01c5ea0"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Bus strikes kill 25 in Ukraine as truce deal takes shape - Taipei Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DUURxWm5OV24wUWlpd0ZjRlg3RlhaZ09FdFAyZVpZV0dHMWhkVUl5X0RwTWtJX2FEbGNTVHZDRWprV0lWaXBCb0ptS2llSGhMVDZzMXFmN1U3V1VwOWpqSXB2X1owSU0tdnhKeERyRk8tWm9FQkZsbw?oc=5",
+   "time": "2026-12-12T16:00:00+00:00",
+   "score": 3,
+   "tags": [
+    "کاهش تنش",
+    "روسیه/اوکراین"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "f33ae613c2"
   }
  ],
  "calendar": [
   {
-   "title": "BOE Gov Bailey Speaks",
-   "country": "GBP",
-   "date": "2026-12-07T04:15:00-05:00",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "MPC Member Breeden Speaks",
-   "country": "GBP",
-   "date": "2026-12-07T05:30:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "MPC Member Ramsden Speaks",
-   "country": "GBP",
-   "date": "2026-12-07T06:30:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "ECB President-Designate Hernandez de Cos Speaks",
-   "country": "EUR",
-   "date": "2026-12-07T08:30:00-05:00",
+   "title": "CPI m/m",
+   "country": "CAD",
+   "date": "2026-12-14T08:30:00-05:00",
    "impact": "High",
-   "forecast": "",
-   "previous": ""
+   "forecast": "-0.4%",
+   "previous": "0.2%"
   },
   {
-   "title": "Cash Rate",
-   "country": "AUD",
-   "date": "2026-12-07T22:30:00-05:00",
+   "title": "Median CPI y/y",
+   "country": "CAD",
+   "date": "2026-12-14T08:30:00-05:00",
    "impact": "High",
-   "forecast": "4.85%",
-   "previous": "4.85%"
+   "forecast": "2.1%",
+   "previous": "2.0%"
   },
   {
-   "title": "RBA Rate Statement",
-   "country": "AUD",
-   "date": "2026-12-07T22:30:00-05:00",
+   "title": "Trimmed CPI y/y",
+   "country": "CAD",
+   "date": "2026-12-14T08:30:00-05:00",
    "impact": "High",
-   "forecast": "",
-   "previous": ""
+   "forecast": "1.9%",
+   "previous": "1.8%"
   },
   {
-   "title": "RBA Press Conference",
-   "country": "AUD",
-   "date": "2026-12-07T23:30:00-05:00",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Treasury Sec Bessent Speaks",
+   "title": "FOMC Member Musalem Speaks",
    "country": "USD",
-   "date": "2026-12-08T09:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Official Cash Rate",
-   "country": "NZD",
-   "date": "2026-12-08T20:00:00-05:00",
-   "impact": "High",
-   "forecast": "3.00%",
-   "previous": "2.75%"
-  },
-  {
-   "title": "RBNZ Monetary Policy Statement",
-   "country": "NZD",
-   "date": "2026-12-08T20:00:00-05:00",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "RBNZ Rate Statement",
-   "country": "NZD",
-   "date": "2026-12-08T20:00:00-05:00",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "RBNZ Press Conference",
-   "country": "NZD",
-   "date": "2026-12-08T21:00:00-05:00",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "ECB President Lagarde Speaks",
-   "country": "EUR",
-   "date": "2026-12-09T04:10:00-05:00",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "MPC Member Breeden Speaks",
-   "country": "GBP",
-   "date": "2026-12-09T05:00:00-05:00",
+   "date": "2026-12-14T08:30:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "BOC Rate Statement",
-   "country": "CAD",
-   "date": "2026-12-09T09:45:00-05:00",
-   "impact": "High",
+   "title": "RBA Assist Gov Kent Speaks",
+   "country": "AUD",
+   "date": "2026-12-14T17:30:00-05:00",
+   "impact": "Low",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "Overnight Rate",
-   "country": "CAD",
-   "date": "2026-12-09T09:45:00-05:00",
-   "impact": "High",
-   "forecast": "2.75%",
-   "previous": "2.50%"
+   "title": "NBS Press Conference",
+   "country": "CNY",
+   "date": "2026-12-14T21:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
   },
   {
-   "title": "BOC Press Conference",
-   "country": "CAD",
-   "date": "2026-12-09T10:30:00-05:00",
+   "title": "Unemployment Rate",
+   "country": "GBP",
+   "date": "2026-12-15T02:00:00-05:00",
    "impact": "High",
+   "forecast": "4.6%",
+   "previous": "4.6%"
+  },
+  {
+   "title": "FOMC Member Bowman Speaks",
+   "country": "USD",
+   "date": "2026-12-15T07:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Core PPI m/m",
+   "country": "USD",
+   "date": "2026-12-15T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "title": "PPI m/m",
+   "country": "USD",
+   "date": "2026-12-15T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "-0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "title": "FOMC Member Bowman Speaks",
+   "country": "USD",
+   "date": "2026-12-15T10:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "FOMC Member Williams Speaks",
+   "country": "USD",
+   "date": "2026-12-15T13:15:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "BOC Gov Macklem Speaks",
+   "country": "CAD",
+   "date": "2026-12-15T14:20:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "CPI y/y",
+   "country": "GBP",
+   "date": "2026-12-16T02:00:00-05:00",
+   "impact": "High",
+   "forecast": "3.7%",
+   "previous": "3.6%"
+  },
+  {
+   "title": "Core Retail Sales m/m",
+   "country": "USD",
+   "date": "2026-12-16T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
+  {
+   "title": "Retail Sales m/m",
+   "country": "USD",
+   "date": "2026-12-16T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "0.0%",
+   "previous": "0.2%"
+  },
+  {
+   "title": "FOMC Member Bowman Speaks",
+   "country": "USD",
+   "date": "2026-12-16T09:00:00-05:00",
+   "impact": "Low",
    "forecast": "",
    "previous": ""
   },
   {
    "title": "Crude Oil Inventories",
    "country": "USD",
-   "date": "2026-12-09T10:30:00-05:00",
+   "date": "2026-12-16T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "1.5M",
-   "previous": "3.3M"
+   "forecast": "",
+   "previous": "2.4M"
   },
   {
-   "title": "German Buba President Nagel Speaks",
-   "country": "EUR",
-   "date": "2026-12-09T13:00:00-05:00",
-   "impact": "Low",
+   "title": "GDP q/q",
+   "country": "NZD",
+   "date": "2026-12-16T16:45:00-05:00",
+   "impact": "High",
+   "forecast": "0.5%",
+   "previous": "0.2%"
+  },
+  {
+   "title": "Employment Change",
+   "country": "AUD",
+   "date": "2026-12-16T19:30:00-05:00",
+   "impact": "High",
+   "forecast": "20.5K",
+   "previous": "-43.5K"
+  },
+  {
+   "title": "Unemployment Rate",
+   "country": "AUD",
+   "date": "2026-12-16T19:30:00-05:00",
+   "impact": "High",
+   "forecast": "4.9%",
+   "previous": "4.9%"
+  },
+  {
+   "title": "Monetary Policy Summary",
+   "country": "GBP",
+   "date": "2026-12-17T07:00:00-05:00",
+   "impact": "High",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "Federal Funds Rate",
-   "country": "USD",
-   "date": "2026-12-09T14:00:00-05:00",
+   "title": "MPC Official Bank Rate Votes",
+   "country": "GBP",
+   "date": "2026-12-17T07:00:00-05:00",
+   "impact": "High",
+   "forecast": "6-0-3",
+   "previous": "9-0-0"
+  },
+  {
+   "title": "Official Bank Rate",
+   "country": "GBP",
+   "date": "2026-12-17T07:00:00-05:00",
    "impact": "High",
    "forecast": "4.25%",
    "previous": "4.00%"
   },
   {
-   "title": "FOMC Economic Projections",
-   "country": "USD",
-   "date": "2026-12-09T14:00:00-05:00",
+   "title": "Main Refinancing Rate",
+   "country": "EUR",
+   "date": "2026-12-17T08:15:00-05:00",
+   "impact": "High",
+   "forecast": "2.90%",
+   "previous": "2.65%"
+  },
+  {
+   "title": "Monetary Policy Statement",
+   "country": "EUR",
+   "date": "2026-12-17T08:15:00-05:00",
    "impact": "High",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "FOMC Statement",
+   "title": "Philly Fed Manufacturing Index",
    "country": "USD",
-   "date": "2026-12-09T14:00:00-05:00",
+   "date": "2026-12-17T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "11.8",
+   "previous": "6.3"
+  },
+  {
+   "title": "ECB Press Conference",
+   "country": "EUR",
+   "date": "2026-12-17T08:45:00-05:00",
    "impact": "High",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "FOMC Press Conference",
-   "country": "USD",
-   "date": "2026-12-09T14:30:00-05:00",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "SNB Monetary Policy Assessment",
-   "country": "CHF",
-   "date": "2026-12-10T03:30:00-05:00",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "SNB Policy Rate",
-   "country": "CHF",
-   "date": "2026-12-10T03:30:00-05:00",
-   "impact": "High",
-   "forecast": "0.00%",
-   "previous": "0.00%"
-  },
-  {
-   "title": "SNB Press Conference",
-   "country": "CHF",
-   "date": "2026-12-10T04:00:00-05:00",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Core CPI m/m",
-   "country": "USD",
-   "date": "2026-12-10T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "title": "Core CPI y/y",
-   "country": "USD",
-   "date": "2026-12-10T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "2.9%",
-   "previous": "2.6%"
-  },
-  {
-   "title": "CPI m/m",
-   "country": "USD",
-   "date": "2026-12-10T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "-0.1%",
-   "previous": "0.4%"
-  },
-  {
-   "title": "CPI y/y",
-   "country": "USD",
-   "date": "2026-12-10T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "3.7%",
-   "previous": "3.7%"
-  },
-  {
-   "title": "GDP m/m",
+   "title": "MPC Member Mann Speaks",
    "country": "GBP",
-   "date": "2026-12-11T02:00:00-05:00",
+   "date": "2026-12-17T14:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "BOJ Policy Rate",
+   "country": "JPY",
+   "date": "2026-12-17T22:30:00-05:00",
    "impact": "High",
-   "forecast": "0.1%",
-   "previous": "0.2%"
+   "forecast": "<1.50%",
+   "previous": "<1.25%"
   },
   {
-   "title": "FOMC Member Barkin Speaks",
-   "country": "USD",
-   "date": "2026-12-11T09:40:00-05:00",
-   "impact": "Low",
+   "title": "Monetary Policy Statement",
+   "country": "JPY",
+   "date": "2026-12-17T22:30:00-05:00",
+   "impact": "High",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "FOMC Member Goolsbee Speaks",
-   "country": "USD",
-   "date": "2026-12-11T09:40:00-05:00",
-   "impact": "Low",
+   "title": "BOJ Press Conference",
+   "country": "JPY",
+   "date": "2026-12-18T01:30:00-05:00",
+   "impact": "High",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "FOMC Member Waller Speaks",
+   "title": "Revised UoM Consumer Sentiment",
    "country": "USD",
-   "date": "2026-12-11T14:00:00-05:00",
+   "date": "2026-12-18T10:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "55.8",
+   "previous": "55.7"
+  },
+  {
+   "title": "Revised UoM Inflation Expectations",
+   "country": "USD",
+   "date": "2026-12-18T10:00:00-05:00",
    "impact": "Medium",
    "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "FOMC Member Cook Speaks",
-   "country": "USD",
-   "date": "2026-12-11T14:15:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
+   "previous": "3.5%"
   }
  ],
  "status": {
@@ -1670,12 +1640,12 @@
   "GoogleNews·banks": "ok (45)",
   "GoogleNews·geopolitics": "ok (37)",
   "GoogleNews·US data": "ok (100)",
-  "GoogleNews·oil": "ok (100)",
+  "GoogleNews·oil": "HTTP 429 (0)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (48)",
+  "GoogleNews·trade": "ok (47)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
@@ -1684,6 +1654,6 @@
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
   "FederalReserve": "ok (20)",
-  "calendar": "ok (35)"
+  "calendar": "ok (34)"
  }
 }
