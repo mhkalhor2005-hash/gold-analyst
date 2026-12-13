@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:30:01.293693+00:00",
+ "updated": "2026-12-13T07:39:23.319658+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -44,27 +44,6 @@
    ],
    "id": "1ab6ef4968",
    "title_fa": "قیمت نفت به دلیل کاهش نگرانی‌های مربوط به جنگ ایران، 6 درصد کاهش یافت و به پایین‌ترین حد خود از اوت تاکنون رسید"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - صحيفة مال",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0ZISHIwcWtKSFhkRW0xWHQ5Nl9xOTJlUzZhNlNDeTBtdGtpN1FYTkZDelRTWml5ZHFqa2JNTmdOQXZnd3ZiLUhJS3lBbWwyLXVzZHNJUEVCQ1ZrTWNyc2N1dXlDS0JwLVJGRVVuSXNkRU9fSUNRbjZUVFV4RlJwbjl1MUluNXZVT0kzVTRINjRDNGRvVEFGcg?oc=5",
-   "time": "2026-12-12T07:33:27+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "+",
-    "-"
-   ],
-   "id": "172332316f",
-   "title_fa": "در بحبوحه امیدها به کاهش تنش در جنگ ایران، قیمت نفت به پایین‌ترین سطح از اوت رسیده است"
   },
   {
    "src": "GoogleNews·banks",
@@ -127,6 +106,25 @@
    ],
    "id": "870b7e50fc",
    "title_fa": "FDIC قانون GENIUS Act را نهایی می کند که به بانک های دولتی اجازه می دهد از طریق شرکت های تابعه استیبل کوین صادر کنند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "The Oil Glut After the Strait of Hormuz Crisis - Vocal",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcnFaaFFjT0tRem5DVnVGN2I4YnJlWFk3OTdHSnNpVVBKT2tRY0RBZ0ZWM0FaRi1IZ0Z5ZzI1U2NYVEloaDBoZWhJcU0xX09TZVNpZ0tRWFpDSVcwQUxqMllvSk9VZGJ0WnpEVXZpX1RfbEdMSloxdV9LNkZKQQ?oc=5",
+   "time": "2026-12-13T07:22:31+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "272588d05c",
+   "title_fa": "اشباع نفت پس از بحران تنگه هرمز"
   },
   {
    "src": "GoogleNews·Fed",
@@ -275,6 +273,25 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Japan deepens Middle East oil ties amid Iran war risks | Gulf Times - Gulf Times",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFNNdTVSdXZmcUljaE9mVkRkUWRDX09HTG5KUzFwOEF0M1A3OHhsVkFxd0s2Xzh2RXhobXkxbS1Rc0pkLWtNZnZpOVZOdnA3T0ZqZ3ZWYXpXa1NGa1NPZEpUZzNKM0J3X1h0cXB0eml5dnlvN0YxT2xNRDNvR0UyQnl4X2dRTlBXYkVMUmFJR2JaV2xsVDhvVllpN2hiX1dBMUZrR0VHOTXSAa4BQVVfeXFMTVFEUWlkdkduRkxjRmF3eURGdjFOZ1RtWGxEOUpjdlg2MTEweWczdkwzUm1qWFkxMjFMbW40cmxzcnc0UWM4T29NcTAyYzBhaTA1Zjc2NFhwSzhWUlcwS01tQVNqNEZxY01oRnY4eFZQc0tFcGEwOTBtUjZYTzE5dG0wejNQaDJDb2MtRFpTNVZnaGVCNWNRUWRZLTlTYzdEMEtocmY2UmtpWFdpbTJB?oc=5",
+   "time": "2026-12-12T15:29:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "3e678870bd",
+   "title_fa": "ژاپن روابط نفتی خاورمیانه را در بحبوحه خطرات جنگ با ایران تعمیق می دهد | گلف تایمز"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Brent Plunges to $85, WTI to $77 After US Vote on Iran War - HDFC Sky",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVNJbzlLSTQ2SXZnbjkyY3ljb3BQZ3NMTXZyeVNhRXdOLVhELXNQVTRDd0tRU0pCWnptTG5VbTNUbERCWVFlVWpTeUJvemZ2TTl1WV9YbFBGaGJJM0E4bld3V3Y3elRPektHc3lQN2NkQU1tRnNGYkp3a0ppWHA0QlBKWkJNUWFPVzU2bU5HU3c5dmd1eUx0U1BrQXJFV1p3R1RXNjNDdmJaTWZUVWdyZ2hxcWswYWJSYkxqSjhuWmtOTkpXN3I4V2J5ODk5VEl5UldvTFhLUQ?oc=5",
    "time": "2026-12-12T14:50:18+00:00",
@@ -374,23 +391,6 @@
    "title_fa": "دو نفتکش با مین های دریایی در تنگه هرمز برخورد کردند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran’s Revolutionary Guards say supertanker hit mine in Strait of Hormuz - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5teE9xOF9mNHZwOHFfSHczYV9uM1V2OVB1bkpGalRnMVJURWNGNURsNUZ5TVpvbmJPd2FYQ2I2eUlxaWsxWHBZTjU4MHktTkc4U0E?oc=5",
-   "time": "2026-12-12T10:50:18+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "f4007c46ab",
-   "title_fa": "سپاه پاسداران ایران می گوید یک ابر نفتکش با مین در تنگه هرمز برخورد کرد"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil Falls after US House Vote to Curb Iran War, Netanyahu Ouster - ASHARQ AL-AWSAT English",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRzVmlKSFo5akxRUHFPVjM1cVhzNmtuZWNBRlJxQnk2NmNMTWRDVTdPZ09hRV9GakhYV2xQZ0hOWFpGbHp0eUtZQ1ZIWVFuTFh0VE5iU0R1U0tqUDIycmRrRjhzVko1OTZlcEtVQ3hnYldYU3dlQ1hxV3VOREt1dnhBNEwwZXVpWFVPRG5BdzBpRjRNOGljdlVQTmIyampjMm5qY0FtMA?oc=5",
@@ -465,6 +465,23 @@
    ],
    "id": "54b4834d97",
    "title_fa": "محاصره صادرات نفت ایران به چین را متوقف کرد زیرا واردات نفت خام چین در ماه نوامبر ۲۰ درصد افزایش یافت."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "A new standoff in the Strait of Hormuz: Washington encourages tanker transit, while Tehran threatens those who violate its terms - صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTg1N2ZyS2xxd3pnMVg1XzIySTZvNGVPcGpraXB3VWtRQXlrM3g0S05YYlVVNFhONFJCbE1rTEgtc2U1R3kxdTkzRFVlNm01N2JRbmlmSHRhUTNLcGkyd2c1eTBuSEVrVjdpZE95Tlcxa1pHSjJVQnZDaE5KbzZXand2RHlabjVQVUxBNktHR2h5WG8wbjNUU2kyMEZUVDBKNWRyZWlSTXBfOVRPSElCUmRXN1dEOTUwazZDRDU4S3otSWwwdUhlZzdZY1lfRVNjRVFzdm90eXZWRmQ2dktnWVUtWDRHdWlrY1d1RW5VcXpBTjRtYTl6VkxZUTlQTTd6UmhycUJLTTZHdw?oc=5",
+   "time": "2026-12-13T06:32:23+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "56c6610c57",
+   "title_fa": "بن‌بست جدید در تنگه هرمز: واشنگتن ترانزیت نفت‌کش‌ها را تشویق می‌کند، در حالی که تهران کسانی را که شرایط آن را نقض می‌کنند، تهدید می‌کند."
   },
   {
    "src": "GoogleNews·oil",
@@ -643,23 +660,6 @@
    "title_fa": "نیویورک تایمز. . از زمانی که بنیامین نتانیاهو اولین دوره نخست وزیری خود را در سال 1996 آغاز کرد، تلاش کرد تا روسای جمهور ایالات متحده را متقاعد کند که علیه ایران اقدام نظامی انجام دهند. تا دور دوم ریاست جمهوری ترامپ موفق نشد. پیتر بیکر، خبرنگار ارشد ما در واشنگتن توضیح می دهد که چگونه فشار نتانیاهو برای جنگ با ایران روابط اسرائیل با ایالات متحده را شکل داده است."
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "CNN: Iran is three years away from a nuclear bomb - Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdExOYTFsSHc5UnAxVzY5UTZhQVJ5NkR6VFdWRHhfX0VuZzBjY0dmemlHbXo2YlUyem8zdWd4ZzUzU3AzMFIxUlVVd19vUk9OdHlYMlc4cWhoanV6ZFFTYkpUX244eVFQbG9hWWFEZW9XS0MtQk5sbVpLUFpvUEdRaGVLNmE4QUVITkRlM09ra1BiVVN1X2c?oc=5",
-   "time": "2026-12-12T21:31:45+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "6d268129d6",
-   "title_fa": "سی ان ان: ایران سه سال با بمب هسته ای فاصله دارد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Update, December 12, 2026 - Institute for the Study of War",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMENkMGk3bVRzWExsZkJyUHJvRkRUX3JhUkdyVkFPeE1uVDR3Z0hNQk5WNE82NzB0dkFobUR2a1lsMU1ERE9xSFctV2s2Ukx6OHBWVERyVFdlUU9kLU9vSjd2VEY2VlBrVU9DWGVXd0daanhncGxsbk00Qzc0WTdMaUJWbDQxZw?oc=5",
@@ -794,25 +794,6 @@
    ],
    "id": "b78a79c5cb",
    "title_fa": "تهران: آژانس نباید از نتایج تجاوزات آمریکا و اسرائیل تمجید کند · اخبار خاور نزدیک"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Dollar gains as hawkish Fed and core inflation unsettle equities, driving safe-haven Treasury demand - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMk5NMmo2V1VObFBJUC16c3lCcDFqems2elJpRGRaS0k1QjZqZFhUOWN0THlGaGpNZUR1RDg1U01ENk1STDdsT2pSSTZhV2ZNLThCV1RsNEJyRlNCSHBLRFNHRWhoNjFqOVlDbUdFenNTaWg2bDZ2RlhTWGo5LVp3c0pKQzlrZE05M3lVUlAzLUpWWGpycFJ5SGd4dEVEc1gwb21kM0pQMWNlSHg3TUUtY3dBQmk3UmdORjI2bjBCQkxiR2hKS2g5MjdaOUR4WW1hMkFXSmoxanU4MDJ2cXc?oc=5",
-   "time": "2026-12-12T18:15:07+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دلار جهانی",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "904671e141",
-   "title_fa": "افزایش دلار در حالی که فدرال رزرو و تورم اصلی بازارهای سهام را به هم ریخته و تقاضای امن خزانه داری را افزایش می دهد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1050,23 +1031,6 @@
    "title_fa": "هیأت ایران در آژانس: گروسی باید حملات به تاسیسات هسته‌ای ایران را محکوم کند نه اینکه نتیجه آن را تحسین کند."
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil tanker fire in the Strait of Hormuz and Washington imposes alternative routes for dozens of ships - جريدة القدس",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHplZEozcDNNN3VCbFdZbU1HRUIwak1qVnR4ZjdTaFRYRTdULUlQMFR6QWIyQmtRc21JYnQyNXV4eUtPRW0yQm1mSElUbnBwaU1JUUFNb1NOWFJ2SHFzR3Z2d0FkU2lRX0ZPbVpncWRWdjhBRTkzajREZkJvOEplRVFERF9IVTlVUGh0WFR5SG1SUlVFTlNoODFDdFZ1TS04U0lRRFhKRnh6V2pIZXc?oc=5",
-   "time": "2026-12-12T11:35:43+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "60b8b9746a",
-   "title_fa": "آتش سوزی نفتکش در تنگه هرمز و واشنگتن مسیرهای جایگزینی را برای ده ها کشتی ایجاد می کند."
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "IAEA Chief Says War Did Not Significantly Set Back Iran’s Nuclear Program - Basnews",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3VXI3dFV0MHotQjNHYVlHaXdOWkpwT3BwRE5HdjZBa2VSVFo2bk80YmZVMWNNMldoV2lOS2hEU0JQRkN5alQwX0gxQzA3TTM1?oc=5",
@@ -1120,6 +1084,23 @@
    ],
    "id": "9b579c847e",
    "title_fa": "چین ذخایر طلا را افزایش می دهد: نقش رو به رشد بانک های مرکزی"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Israel’s New Defense Minister Revives Plan for Missile Corps - The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1ZScFJfYUZiMmJtRDR6TmVVcFhvOVJ4U2FvaXh5VXZnRXkzVnY0Zm15a25sTHl5TEE1SFJaaURyS2JTcW16MnBzSnNXUTZFcVFZaGhQakNRNXdVU2VzUF90eUh3d3VXaHNlaTcwNmh6N2lOSzk4aWZQTHNuT2x4dzNad3IwOFpJa19VTUJNVFZKT21GTk03a0hPclZkSWc?oc=5",
+   "time": "2026-12-12T10:08:02+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "7a36ff9c9a",
+   "title_fa": "وزیر دفاع جدید اسرائیل طرح سپاه موشکی را احیا کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1205,6 +1186,23 @@
    ],
    "id": "ec0534400a",
    "title_fa": "قانونگذار می گوید ایران در حال حاضر روی یک سلاح هسته ای کار می کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Analysis | Praising Iran’s nuclear facilities destruction: Grossi’s dangerous shift - Pars Today",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVEdyNmZ3VTZ1U2VhTjBDTHBLZWFRekJHU3ktY1RWekxNeWZZcFhKWGpXV25fRXBXYTh4VE43d0p0NWFwdUdXUS1rQkptYm9kS1Vud3lwOUpPLTZxR3pLekhheElMSWpBNmJSVVJsdXVFQ2FNN0VJVi1PZ001ZGY1UW9mNTJpY0lhenV4M0ZNNUZGXzN6cmw2eWQ0SFhIZU1wVjE4cFh3YUNnTEhGaS1ia1hnMm10M3hjeUZTQl95WUMxcjB0UkFhZ2Q1NzFvSy13Q1lFdw?oc=5",
+   "time": "2026-12-13T07:29:00+00:00",
+   "score": 3,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "75a85f29fe",
+   "title_fa": "تجزیه و تحلیل | تمجید از تخریب تاسیسات هسته ای ایران: تغییر خطرناک گروسی"
   },
   {
    "src": "GoogleNews·trade",
@@ -1353,9 +1351,9 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGZvTDVYRFBtSnQ0a1FXNlM1WDF3UTRJMkg3emtheHplRVBINjM1V01ldE05NW5Ta21valRPZjhSZ1JFaWotbVpsNUJQLUtQZGdRajMxelFPZFVGRjJRbXptU28zXzAwNlAzN1JzUkxVeDJ4VkxlempLeEFQVWdFNGlQR2JMZjYzRWY0MzNfNFRWVVZDUmFBQnE1Z0RNd1N2ZEc4eXJQTzlvdHludkJEWEJqcnQ0OV82VnFEUjFud1N4YnZOSUN1Z053?oc=5",
-   "time": "2026-12-12T22:08:27+00:00",
+   "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UellhYk9sVmRtNDdibWQ2UmZuTlhTU0RRVUFUZ0V6WWhPbWVFTDlGR2k5Zk1zcnJlUnh0T21rdEtfeGVpTzhFYk0wdWZPWEJTOHZxQWlkTWFMV003R3ppTDRXc3ZnaWVYenFsSHprQlpNdWVNNGd5dUVvbm05Zw?oc=5",
+   "time": "2026-12-12T22:07:59+00:00",
    "score": 3,
    "tags": [
     "سیاست پولی انبساطی",
@@ -1365,7 +1363,7 @@
     "+",
     "?"
    ],
-   "id": "62faa0a9c8"
+   "id": "1c78229376"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1662,7 +1660,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (34)",
+  "GoogleNews·geopolitics": "ok (36)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
