@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:35:39.554825+00:00",
+ "updated": "2026-12-14T14:44:55.701918+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -44,27 +44,6 @@
    ],
    "id": "43a9f9d938",
    "title_fa": "ایران مدعی است که هشت نفتکش ظرف دو روز در نزدیکی تنگه هرمز به مین برخورد کرده و در آتش سوختند - ارتش ایالات متحده آن را \"کاذب\" می‌خواند زیرا قیمت نفت افزایش می‌یابد و آمریکایی‌ها پمپ را تماشا می‌کنند."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US Centre Supporting Oil Smuggling Operations in Strait of Hormuz Hit in Iran's Attack - اسلام تايمز",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNnlXdWdXRndsMGRsTVlnNlJWZDRuRGJURi1DSXVYOWNDa0E5N0Z5bWtwcm5GdnFpb0hvWE1WOFNmWUZ2a1dqZHB4OXlaRTUycktZMWc3TUxnd1BmNUJNZ0tCRDVOYlBQOUtCd0plb0o2UWFmN2tKMW5NZHBpZ1pDTlFhb2tSWTlrTGRlaFFodlZiRzNwYWo1SU1CLUdkWTlsQ0ZDZGo5dUpscVJabllvZzhKSkotZ0F2b3gxYmdrdEpYbTlRQ2c?oc=5",
-   "time": "2026-12-14T09:27:16+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "4ed3ad517c",
-   "title_fa": "مرکز حمایت آمریکا از عملیات قاچاق نفت در تنگه هرمز در حمله ایران ضربه خورد"
   },
   {
    "src": "GoogleNews·banks",
@@ -420,6 +399,23 @@
    ],
    "id": "92628ebc30",
    "title_fa": "ارتش ایران مدعی شد سه نفتکش در تنگه هرمز با مین های دریایی برخورد کردند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US denies Iranian claims of five oil tankers hitting mines in Strait of Hormuz - Cityairnews",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOak5UZnJCZDEyNkxoY2RpMWhzR3ZSRHcxR2tURzQ4a3UycWgwSmtJWFl2YWFNZV95MXp4eURPakd5bk5pQWJqRjFZX0xqN0E5dGx3cHc5V1FpUVdCYWpITlZ1aE53eGF3d1QtbUN1UFdjQVBvbVNyU1RtSS1POEtFU0FROVdmY3BUc0VudkxMMXJVekNMLXlTWUp5OG9xRFJSdElNVk43VElNOEJTZzlpb0hiLUU?oc=5",
+   "time": "2026-12-14T12:45:20+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "6a13b09d37",
+   "title_fa": "آمریکا ادعای ایران در مورد برخورد پنج نفتکش به مین در تنگه هرمز را رد کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1671,15 +1667,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (34)",
-  "GoogleNews·geopolitics": "ok (41)",
+  "GoogleNews·banks": "ok (33)",
+  "GoogleNews·geopolitics": "ok (42)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (70)",
-  "GoogleNews·trade": "ok (67)",
+  "GoogleNews·Iran nuclear": "ok (67)",
+  "GoogleNews·trade": "ok (65)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
