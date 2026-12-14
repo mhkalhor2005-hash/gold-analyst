@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:44:55.701918+00:00",
+ "updated": "2026-12-14T14:54:49.743392+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -44,6 +44,21 @@
    ],
    "id": "43a9f9d938",
    "title_fa": "ایران مدعی است که هشت نفتکش ظرف دو روز در نزدیکی تنگه هرمز به مین برخورد کرده و در آتش سوختند - ارتش ایالات متحده آن را \"کاذب\" می‌خواند زیرا قیمت نفت افزایش می‌یابد و آمریکایی‌ها پمپ را تماشا می‌کنند."
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Finalizes GENIUS Act Rule for Bank Stablecoin Issuers - Banking Exchange",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVGpSdzRPMHJMTG9UNGh5aVBKTVN0VFJsaHY3Nk0tUHlUSVNLa0RKUzdiVk9fNzVfd3RvemctZWJCU1IwRVVlLWEwdnk2Ml8yeDRFUTNPQ01yVWVVUUFXRzExNGctLUxDdzlhdkZXWHlNdmtTUlNpazVmVHM4Z3NTNUhoQnVkaVJVdFhvcjl4aDdDNjRxTWZ3THRxcThRbDRrWmJYMkt2WmRNWnUyWmhNOA?oc=5",
+   "time": "2026-12-14T14:02:02+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "16b448b7ed",
+   "title_fa": "FDIC قانون GENIUS Act را برای صادرکنندگان استیبل کوین بانکی نهایی می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -399,23 +414,6 @@
    ],
    "id": "92628ebc30",
    "title_fa": "ارتش ایران مدعی شد سه نفتکش در تنگه هرمز با مین های دریایی برخورد کردند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US denies Iranian claims of five oil tankers hitting mines in Strait of Hormuz - Cityairnews",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOak5UZnJCZDEyNkxoY2RpMWhzR3ZSRHcxR2tURzQ4a3UycWgwSmtJWFl2YWFNZV95MXp4eURPakd5bk5pQWJqRjFZX0xqN0E5dGx3cHc5V1FpUVdCYWpITlZ1aE53eGF3d1QtbUN1UFdjQVBvbVNyU1RtSS1POEtFU0FROVdmY3BUc0VudkxMMXJVekNMLXlTWUp5OG9xRFJSdElNVk43VElNOEJTZzlpb0hiLUU?oc=5",
-   "time": "2026-12-14T12:45:20+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6a13b09d37",
-   "title_fa": "آمریکا ادعای ایران در مورد برخورد پنج نفتکش به مین در تنگه هرمز را رد کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -815,23 +813,6 @@
    ],
    "id": "b7c70091ce",
    "title_fa": "UKMTO می گوید نفتکش هنگام خروج از تنگه هرمز مورد اصابت پرتابه قرار گرفت و در آب های عمان به آتش کشیده شد."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines - The National",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWERvSTd5SUEzR3d5RUFvOXJYR2tMVE9KVUpWVXNWOGh5dmJpVzlCSmpEeEE2bmdCS0lvTG5ETnE5bjBEUF9UVmRiSUpRY0dWa0NxVTVQeWdNek82RGNXZzBBZEFvUXVmaTkxUGtJYks5eE42cmRsUlM5N0Vnb0hRSE1rX2l1S05ESldKMWo0aWc?oc=5",
-   "time": "2026-12-14T02:57:02+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1d8a57f74f",
-   "title_fa": "آخرین خبر خاورمیانه: ایران مدعی است چهار نفتکش در تنگه هرمز پس از برخورد با مین در آتش سوختند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1241,7 +1222,8 @@
     "?",
     "?"
    ],
-   "id": "99404531f5"
+   "id": "99404531f5",
+   "title_fa": "پرسش و پاسخ فدرال رزرو سنت لوئیس/CNBC: متعهد به رسیدن به هدف تورم 2 درصدی است. PCE CORE +3.5٪ است. \"نقطه نقطه\" را می توان بهبود بخشید، \"ارزشمند\" است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1388,6 +1370,22 @@
     "+"
    ],
    "id": "9e6aeb2115"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMk0wMzROMVV1QUMzUUR2djRkcmRLenRQeWRFLUEyNUhCTlZ1eEVMOWh5d0VJMzlMeGczOFpMY3dOcVpvemxIaUtwbVFXVjVBWUh5dk1ZYUFxSkUydS1RNkJVbUJsLVdlUnVmVVNFSDh5X0tXRjZoZHRrb19mYnc5NXNVNzJCdkdDTHFpanR5c0tWWXlEUE9meWwzOWdseEhkVkdOX3p0em5UZDhlbFo1OXBkVV9EZ2prUkhRN2ZzNnJqTXV4a293dnBGcVpQQ0lTSW81VGdmbVhxYmpLTzVSSVh3akNyQ1hGT2MzTTRJV3BRZ2ZI0gH6AUFVX3lxTFB1RzZFSUFINVhSQlVTYnMxZ0lETVNzTjRXX1AxemRtcGpJVW9ZTTFwa0lNclpiSGxQRjB3d3FRYlppNTJDd0JwRmZPUkQ2eEZ0eE9yQTJuS21MY0dYb19Mc285YUxyM2VnR3NiUTdPX0VIRjVZemwtNmdWc1FzZGNNVm5jNUMweFB5Z0NkSFE2aERlbEw0V25NOEhIMzhiOWxUdXh0QzlLOUc5RHZJR0wyN0pydDlDaS1SdjA0V2FKYy1hSXoyX2l2cmZWeGFSRkt5WEJpcWVoMFhOekloTXd0Ri0xdU9wX0txWXRjVmI3cGhPVHFhcVo4WlE?oc=5",
+   "time": "2026-12-14T10:24:03+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "f56c9cc30b"
   }
  ],
  "calendar": [
@@ -1667,15 +1665,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (33)",
+  "GoogleNews·banks": "ok (34)",
   "GoogleNews·geopolitics": "ok (42)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (67)",
-  "GoogleNews·trade": "ok (65)",
+  "GoogleNews·Iran nuclear": "ok (71)",
+  "GoogleNews·trade": "ok (64)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
