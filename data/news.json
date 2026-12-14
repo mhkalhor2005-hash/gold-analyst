@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:03:40.137455+00:00",
+ "updated": "2026-12-14T04:13:00.072242+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -456,21 +456,23 @@
    "title_fa": "پس از اینکه ایران ادعا کرد مین‌ها به پنج نفتکش در تنگه هرمز اصابت کرده است، ایالات متحده هر گونه برخورد کشتی را رد می‌کند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Fact check: Iran reports five tankers hit mines in Hormuz; US disputes IRGC claim - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYVJtYkg4MnlUbkRvNFJSMUtselY3aWhYRjhLMlk2WEI2Tjh6SmlyQWxiaV9wejFlQlF4Mm5yMUhUYWxZTmZoSXFuWndlLTZrME5GSGcwRmpsbUVScDFQeFZ5bVc1XzYzTm8wX1A3a0xhTFljQnNhT3Y0WW9yeVlVZ1U5Vno4MTZ6N2o3LTZLbkZwcTBKN3J1d1A4RXRIV1VjVWdqVU9FLWo2VmN0NWgwTHM5dENuVkpIdTJ5RTVIcELSAdMBQVVfeXFMUEtqQkY5Y2lNUUlIc3JfalpUQ3UtUldGOV8zX3VBQjQ0OEFuQ3U0SnhCM0xxVG5xZURvdzZwYkwzSlVHeVlOMmJaelpMTVB0MV9rYkx5al96T2VSSUstSjVCN1N6UWxaWVJNQUFhSVpITXhVeF85U29sNzdtaU5zbUNwdHpaM2R2UldFRWlVa2E1WTNDT2xaTVJaTnBJa1JOYXF5SllGT2pkdkdGWGFTdjBiaEdQWGhWUlM5SE1IUDczOFJHQldXQjN5OXQ2dmlVdV9Naw?oc=5",
-   "time": "2026-12-13T20:21:47+00:00",
+   "src": "GoogleNews·US data",
+   "title": "Wall Street Sell-Off : Stock Market Drops Sharply Amid Sticky Inflation and Fed Rate Hike Concerns - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5",
+   "time": "2026-12-13T20:05:52+00:00",
    "score": 6,
    "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "ریسک بحران"
    ],
    "dirs": [
-    "+",
+    "-",
+    "?",
     "+"
    ],
-   "id": "219591b89c",
-   "title_fa": "بررسی واقعیت: ایران گزارش داد که پنج نفتکش در هرمز به مین برخورد کردند. مخالفت آمریکا با ادعای سپاه"
+   "id": "3bf1df2e5e",
+   "title_fa": "فروش وال استریت: بازار سهام به دلیل تورم ثابت و نگرانی های افزایش نرخ بهره فدرال رزرو به شدت کاهش می یابد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -634,6 +636,21 @@
    "title_fa": "سپاه پاسداران ایران از اصابت دو نفتکش دیگر به مین در تنگه هرمز خبر داد"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Fed raises rates and signals up to three more hikes in 2027 as inflation spreads into services - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmoxenJ1eTNBWTdtbmcxNnRLcEFUdUl4UkVMWFlDbUpBMFNmcGNJUThWUlZpaHgwaDAwSk15QXlqN3dCMXpJNXJwUHh3OWJFZ2o1dkp5QlcxUVUxS2V2d3I2dTZ5cUJfTXBJTW13eDRnZzdLUFpya0VYX3ZvaEhmdDlmNjBYLUhiWGdsdGYwcnhMMUhHSFRqTXZuT3FRalJMYzBybHFsX0VhRk0?oc=5",
+   "time": "2026-12-13T16:01:52+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی"
+   ],
+   "dirs": [
+    "-"
+   ],
+   "id": "09202a21e8",
+   "title_fa": "با گسترش تورم به بخش خدمات، فدرال رزرو نرخ‌ها را افزایش می‌دهد و تا سه افزایش دیگر در سال 2027 اعلام می‌کند."
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "IRGC Navy: Number of Tankers Caught in Explosions in Strait of Hormuz Rises to Five - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTYwdDkwM1B6bGFBaktydW5HOFAyUUIwdTFuN2poemh6YU1hR25hZkh4dlk5UEJwQUNoMkxrSFdpS0FtTUNENlVfamUwZXp6eVdUUjYwQ3R5Y1BSQUtGUXV1ZTJaWjRPQjFPcUpvanFmSFQxTmVISEJuUlFWVWlYYzdhYWsxUWJWWF9EajJETnJ3M1V4SWYwYnF6TTdYeVpTSU8zOQ?oc=5",
@@ -677,6 +694,25 @@
    ],
    "id": "7060e622c4",
    "title_fa": "فدرال رزرو نرخ بهره را افزایش داد و دو افزایش دیگر را در سال 2027 پیش بینی کرد - Fairbanks Daily News-Miner"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Iran Says Three Oil Tankers Hit Mines in Strait of Hormuz as Crude Slides - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3VlLUtXRmxQbG1Qb3ltVnhUTDVJY0Uxa2hRajk2SXhycW84WFRmWk8tWkY0dnhnY1pveWdGd0Z2SDhwX0U4elZNWlUxNlRUTHRpbHpybUJnOFFMS1JRZkpuY1RqTW04WEFBblhXdFkwVEQ2c0loSlhEOHlvTjJPOFFaSnBTR19rMXVwdklnbm0wVFE2NmY5aVZtNExYdWZpcHc?oc=5",
+   "time": "2026-12-13T14:01:59+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "a91d0a6684",
+   "title_fa": "ایران می‌گوید سه نفت‌کش در تنگه هرمز در اثر لغزش نفت خام به مین‌های تنگه هرمز برخورد کردند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -805,6 +841,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran says 5 tankers hit naval mines in Strait of Hormuz - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZU53c2szNHhHMC1qOU1kNDFEMFB0cFRZdUdNcF8xTGRUaWt0U1p5ZzlTMzhUQkxKR3JQSEpXTHJ6elUtc2Y4bFAzTWc1Y19KVEhkdVdfWllUbHpST24tZ1MxenpyVDMxbUE5TThveDlfTktURFBMX2c1OFdkZ21pZzM5YXByWTMycXFMWWtCVnpvY3lqQmR2N2haLXpVZHlfUlE?oc=5",
+   "time": "2026-12-13T09:55:17+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "bdd2e4c78d",
+   "title_fa": "ایران می گوید 5 نفتکش به مین های دریایی در تنگه هرمز برخورد کردند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Three Tankers Hit Sea Mines in Strait of Hormuz - Tasnim",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM01GdXpCcWFJai1aRVA2eHdMYktDMmMzNXlnRlZiNm9paGFXRHhWV0VQaU5QTUI5TWdENTJucU1PbTdzei14cVhCSzNPY0l6ZU1QVHpHc194bktlQVBLVnVZeDA2anZENzVCMHlTS2RPWTF3MmRTYnk1RXJUclc2RTQyMXoyMWRzT1R3cy1SLWoxemEtY3hpUno0dXhJZy1UZ1HSAacBQVVfeXFMUGtYamtBRWpQVXdkaHVrUk5JTlNmNk05YlRCSGJRb3g2Y05UdGF3WnhrVGlEVVd4NE9leVcyS2NUMUU4eVhZQVdSYnNKV3Q3Z2hybnFUcGdMWW1sUEpPc01YZkxKVlM1Vnd6WGhMODQyY0hFeFRYZ1lhZjZWS1VXNHNrY2RNb2VpTlpFNnNzb0Jha0s0ODhTZnFnTEMtSTZneTdkMkhYZG8?oc=5",
    "time": "2026-12-13T09:37:35+00:00",
@@ -853,7 +906,7 @@
    "title_fa": "فدرال رزرو آمریکا دوباره نرخ بهره را افزایش داد و سیگنال افزایش بیشتر را نشان داد"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·US data",
    "title": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzYzT0xGRGxUSDh2QzFENll1WE9PRDZmUWVieVFxbjI5VFNGQVYwRkJMSjU1eFlOZHp6LWtlRXJIc0pNelV3SS1QREdvZEdOZFJOdE1yamw0NjBYODZua0c5QjJWc2owQ0hKRWQzaHVjNjZEVjlaVm9fWFc1QmxUNlh4MVVvOGV6MWx1aTNXaDU5QTlFaUJkYWhURWVzNlZGdUxKZ0VlV2JCUWhjd3AxajJkZjBZZEU4d0ZoSkZWLUlTTjdCX1pzWVVXV3Q1eDRH?oc=5",
    "time": "2026-12-14T02:04:00+00:00",
@@ -1053,7 +1106,7 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com",
+   "title": "Oil Steadies Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
    "time": "2026-12-14T03:07:00+00:00",
    "score": 4,
@@ -1065,8 +1118,8 @@
     "+",
     "?"
    ],
-   "id": "60ee1d33a3",
-   "title_fa": "نفت نزدیک به اوت پایین معامله می شود زیرا نگرانی های مازاد بر هرمز بیشتر است"
+   "id": "cdd19bd915",
+   "title_fa": "نفت نزدیک به اوت پایین می‌آید زیرا نگرانی‌های مازاد بر هرمز بیشتر است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1084,7 +1137,7 @@
    "title_fa": "اصابت نفتکش تازه باعث آتش سوزی در تنگه هرمز شد"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·US data",
    "title": "Oil prices drop eases inflation fears, U.S. yields fall - Ticker News",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdHBfLXhkOXJ3VEJsY1VRZ2g3bEhBT3lmMzRLR0ZHQk5NNUhwem1vTWE5MVE1azFWR3N2aFJzWHdhV1BmcUlYelFreGNORE9hSXZXaVdwMzR3eDdNcEJJWFRHNnFMc19zaWVlcDhiQ3RsbV9iQnA0UkYxdWd1MllscnNR?oc=5",
    "time": "2026-12-14T02:47:35+00:00",
@@ -1099,23 +1152,6 @@
    ],
    "id": "c8e3fc945a",
    "title_fa": "کاهش قیمت نفت ترس از تورم را کاهش می دهد و بازدهی ایالات متحده کاهش می یابد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Price Today (December 14): Brent crude rises above $85 after 4-month lows as traders weigh attack worr - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVUNpX20xaVBzRTFmc3ZpUEhJVEFZNnJ6Tm9VTHVLTnlMUXE0c2Jlc0FVUzdKUFlXa1MtbFFRVjJMVW84QkItWllmcG10TlcxNFBQbmJxZTBSc3pmZ2lLQ2pSM3gxemdaTHJnX3hNb0Z0MDRET2xjb3F3M2RrNHBMck9TbkJSTnNtVG9lNzE4djM4NXFhY2YzWlJsN0stWnJINmNZZ0E0MXlUTEI1UDZ5OWs5djhKc1JvTEZBNnJTUHNHSm1CUXd1OEs1Q2lBNDc0aGRjdlB1UHVMc09waGI0X0tUS3VCVGFXSS1YanBRRFpJejhwbnRBVUE3ZS16c0llY1lXNlVrZ3NQbEJObjRjY3NIdlZmMVhucUwwX1F1NEhqVS00Umo1Zm8zYVoyMDlkaEHSAbcCQVVfeXFMTl9YZUhPQTF5b21CWkhGdnpCRTRHRk5LS3F0NG11cENJMnBkQTdSenQ2MlJScF9RVHNvcVJpZ3lYeWJ4VFdHSC1LbDlQaDk4NDh3SC1UYl81Y2I1ZTVwVUFISm8yWVR0aUt6Ynk3SEtLVk5KTzJhVEdkYUhCaXo4amE4aDZCUHFPZElqaFFBYWVJLWpLdzNJeG9aNmR3XzBYUDRIWnVfQnpPYVh1dXBKYkl2SjhTTU0wVjZEeEhzUVlYV2pxdWJ0S19yOHNHOEt6RUtRdEVkYVlXaE9FUUt3ZzlKenhkdEdCQ1FUOGNhVWl1LWI5dFdMd0FXeHl0V1BFbGQzN2ZYR21LdUNhVFRLZTREMkl6STFwWW1yMVJldHdiRWt0cTVoR1l5Ynl2U1hiT2REbVVVbDQ?oc=5",
-   "time": "2026-12-14T02:16:17+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "21878f4e42",
-   "title_fa": "قیمت نفت امروز (14 دسامبر): قیمت نفت برنت پس از کاهش 4 ماهه به بالای 85 دلار رسید، زیرا معامله گران نگران حمله هستند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1199,8 +1235,7 @@
     "+",
     "-"
    ],
-   "id": "00e12c2e39",
-   "title_fa": "سهام خطوط هوایی کره با کاهش قیمت نفت به امید کاهش تنش ها افزایش یافت"
+   "id": "00e12c2e39"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1218,8 +1253,7 @@
     "+",
     "+"
    ],
-   "id": "6b354132aa",
-   "title_fa": "ایران یا روسیه؟ داخل شکار سایبری دلخراش برای محافظت شده ترین خزانه هسته ای بریتانیا | ناتو، انگلستان | ویدیوها"
+   "id": "6b354132aa"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1272,9 +1306,9 @@
    "id": "fc251dd4f9"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Brent crude plunges 6% as easing geopolitical tensions offer relief for Australian inflation - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYXE0WEgyN29wa2gzMlE1d2ZiLXgxWmJCb3c1Q3lCYzNNOU4xakczNERWMlBEaHgtdWpPYXlzNmFFWFVrZzZrdzZ1LWtsVElTVkNLdjZOeHpBVXVTYzFtZ2xKMldHNjhkMFhGcWNjUWRKaTVabE1KMTJHLVBLamo3MHctVWpDRE4xQ29Bak80blJ6Y0dnTzZqeHRoelZ4RWNUU3ZNRjlid2JCaWpWaWNkVnc2ME1WbUdsVTJ1N0x6amhRdU5janRLMW1CYkNpTURlbFRFUHFnNXJ4ZTh6VlhtNUJQdW5TSzdGS2tPWm8xWXNUaUxI?oc=5",
+   "src": "GoogleNews·US data",
+   "title": "Brent crude plunges 6% as easing geopolitical tensions offer relief for Australian inflation - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdkRKelloejAxQ3kxVHRJaS1ZcEN5VklrdFRTRzExNmxuSi1tdkdDSUNaYmRsXy1hTUY5V1dXcTc5VWxVX29WR3FjMWU4Ym5tN3pkOXFVcUNsYWxmMkpDU3BSUkJPUlh4YzY0M0ZKVTBwenk0amE2dGw1aEl5ZjZYOXZvcw?oc=5",
    "time": "2026-12-13T23:48:00+00:00",
    "score": 4,
    "tags": [
@@ -1350,38 +1384,6 @@
     "+"
    ],
    "id": "dff4990034"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "ASX 200 Futures Point to Higher Open as Brent Falls 6 Per Cent on War Powers Vote - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNejZ5dEJTWlF3SlhiVU95LTFOZk9Xb0F0M1lucnBDVGV4Rm56RkViVlhOMTVFcXhwekZRblM2TXpmRUlGUGtuaXdhdklqTnZDSzhfTENJSk9zTV9URzlMZUt0WnB6TnZfTWxtZndZNnU5S0l3TENpT180eEduRWNWcnR3?oc=5",
-   "time": "2026-12-13T20:52:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "99684a230a"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Update, December 13, 2026 - Institute for the Study of War",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1FiLWtCTmttZVNOdUtnRXpDZmw2Y1FjZUNfckZnRkdZd2trbzZ2Ykw2LWU2QXhVdF9FdTNpVGdrZnJVdU9UcEJOTFFsb3VXUXYtc3RmeWlublpIc0t3TzY4UjlYTmlldFA2cTNBbnBldlFoRGZlNWY4VHlldC01VXczY3dGdw?oc=5",
-   "time": "2026-12-13T20:48:21+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "bcf0c0c5cd"
   }
  ],
  "calendar": [
@@ -1663,13 +1665,13 @@
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (29)",
   "GoogleNews·geopolitics": "ok (32)",
-  "GoogleNews·US data": "HTTP 429 (0)",
+  "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (80)",
+  "GoogleNews·Iran nuclear": "ok (79)",
   "GoogleNews·trade": "ok (58)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
