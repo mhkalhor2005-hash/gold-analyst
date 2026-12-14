@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:42:14.276800+00:00",
+ "updated": "2026-12-14T23:52:15.396968+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -392,6 +392,21 @@
    "title_fa": "قانون FDIC دارندگان استیبل کوین را بدون بیمه سپرده باقی می گذارد"
   },
   {
+   "src": "GoogleNews·banks",
+   "title": "FDIC approves final GENIUS Act stablecoin rules - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNi1vdWVpcFRuSGF2X0ZqbU1pYlFGWkhSSGhkeUM0aGlGZDd5dWlkVDh1TVd4bTA3c3ROeGVDUmUyMWZGS2dYbk1ScFdKZ1h1ZHJCSU1uUmhvaWpyamowQ0Q4SVpENkRqUnl4WnljQVY1YW1VODJGZXM4WUU0SnJTYlN3NERWTnM?oc=5",
+   "time": "2026-12-14T01:20:54+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "efe8d4a0db",
+   "title_fa": "FDIC قوانین نهایی استیبل کوین قانون GENIUS را تایید می کند"
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "Ron Johnson traces inflation to government spending after Fed's latest rate hike - Fox Business",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMnR4UVVoekJhdnlIckF3WE05RTJjbjZrWmhnYnp6c2sweGZxVmNrLWVXVFpxTDZSa1Y0eVBFc2xLU3hnT09ycVdBcUt4ZjlJQmVBMUZlSnl1cU0?oc=5",
@@ -487,21 +502,6 @@
    ],
    "id": "c01b1f135b",
    "title_fa": "رئیس جمهور ترامپ به دنبال توافق با ایران است زیرا تهران گزارش می دهد که 5 نفتکش در تنگه هرمز آتش گرفته اند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two tankers 'protected' by the US exploded in the Strait of Hormuz · Near East News - Yakın Doğu Haber",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTUk5RWlObGhKckRKZk4tYjZvRXNYTGdGZ3l3Wml5S0VMMTlNR3pZOHFQS1E3Q2ZrLXFoYjlDWHl4NUFpZ01rc2pDVnAtRWRoNm43WUVERTlwcEVVRFR4MVpXUDVXYmUtaUxmZVFPb1hNcmNEVk13OEozTzZVU0ZCRzMxN1pvRF9VaXo2VVNhYkRpc0ZRWWxLZ2NB?oc=5",
-   "time": "2026-12-14T21:05:57+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "cf0c49ca96",
-   "title_fa": "دو نفتکش \"حفاظت شده\" آمریکا در تنگه هرمز منفجر شدند · اخبار خاور نزدیک"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -804,6 +804,23 @@
    "title_fa": "فدرال رزرو با افزایش بدهی مزارع، نرخ بهره را افزایش می دهد"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Sinokor and Adnoc face further Hormuz blacklist additions as tanker attacks continue - Lloyd's List",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlFRTGpBZjZ3dnNma3NLTDRxLUlzbWhBa3A3TDNNU2ZkWGdUcExGTmU0U2FkVFFjUFExQWFWNTlLWFh3TGFNWDZmWnRrNHdHckZoZ2NXX1JubVdLV1Y0ekJJdlRFVGRMUmo3RFFKdE9MUUNhbldCRXpndnBVcmdwQ3dDWS1DdUV5TXlOYlpmTFVHVGZrcnh2NVpqTDVnUlhaUVVzLW56cGxndm5aS0RNOUxsRXo1T0RUdm5Nak13?oc=5",
+   "time": "2026-12-14T13:53:19+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "77bfca25b8",
+   "title_fa": "با ادامه حملات تانکرها، Sinokor و Adnoc با اضافه شدن بیشتر به لیست سیاه هرمز روبرو هستند"
+  },
+  {
    "src": "GoogleNews·gold",
    "title": "Gold prices fall 1.2% to $3,684 as oil surge fuels inflation fears and raises expectations of Fed rate hikes | Hindustan Times - Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWUJsYlRNdGRhQnhLcGtrMlBTbzdJMTRDY1JYYTgyM0xfVUtlYXFLSUVzSmZaR3ZwVmtxeVJwckZCWjNrMExzUWUxNzk0ZWgxTk1Ra3dSVDM0MmxMb3VlN0VjckNGQ21XMTJnd0NpMXlnQlNWaExmNU1XMlZDVmRsaFBMdlYxVHJNbldqbHdXNW1feENLMVVSVVZKdnBLM2N5WFpoNFRQSkNDcW0wc3lKUFFWUnRYcjY5WEFabWkxelNMS3F1NTZjMU5PUnJLek9sQ1lLcmhUcEsySENfMW1oeUFYVU04Ym14aExfN2h0MFNTRXdTa0ZYYkFwNzNRbERnNnRwSlZQM2_SAY4CQVVfeXFMT2pSMDV2YTdfRWlUMDJoaWRDWmZvU1F2MjU2Q3Z0Q3B3NkE0V0RlU1VHcGpWYXZ1Y09meVZUNlNFS1czNWZmUVlGSGEyUWg2cGpnZy1sT0tzZ3lDZ0FzRWNSZGFiNWc5NlpjZEdSMG5GUmNXbEU1OWNsbkQzMUpnbUJCckY0WkZiN2J1OUM5S09zUG5DaTFHT2FJYVNKWUpXblNnMGNjQ2VRUWVuUWtpX1dCXzhGUi1Rc1B4RzhrTzhXUlNxLUNwR0owWUZMLW1qUTNHYjQtRjBCZzhYcDIxNjhHZUNzQ0YwYllaZ0g3WUMzUUZBenRya3QtdmxCRzZPME81UDRldkpCVi1yeUhB?oc=5",
@@ -880,19 +897,42 @@
    "title_fa": "تماشا کنید: چگونه ایران به حمله به کشتی‌ها در تنگه هرمز، حتی در کریدور حفاظت‌شده آمریکا ادامه می‌دهد."
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iranian Army Claims Three Tankers Hit Naval Mines in Strait of Hormuz - IranWire",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd3FlLXdXZTVFWEhPcnhKNS1odVFiRFh5d2pBNlAwclhQQU5nSXVkRDhuMWlaTWx4d0R5aDl6MFVHME56UWJGWE1vSEg3OE5va3I0a1lDMnd3dUhuQjhDX3VfdGwza0MxZUlNakw4RU00ZFRlTXY2V0hTTXFWUEFDZktoY0lhN1hMbmlWUjJsc0lHejRyMWFVa2NSVEs3ekUySjhEX1NWSmQ3QQ?oc=5",
-   "time": "2026-12-14T12:51:48+00:00",
+   "src": "GoogleNews·gold desks",
+   "title": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5",
+   "time": "2026-12-14T12:14:24+00:00",
    "score": 6,
    "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تحریم"
    ],
    "dirs": [
+    "+",
+    "+",
     "+"
    ],
-   "id": "92628ebc30",
-   "title_fa": "ارتش ایران مدعی شد سه نفتکش در تنگه هرمز با مین های دریایی برخورد کردند"
+   "id": "32d9873913",
+   "title_fa": "اتحادیه اروپا تحریم هایی را علیه ایران به دلیل حمله سایبری فرانسه به سوپرمارکت تصویب کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says oil tankers hit naval mines in Strait of Hormuz - France 24",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjRuMEE2RTh6aDNoR3U3R1RYSnFFWGRmWk9PRUdycGdlMXFXUE5Nc0RENmVuZWRPdEo0T2d4R0w1aUxadzBVd3BxTHVPTTNFYWNKbjQ5ZEc4bkNjNnRFbWJyU0NkTllHV0VIYmdmdWhTLTR6cmtLcUxKS000c3FNNGkyYTIyX3BjSk5tQmo3bWt4N0dxU3ptV3lzX1pLbXFWLVE?oc=5",
+   "time": "2026-12-14T11:06:05+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "493cad4b17",
+   "title_fa": "ایران می گوید نفتکش ها به مین های دریایی در تنگه هرمز برخورد کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1119,6 +1159,61 @@
    "title_fa": "ترامپ و شی در حالی با یکدیگر دیدار می کنند که اختلافات انویدیا در مورد آزمایش آتش بس تعرفه ای انجام می شود"
   },
   {
+   "src": "GoogleNews·central banks",
+   "title": "China now has world's third-largest official Gold reserves - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlVRTVR5Zm1KaHJ2c0RPbkdfb2RhRDBqa0c0MlpHdEtnc0toZ0N2b3l4aDh3YV8zWW1YV0pGZVNKUnZfZHNDTUJDcXNGX2NjZ1ZTaEgzQ184UW5TN19TQlEyd3FHM3NhY0duNFFLdHRPVC1tWXBkaGxibGh4MlFUOTZxOVZwQmE3bHhZVjBRSE5sNjRKTXRMRnlJNE0xYzgxUXBPZ1JDbw?oc=5",
+   "time": "2026-12-14T23:03:09+00:00",
+   "score": 4,
+   "tags": [
+    "چین/شرق آسیا",
+    "خرید بانک‌های مرکزی",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "3e2dcc8cb4",
+   "title_fa": "چین اکنون سومین ذخایر بزرگ طلای رسمی جهان را دارد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
+   "time": "2026-12-14T23:02:31+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0245a5de43",
+   "title_fa": "نفت نزدیک به چهار ماه پایین معامله می شود زیرا مازاد بر خطرات هرمز بیشتر است"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump livestreams G20 summit, exposing divisions over tariffs and Ukraine in 3-hour session - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OdjJGeWl4aUk4N1NWS3JtQnZla3lDRkk4eS1EOTJNbTB1bnZEU0VHYXMxdFhzTGMwa3VvclRmdmFFT205eF9Lb3RFWTk2ak90NjBnM2JPOA?oc=5",
+   "time": "2026-12-14T22:14:37+00:00",
+   "score": 4,
+   "tags": [
+    "روسیه/اوکراین",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b10aec1b1f",
+   "title_fa": "ترامپ نشست G20 را پخش می‌کند و در جلسه 3 ساعته اختلافات بر سر تعرفه‌ها و اوکراین را افشا می‌کند."
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "The Crude Stalemate: Why Geopolitics Can’t Lift Oil And Why Macro Won’t Crash It (SPY) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeC1KNEFiOWlNdWpoSHZNenZ5WWNhYWQ3aG5lRUZRX1pxbEJLYmE2aFdFTDFrcTV5bkhMRXlOWTFYcUp1VzVnX1pxQVZ6cFNfLVF5QTFDMUJYZVpEbVgwd29SdDFkSWtDVXgyRm1iSjV6V2RCV0lYMldfU002NGpxaHUtbUUyUlplQ3dIczY4NlduYlVTZnVSRFR1RnpuZ3l3c0VhRXYxbk01VlpaeFVoeXFvRl9LM21JREE?oc=5",
@@ -1132,8 +1227,7 @@
     "?",
     "+"
    ],
-   "id": "38dc8c92aa",
-   "title_fa": "بن بست خام: چرا ژئوپلیتیک نمی تواند نفت را بالا ببرد و چرا کلان آن را خراب نمی کند (SPY)"
+   "id": "38dc8c92aa"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1149,8 +1243,7 @@
     "+",
     "+"
    ],
-   "id": "512e9af696",
-   "title_fa": "ایران دستور حمله به کشتی های آمریکایی در محاصره دریایی را صادر می کند"
+   "id": "512e9af696"
   },
   {
    "src": "GoogleNews·oil",
@@ -1168,8 +1261,7 @@
     "?",
     "?"
    ],
-   "id": "13ad4d7727",
-   "title_fa": "ترامپ: آمریکا به دنبال عرضه نفت خام به چین است"
+   "id": "13ad4d7727"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1187,8 +1279,7 @@
     "+",
     "?"
    ],
-   "id": "ccd7c976b7",
-   "title_fa": "سلاح های هسته ای ایران، جنگ و صلح، تنش های تجاری: ترامپ دستور کار گروه 20 را ارائه می کند"
+   "id": "ccd7c976b7"
   },
   {
    "src": "GoogleNews·trade",
@@ -1206,8 +1297,7 @@
     "+",
     "?"
    ],
-   "id": "87ca59fa83",
-   "title_fa": "تعرفه ها در برابر تجارت آزاد: ترامپ و شی امیدهای رقابتی را قبل از دیدار سه شنبه مطرح کردند"
+   "id": "87ca59fa83"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1292,92 +1382,6 @@
     "?"
    ],
    "id": "34944c75d1"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Trump says US working on deal to send oil to China",
-   "link": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707",
-   "time": "2026-12-14T19:48:40+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "چین/شرق آسیا",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "4a40cbba10"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
-   "time": "2026-12-14T19:18:47+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "d2d54e4ec8"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Trump Says US in Talks to Send Oil to China for Refining - Energy Connects",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjRrdkZOYTlnUWlueDFvRTJzMlVBZ3p1SU1pamlDanVBQjE3Zi0zVjhSM1JTbEFjRTZ2OXR0SDZzSGlValZQb3lwLTBHY3M0RTFYOUVIR1JkUm5TdGdqZURqQW54ZXVyclJSUGctNkVrMWZqTVlPNjdZX3Nyekt3Q3p2UjZlZjlSTUNsSWFJd2ZaaW9SSG1PM0stemFDTUVoVnMtNWxwbE8xWHVRc0Qtcw?oc=5",
-   "time": "2026-12-14T19:16:25+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "چین/شرق آسیا",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "fad762c393"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Trump Wants China to Refine American Oil - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcW96WW4xVnZia01ISW5SdUcxSzE1NDVjTUd3cGhVcDNsenFMajktc1A2bjd4czFBcUZDcUh0WUl1UWthVjFjVlYzbWVZcjZGQld3S3JuRnNWcVRqd25ZVVFROWdJeHRDRjJMMnVEWDN6a1N5VlY0aGlpMUt6RzYwbERZU0lzZ3hGcmxRM1VrQzZaTlRiOHM2RXEweXHSAaIBQVVfeXFMTXM5VExpcHVWOE5Id1R3SmtmN1l4cHVTWXdEMzBfdzdHYnpPN2I1UnluVGk3eGV5a2RQTEFOOWt3RDk5LU12bW9NWE5aZXYzRUVDM2FIMUtKOWRfek5vZDNPUmFFNXZoa3kyNm9FbGJkWWR1N3FXY2ZFbi10dEJBUW9ReElUNjZpc2o2blJjSUNaZThnanFiNnB4NUVRbnA1WGpB?oc=5",
-   "time": "2026-12-14T18:54:43+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "چین/شرق آسیا",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "3f629755a8"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Rep Crenshaw argues against Dems leveraging defense authorization package to defund Iran War - Heartlander News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOWR0bkJzOHd3YU91TUgzajJabU14aUdPbVQ1QUNjZ2dxSThUaTJmZHFSY09qbkF2LXNtTUs2c0xnaVpaclJpZWp2LUtSbjAzMU1rV2ZzR3lxaV9tT1BtNlQ4NERjUFlHdGRvMVE1UGctNGUtenliaHEzaThNVFZXUGx4Mm9HZ1dMLXI1dUtOaWdBSm0zSVhOc3hBblpMejkyaXRGbWxBYkFWZG5MMjYzd3Bkb1c0TmlEMmlwdW1n?oc=5",
-   "time": "2026-12-14T18:41:34+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1104156e11"
   }
  ],
  "calendar": [
@@ -1658,14 +1662,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (47)",
+  "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (85)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (47)",
+  "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
