@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:56:15.195095+00:00",
+ "updated": "2026-12-14T20:05:39.707546+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -25,7 +25,7 @@
    "title_fa": "ترامپ با هشدار وحشیانه به گوشه ایران نشسته است: نه نفت، نه پول، نه سلاح هسته ای! - اواسط روز"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Iran Claims Eight Oil Tankers Have Hit Mines and Burst Into Flames Near the Strait of Hormuz in Two Days — the U.S. Military Calls It ‘FALSE’ as Oil Prices Bounce and Americans Watch the Pump - USA Herald",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcjI0Ujl6MW5YdXQ4WnVWWkl1RUhzUWE1dG1LbERjcENWWnZ2NDBSUXhud29UMC1NRFZpMUoxcXFZVElCN0lZa3ZKOFlpcmgwajg0cy1NdllvaHdjTkh5dVJUbEhUcWtKblJKZDMyRjBuZjlDM2dTLWR1WV9sZUh2aGc4aGc4c050OGxDWFlXeUxSZUQ2cFZrX0JURkxzOUUyTm9LYUNLaw?oc=5",
    "time": "2026-12-14T14:22:21+00:00",
@@ -167,21 +167,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "Ten years after Chase Bank, another bank placed under receivership - The Kenyan Wallstreet",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdzdab2xzcnV3bWY1Z3BWekVFY25xeWhwbS1CMy1kZ1YxVUEyN0YzLTFHa2NGTTNjT0lWUkN1VGlkbXRFTTZEaExTN1o3RVk0WWp4dGM1aGZ4WXNCZUNfZjNZQ3VIRE1kcnFKUFU1eE9yVkNfSU43YU8waFpHbFRZU2RDSEZONy1fWWxPSUdCcEtmTHFCMDloMQ?oc=5",
-   "time": "2026-12-14T14:26:05+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "129ad59e20",
-   "title_fa": "ده سال پس از بانک چیس، بانک دیگری تحت نظارت قرار گرفت"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "FDIC Finalizes GENIUS Act Rule for Bank Stablecoin Issuers - Banking Exchange",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVGpSdzRPMHJMTG9UNGh5aVBKTVN0VFJsaHY3Nk0tUHlUSVNLa0RKUzdiVk9fNzVfd3RvemctZWJCU1IwRVVlLWEwdnk2Ml8yeDRFUTNPQ01yVWVVUUFXRzExNGctLUxDdzlhdkZXWHlNdmtTUlNpazVmVHM4Z3NTNUhoQnVkaVJVdFhvcjl4aDdDNjRxTWZ3THRxcThRbDRrWmJYMkt2WmRNWnUyWmhNOA?oc=5",
    "time": "2026-12-14T14:02:02+00:00",
@@ -194,6 +179,21 @@
    ],
    "id": "16b448b7ed",
    "title_fa": "FDIC قانون GENIUS Act را برای صادرکنندگان استیبل کوین بانکی نهایی می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Ten years after Chase Bank, another bank placed under receivership - The Kenyan Wallstreet",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdzdab2xzcnV3bWY1Z3BWekVFY25xeWhwbS1CMy1kZ1YxVUEyN0YzLTFHa2NGTTNjT0lWUkN1VGlkbXRFTTZEaExTN1o3RVk0WWp4dGM1aGZ4WXNCZUNfZjNZQ3VIRE1kcnFKUFU1eE9yVkNfSU43YU8waFpHbFRZU2RDSEZONy1fWWxPSUdCcEtmTHFCMDloMQ?oc=5",
+   "time": "2026-12-14T13:34:50+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "129ad59e20",
+   "title_fa": "ده سال پس از بانک چیس، بانک دیگری تحت نظارت قرار گرفت"
   },
   {
    "src": "GoogleNews·banks",
@@ -369,6 +369,21 @@
    "title_fa": "Contrafactuals مسیرهای مبتنی بر مدل را برای ارزیابی ریسک شکست بانک ارائه می دهند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC Navy: Two More Tankers Explode After Hitting Naval Mines in Strait of Hormuz - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHFORTZpbkMxb29sMmFjRXcwN0NvVTRScXc0UFhYcWNqbTMyaHhjZDQ0cjRndUtHYk5UZnA5TE1TTWRWZzlxYWVkUVZXMzNFLWVNQTBNT01lejhKSS1JWVhVbGgyZm9BUGlCVXFnWFliY2l1MHJrYnpOaHFzemc5UEQwSFZZempIWHV4Qk9wbHNjQ1ducEo3bzl6VXVXeWlzSXc?oc=5",
+   "time": "2026-12-14T19:58:40+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "bf20d2c8e9",
+   "title_fa": "نیروی دریایی سپاه: دو نفتکش دیگر پس از اصابت مین های دریایی در تنگه هرمز منفجر شدند"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Conflicting Hormuz mine reports raise fears for tanker crews and US gas prices - WPEC",
    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOajVScEs4a2FyOVRtOTBIMzNwc0tDMThCdlA3dEsydndTaUlJWG10T1Jka2l6Zk01QzFSOUh6bVJEc3QxQmZxT1NLR0dONzhRc0Q3Y01wbmlhUWFxWXZ5akt1Y2dwWDNZQW15akJzTXhkY0k5NjNWYWhZcE1vYzF1Vm9IcVJEOHZJZ1dUMkZQWFFzb0VhQkRDRVlNWVF6N3B0eHY4SHNkbWVVZE1VLVdMalA3c3NxMkhnMFVGUXlWUXJMUzB4ZlJVZGxicmVVMzJWVXFkZnVLSFZJVHRSeElMSFlwYmpISm1vRWFITFpKVGRfQ3BvcnVXbDFoRDRCUkl2enZvd3VKT3JTUnFzUkpNUTI2WFk5UU1FNDgtZTFJMmVfZ3prMjN1YUhPSGVHMHhCTldabFFGbFQtbkVYcW1kbEVLaHZZM1NFdGZxeVY5NEpGanp0OFR5UHZjcHpwVVdXWldOaVcxd09rbTF2?oc=5",
@@ -450,28 +465,7 @@
    "title_fa": "ششمین نفتکش غیر منطبق با مین دریایی در هرمز برخورد کرد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Trump wants the world’s top oil buyer refining US crude — but China cut refining after the war pushed prices up and turned to EVs - MoneyWise.com",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAycDJYcE9hTnFVV1poRm9Qdm1FVENnZXFwUVA4bi1hSDJyN185Y0VmTXdjejU3RjhIV3JlOWZIdHdVM2RjZHowYWRMNjI4RllSUHlWc0RBZDYyZjRWVk4tSlNzblltdWticy1vVjBGcVVVbmFhUTRCVEhR?oc=5",
-   "time": "2026-12-14T17:58:14+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت",
-    "چین/شرق آسیا",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "66cb2beb58",
-   "title_fa": "ترامپ می‌خواهد که بزرگترین خریدار نفت جهان نفت خام آمریکا را پالایش کند - اما چین پس از جنگ قیمت‌ها را افزایش داد و به سمت خودروهای الکتریکی رفت، پالایش را قطع کرد."
-  },
-  {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis - アラブニュース",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclZwS25jdnBQLURYOUd5QXVicjJPN0FycUR6SEJNcnRLdnpHSUktZC1heU9icXBwcFBPZHFfZFdhT3NSZVpJaXBzdzFJdW1yVnpDTXRqdW91dDdLOHhfTmZ2bzMzcThSdXpOR1p1UkxrLWNaZmxVZFRteUhFZXFfVUF6WURoX28wVzFJSG1rTUxhQ0lhTm1USUVmVHF5Mlc3RDVkQ3g4QUFRTWpCZUYzSWpYdEphcG5OSk9DZl9jcEFydw?oc=5",
    "time": "2026-12-14T17:50:27+00:00",
@@ -576,9 +570,9 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran says five tankers ablaze in Strait of Hormuz after hitting mines - L'Orient Today",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmdZVlp5NUswWE5nWmptUFpWSjJXNmxyRjNrNmQ3TllNcVdPX0JhbDh0dGYyLWtsN2FTZFBycTRQd0p3UHlPQ3laM053QVZQZ1pPa3RiYVpxRFNERDc3MUZZX1NIc2FSaG9pOTItbEhXTW9YcWFKV01NcFBGLVRkOGVqOTV3WURjNnBzMUdMbVp2WHctOGVsVTE3LXhxQWdqYnJ3bV9hRXJkbTdYSmdjYWl6RDhSNmliRFdZbGlYNA?oc=5",
-   "time": "2026-12-14T16:53:00+00:00",
+   "title": "Five Tankers Ablaze in Strait of Hormuz, Iran Says, Blaming Mines - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGVoYlZnalAxYWUxcjN5QzB1U2ljYTQ5dzVWeTl5alkzeEVPWEU2V19rRi11R3VXWWpsT0d0VzhvaGFITUZuc0dkMFR2R1JlMFctalVEZ1lncTZ5OHl4MktsbGhzRVRDUVVKM09NZ3pZOW16V1ZuUUVFTUdhaFp5WDFvUFgxWG81TEwzSG1xLXZNSVZJb09FeUI4ODcyTUE?oc=5",
+   "time": "2026-12-14T16:46:49+00:00",
    "score": 6,
    "tags": [
     "ایران/خاورمیانه",
@@ -588,8 +582,8 @@
     "+",
     "+"
    ],
-   "id": "41f0d46023",
-   "title_fa": "ایران می گوید پنج نفتکش در تنگه هرمز پس از برخورد با مین در آتش سوختند"
+   "id": "557b943897",
+   "title_fa": "ایران می‌گوید پنج نفت‌کش در تنگه هرمز آتش گرفته و مین‌ها را مقصر می‌دانند - شرق الاوسط انگلیسی"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -890,6 +884,21 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "IRGC Spokesperson Mocks CENTCOM’s Denial of Sea Mine Incidents in Strait of Hormuz: 13 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOUo0UlFoT2w1cENVNDEtUjQ1UU8wdnJENGp1WEE2dUpNa2JGeXJHM2h4N3J2bWN1YWNSTUstYW1oY2N5N1hMSTBfLThOVk10QlJtbmdNdE5xdnRfSW8xdlpLdlNQaFF6M09Sc01wOWdMbUhqbUdqY0xGTEw2SWctSExYUmh1R0VYekt4SzdLWU4tb0RWWGM0SFhnZzE0SFVBcGk4dERsLUxRTWJ4VGlPaWZUMWxiWmhBUnpaTGp4Q0dhVm1uc0RUdU1RLVNXSkFKWVMyVy1WYU9Yay1mbHRMRU50Tlg5dGFQLUE?oc=5",
+   "time": "2026-12-14T11:24:19+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "5c2fece12b",
+   "title_fa": "سخنگوی سپاه پاسداران انقلاب اسلامی انکار حوادث مین دریایی در تنگه هرمز توسط سنتکام را به سخره گرفت: مقایسه 13 رسانه"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines - NDTV",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjB2UDIxUklGamp3SlVjZHM5WS1CSVMzb001d253UzZma28yc1JYcXNSN2lmWWJDZ2FuOWk4R1VwZjE1clhsQXN1M1VzT1pQVGhfaDhEbDBocHhxNTJ6SFhyTElOVjN2ZDZqMzVPaFRXelRQUWR3MXlfUUpkOGg4bWFMaGE0V1NXaWhzQmpMaVdSTFhZcXpUakNacU5qZXcyS3N3OW9qTnBNRFdw0gG0AUFVX3lxTFAtV3hfb3hWZXlCMVc5dWdRRk5LcjJ3cHlwZDhiR3I0ZHJzYkZNVS1XV0NxUkt5TlozYXMycGtYRHdFX3lsU3FUUXNDTnFCcVczeFRhMl9JQ05hYl9haXRSVndfbHd2eTV1bC1qTkd5emxCckRweXhNNzFzSHRPdTVvdHlGbkdGX1RWRElkaG5aYnZybDllTGZJazRDRnp2X0Y1NExkR0xyNVg1NmNvWnhwQlloRg?oc=5",
    "time": "2026-12-14T11:06:49+00:00",
@@ -943,23 +952,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Four tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Yahoo News Singapore",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vNEFwaXpnbk1NckJEbzR0Z1ZzZTl0OFFMWGd4RGl3eGF1UVlNWVhreklfQWlCYUNKMzF2RzFLMXdBRV9ROHJxNHRSTmtMaS1XRHlKSkFBUlBUbGxuM185TzFGOXJuSENQc0szVDNhckt0c05HcEZCOUR0QWRoREk?oc=5",
-   "time": "2026-12-14T10:53:40+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "dea6c1fdaf",
-   "title_fa": "ایران می گوید چهار نفتکش در تنگه هرمز آتش گرفته و مین ها را مقصر می دانند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Euro slips against Canadian Dollar as Hormuz tanker attack boosts oil - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXRaWDNJSmtGdXRfdUZwbEpqUVB5MXNucFBPRDhYV0VMQ1NmSWs5TURRVU5xODJXZGM3Y2JzREtRQk9SbVUzQXdVbkk4WkFJTjZyTkN2dF81SDUwSUI1bXNNZnEzcmg1eFJleEJtYVpRY21oZlRkWndjTnZuTEtkNkl0Sm1aTExxNXE5bGhHak9yMENrUjFNLWF0a29ZdkF3NTZDYW9LSVVBSGlvTHdqZDNR?oc=5",
    "time": "2026-12-14T09:24:38+00:00",
@@ -979,9 +971,9 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz tensions rise as US rejects Iran’s claim of five tanker mine strikes - Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUVpMTlMMkZ3VXU3bHFPNWtlSkhyTEowUFJqV1JHV3JPdkFnb2hLZ09oNXY5WDdXTTJkWFRVdGdieGxMQXlNNmpnRE9rcDJvTGZsTklxVm9rUVFNcWVvZF9ia2tTZF9QdFJjd1FfTmZZckZRVTBXYXp4dThldllVcHVQR294TDdLcVhReXZWWkxuN2lOajNYc1M2a2RDVUVqMDZUYUNETmxOelh1X2trZWhtaWNQMnpCQ0E?oc=5",
-   "time": "2026-12-14T07:24:14+00:00",
+   "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+   "time": "2026-12-14T01:27:21+00:00",
    "score": 6,
    "tags": [
     "ایران/خاورمیانه",
@@ -991,23 +983,8 @@
     "+",
     "+"
    ],
-   "id": "d2fe92f5f5",
-   "title_fa": "تنش‌ها در تنگه هرمز در حالی افزایش می‌یابد که آمریکا ادعای ایران در مورد پنج حمله به مین نفتکش را رد می‌کند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Three Tankers Strike Mines in Strait of Hormuz - Tasnim",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelI4RGhnbHdMT2FzdERDU2hZS094R1pZWUtYUFhVYmlUazhYQ3JocjZjZlZwSXNQLU8yWUFsdk1MdVJCNmp2OU9ZRWxQRWdGUGFwaklaaldsd3RLYVp6RUZ1ZTFfTi1XaG8xMzIzYk0xNjdpSUNQdnBaRm9pRDRha3dGWVNRdlN6MlhXc2tqcG16dnNLTmNOb2FsUS1oZkFC0gGmAUFVX3lxTE03VVpWOGZBelJGdHRjQm80MEJiSnI2Z3I2d0M1VHdOTm1GaktiX2g4RWgzX3owUDEzU3h2ZERGQU1CYTRNU3BhSURsYnFPWVpKajJzS0J5NjREc29BaDZIcHhpc3gySEtDNnNrM1UyUXhCN0wzY2ZHWDVUeGo5Ty1FbHJtWHFJRkVjSmtZVnJINHBaQTd4Q2hid2NNRlNhaVFjelgwbUE?oc=5",
-   "time": "2026-12-14T06:57:16+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "649cab2c8b",
-   "title_fa": "اصابت سه نفتکش به مین در تنگه هرمز"
+   "id": "426b6f9342",
+   "title_fa": "ایران می‌گوید مین‌ها به پنج نفت‌کش در تنگه هرمز اصابت کرده است، آمریکا اصابت هر کشتی را رد می‌کند"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1215,7 +1192,44 @@
     "+",
     "?"
    ],
-   "id": "b5fe7ae861"
+   "id": "b5fe7ae861",
+   "title_fa": "ترامپ و شی در حالی با یکدیگر دیدار می کنند که اختلافات انویدیا در مورد آزمایش آتش بس تعرفه ای انجام می شود"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Trump Eyes Restart of U.S. Oil Shipments to China as High Tanker Rates Pose Hurdle - gCaptain",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVFlUFRuaTg5R2txSzk2RjVzakROOGthLTFfUDMtdGVFRndUaTdDeHhRX3lhNDFJOW11ZXMyRURVc2NySmdOZW9nLTVmOFd0QUxLSkhLTFNRUS1jV0ZzUkdCbXhHaWc0dWl1RVNIZE9rX0N1NldjLUh6TnlaZmU5MjIzVGtlYVp6Zk1VVlpQSG1UTV9WVEkwa0FORnRydGNON0ZVUnB3?oc=5",
+   "time": "2026-12-14T19:56:30+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "34944c75d1"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Trump says US working on deal to send oil to China",
+   "link": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707",
+   "time": "2026-12-14T19:48:40+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "4a40cbba10"
   },
   {
    "src": "GoogleNews·oil",
@@ -1234,24 +1248,6 @@
     "?"
    ],
    "id": "cdd2406413"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Trump says US working on deal to send oil to China",
-   "link": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707",
-   "time": "2026-12-14T19:12:33+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "چین/شرق آسیا",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "4a40cbba10"
   },
   {
    "src": "GoogleNews·oil",
@@ -1649,13 +1645,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (44)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·banks": "ok (43)",
+  "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (84)",
-  "GoogleNews·trade": "ok (68)",
+  "GoogleNews·Iran nuclear": "ok (82)",
+  "GoogleNews·trade": "ok (67)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (0)",
