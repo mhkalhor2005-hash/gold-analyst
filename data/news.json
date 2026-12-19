@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:49:47.115038+00:00",
+ "updated": "2026-12-19T17:59:08.235363+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -402,23 +402,6 @@
    "title_fa": "ایران می گوید دو نفتکش پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفتند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two more trespassing oil tankers hit naval mines in Strait of Hormuz, go up in flames: IRGC Navy - PressTV",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY3RoVTV4Y2ZCMXN3TThrUjJxN3lLeERkT3ExRjQxTDhTVFE0NHdiTzRSYUR6bFU4MEFqTWE2aC1RMzg4RXFTOGpEMlpYMFdjVWFEYWlLang4SlB6Nll1dldXVlYyUXVxWDB4d1BlaVR3MUI1YWZFWjI2UzJfZ3E3THRuaE9TcWlOX1p3YmhYejA3c1hueEdVVHlkY3NEb0NxQUdNQ1NOWUZQMHpGN05lbm1tSU5ra3ZmZXVReS10UWJzTThNS3FGOHdKWmZ6Zy1PVFZWV0gtcUJfRVhWMHc?oc=5",
-   "time": "2026-12-19T07:53:06+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "ec3b69e4bf",
-   "title_fa": "نیروی دریایی سپاه: دو نفتکش متجاوز دیگر به مین های دریایی در تنگه هرمز برخورد کردند و در آتش سوختند."
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Rise as Iran Targets Ship-to-Ship Transfer Operations in Hormuz - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdUF4Q1RkaWlvSXZnU2FiZ3lKcmU4OXJiZE9XMllvSFJzTGo1MEt0NDhXUFhUSzZpUHRNY2ZiTmlvaU03LTBreGVJeWdNVzZZQXFWaThqc0ZmTGxveFVXd1ZsbmhqQ21HeTdxRVoyUElMb0E4SHVZZWt2Z3JrNURlX0RWNEpKTEJLaUNYYnl2T2hpenNRQUh5Y2pR?oc=5",
@@ -711,8 +694,8 @@
   {
    "src": "GoogleNews·Fed",
    "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xZ3dzRmdhb25LY1kwUG50VmluUXdUWjRnMDhrRUIyUTF5eU1oOUFTdm9jWGROQ1NFUkNQeEdNM3VBWTYweS0tVXl0NDNwc09pVy05T19BS0hXZlR5R29MZl9YbWtScEpXa0tLd0lYaVd4WVU?oc=5",
-   "time": "2026-12-19T09:20:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96QWVPSXNvQ2NYbks3RGdxN2dBbDJTT0NJME5PYmR5eldxMmw1b0F1V21WM1psdmhWYkxyVTBXWnJXS1kyY3loVUlVbWtzdjVFN0xmYWdydk9jUmNQeDU1a1g0SWJMS0N6eE14UWtRVktyUQ?oc=5",
+   "time": "2026-12-19T09:22:00+00:00",
    "score": 5,
    "tags": [
     "سیاست پولی انقباضی",
@@ -878,6 +861,23 @@
    ],
    "id": "157bf81fd9",
    "title_fa": "طلا برای دومین سقوط هفتگی در آستانه سقوط قرار می گیرد زیرا فدرال رزرو جنگ طلب سرمایه گذاران را محتاط نگه می دارد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran warns ships against unauthorized routes after tanker fires - Tehran Times",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0RoeW5tVjZVelluc1F0cllmRjdZQzd5RFhYdnp3RkhsanBSb2FZQ3pod19FWXVZSy1MRlMwa1JJTjVCcDZCRFE3VWxmWF9IODFWRGItT2lmdFBuSDVYY1l4WV8xamJ3M0RrelJmY0FpVUVBbTNadU11RFdMT2RNRmdlOE02ODZzTWdvZ21oXzB3T0R6eldDUlJOOXYtelBlYm80OE1n?oc=5",
+   "time": "2026-12-19T17:57:14+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e9e8473d40",
+   "title_fa": "ایران به کشتی ها در مورد مسیرهای غیرمجاز پس از آتش سوزی نفتکش ها هشدار می دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1280,6 +1280,24 @@
    "id": "b331b35808"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "🇮🇷🇰🇵 Did Iran have NUCLEAR weapons on the way from North Korea in 1992... and send them back? Trita Parsi says Iranian officials told him the deal was approved and Khamenei killed it with the nukes already in transit: \"You don't get out of the NPT when - X",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44c3Y5ajJpTjh6Q0o4LXpVRHdKVnFTUTlYODhhdThqSklKQXdLZ1N6UWozQVhKZTVTMlpoaUxfQkJKdU1jRmFwRnMwSDh0alVOOE9RbDFDdEV2TXYtQ0c1Z2UzVTByNFZZcmJsRw?oc=5",
+   "time": "2026-12-19T00:01:44+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "d82ceca0c1"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks - Nation Thailand",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncFcxcWdtOHlDSmFRdEhnSWVMd1g4T2gzdFJpeGpEc0s4TUF5S3FCODFXS0lOVGxQSFdobFViWDBVU0FBMW1RWWxGWHpZRGE3ZzI5MDlkRm9aQXkyRDA0?oc=5",
@@ -1406,22 +1424,6 @@
     "+"
    ],
    "id": "d3111390c1"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran War Day 294: Iran Sets War’s 24-Hour Record for Tanker Strikes - The American Conservative",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmduWDQ1eWNCQkxjbW00dXdsdkdHcVpOc2MzTjBiSS1vV3RCdTc3Z3dONkJfVk5pS3ZQanRHTlhXLVV2RllCYnA4RGhtSGVxRFJzandveExUUFZ3TjR2SndnU0NDY1A2QVhFVnN3cFV6OW5FZVVtTzdtMzNnNXJJY2pYOFkzT0lxMEdMQ1RQR2sxQlhxcnU0UjRReTlkeWtMT2Jmd1pQcjR4QQ?oc=5",
-   "time": "2026-12-18T21:35:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "90151ac290"
   }
  ],
  "calendar": [
@@ -1700,14 +1702,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (72)",
+  "GoogleNews·Fed": "ok (73)",
   "GoogleNews·banks": "ok (47)",
   "GoogleNews·geopolitics": "ok (48)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (99)",
-  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·Iran nuclear": "ok (97)",
+  "GoogleNews·trade": "ok (53)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (1)",
