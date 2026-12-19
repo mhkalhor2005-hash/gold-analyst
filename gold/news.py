@@ -29,6 +29,9 @@ FEEDS = {
     "GoogleNews·central banks": GN + "%22central+bank%22+gold+OR+BRICS+OR+dedollarization+OR+PBOC+gold+when:3d",
     "GoogleNews·dollar": GN + "%22dollar+index%22+OR+%22Treasury+yields%22+OR+%22US+debt%22+when:1d",
     "GoogleNews·فارسی": GNFA + "%D8%B7%D9%84%D8%A7+OR+%D8%AF%D9%84%D8%A7%D8%B1+OR+%D8%B3%DA%A9%D9%87+OR+%D8%A8%D8%A7%D9%86%DA%A9+%D9%85%D8%B1%DA%A9%D8%B2%DB%8C+when:1d",
+    "GoogleNews·دلار و ارز": GNFA + "%D9%82%DB%8C%D9%85%D8%AA+%D8%AF%D9%84%D8%A7%D8%B1+OR+%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1+%D8%A7%D8%B1%D8%B2+OR+%D9%86%D8%B1%D8%AE+%D8%A7%D8%B1%D8%B2+OR+%D8%AF%D9%84%D8%A7%D8%B1+%D8%A2%D8%B2%D8%A7%D8%AF+when:1d",
+    "GoogleNews·مذاکره و تحریم": GNFA + "%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87+%D8%A7%DB%8C%D8%B1%D8%A7%D9%86+%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7+OR+%D8%AA%D9%88%D8%A7%D9%81%D9%82+%D9%87%D8%B3%D8%AA%D9%87%E2%80%8C%D8%A7%DB%8C+OR+%D8%AA%D8%AD%D8%B1%DB%8C%D9%85+%D8%A7%DB%8C%D8%B1%D8%A7%D9%86+OR+%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C+when:1d",
+    "GoogleNews·بانک مرکزی و سکه": GNFA + "%D8%A8%D8%A7%D9%86%DA%A9+%D9%85%D8%B1%DA%A9%D8%B2%DB%8C+%D8%A7%D8%B1%D8%B2+OR+%D9%85%D8%B1%DA%A9%D8%B2+%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D9%87+OR+%D8%AD%D8%B1%D8%A7%D8%AC+%D8%B3%DA%A9%D9%87+OR+%D9%BE%DB%8C%D8%B4%E2%80%8C%D9%81%D8%B1%D9%88%D8%B4+%D8%B3%DA%A9%D9%87+OR+%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1+%D8%B7%D9%84%D8%A7+when:1d",
     "GoogleNews·gold desks": GN + "gold+OR+XAU+site:kitco.com+OR+site:fxstreet.com+OR+site:reuters.com+OR+site:bloomberg.com+when:1d",
     "ForexLive": "https://www.forexlive.com/feed/news",
     "Investing·commodities": "https://www.investing.com/rss/news_11.rss",
@@ -169,7 +172,8 @@ CHANNELS = [("بحران بانکی", "بحران بانکی"), ("سیاست پ�
             ("پروندهٔ هسته‌ای", "جنگ/صلح ایران و آمریکا"), ("خرید بانک‌های مرکزی", "خرید بانک‌های مرکزی"),
             ("جنگ تجاری", "تعرفه و جنگ تجاری"), ("نفت", "قیمت نفت"), ("دلار جهانی", "دلار و بازده اوراق"), ("ضعف دلار", "دلار و بازده اوراق"),
             ("بازده اوراق", "دلار و بازده اوراق"), ("روسیه/اوکراین", "روسیه و اوکراین"), ("درگیری منطقه‌ای (کم‌اثر بر انس)", "درگیری منطقه‌ای"),
-            ("بازار داخلی ایران", "بازار داخلی ایران"), ("اقتصاد داخلی ایران", "بازار داخلی ایران")]
+            ("بازار داخلی ایران", "بازار داخلی ایران"), ("اقتصاد داخلی ایران", "بازار داخلی ایران"),
+            ("سیاست ایران", "جنگ/صلح ایران و آمریکا")]
 
 
 def channel(item):

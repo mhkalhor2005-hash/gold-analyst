@@ -36,13 +36,14 @@ def save_state(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-KEYBOARD = {"keyboard": [[{"text": "/next"}, {"text": "/now"}, {"text": "/why"}, {"text": "/price"}],
+KEYBOARD = {"keyboard": [[{"text": "/next"}, {"text": "/now"}, {"text": "/why"}, {"text": "/iran"}, {"text": "/price"}],
                          [{"text": "/news"}, {"text": "/calendar"}, {"text": "/signal"}],
                          [{"text": "/chart"}, {"text": "/ai"}, {"text": "/help"}]],
             "resize_keyboard": True, "is_persistent": True}
 COMMANDS = [("next", "۳ ساعت آینده: بازه، رویدادها، جهت آزموده؛ اگر بازار بسته است: پیش‌بینی گپ بازگشایی"),
             ("now", "تحلیل لحظه‌ای انس: چرا حرکت کرد، سطوح، بازهٔ ۱ ساعت و فردا"),
             ("why", "چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب)"),
+            ("iran", "طلای ایران با آمار آزموده: بازهٔ گرم، برگشت حباب، اثر شنبه، سکه یا گرم"),
             ("price", "قیمت‌ها، ارزش ذاتی و حباب"),
             ("news", "اخبار مؤثر بر طلا با ترجمه"),
             ("calendar", "رویدادهای اقتصادی مؤثر این هفته"),
@@ -284,11 +285,13 @@ def news_item_text(i, market_open=True):
     main = next((t for t, x in zip(i["tags"], i["dirs"]) if x == d), tags[0] if tags else None)
     reason = REASON.get(main, "")
     rx = impact.reaction(i, 60) if market_open else None
+    rd = impact.dollar_reaction(i, 60) if ch in impact.IRAN_CH else None
+    dl = impact.dollar_label(rd)
     return (f"🕒 {fa_time(i.get('time'))}\n"
             f"📰 <b>{html_escape(i.get('title_fa') or translate(title))}</b>\n"
             f"<i>{html_escape(title[:160])}</i>\n"
             f"{icon} مسیر اثر: <b>{ch}</b> · قدرت احتمالی: <b>{power}</b>\n{dtxt}" + (f" — {reason}" if reason else "") + "\n"
-            f"{impact.label(rx, market_open)}\n"
+            f"{impact.label(rx, market_open)}\n" + (f"{dl}\n" if dl else "") +
             f"{impact.history_line(ch)}\n"
             f"🔗 <a href='{i['link']}'>متن اصلی ({html_escape(pub.strip() or i['src'])})</a>")
 
@@ -308,6 +311,11 @@ def market_ctx(snap, sig=None):
     if top: parts.append("مهم‌ترین تیترهای ۲۴ ساعت: " + " | ".join(top))
     cal = [f"{e.get('date')} {e.get('title')}" for e in n.get("calendar", [])[:8]]
     if cal: parts.append("تقویم: " + " | ".join(cal))
+    try:
+        from . import iran
+        parts.append("آمار آزمودهٔ بازار ایران: " + re.sub(r"<[^>]+>", "", iran.text(snap))[:1500])
+    except Exception:
+        pass
     a = load_json("ai_report.json")
     if a.get("text"): parts.append("خلاصهٔ آخرین تحلیل عمیق: " + re.sub(r"<[^>]+>", "", a["text"])[:1500])
     return "\n".join(parts)
@@ -680,6 +688,7 @@ HELP = """<b>🤖 دستیار طلا</b>
 /chart — تحلیل نمودار انس و دلیل حرکتش
 /why — چرا طلای ایران بالا/پایین رفت؟ (سهم انس، دلار، حباب از دیروز)
 /why 3 — همین برای ۳ ساعت اخیر
+/iran — طلای ایران با آمار آزموده: بازهٔ گرم به تومان، سرعت برگشت حباب، اثر شنبه، سکه یا گرم، واکنش دلار به اخبار
 /news — اخبار مؤثر
 /calendar — تقویم اقتصادی هفته
 /ai — آخرین تحلیل عمیق Claude
@@ -771,6 +780,9 @@ def handle_updates(st, snap, sig, report_fn, wait=0):
         elif text.startswith("/why") or text.startswith("/چرا"):
             arg = text.split()[1] if len(text.split()) > 1 else ""
             send(st, why_iran(snap, int(arg) if arg.isdigit() else None), cid)
+        elif text.startswith("/iran") or text.startswith("/ایران"):
+            from . import iran
+            send(st, iran.text(snap), cid)
         elif text.startswith("/news"): send(st, news_text(load_json("news.json")), cid)
         elif text.startswith("/calendar"): send(st, calendar_text(load_json("news.json")), cid)
         elif text.startswith("/ai"):

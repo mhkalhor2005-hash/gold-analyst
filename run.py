@@ -44,11 +44,15 @@ def tick(duration=1500):
     st = bot.load_state()
     bot.setup_commands()
     sig = load_sig()
-    snap, last_px = None, 0
+    snap, last_px, last_log = None, 0, 0
     while True:
         if time.time() - last_px >= 60 or snap is None:
             try:
-                snap = take_snapshot(log=snap is None)
+                # a row every 5 min: the Tehran-dollar news reactions need a denser series than one row per run
+                do_log = time.time() - last_log >= 300
+                snap = take_snapshot(log=do_log)
+                if do_log:
+                    last_log = time.time()
                 bot.check_alerts(st, snap, sig)
                 bot.periodic(st, snap, sig)
             except Exception as e:  # keep the loop alive
@@ -67,6 +71,11 @@ def daily():
     df = data.refresh_history()
     print(df.tail(3)); print(df.notna().sum())
     sig = model.run_all_v2(df)
+    try:
+        from gold import iran
+        iran.run(df)
+    except Exception as e:
+        print("iran calib error", e)
     try:
         from gold import intraday
         intraday.backtest()
