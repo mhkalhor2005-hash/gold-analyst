@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:33:19.745245+00:00",
+ "updated": "2026-12-19T16:42:38.067476+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -151,7 +151,7 @@
    "src": "GoogleNews·Hormuz",
    "title": "Four tankers on fire in Strait of Hormuz after explosions, Iran state media says - The Irish Times",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczZBclVIbG9rNXBkeEVSRjg1TEhXOGVxNzBHMU5TMlBBalJLdWRYNU5QdjQzVlRrMDQ4ZDYwdWdjTVFrNi02dktNc1RYMnIxVFliWGtxRXlxZnFmSlE5Vy1Qbks4VHg5am1uekZydExCa2txUkYxOGprczVaTUJBVVhwVV9RUmc3MjdMVVVkSUZTemlNa3ZoM3ZsUVA4Q1hlS1VwZ3ZhOXRhdExQdDlKUUJnQ1ZMSnYwZ2NSY1VXR1NfLUYzMWRBR1lVaTVES1FDLXc?oc=5",
-   "time": "2026-12-19T16:17:34+00:00",
+   "time": "2026-12-19T16:18:13+00:00",
    "score": 6,
    "tags": [
     "ایران/خاورمیانه",
@@ -802,6 +802,25 @@
    "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
   },
   {
+   "src": "GoogleNews·trade",
+   "title": "THE WORLD BRACES as Trump’s Canada Tariff Stand-Off Escalates: McGeever - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5",
+   "time": "2026-12-18T22:16:26+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c62dd89718",
+   "title_fa": "مک‌گیور: با تشدید تعرفه‌های ترامپ برای کانادا، جهان آماده می‌شود"
+  },
+  {
    "src": "GoogleNews·gold",
    "title": "Gold price set for second weekly fall as hawkish Fed keeps investors wary - Mining.com",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWg3RHFJOVRlQnVWc1pPM2wyMVhacTZmWUZYWlhvODFxVHN5VzhIV0l5NDg1bE9obHNMa3FhdTFESFlJSW80enM3RGVMZUduelVmanRteVNvREstOUJkOGk4Z19kRVN1UGsyNURzWWVqNlN5Si1aa3hIMWVBbUVQM25QMmdKbnhQZm9DZXo0ZEhYY204OC1SU3JvTEdyMzBWSjFB?oc=5",
@@ -1258,8 +1277,7 @@
     "+",
     "?"
    ],
-   "id": "8e3d3bc138",
-   "title_fa": "مک کارتی رئیس سابق مجلس: چین جاسوسانی در کنگره دارد. حمایت چین از ایران در جنگ با آمریکا"
+   "id": "8e3d3bc138"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1406,22 +1424,6 @@
     "+"
    ],
    "id": "432307c6e0"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Eisenkot Tells Modi Preventing Iran From Acquiring Nuclear Weapons Is Israel’s Top Priority: 8 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRDBRU1E3Q1lwS1RNay1aX2pKV256WnplaV9LQWNKVDU1SlNnWWRiTGJ3aVlERDRQdndnSUVESmlXaUZRNndoc2s5UlAtSkJlczc4WlctMG8xOW5vSEZfRXVQZWQ3TFI2V2xjYzBRUTlYWHFlR1k0SnBXVE1vRXZoTkdKV1d0RXhDb0RXYmo3c0pvOGVUMElwOWJaeU05dC03dVRPdEV5Z205WDhERW5WXzE4QTJTdnJhSmhqZ3RMU2lGaXJNZHY3MVJ2eVIxemhmS1NYS2pramNiZGFkclJYRWtZWnJwSlNhYlE?oc=5",
-   "time": "2026-12-18T21:59:27+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "60b8b90f14"
   }
  ],
  "calendar": [
@@ -1707,9 +1709,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (93)",
-  "GoogleNews·trade": "ok (48)",
+  "GoogleNews·trade": "ok (52)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
