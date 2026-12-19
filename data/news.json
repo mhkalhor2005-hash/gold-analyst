@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:38:13.325714+00:00",
+ "updated": "2026-12-19T21:47:31.913613+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -137,27 +137,6 @@
    ],
    "id": "6720eccdf6",
    "title_fa": "تحت نظارت: سقوط بانک کنیا سپرده های SACCO اعضا را در معرض خطر قرار می دهد"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Rep. Aguilar Unveils 7-Point Democratic Agenda — Calls To End Trump’s Iran War, Repeal His Tariffs, Cut ICE Funding And Restore Obamacare Tax Credits — Says “Let’s Get This Done For The American People” - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPNjd1M1Z4NFJkQkpuS3R2R3lwV3k4UFV2alpRTXM2VHA1ZTFQUnhJNW5IWDZVdDhGUHMyOE5WUHRPQ3VtZUxYa09pY0YzZ1pjVkMwZldaNExXNGlCQWJEY2duS24wcXhPQjJHclJPMFZXWlNhN2lGWXpLX2hfTDM5OFNLTXM5WjItZXVLQ2FvdWZZeUxfaW0zcWtpRVJxOHZJZFhleEE1djdqWTUxMkhHWUtmYUN5S2tZM0VGMUNSLUswYUowSzZ4dkN6ckdtNVp0eUFtdEpfWHBsekFfV0d2aThHUlQ1UW54Zmgwd1MxLVdpMHNOejRsU0lqMk41NEc3akc5MHpaalJMdEF6TW41NmQxRXFuZTFyZWhJRXdGS3lveld3aTZRVW10ZU8zdEUwaUEyeHV1VzVJVlI2cWFfODBmLUdEVHdsN2paTU41aGg1d1JCWTJRbHNhRmRQVlFmLXhzb2IyNEFzLWFremlCV2FR?oc=5",
-   "time": "2026-12-19T00:37:09+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "05689be8e5",
-   "title_fa": "نماینده آگیلار از دستور کار دموکراتیک 7 ماده‌ای رونمایی کرد - درخواست برای پایان دادن به جنگ ترامپ با ایران، لغو تعرفه‌های او، کاهش بودجه ICE و بازگرداندن اعتبارات مالیاتی Obamacare - می‌گوید \"بیایید این کار را برای مردم آمریکا انجام دهیم\""
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1263,7 +1242,8 @@
     "+",
     "+"
    ],
-   "id": "7a52c479c0"
+   "id": "7a52c479c0",
+   "title_fa": "شورشیان حوثی مورد حمایت ایران می گویند که در یک حمله هوایی در یمن 2 کودک کشته شدند و دیگر اخبار خاورمیانه"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1414,6 +1394,22 @@
     "?"
    ],
    "id": "d82ceca0c1"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks - Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncFcxcWdtOHlDSmFRdEhnSWVMd1g4T2gzdFJpeGpEc0s4TUF5S3FCODFXS0lOVGxQSFdobFViWDBVU0FBMW1RWWxGWHpZRGE3ZzI5MDlkRm9aQXkyRDA0?oc=5",
+   "time": "2026-12-18T23:53:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "cb02d4767e"
   }
  ],
  "calendar": [
@@ -1692,16 +1688,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (72)",
+  "GoogleNews·Fed": "ok (71)",
   "GoogleNews·banks": "ok (44)",
   "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (67)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
