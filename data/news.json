@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:08:08.363904+00:00",
+ "updated": "2026-12-19T19:18:08.172976+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -377,16 +377,6 @@
    "tags": [],
    "dirs": [],
    "id": "874a347a0a"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
-   "link": "https://www.investing.com/news/commodities-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-5095487",
-   "time": "2026-12-18T19:06:19+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "929d98519e"
   }
  ],
  "calendar": [
@@ -665,7 +655,7 @@
  ],
  "status": {
   "GoogleNews·gold": "HTTP 503 (0)",
-  "GoogleNews·Fed": "HTTP 503 (0)",
+  "GoogleNews·Fed": "HTTP 429 (0)",
   "GoogleNews·banks": "HTTP 503 (0)",
   "GoogleNews·geopolitics": "HTTP 503 (0)",
   "GoogleNews·US data": "HTTP 503 (0)",
