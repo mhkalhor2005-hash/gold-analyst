@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:19:15.582899+00:00",
+ "updated": "2026-12-19T21:28:47.289228+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -479,6 +479,21 @@
    ],
    "id": "d9f6ff2e3f",
    "title_fa": "ایران مدعی شد 2 نفتکش پس از برخورد با مین در تنگه هرمز آتش گرفته اند"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve raises interest rates in unanimous decision - Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVZCRUZtaHhJR1hGVGFYaFQ2UmtYNUtPY1hvVUVHZU1wUXdtRU9MZlVQNjh3X0xScVlQdlJpR0l1Q2RuendIWjZhSXdCM1VGTUFLdDd4VGZzU0k2VUhQd3hvTUtSbTNUbDZmSWoxZlFhZ29sZG5kbWw0RFkzTVRZNUtIV2hRbXV3cmdJcXhaWU8yUm5WZnJyMTZ1NFZlMkJsdlVkeTB3?oc=5",
+   "time": "2026-12-19T08:39:42+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "c55f5bc395",
+   "title_fa": "فدرال رزرو با تصمیم متفق القول نرخ بهره را افزایش داد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1244,8 +1259,7 @@
     "+",
     "?"
    ],
-   "id": "f502343171",
-   "title_fa": "انفجار دومین نفتکش غیر منطبق در شرق تنگه هرمز"
+   "id": "f502343171"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1396,22 +1410,6 @@
     "?"
    ],
    "id": "cb02d4767e"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Iran’s Nuclear Dilemma - Middle East Council on Global Affairs",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZNEFhYXNpYlJfcURYR2NtdXNvMWd0VURaLTRFRGwzYVlQTTlRUERoS3E4QTNiSW45SWlwQnA1dkJ0RGxfUUpsUGo4UC0zY1dnQVNybkEycm1xbmdGVU9GclNkTEJ5Zw?oc=5",
-   "time": "2026-12-18T23:28:20+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "c603a7019c"
   }
  ],
  "calendar": [
@@ -1690,14 +1688,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (69)",
-  "GoogleNews·banks": "ok (43)",
-  "GoogleNews·geopolitics": "ok (52)",
+  "GoogleNews·Fed": "ok (72)",
+  "GoogleNews·banks": "ok (44)",
+  "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·trade": "ok (53)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
