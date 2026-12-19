@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:17:40.009031+00:00",
+ "updated": "2026-12-19T15:27:18.261822+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -101,27 +101,6 @@
    ],
    "id": "b030a53b40",
    "title_fa": "پس‌انداز 3 میلیاردی ساکو در خطر سقوط بانک ABC، نگرانی‌های جدیدی را برانگیخته است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "200 Attacks in the Strait of Hormuz... Trump Speaks of Ending the Mission in Iran - شبكة يافا الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BYS1KQ2NDMExMYnhrdlJibmZNTjVmamtDVWpPWmZJdFZYaVhWV05kOGFYaTZMRHFocURCeDBnNEpTTV9fYS1KcjVGaEQwTVJM?oc=5",
-   "time": "2026-12-19T06:16:39+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "28f66b64fe",
-   "title_fa": "200 حمله در تنگه هرمز... ترامپ از پایان ماموریت در ایران می گوید"
   },
   {
    "src": "GoogleNews·banks",
@@ -639,21 +618,6 @@
    "title_fa": "بانک مرکزی انگلیس با ابراز ناامیدی ترامپ از رئیس فدرال رزرو، کوین وارش، نرخ بهره را 4 درصد نگه داشت."
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "New Jersey payrolls fell in November; jobless rate declines to 4.1% - ROI-NJ",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEtUYk5ieFBDeFBPVzlrbk5ESHRYdXJVMlQ3R05TZS12b0liVl8yOXhrN1VpMWFaWmVlX0tXT0RTMG8zR3p2YlRFR3ZNejRPY0RuY0x4d2QtLV9aaENUTnFzY1czVnlralZVeXVsREVjUTNtMFh1clJtTGJYbTJXTWpHYnZQTTZ2dmNRWU5fYnNzQ3EyN3FEc3BmNllnSEJUcU52OVJ5TDRZcFBvUGc?oc=5",
-   "time": "2026-12-18T15:26:04+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "8173f22420",
-   "title_fa": "حقوق و دستمزد نیوجرسی در ماه نوامبر کاهش یافت. نرخ بیکاری به 4.1٪ کاهش می یابد - ROI-NJ"
-  },
-  {
    "src": "Investing·commodities",
    "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
    "link": "https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341",
@@ -709,6 +673,25 @@
    ],
    "id": "7391465f91",
    "title_fa": "کوین وارش، رئیس فدرال رزرو به دلیل سرپیچی از جنجال های نرخ بهره دونالد ترامپ (سرمقاله)"
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Massive gold inflow into Iran: 65 tonnes worth $5.8 billion arrive despite US sanctions - The Uttam Hindu",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUEFtdzJYMVMzeVNmcDktRGVNYW1NaW5ITGkxeE5jdklSSzRkdXRubUFiMVJNa1p6U3RJd0dyNS14dkp6S1M5RHREajVTaWhaWWZaVjVRSUFQR1VqeEd2dEhib0lPdTQyQ09wNzlXSUhMdEYzR29jREdWZXZQUHlhONIBhgFBVV95cUxQQ3FSdldCbU12eW92LWZjY3pub1ctVFZQSFBYcEJkbklWdTlFbXNFTXNMd1lhTWMtSWV5dzNRQlFWOUNEZ05yMDc2My1WSUZJaUJURU1CR0l5bmFtNEZxOEgyWW9wSDhXOGUyc3htVVlnRW85VHZ3Q1pQOEZzVWpUVWZrZ1lIUQ?oc=5",
+   "time": "2026-12-19T09:17:56+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم",
+    "طلا"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "9046f7e68b",
+   "title_fa": "ورود انبوه طلا به ایران: 65 تن به ارزش 5.8 میلیارد دلار با وجود تحریم های ایالات متحده وارد ایران شد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -770,8 +753,8 @@
   {
    "src": "GoogleNews·Fed",
    "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaVpXcUpBalVCdlB3WjdtMTlWR1BwRks4WjVWYW5LTEp1ME1UWEtTV0JNNVZVQmNnbGx0STVBNFhqNzRlTXR2QVk1bVNwTGdUaktTNlZqdnF2MUprcnpKc0Q3QjVuN2pRVzV4Tk9ERlVQdw?oc=5",
-   "time": "2026-12-18T23:43:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzY0RFRkxWbmc2eEt1OHBtTXFmUE5sbVdfWWhTcDh5dFRoUXNhYXB0X0xrc0hTS0tDZ3BDNG1xUW9sTkFFY1hHdjlKZVF6WFBsYjVjQzNqRFlTSk5kSDItVmxxZm43NGd2emotOVU4ckFqYzZiRXNFdHdB?oc=5",
+   "time": "2026-12-19T02:24:03+00:00",
    "score": 5,
    "tags": [
     "سیاست پولی انقباضی",
@@ -1279,7 +1262,8 @@
     "+",
     "?"
    ],
-   "id": "f2304b1f5e"
+   "id": "f2304b1f5e",
+   "title_fa": "قیمت نفت در روز جمعه پس از پایان هفته افزایش به دلیل حملات خاورمیانه متفاوت شد (USO:NYSEARCA)"
   },
   {
    "src": "GoogleNews·oil",
@@ -1346,22 +1330,6 @@
    "id": "18920cf8cd"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Will US and International Sanctions on Iran be Lifted? - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlJzOTF2ZThSem9JTmk3QmtuZWh2UjZGNEttS2FMZjRPSE53bXIyWDVhdWlXV3pXR3hxQ3FSWC02QktDTTBlblgyaTFzblJnMlJaZ0JoRHhDVk1CRm1jRzEwZjU1SlA2aXZQVzVfald5SUJnMnJ5REllOU1XZ3BrU2c5Zkplb2R2MEdpcA?oc=5",
-   "time": "2026-12-18T22:41:50+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "85ad0126da"
-  },
-  {
    "src": "Investing·commodities",
    "title": "Brent posts best weekly advance since September after spate of tanker attacks",
    "link": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
@@ -1424,6 +1392,38 @@
     "+"
    ],
    "id": "60b8b90f14"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "How Iran Can Rapidly Acquire Nuclear Weapons Without Developing Them - Hudson Institute",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEZ4SWx0S2tPclBQb1lBdUV2ZnFlbEczRXJ2dnJjQmdGd2oyZTlTX2doQlh6bDBvWkVfXzBiNjN4YjN6UnF5TGkzTDVzRjE3RTBPSHlVT3NMSER1b1cyclBxQnlncm1UdUpYOE15bENCZktPUm9nd3JDYjgzRWRiVjZ4MkNteUtLN1FYZ3hnTG1ZNWNfQmhVUm9rbVBUZ3RZcG1XRkxaNXlZTW0zQ3E3T3FKYzczWi0yblMwUzh6VERJdDVRUV9yTXM3SnZtblBF?oc=5",
+   "time": "2026-12-18T21:35:32+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d3111390c1"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran War Day 294: Iran Sets War’s 24-Hour Record for Tanker Strikes - The American Conservative",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmduWDQ1eWNCQkxjbW00dXdsdkdHcVpOc2MzTjBiSS1vV3RCdTc3Z3dONkJfVk5pS3ZQanRHTlhXLVV2RllCYnA4RGhtSGVxRFJzandveExUUFZ3TjR2SndnU0NDY1A2QVhFVnN3cFV6OW5FZVVtTzdtMzNnNXJJY2pYOFkzT0lxMEdMQ1RQR2sxQlhxcnU0UjRReTlkeWtMT2Jmd1pQcjR4QQ?oc=5",
+   "time": "2026-12-18T21:35:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "90151ac290"
   }
  ],
  "calendar": [
@@ -1702,17 +1702,17 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (100)",
+  "GoogleNews·Fed": "ok (96)",
   "GoogleNews·banks": "ok (46)",
   "GoogleNews·geopolitics": "ok (41)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·Iran nuclear": "ok (96)",
+  "GoogleNews·trade": "ok (55)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (48)",
-  "GoogleNews·فارسی": "ok (2)",
+  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
