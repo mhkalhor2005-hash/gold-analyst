@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:51:49.779316+00:00",
+ "updated": "2026-12-19T17:01:09.217199+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -146,6 +146,25 @@
    ],
    "id": "3ee84f7c06",
    "title_fa": "FDIC به دنبال ورودی عمومی برای نوسازی آزمون‌های فناوری اطلاعات و مقابله با خطرات فناوری نوظهور است."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
+   "time": "2026-12-19T16:56:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "17d23ef0d7",
+   "title_fa": "ایران جنگ دریایی را فراتر از تنگه هرمز گسترش می دهد و کشتی ها را در لنگر هدف قرار می دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1258,8 +1277,7 @@
     "+",
     "?"
    ],
-   "id": "8e3d3bc138",
-   "title_fa": "مک کارتی رئیس سابق مجلس: چین جاسوسانی در کنگره دارد. حمایت چین از ایران در جنگ با آمریکا"
+   "id": "8e3d3bc138"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1408,22 +1426,6 @@
     "?"
    ],
    "id": "d9e5652887"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "time": "2026-12-18T22:11:26+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "dfcb819f98"
   }
  ],
  "calendar": [
@@ -1702,17 +1704,17 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (89)",
-  "GoogleNews·banks": "ok (46)",
+  "GoogleNews·Fed": "ok (86)",
+  "GoogleNews·banks": "ok (48)",
   "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (94)",
-  "GoogleNews·trade": "ok (53)",
+  "GoogleNews·Iran nuclear": "ok (95)",
+  "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (47)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
