@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:29:33.821947+00:00",
+ "updated": "2026-12-20T06:39:00.218246+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -739,25 +739,6 @@
    "title_fa": "ترامپ حمله به لیزا کوک، رئیس فدرال رزرو را تجدید کرد و او را \"بی کفایت\" خواند | ترامپ در مقابل فدرال رزرو آمریکا"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - inkl",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1V3czRHQWRzLVRuZGlxLVhfMlU3YjlBM1YybHZHaHNXUWV0Zl9HWXA1NnFXWFlwVkZORjN3RGtqdFhUeTVER1hmUUQ4ZjNuLWw3XzljTGlnUE15dThmNlpyc0hsNTQxR1I3dzNVa2g3UEJLQjI4cXA2dG92QVphZGNubzM5VnZTRXBfQUpzNGQzc0lyWU80UmZFSUVkZ1B6S1llYQ?oc=5",
-   "time": "2026-12-19T06:36:10+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "?"
-   ],
-   "id": "f953292170",
-   "title_fa": "طلا برای دومین سقوط هفتگی در آستانه سقوط قرار می گیرد زیرا فدرال رزرو جنگ طلب سرمایه گذاران را محتاط نگه می دارد"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Gulf’s 2027 recovery at risk as Hormuz traffic remains 80% below pre-war levels - Nation Thailand",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fekVscjd5MkNINzI0d3FUWmd2YWV0dkVyVGt6aEkyOTI2bXFRdk5Ob0p6WENmY1BRNWxNMTJDdXVWOU9DMXBoOGRWNXJJT05uejJibG1COFBrTHpQU0VjVlJpdEJ6cTA?oc=5",
@@ -1106,6 +1087,23 @@
    ],
    "id": "d59b8ec3bd",
    "title_fa": "آمریکا لغو تحریم‌های ایران را تمدید کرد و نهادها را در لیست سیاه قرار داد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil slips but Middle East tanker attacks reboot risk premium - ET EnergyWorld",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRElFSVVDNHVKalVBYlYwTXkyWWJiQTh1cnNMeHQybWxVVFhvNzhMUE5va1o4dnZjQUZlbEFqRHg2Y2JaUkdWVVhnTVF5VW1aZ1B6blI5MVgtbUNQdWw3eFFYQ0tINnJjY0dMY3h6VUJCSXNYa05OS1hrN0ViODFEbXFkS3g0QlN6Q2tWdWo0UGMySExUaFlCWXRiR1VZYkRuV0ZpT1FVelRiYVJoRTRFd0Eyd3hiV21SeFVpa25Eb0RVb0FsMkpnNEFBa9IB0AFBVV95cUxNOWZwOHNvUFBYdE5QcFAzSFk4MGRIRUJMQjdYX0lLYUt5akQybUNvWmJmQzhSX2JDcTk3TlNaUU1kVkd6SVpHSllhZjR6b2tabnYtRVgzanc4WHctU1FWSkZEOGFjcG5aQ3o3T0lDY0dHQ3dtMkd6QjJwLThGVlRqbFBtV3JaUjBlSFFtNEF1X1ZfZkJ6MEdtRW5fNTZqX3pSdUZmcnJXRWl1aUtCTkVqNWJWR2hXQmtQYjRIOVp5VjZoZUpMY2M4TmhsU0xuTUZD?oc=5",
+   "time": "2026-12-19T08:40:18+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "e70967d41f",
+   "title_fa": "نفت می لغزد اما نفتکش خاورمیانه حمله می کند حق بیمه خطر راه اندازی مجدد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1462,16 +1460,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (57)",
+  "GoogleNews·Fed": "ok (55)",
   "GoogleNews·banks": "ok (42)",
-  "GoogleNews·geopolitics": "ok (47)",
+  "GoogleNews·geopolitics": "ok (48)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (90)",
-  "GoogleNews·trade": "ok (41)",
+  "GoogleNews·trade": "ok (42)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (47)",
+  "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
