@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:28:50.316789+00:00",
+ "updated": "2026-12-20T15:38:20.060385+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -744,6 +744,23 @@
    "title_fa": "هدف قرار گرفتن نفتکش توسط پهپاد ناشناس در آب های سرزمینی عراق"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Report: Nuclear Technology Company Expert Killed in Car Explosion Near Tehran - Haaretz",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLVFKUE9zSUZJeVN4Rzh3MmdWVzBNYkx2di1paVloY1k2NWxUVTdIMDd6aHF2VmVFd2UxVXVQM1hGcHVJck4wWUh5b2E2aUJDcjlxblhaaXVPaFZFNjJCSG5ydkJjcDN6V2YteDZyZWVqTnk5Tm11VFUzd3lmYlJKbXdQTGVqbm14Sks3YVZ0YUw5ZENrMmxoU2xyZ2IyQWEtZ19TQksyTmdKenctekhaM1ZBQXJSbkxfaEV3dXlpUGlzS2J0bXh6c1daTjFvSUd5MDREbFpsWDRWNVQ1S2FSU1NNSGNWV2pkbjhBOFUyOA?oc=5",
+   "time": "2026-12-20T14:03:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "baea199473",
+   "title_fa": "گزارش: کارشناس شرکت فناوری هسته ای در انفجار خودرو در حوالی تهران کشته شد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Heating Oil Is Latest War-Driven Squeeze on American Budgets - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0VwS3FpcnBFZllQZ0ZCQ19sTi0wQm43WDVlSmk5d29lUjQ2dTc5MkxaTzJLMWM3MFR2TXUxSVpUZUpMdWVGdmlhQkY4YTRtNkdfZTBuWU1fZGowRFJnVDRfb0xYODZvQldfRHdpeHhuMHdSSjRDNThYaUN3Wm5DRlk5WUhKSmstcUtWVG9VMGh0TjZyQ2dqZk9pZWRpalhHNWxHUEc0Nk5WSjZudkhSUg?oc=5",
@@ -1195,6 +1212,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "EU concerned about Iran breaching nuclear deal - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG03NEZpNUdTcXpqcEc0NG5sVlhKdTRyTW5Rb3ZVRzJpYldvU2dFOGdYNExJSWNLXzhYSWQ4SWZxZUpuNzFrTVp4U0IyNzMtbkphTGVKeTljSl9PZElFQVNDZ0ZCOVZFQ1RRRlVfRnh1dmQ2MUN5bVg1THp1QkpZWFFHc0lUb2VlbTRnN1VB?oc=5",
+   "time": "2026-12-19T16:57:32+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "3310c35d14",
+   "title_fa": "اتحادیه اروپا نگران نقض توافق هسته ای ایران است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Return to Iran nuclear deal compliance 'possible' in coming weeks, says US official - Yeni Safak English",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT3E5OFpCR3pmeVZ2eTRiOFFtMlNRZGMyRjVPb1NxcE9iOVE5alhUSWVBbl8tcFBhRU9na2dDaG9NMS1ZVFdhcHVFenY1VjBUUWs1STVfMF9EaHpMMHpLQ1pjNkZzVEtPX09uTjNraC1LY1RDN0VCY19QSWU5N005bG91bWtDVTZzanpRYzZsRGY1c2ZjR2pHa0Q5VWNJVXpfdTNPck1PZlpKQ0NwcWlKazlzMjlpNVE0Ty1J?oc=5",
    "time": "2026-12-19T16:32:19+00:00",
@@ -1207,8 +1241,7 @@
     "+",
     "+"
    ],
-   "id": "04bdc4122e",
-   "title_fa": "یک مقام آمریکایی می‌گوید بازگشت به اجرای توافق هسته‌ای ایران «ممکن» است در هفته‌های آینده رخ دهد"
+   "id": "04bdc4122e"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1224,8 +1257,7 @@
     "-",
     "-"
    ],
-   "id": "bf2f682152",
-   "title_fa": "شاخص دلار به بالاترین حد در 21 ماه گذشته صعود کرد زیرا فدرال رزرو به شدت شرط بندی ها را افزایش داد"
+   "id": "bf2f682152"
   },
   {
    "src": "GoogleNews·gold",
@@ -1364,42 +1396,6 @@
     "+"
    ],
    "id": "68b8fcb591"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Peter Schiff's Debt Warning, Robert Kiyosaki's Crash Call and Trump's Tariffs Reshaping Alliances: This Week in Economy - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxON1hGNXpITm5weVdVTHFrTVU3aDBQN1d1bkpROGYwdGhNcVhHdGJLbE9UcW9mXzBsWV94WTdnTXFYTzBzbC1NRk1iRzh5NUFETXQwX01xUHRYTzE0TFMwWC1CYUNFcksxcTVaTEtjWnNxX1UtZ2xKc01tQUF4VHpXTktXc1h3VTY3VlJra1VaTmE3MXFLazVsUW15bnRSM05Id0Q5TmYwSlNpX19yZDBOemlEX0EzY0xSeEJuVWExaEZtU1RUU1BreDJkQVduTW1mbUg2dmhYejdEUEZtYTAwMjBKZURJRERENXhiU0otOUhZVXJoZzhpNkd1NFo5dGVwUFBzUEg4MA?oc=5",
-   "time": "2026-12-20T11:00:05+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "35d2c5d47d"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump-Warsh relationship faces 2027 tests - Washington Examiner",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmRmMGkwRGlDQlNqY2w1SjVqS29JbThiYk40RE1RakFHRS0wZjNxTWJvcTd2eXJNSEEtdWdQbE5nR3J0ckRWNldIcWQ2b05MZ242RDNNZ1VieXdQN2FzUUtvNnd4Nmp1Vm4wV1h0bU1PMDZUR0hyV0kzbkVPN3hvUmo1RUhMSXV0M0NWdGFFdDY?oc=5",
-   "time": "2026-12-20T10:41:08+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "b0b712b3d1"
   }
  ],
  "calendar": [
@@ -1462,13 +1458,13 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (53)",
+  "GoogleNews·Fed": "ok (54)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (49)",
+  "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (94)",
+  "GoogleNews·Iran nuclear": "ok (97)",
   "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (50)",
