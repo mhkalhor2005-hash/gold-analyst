@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:11:40.158351+00:00",
+ "updated": "2026-12-20T02:20:58.140606+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -701,8 +701,8 @@
   {
    "src": "GoogleNews·Fed",
    "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xZ3dzRmdhb25LY1kwUG50VmluUXdUWjRnMDhrRUIyUTF5eU1oOUFTdm9jWGROQ1NFUkNQeEdNM3VBWTYweS0tVXl0NDNwc09pVy05T19BS0hXZlR5R29MZl9YbWtScEpXa0tLd0lYaVd4WVU?oc=5",
-   "time": "2026-12-19T09:20:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96QWVPSXNvQ2NYbks3RGdxN2dBbDJTT0NJME5PYmR5eldxMmw1b0F1V21WM1psdmhWYkxyVTBXWnJXS1kyY3loVUlVbWtzdjVFN0xmYWdydk9jUmNQeDU1a1g0SWJMS0N6eE14UWtRVktyUQ?oc=5",
+   "time": "2026-12-19T09:22:00+00:00",
    "score": 5,
    "tags": [
     "سیاست پولی انقباضی",
@@ -790,6 +790,23 @@
    ],
    "id": "e940ffbb38",
    "title_fa": "تولید ناخالص داخلی سه ماهه سوم ایالات متحده به شدت به سمت بالا بازبینی شد، نرخ تورم فدرال رزرو به بالاترین حد در سه سال اخیر رسید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Markets today | Oil prices slide further as hopes of US-Iran deal lift global stocks - Cape Argus",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnB6T21KOUJHRjNIa3R3OGdmM2J6d2xVMFYtQkZZcDNIT19nWTRlV0tON1hZSjJncEtVTExZb0wwZWdNSDFSTWJVN0s1MzVWTFlnd19XSnRjRlRNYnhLaWtiVTFjclNmay1oR3pxV2lrMVIyVFhiUUtFUDQ0OGFwUEk3Sm9KVXJGY3gtaGNjNUN2Sl8wUW52WkhTeDRwZ2YxcW9DWnEtRnRIY0RuYS13V3RwZ0wtUUY4Y2QwLTVJM3d3UjdWd3VxSGU1SEJ1Wkdm?oc=5",
+   "time": "2026-12-19T20:26:11+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "8d97a91bf8",
+   "title_fa": "بازارهای امروز | با افزایش امید به توافق ایران و آمریکا، قیمت نفت بیشتر کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1030,23 +1047,6 @@
    ],
    "id": "dbd1c98eac",
    "title_fa": "ایران می گوید حتی یک حمله اتمی هم نمی تواند کوه کلنگ را نابود کند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Iran Opens Oil Export Routes Amid Blockade - WANA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43T2EwQzRkVHZ3OUJ1NERBalUzMGRzY3hwVG4wdDNLc0VHTFpTdVg1RUpxVnNYNWY3WGlxTkFhX1RSbTlzSF91VTIybjNCazBMUkNReDV6U2F3TXNrRTlGZzdlR3NpZkxvbTcwWDBSSQ?oc=5",
-   "time": "2026-12-19T10:48:13+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "d267b382f7",
-   "title_fa": "ایران مسیرهای صادرات نفت خود را در میان محاصره باز می کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1678,20 +1678,20 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (55)",
+  "GoogleNews·Fed": "ok (57)",
   "GoogleNews·banks": "ok (43)",
-  "GoogleNews·geopolitics": "ok (50)",
+  "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (92)",
-  "GoogleNews·trade": "ok (41)",
+  "GoogleNews·trade": "ok (42)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
-  "GoogleNews·بانک مرکزی و سکه": "ok (0)",
+  "GoogleNews·بانک مرکزی و سکه": "HTTP 429 (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
