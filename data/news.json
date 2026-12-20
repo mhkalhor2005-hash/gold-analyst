@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:18:45.443329+00:00",
+ "updated": "2026-12-20T21:28:06.684880+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -965,6 +965,23 @@
    "title_fa": "گزارش هفتگی اقتصادی: هشدارهای بدهی ایالات متحده، ترس از سقوط بازار و تغییرات تجارت جهانی"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran Has Technical Capability to Build Nuclear Bomb but Deems Nuclear Weapons Forbidden - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0RjSHd4em1CNjF6dEprcXRHVFZSRFVORGVUZGRGOW45azJLWlk2ZDUzY0pkeXBvWmc5ZmdtWkxaLWJaWS0xN0hYNVRuRG5RdGdGcEpzeHVicU01UHZQVndBYkZSVmtIMXlTMU1xUmd1cUxCbDVhVVJyeTIyTVBENEx6WTZWYXlWWV9Xc1ZHRFFXcXRwbFR1RDZpYjBXRHl5RnNaSnNkU2tYVU0?oc=5",
+   "time": "2026-12-20T09:22:22+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "807ef5dead",
+   "title_fa": "ایران توانایی فنی برای ساخت بمب هسته ای دارد اما سلاح هسته ای را ممنوع می داند"
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "CPI seeks Parliament scrutiny of US and EU trade deals, probe into UP voter surge at all-party meeting - The Statesman",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaVRrZnRIeGdYVXg3bTFPTUJzRXg4WlhZanJzd0ZDTkVnckZlbjg5d1kyN2hDNHBFWUx4NVZTazN1QjVqQnhZNGV3VDY5OGo5UFRCcGVEemVYT3NXZ29mR0ZyNlRudEd0N3ROTHJvSVZRTXpiVWtEMXJLaE5wQ3dEbGxNanNSZnNKUl9IazVMNk9JRUpCUGNkOUlXQ0FuNnhMc01pR1BoQ0l4QUdrM2VyOGtsNGFfV29Jc3RCZmpuckRwaXZjM3l4SHFiZzRaRVk4amJkTFplQUhiajlq0gHiAUFVX3lxTE51ZUdMUERIYjN0RG1RckRENXNrVDFnN3R2UUwwakFSNEFXV2l6NTJVS2pQY0tRbmZEOGh0UEZZVFhUQUlaYU5EZlJhLWdYRjhFdFljd3BKTzFBUEJHQVM3TWdkXy1tRW5GLVVSallKSDhiUmVhQTlkc2VPMmh0SV9aSTgyR215RTY4WmJqQlJlVHN2RC1BMFRvVWtORVBQZ2dwejR3TS1Oanhlb0U1MUJGaEpXTnZlUERsdWhKV2ZsNWhFNThxNEJfYzBjbFUxc2h2ZFVuak9LSUJIYTZmWVZHV0E?oc=5",
@@ -1218,8 +1235,7 @@
     "?",
     "?"
    ],
-   "id": "07eff3e699",
-   "title_fa": "پیش‌بینی قیمت طلا: گاوهای XAU به PCE و تولید ناخالص داخلی برای تسکین و سیاست نرخ نرم‌تر فدرال رزرو نگاه می‌کنند."
+   "id": "07eff3e699"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1370,22 +1386,6 @@
     "-"
    ],
    "id": "c34514e775"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGtyVEt3WmYzM0tzaHl6TUJFcEZSZHhZR1c0Q2RBcXd6ek0tOW5lRFpWYV8tcHdXbEs4RUg2UFlLZUh2MXJhRV9RLU5sVTQwS1l2T0JRR2FlT1lRck5TNndZOUxUbXlraFZKdGZTenI1aGVQckRDTHVwRjVHOFNjeFVyTFNkRTFhV2VyNl9QRk55ZFVxMVpUOFUxdjA5dE5lRnhyS2ppNnhWbktPTmc1bXBqX0ZGZEhOaEJCUzhZVVQ4LVFkU2U1aw?oc=5",
-   "time": "2026-12-20T14:24:10+00:00",
-   "score": 3,
-   "tags": [
-    "طلا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "92b46b9da5"
   }
  ],
  "calendar": [
@@ -1448,16 +1448,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (49)",
-  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·Fed": "ok (51)",
+  "GoogleNews·banks": "ok (50)",
   "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (84)",
-  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·Iran nuclear": "ok (86)",
+  "GoogleNews·trade": "ok (53)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (47)",
+  "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
