@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:05:47.449356+00:00",
+ "updated": "2026-12-20T22:15:09.376334+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -155,7 +155,7 @@
    "title_fa": "ایران از انفجار دو نفتکش در تنگه هرمز خبر داد"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - Euronews.com",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?oc=5",
    "time": "2026-12-20T18:04:32+00:00",
@@ -416,7 +416,7 @@
    "title_fa": "حمله پهپاد حوثی به شرکت گاز جده در حالی که تانکر هرمز را منفجر کرد | دیلی صباح"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran sanctions hit 12 firms, 1 ship - Oil & Gas Middle East",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85Q2dGLS1pYVpzNUdIVXJqUlJKNGVGNy1tVDkwM3hQWDA5YXFtZlpIZDB2anFmbExlb0otNmtDbGJEOHc3TzJuOEpnbEJzSHhaN1cza1hjdkNmTjNSY0RTU3ZTTnZjc0RVT1BwTEF3Zk9oZFdrNlE5OXhrWTM4ZzQ?oc=5",
    "time": "2026-12-20T09:40:00+00:00",
@@ -566,6 +566,40 @@
    "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker attacked by unidentified drone in Iraqi territorial waters - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNFRyNHB3TFNEQV9RRUYwUnkyQm91TXpMQ2s4dy1LUXhkYTJteVRZNEJkTnZINUhZU3JjTExLNFhqYjVTZHNkTE9lamgyTDhDLW5NdVdtQjMwcUQwX0E0Rnhtcm1zNUZiNFdJWFJYOHM5cl9kMDVSRmhxTkNkRl9UMXphV040N3FSVHVDc1REQURVN1Zn?oc=5",
+   "time": "2026-12-20T22:12:04+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0255066bef",
+   "title_fa": "تانکر نفتی توسط پهپاد ناشناس در آب های سرزمینی عراق مورد حمله قرار گرفت"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2Z3eGlERm8xZVJfbDdzMWJ3OXpmd3ROdzYxRHFSdUpaVEl0a2ZEWDBRQVpndjZpbE83WmktTXZHeThXZEV0ZFBkakVCbmREQVZHenJtd0RTZkRsMmtIbW1JUlhVX2ZEeVc3ZzkySTlmektQNlUzRXdNOVg5YmF3MXVBWll0X2p6MUVUUkNIYk1TTnotalNUTHhldTN0ZWJWZ2k3bWF2SHVmcnd5bGF2OG42VDlTS1ZobWVJ?oc=5",
+   "time": "2026-12-20T22:06:21+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "02de6f97ed",
+   "title_fa": "نفت نیوز: WTI و برنت از هم جدا می شوند زیرا حملات نفتکش ها با صادرات ثابت روبرو می شوند"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iranian Nuclear Technology Expert Among 2 Killed in Suspected Assassination Near Tehran - The Media Line",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU3JtaWdYSFlYU1BqZGFUVk1FUk9WVnF6LVJwYTdxOTZLMHZBaGh1UzBYNjhpOExtbVZBS3JlSG5WVG9QYWc3ejM4M0pUcUlubkpyaEdtT1JDc1ZldmNCQVlGcFNPdzNFQmthMXdtZ0NvMGNud2lGY3k2empoS09sanZXOFMwTFdHWndzX0tTUmlHVnNNelNyVGtiQjB1eUtlbDJtVkhLMmJyUmhGRjBQNWZsVnlPWGZtWEM5eVJzd08?oc=5",
@@ -598,6 +632,27 @@
    ],
    "id": "2681394a07",
    "title_fa": "تانکرهای نفت در خلیج فارس یکی پس از دیگری آسیب می بینند - عراق قبلاً به اقدامات اضطراری متوسل شده است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "On Cam: US President Trump Hints At Fresh Strike On Iran's Nuclear Facility | #shorts #shorts #shortvideo - Hindustan",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81bFBiX3V1aEo3SThyVW9Xek10bnQzcU84SldGVmpKTXQta2dvcHNzYi1oU3NZQTY2Q1o5d0NHTHc5LV9RZzl0ZWlZdWdlN3E4eE8wVXZRNDhyNDJPMVlQUTV0bko?oc=5",
+   "time": "2026-12-20T20:31:56+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "f869167b13",
+   "title_fa": "در دوربین: ترامپ رئیس جمهور آمریکا به حمله جدید به تاسیسات هسته ای ایران اشاره کرد | #شورت #شورت #ویدئو کوتاه"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -634,23 +689,6 @@
    ],
    "id": "99edb920f5",
    "title_fa": "ترامپ پیشنهاد ارسال نفت خام آمریکا به چین را برای پالایش، بهره برداری از ظرفیت بیکار پالایشگاه های چینی برای پاسخگویی به تقاضای آمریکا دارد."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2Z3eGlERm8xZVJfbDdzMWJ3OXpmd3ROdzYxRHFSdUpaVEl0a2ZEWDBRQVpndjZpbE83WmktTXZHeThXZEV0ZFBkakVCbmREQVZHenJtd0RTZkRsMmtIbW1JUlhVX2ZEeVc3ZzkySTlmektQNlUzRXdNOVg5YmF3MXVBWll0X2p6MUVUUkNIYk1TTnotalNUTHhldTN0ZWJWZ2k3bWF2SHVmcnd5bGF2OG42VDlTS1ZobWVJ?oc=5",
-   "time": "2026-12-20T18:21:50+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "02de6f97ed",
-   "title_fa": "نفت نیوز: WTI و برنت از هم جدا می شوند زیرا حملات نفتکش ها با صادرات ثابت روبرو می شوند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1017,6 +1055,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Senior nuclear technology expert assassinated in mystery car blast near Tehran, report says - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQlBIV0Q3S3pzLUVobndRaTJ3QlZJYlo2X3dhTndmX2QzLXlLMUdyNnphTlFncjZZVFNDMWI3M2dPUXlLcUhmaWhBNHRFeElKQ0RHYkJB?oc=5",
+   "time": "2026-12-20T11:36:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "4c0be72562",
+   "title_fa": "یک کارشناس ارشد فناوری هسته ای در انفجار خودروی مرموز در حوالی تهران ترور شد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "'Complete demolition': Trump outlines 4-hour attack plan if Iran deal isn't reached by 8 p.m. ET Tuesday - ABC News - Breaking News, Latest News and Videos",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGltUFRuUS1BMURfRS03WmV4dkprcE5rOER0YVozRERrYWVkYlJwZThQSVRHMVlFdlB0NUtfVC1ZQVk1Zm5JZllHb2hBUzhOMFJqMkl5LXBwRmxKMnRIY0s5c184VmVLRVVzYkIxMF9PSlBKLWpBWmhDTXJwaTEzelZfeEM4MUd6ODU1WXFMbnRIT1NaMWU2Wmc0LUhTSVgtbW42ctIBqgFBVV95cUxQOUZNOFlWUHFaRVlmRVBMS3FldGU0ci14NjEzS2hNT1dsbnp6YlJNX2ZyR1Iyck1hTlRYQW5UdVlJWlppMXpRNG9Fd296dXNod3dYdkFGOEpKT0lVTElQaWVveXZKLWFnSUt1Qmt1QjZIRUhfRERqNFpLZ1lnWjhVTi1VbjhRY0k3Und3ZHN5S0xXS3FKUjlkMmxiYU1BUFRrbjdXUHVMaVdyUQ?oc=5",
    "time": "2026-12-20T11:22:12+00:00",
@@ -1173,6 +1228,22 @@
    "title_fa": "بهبود سال 2027 خلیج فارس در خطر است زیرا ترافیک هرمز 80 درصد کمتر از سطح قبل از جنگ است."
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices on rise as market awaits OPEC decision - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1FCeHdycXpUMnNTaVNqSWExUlhKb1Bjdlk0RVVjUnBfNjFrYlIwUXRsWWhGZWtBU2VjdG1kV3hEdGhGUWZ0eTd5RHl4U2NMOUVVU2drU2pqeV9fZ2VCcG9fdmdRNjBTa3dYeFRJSU9HRXlfZ09TY19McGowbl9KTUFUN3doQ2lSaGdFUzdsY1Yxaklk?oc=5",
+   "time": "2026-12-20T04:50:20+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "تصمیم اوپک"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "cf85f11c2e"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "IRGC Navy says four oil tankers caught fire near Strait of Hormuz - ABNA English",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVBickxIOFM3T0Y0SkhpNm5Oc2tKaFgtZlB3SndsSlZQSkxSeUloWVd3RUk1SXkwUDVJdUZLVHRwbHJ1cmZUekY3WXVEYktrV2NtX0EycEhHZEZ2MVFzZ2x1TDFZMW5PeTZiazFROXN2RjdMZWMtdTlHNWZyVmlGdFdsTENoamRWRFc4bzJ3dGtiWDRjaGJwaDV0b256WlYyVGc?oc=5",
@@ -1186,11 +1257,10 @@
     "+",
     "?"
    ],
-   "id": "b7c596bc39",
-   "title_fa": "نیروی دریایی سپاه پاسداران انقلاب اسلامی می‌گوید چهار نفتکش در نزدیکی تنگه هرمز دچار آتش‌سوزی شدند"
+   "id": "b7c596bc39"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·US data",
    "title": "Chicago Fed President Says Rate Hike Size Hinges on Inflation Cooling, Warns of AI Investment Overheating - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BN0xMRS1VN1RMd0ZaZ1VwbG42cnhtVk4yTWk1MjdKYlBmRXBSenlwa1FESjBET1hRYkhaS0ZVWDd3ZFRDSmZBMEdHczBldWtBeC01U1Jxa0ZXSzlpdV9JUzJtNzdzb3NkTmRVNm5Ba0hxVkxzRnc?oc=5",
    "time": "2026-12-20T03:44:57+00:00",
@@ -1203,14 +1273,13 @@
     "-",
     "+"
    ],
-   "id": "31186064f3",
-   "title_fa": "رئیس فدرال رزرو شیکاگو می گوید که افزایش نرخ بهره به کاهش تورم بستگی دارد و نسبت به گرم شدن بیش از حد سرمایه گذاری در هوش مصنوعی هشدار داد"
+   "id": "31186064f3"
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Germany, Israel agree Iran must never have nuclear weapons - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnlRbUNUQkZINE5IZUY3QUNicDhnWnlpb2JnVUI3eFl6dHlfbTluM0tXeWt6YVU0SnludkR1UWt3Y0RyZmpqeW5MUU4tdkJ0ZkZRcmdOS2N0cUNpVlVqeGhKM18ydktxVjBrV2pXQWFhOUVRZVBYQVhuclFyZGIxNzFhZ1RlMXpWYXdVQ1NrMXpRS0dSMzIxWlAzT3Y?oc=5",
-   "time": "2026-12-20T02:58:47+00:00",
+   "title": "EU urges Iran to reverse inconsistency on nuclear deal - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXFGRGhta2RaYmtCbkQwWEkzMWowakR3TWF3XzQ3N0NQaHdULTFrNHc1UC1qTlBFLVN0WWtvRndvUVFWMTAxdC1GTTF2V05BS3lPSjJSa2IyM0pDaHp5QkF5MmVxOW1hakpzZnNPZmlZbVl3a3MxUndKeFFwdjRtT2FrZ0tPTVRWTjVCamwwdGRrSmc2cHJkUA?oc=5",
+   "time": "2026-12-20T00:32:47+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1220,24 +1289,7 @@
     "+",
     "+"
    ],
-   "id": "4477c3eeb0",
-   "title_fa": "آلمان و اسرائیل توافق کردند که ایران هرگز نباید سلاح هسته ای داشته باشد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Europeans, Iran to cross swords at nuclear talks - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmJYcHdpamc4MEpqQjJHc21lMnNJOTlfTTc1QjN3QkQzbnpOUmxfVHNIN1Z2LTBJaTZnTXdId253OEhJMUxnY0dpUldidWwwa2llU0VXdm0ycUVoemEteXZnbXpsMmlBa3JSVlVwREhFX2pabzhYVXhwQVNBVDNOUzN2OHRKQ3hZMlh5VlVuT1YtQQ?oc=5",
-   "time": "2026-12-20T02:06:50+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "e6e53b9749"
+   "id": "63c954076b"
   },
   {
    "src": "GoogleNews·US data",
@@ -1334,54 +1386,6 @@
     "?"
    ],
    "id": "e897293ce8"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Pope Leo XIV Welcomes Russia-Ukraine Christmas Ceasefire; Frontline Mayor Urges Parents to Evacuate Children - VOCO News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sRFk0TWlOQlcwTGVNdkhlZDdERmJLYmVIdWl4eWltT0dpM2JTOWhkNW02VzZwd3hHRHBaVTVaLVlyQmFYejVwOE9lSlZheFIxYkFzY0xLQXdUSS1MRG1QNEFKUEpQemYzTHc3VzZYVUFWdkVGSC16dmRFZw?oc=5",
-   "time": "2026-12-20T19:50:06+00:00",
-   "score": 3,
-   "tags": [
-    "کاهش تنش",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "-",
-    "+"
-   ],
-   "id": "fb0a67f695"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Iran Announces One-Day Government Shutdown Amid Natural Gas Shortage; Universities Shift to Online Learning - VOCO News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GR0JHeDVqWmpDalVFbDhtRmtNN0pReWZKUk82RlJtZTk2aUp3WnYtMnU5TFNFeURDcUphZ3FIdDRiVDFEVWJzYnRYT1M1OFdXTGRHQ2syMlpSQVJxY2w5SVJiWDNBUjJtZTlGRWcxRmFwYy1OSHRFMVFBcw?oc=5",
-   "time": "2026-12-20T19:28:50+00:00",
-   "score": 3,
-   "tags": [
-    "ایران/خاورمیانه",
-    "ریسک مالی/سیاسی آمریکا"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "71870264b7"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold forecast ahead of FOMC as year-end seasonality kicks in - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLS1odWxYUEZKRjQ4R1ByUUhiaV84a21sb1RuY3FLWF9xaW5JYnZPeFZFN1kySHNmNlR5M3VpY0F2Rk5WZGFhVlh0M29vMWRUTTgwMC03cjNSbW1Mc2ZId2pMSHAxR2p0X3BEWkp1bUhXcnkwY1BRbzhmNUdkR2RLZndxejZQX0lZSGJNWk9oeDRzNHYxM3o0QTQwaFBOQW9xS2ZoZUFhOA?oc=5",
-   "time": "2026-12-20T18:38:11+00:00",
-   "score": 3,
-   "tags": [
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "1d0b797897"
   }
  ],
  "calendar": [
@@ -1444,17 +1448,17 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (49)",
-  "GoogleNews·banks": "ok (51)",
+  "GoogleNews·Fed": "ok (51)",
+  "GoogleNews·banks": "ok (52)",
   "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (85)",
-  "GoogleNews·trade": "ok (53)",
+  "GoogleNews·Iran nuclear": "ok (84)",
+  "GoogleNews·trade": "ok (52)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
-  "GoogleNews·فارسی": "ok (0)",
+  "GoogleNews·dollar": "ok (52)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
