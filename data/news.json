@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:33:40.757515+00:00",
+ "updated": "2026-12-20T13:43:31.890929+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -74,21 +74,6 @@
    "title_fa": "گزارش Deep Dive: The Run on ABC - چگونه یک وام دهنده 42 ساله نایروبی به اولین ورشکستگی بانک کنیا از سال 2016 تبدیل شد، سپرده گذاران چه چیزی می توانند انتظار داشته باشند و کدام بانک ها مهلت سرمایه بعدی را آزمایش می کند"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Paraguayan president impeached minutes after resigning following bank collapse - KRCG",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3h0aHZ5d2lnekQ2X003cGJ1R2VGWlNZU3dSOEFBaWdBY3dReFVhYWoyWUVLR2kzaHhqM0xJUzBKZE01UzJrS0QyaDZVNElLaEN1UWxMYngxeVdzWldPbHM0SUtLZV8tcU1ZbVRPS1RZbEIxMWxTamNMWTM1OFlJaTQ3RGc0d3BmVXpyQ01WMnV2Q3puMkpvX0pQZkx3eDRDYWk1Z1RtVzVyY0g3WmEzTUVzRWhXRU9PYXVIS3VKNkRual9ia1h6MmpISQ?oc=5",
-   "time": "2026-12-19T17:31:14+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "5b0f7d9fad",
-   "title_fa": "رئیس‌جمهور پاراگوئه چند دقیقه پس از استعفا به دنبال ورشکستگی بانک، مورد استیضاح قرار گرفت"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Dow Jones 49,575: Futures Reopen After Hormuz Tanker Fires - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2ZqOVJQNHdpOG8zcWV5UW5TbjlSU0JTWUR1ZjYyaWRrbXFCTFQ2VWRWNjNGUWhXNmotel9MZmlPdjRoTWp3STNOaF9xZ29KOVJEdGZfNUQwRUpfS1U3YzBQdXR1enFrdkhqMjZlcEx1WFZoOXVIYmN2ZWJ0MFRibDVxclFfV2xWTkc4RWN4djhWWDB2aTRNeDZYT0JyQ3U5d1RTaFZGelF5Y1NPblVtYjdaR3Y1V042WWV3MENZXzMtUms?oc=5",
@@ -119,6 +104,21 @@
    ],
    "id": "218a64b47a",
    "title_fa": "بحران هرمز در میان انفجارهای جدید نفتکش ها عمیق تر می شود - اخبار"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "time": "2026-12-20T12:31:44+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "8481d5b9e4",
+   "title_fa": "فدرال رزرو با اشاره به تورم مداوم، نرخ بهره را افزایش می دهد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -174,21 +174,6 @@
    ],
    "id": "073ef1f47c",
    "title_fa": "ایران در بحبوحه هشدار طوفان و افزایش تنش، تنگه هرمز را می بندد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFNUDkxdVM2MkdKVDRpR3JWSlVfWlVneXRWUHhoTm96NldBM0NKbVlYb3lDS28yb3hlcDd0YmRsaHNvU19EQXhkelNLdkNwZnhodWFQekdmYW9YRFBnVnlhVVQ2VDhwdnVUNEFVTFlPRk5Kai1RN0FMX05RTDFtNVRVYUJpczB5UE5VZ0t5RFlsMDkyRjNUNVJXT3AwVFctNU9UOGd3?oc=5",
-   "time": "2026-12-20T10:56:17+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "7924822d27",
-   "title_fa": "12 ساعت وحشت در یک تانکر در تنگه هرمز اصابت کرد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1009,6 +994,23 @@
    "title_fa": "سپاه پاسداران ایران یک سیستم است - نه یک مرد قوی"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - tennews.in",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXAtTDJRbHY3X24wUnpUVHF6Z3lmeHlLSnBtUkFEbjZDWjdkSlZjYmlzaDRCbmNqMzg2UEpETWVSZDZMYzBDQnNIYU13ODY5T1V2YWxTWlFSSnBINURVdEl4YzZfX3NlTnBwaUxoOGlpOFFJWWFlMDVfSUxCYmd4S2ZTa0JuVWxjZXZTMVFBeElsaHYtOGtuTXNNZjdMRkxNTnlJS3RB?oc=5",
+   "time": "2026-12-20T07:28:59+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "نفت"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "b55f2286d4",
+   "title_fa": "تصمیمات نرخ جهانی، نفت خام، داده های تورم ایالات متحده احتمالا بازارها را در هفته آینده هدایت خواهند کرد"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Israel rethinks its war aims in Iran ahead of Eisenkot’s talks with Trump - Antigua News",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHpkQWhmbjcyczViaHNYVm5iT1RTVGV5N0FpSEJIdHVDNC03YS1UdUkwQXdNWVNCUDRUMzJETDd5S2N6R2dHelNWNDdJcUdETGNieHNkemdTQTNnNmkzdEdYU2FnZ3ZtVy0wMlNMVkFpZjVTLTNhVkxXQmZTU0lxU29kTHZURmR1VXVfTHBfM2NSUQ?oc=5",
@@ -1062,6 +1064,23 @@
    "title_fa": "نیروی دریایی سپاه پاسداران انقلاب اسلامی می‌گوید چهار نفتکش در نزدیکی تنگه هرمز دچار آتش‌سوزی شدند"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Time is of the essence, UN nuclear chief tells Iran - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM1hWYnpFcWozU2QtMHRHckdHUUlwOEEyNjQ4WXlYSFhCZllxTlBMdTRMMjlYVDRjWkNCZzYwM1pNSEhrTTdkTVlqc3Y4SXhwLVdKSW1ScVA5Mkd2azlzek9VM2xWdzV5N3FoR1pKekRCY3BSeXJ4TGV3T2ZVVWkyVm91LWItWlBKc01oTVZacDk3bVk?oc=5",
+   "time": "2026-12-20T02:58:12+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e24aaa2cde",
+   "title_fa": "رئیس هسته ای سازمان ملل به ایران می گوید زمان مهم است"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran bans vessel traffic in Strait of Hormuz due to severe weather – state media - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ONzBHZ1J3Y2ZVYkw4b3pNQS1BMjZncm5WcnNRUDY5WDZoTk9vWC1xSnZUenJxLUw1MFluTGsxdGdBZ2FVYlBXRGxDT0YydjJWakE?oc=5",
@@ -1094,23 +1113,6 @@
    ],
    "id": "e940ffbb38",
    "title_fa": "تولید ناخالص داخلی سه ماهه سوم ایالات متحده به شدت به سمت بالا بازبینی شد، نرخ تورم فدرال رزرو به بالاترین حد در سه سال اخیر رسید"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Netanyahu says Iran had another secret nuclear weapons development site - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR21xbXZIQ21lWVRiUTZCaG5KZmtnLTFtWFd3TTlMTUI0ZG80cjBEd1dPU1BpbEpSTklaVkZKV0ZBRGlRcVE1bmtOX3RWUzF2WDJCMktmLUN2bWFGQ01wdUtYZWpYZ0VNMVhCRVFaMkNaai1MZnZyS3Bab1c3aGk2NnU0UVdRSUlyTXVMMDB4QlhsV0stNERtNU5tbzFueGs2ZFkwV21LM01LOFp2YU9B?oc=5",
-   "time": "2026-12-19T22:25:59+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "2c8d239ff9",
-   "title_fa": "نتانیاهو می گوید که ایران سایت مخفی دیگری برای توسعه سلاح های هسته ای دارد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1235,9 +1237,9 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "EU concerned about Iran breaching nuclear deal - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG03NEZpNUdTcXpqcEc0NG5sVlhKdTRyTW5Rb3ZVRzJpYldvU2dFOGdYNExJSWNLXzhYSWQ4SWZxZUpuNzFrTVp4U0IyNzMtbkphTGVKeTljSl9PZElFQVNDZ0ZCOVZFQ1RRRlVfRnh1dmQ2MUN5bVg1THp1QkpZWFFHc0lUb2VlbTRnN1VB?oc=5",
-   "time": "2026-12-19T16:57:32+00:00",
+   "title": "German FM Maas to visit Iran for nuclear talks - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeXFPTmFudGpNN1NYNUNvakNpdzhycUV3YVd1ekEtM0lpalBBTnBqaUJoLWhNaWxRN01Mb2prazFjWkRDMERDclV5QUtfbVgxYmJ3SXYydExwSlphWTgxbThKb0ZDLUJVdENRTHBwY3BDcFRXVGNsdVNmXzFBaDhuUjVmTlVSNVgySTkzQzl3?oc=5",
+   "time": "2026-12-19T16:58:59+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1247,7 +1249,7 @@
     "+",
     "+"
    ],
-   "id": "3310c35d14"
+   "id": "5037b1c9e7"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1298,22 +1300,6 @@
     "+"
    ],
    "id": "9304894785"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s Nuclear Deterrence: A Sign of Strength or Decline? - RealClearWorld",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXVkR3oxUVZ4SXNCYVNXcWxXOFNSZlFySVhNc01Gb1k4V2RvMFZVbl91M2VmM3ZvcEtYQkJoOE1OcmtScnpWeGkxSDJMcGRHMHh0TXJFVW1mV0NNekNEQ3Z5WTZhUkpaWVRNWHYxd1VWUVZTTGU5amJYVTF0c3oyRHJYeVZOSnpKMjlMLVV6TVY0Z0ZteDFoVU56dlpqcGdSV195MWJFMnlRMFgzT2xsa29vUV9ON1JXVmc?oc=5",
-   "time": "2026-12-19T13:40:58+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "73db059522"
   },
   {
    "src": "GoogleNews·gold",
@@ -1404,6 +1390,22 @@
     "?"
    ],
    "id": "82bc47a883"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "Gold Rate Today in Warangal: 22K & 24K Gold Rates | 20 December 2026 - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10TmRQSGlvN0V1WDFaM1VRTXgxOEdRa0RZV2F0R29qOThvYTVBTy1LTnRRR3p4Z0w1MmRNR1B3NVF6LUpaREZ6dkw0T3V1bUQ5bm0xU01nc0d2dVFOMV91MFhOTV9raHhnUmdZVkhSZGtmbGFL?oc=5",
+   "time": "2026-12-20T11:40:42+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "طلا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "bf7c20a869"
   }
  ],
  "calendar": [
@@ -1466,16 +1468,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (50)",
-  "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (48)",
+  "GoogleNews·Fed": "ok (52)",
+  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (98)",
+  "GoogleNews·Iran nuclear": "ok (99)",
   "GoogleNews·trade": "ok (48)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
