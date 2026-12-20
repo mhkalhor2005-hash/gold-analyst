@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-20T16:11:22.400124+00:00",
+ "updated": "2026-12-20T16:20:47.601289+00:00",
  "items": [
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US no closer to ending Iran war despite Hormuz oil recovery, Rubio says - The Express Tribune",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV1UwNWZfSERxX2J3elBEYnFZWkxZN3VsMlg1NjZ4WjE1aFNoVklGWi0wZ3pPMzB3R3FLS0dIQ0xIRUo1ZHhtZjhDS19rX01rOUgxYkY4bnVuSmdtRDBYQ0FQcm52RzFsUHdsUHNUWkh6RDZaWXJrZWpxaWZnRzdnMlY2OGJQd29jeklLbWU2RU9jV3hwTVh1VUhXaWo3T28wdWJVQzFhMEtVOFU4bFNicE05ckZqMmc?oc=5",
-   "time": "2026-12-20T10:05:55+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "944af6d36a",
-   "title_fa": "روبیو می‌گوید که آمریکا با وجود بازیابی نفت هرمز به پایان جنگ با ایران نزدیک نیست"
-  },
   {
    "src": "GoogleNews·oil",
    "title": "Iran issues threat over ship-to-ship oil transfers in Strait of Hormuz escalation - The National",
@@ -42,6 +21,27 @@
    ],
    "id": "e0c1328540",
    "title_fa": "ایران در مورد انتقال نفت از کشتی به کشتی در تنگه هرمز تهدید می کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Strait of Hormuz: Iran Widens Attacks on Ship-to-Ship Oil Transfers - ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmFQdFJMYXFJc0hkNThCUWQzWGExa1ViMTl5SnpZTG1QN3dpUUg1Z015bmpwRVRCNEdGeVdhMG9Hdm5uTklVZWZ4OWtzSUFzUkZYeUEzN21La3ZtUm1sNnV2VUpRdmxONFM3a2pVVlRzOVhidWdzZVZzNm15SDViNThUU2lpTFRqQUpTNUtiV25sNXRnNEtFY3Fqa0d2dHZ3WDZGVE8wNHB4MDJNNEc4aFpmRXVDR0JqOWo2M1pFMFlhWjBFM3ZxdkFR?oc=5",
+   "time": "2026-12-19T19:31:00+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "7a1b72ffa3",
+   "title_fa": "تنگه هرمز: ایران حملات خود به انتقال نفت از کشتی به کشتی را گسترش می دهد"
   },
   {
    "src": "GoogleNews·banks",
@@ -663,6 +663,40 @@
    "title_fa": "ذخایر طلای بانک مرکزی: ریسک تحریم ها و دلار"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "French Foreign Minister Backs Iran Sanctions, Criticizes Netanyahu Government - VINnews",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc3M5SDh4YmRjWnF1X1pxd2w4OUdlclFEbUtZYlpHVWxXVHh2RGJfWWFHZ3FvQ3dLdlNkVURqVXg4UXh5SmZvOU9hNWNSOUp4dFpZaVFkdF9zcHM0c21LQVE3RXEtQmZVa24xS3Zoa2lXa0RmUWwtTFdKSGg3REVmdHVOTjF6dnNWUWpteDNvYU53Zjc2eGR0VUEtdkRiYmJlZktrVFk3NDE4LUxNQzRHOGJ6MjBaejQ0Z2ZINjh0LW01bkU?oc=5",
+   "time": "2026-12-20T16:11:26+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "a964cae0b6",
+   "title_fa": "وزیر خارجه فرانسه از تحریم‌های ایران حمایت کرد و از دولت نتانیاهو انتقاد کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Two killed in suspected car bombing near Iran's capital - Aaj English TV",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX09zNDdHMEltbGVnZF9ENy1USFFiekNNWmwwUnhNWEN0ZXR4QzFKandvSG42X3EwNVA4aHpUd1BVQ0FnVXoteklGYTgtTWhNelJUZFE1azVSenQzYkF1UWFYVGRDb1h5aU5BUjNpQThVNFRlNmNNeF9tczRFajhxSUhDVXhMM3haMFMzZ1k1Sk85cXZ4Y1lB0gFTQVVfeXFMTlE1ZjROVUN6VjB6S0kwZktHWTZnM1NNd1huTjhBa2xSdDVhYWdtM1JKRlpqc3dRV2paenBuTnVwSEQxQXhFOVRhc21WZTQ5a2lMekE?oc=5",
+   "time": "2026-12-20T16:08:49+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "77eac1fe70",
+   "title_fa": "دو نفر در انفجار خودروی بمب گذاری شده در نزدیکی پایتخت ایران کشته شدند"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports - FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2Z3eGlERm8xZVJfbDdzMWJ3OXpmd3ROdzYxRHFSdUpaVEl0a2ZEWDBRQVpndjZpbE83WmktTXZHeThXZEV0ZFBkakVCbmREQVZHenJtd0RTZkRsMmtIbW1JUlhVX2ZEeVc3ZzkySTlmektQNlUzRXdNOVg5YmF3MXVBWll0X2p6MUVUUkNIYk1TTnotalNUTHhldTN0ZWJWZ2k3bWF2SHVmcnd5bGF2OG42VDlTS1ZobWVJ?oc=5",
@@ -678,6 +712,23 @@
    ],
    "id": "02de6f97ed",
    "title_fa": "نفت نیوز: WTI و برنت از هم جدا می شوند زیرا حملات نفتکش ها با صادرات ثابت روبرو می شوند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker attacked off Iraq: Crew’s fate remains unknown - TodayPress.tv",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTdwR2hfTVV2dm1tUWF1clUtWXRpWTJNLS0ya3hva2pyTzN1VzNraElKb3ptQ2NuMGgwNTd5bzhWNDZEdHVaajM5clFMX29JN0xSYkVhc1BGOXkzcUVwQ1VPeElBU1c2LUdQWEJuTEhzd29nWUJ1cFFBUUhrVU8ya1RUMktDbnhhNGNueUxkNA?oc=5",
+   "time": "2026-12-20T16:02:18+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "cf4f953d6a",
+   "title_fa": "حمله به نفتکش در سواحل عراق: سرنوشت خدمه ناشناخته است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1194,8 +1245,7 @@
     "+",
     "+"
    ],
-   "id": "3310c35d14",
-   "title_fa": "اتحادیه اروپا نگران نقض توافق هسته ای ایران است"
+   "id": "3310c35d14"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1211,8 +1261,7 @@
     "+",
     "+"
    ],
-   "id": "04bdc4122e",
-   "title_fa": "یک مقام آمریکایی می‌گوید بازگشت به اجرای توافق هسته‌ای ایران «ممکن» است در هفته‌های آینده رخ دهد"
+   "id": "04bdc4122e"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1228,8 +1277,7 @@
     "+",
     "?"
    ],
-   "id": "cd86e1b7dc",
-   "title_fa": "پهپادهای اوکراینی کارخانه هلیکوپترهای نظامی Rostvertol در روستوف-آن-دان را هدف قرار دادند."
+   "id": "cd86e1b7dc"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1350,60 +1398,6 @@
     "+"
    ],
    "id": "3c394addad"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Bullion Outlook: US Inflation, Fed Signals, Crude to Drive Prices - Rediff Money",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVNvZ0pjVUp5dV9NajZsWlhXTjVLRnNhV2c4NkE3U2FlalRNblpBRmVFUng0NzctNVZqYVM1SnVyVGt2eVlXcHFFWE13amxDdE14QU9HLUs0MTcxZ0ZKdlJCTnR1MnBCSFBCZHJSM3FyMUtXSEJHeTVLeWg1Y0ZTUVhFTzI1Qm9Lc2I3WEg5MmdhekJhT19JVjZqanB0RWtrT0FvT08yamo4Qnk3S2kxVENQWm_SAboBQVVfeXFMUF9XY3FONTdWc2VKSXZhR0FudG00YnNaZFNvQ01pd2pYRnBYZHhCYmtuRWFDVFNqQ0pDNUpGUEJlTGdEMkxnYVZxQTl3THIyaXVhLUpqc1VaSjNSRXF5eU9qc1JBcGdhUDk4UjJOeXFMalhRdlVMeDJMQ1IydndQNFowQzBlUkFSYmI4NUdPMFJtOEluejM2OGlaZ0hZbHpDcGZ3TFp0TUQ2Qktyak9HMVVGYm5UeHRYeXRR?oc=5",
-   "time": "2026-12-20T11:41:27+00:00",
-   "score": 3,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "82bc47a883"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold price at the close of the session on December 20th: Maintaining the price range, experts forecast a strong sell-off - Laodong.vn",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN09jMWp4NUJaVllKdVZHbnBrWml2TklfT1RjbXRORzF6bEVZZlpYbE5jMzdUTWlSQjR2TzVXSTY0WDdIaHN4WnM0aG1YWDRJZVdjdG9WWTlickVJcVI0SDNxOUNSS2RTTEp1N2dSN29DVDFFSzdycnpnWmxScldOOW9ucWRXR2NKdm1TRE5WUmRMN3dhelRkVUFQZW02WU1wWkJ3QTNxYVp5NVl0QXdfeEdsUnpXU1d5Z1NWa2tEYnM0TTd4eDZPUEVyYw?oc=5",
-   "time": "2026-12-20T11:03:44+00:00",
-   "score": 3,
-   "tags": [
-    "طلا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "68b8fcb591"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Peter Schiff's Debt Warning, Robert Kiyosaki's Crash Call and Trump's Tariffs Reshaping Alliances: This Week in Economy - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxON1hGNXpITm5weVdVTHFrTVU3aDBQN1d1bkpROGYwdGhNcVhHdGJLbE9UcW9mXzBsWV94WTdnTXFYTzBzbC1NRk1iRzh5NUFETXQwX01xUHRYTzE0TFMwWC1CYUNFcksxcTVaTEtjWnNxX1UtZ2xKc01tQUF4VHpXTktXc1h3VTY3VlJra1VaTmE3MXFLazVsUW15bnRSM05Id0Q5TmYwSlNpX19yZDBOemlEX0EzY0xSeEJuVWExaEZtU1RUU1BreDJkQVduTW1mbUg2dmhYejdEUEZtYTAwMjBKZURJRERENXhiU0otOUhZVXJoZzhpNkd1NFo5dGVwUFBzUEg4MA?oc=5",
-   "time": "2026-12-20T11:00:05+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "35d2c5d47d"
   }
  ],
  "calendar": [
@@ -1468,12 +1462,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (55)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (97)",
-  "GoogleNews·trade": "ok (48)",
+  "GoogleNews·Iran nuclear": "ok (99)",
+  "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
@@ -1486,7 +1480,7 @@
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "HTTP 404 (0)",
+  "FederalReserve": "ok (20)",
   "calendar": "ok (7)"
  }
 }
