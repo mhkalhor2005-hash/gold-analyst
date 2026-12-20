@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:47:37.507477+00:00",
+ "updated": "2026-12-20T09:56:47.176531+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -46,7 +46,7 @@
   {
    "src": "GoogleNews·banks",
    "title": "SACCOs face Sh3 billion exposure after ABC Bank collapse - 5050 Markets",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TeUZ1eUtYZWJrdVhVV3FDNHdqVFByOVpaQkJ0Z1FQQWVGUmxUY0lHdUNSaXpaWmpfemlZcVlIbzdUYXM3amI2Uk84SWF0NFR3cjlnYUtxSS1kYzFYalA2XzlXOUpMcUJMTnBjVw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PY2l4WDVzY0pXX1JWdTk5akF4X0Zlb1Atb09oS0IyeGdFQnMzeUptNnFKNzNiczZUSHhKZzQ5V2lqZGowdGs4Sktydmw0N1lPbWtDT0dHOFJZTlJCdU9YQ3dqVjJzQXlyS0ZsTQ?oc=5",
    "time": "2026-12-20T09:31:04+00:00",
    "score": 7,
    "tags": [
@@ -464,6 +464,44 @@
    "title_fa": "آتش سوزی چهار نفتکش در تنگه هرمز پس از انفجار: گزارش"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC reports explosions on four oil tankers east of Strait of Hormuz - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzNm4xNE1ZZkdCUm9qVUkyZDNSVDNaZXRUUW9jMG1Ka1J1S1lTenBuMzU3WGpCLTVDcFQ5bTE0R2F4RlpkWHY0c1VrbnlfRVZJNEE?oc=5",
+   "time": "2026-12-19T16:33:48+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "eb8a76e560",
+   "title_fa": "سپاه پاسداران از انفجار چهار نفتکش در شرق تنگه هرمز خبر داد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz - Middle East Monitor",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkk5NDNwZXVoUFhFTXAtTThtTlZSOGlDYjRuV0NQRkFuZHRfNE96V1d6Zk9XMEU2VTltbTgxczBCc21nLVV3amxkOEZrR1RSUDcxQmEwLUtrUlpiUkVOZkFoOHFqMzFmVWd0aFIwRVJoVmEyc3RXbEdORk9EeEg1eXAwdVFGc01lb1VzQUoyZU9YZmNnZGlXRGJrTzlTQlZUTGdtN0dXOGZZS2xNNGkwNHd0X3JzUzQ0RmRncVNUT1B5ZklV0gHKAUFVX3lxTE9ZMWExMnc5TnRXTmFYeFhKekphYXFjdy11ZXJtdURwU3lLSGE2YVdnSEZMRVR6MF9IdGxJdVhTeEU5NkVFenY0WlQ3QjZWdkFXVzAxU0F3VTdCVzF2X2FBb1NpNktzOWJfMG1PVXZXMXpEUkkyRXRISThVZFZhRURjOHEzVmUzbnZVTHdXcm5YV0FkdExYamprZmVUNHg3c25kOHB6NHRIRkQzVFB3V3JPb1pvN1VMNEZhaHctNWxjWE1tbEVMRkRNeFE?oc=5",
+   "time": "2026-12-19T14:48:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "a69b8d7e34",
+   "title_fa": "ایران می گوید دو نفتکش پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفتند"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "The US got oil flowing through Hormuz again. Then Iran changed tactics - Ynetnews",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yM0JROXRkYWFBcG1ibUJpYjR3WHA2RURFVkZoN2dwM1BpTHRranZzS2ptYjQ4VkR0aGlJdnQ4ZXNiODFwVVUtMVMtcEFQVlczSl9MOXFR?oc=5",
@@ -686,10 +724,27 @@
    "title_fa": "کوین وارش، رئیس فدرال رزرو به دلیل سرپیچی از جنجال های نرخ بهره دونالد ترامپ (سرمقاله)"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Stock market drivers next week: Crude oil, FIIs and US GDP - Mathrubhumi English",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0M2TUh2bFRCMjZpdExMUmozX2JpSEF5ajlIcnREbzBfd3JWLXo2SzVtSjJPQ20zeDJQYUtpQThZSW92ZUt0TGZVdnUtQWFCNngzWlJlSklkTmdnd25IZGNFRVZvb2VvcEZuRzlLSklaNDlTVUwtLS0xeEVHTnFWUTJvUDB6aE1OZ1FvUHJVVFR3b2JpUjM5cmZ3OWVpdTBRbGNHcVZGZHRqQdIBrwFBVV95cUxPSWI5aEdfMHFYOXhDT2NLQ2ZSRVFWNmNVM054TTlEamtCTFQ4b3NycU9DMnhoeVV6OFBOS091UkU4ZEFkdTlpS1dyM2QyTHBPcG1ZY1Z2X1AxZFFObU1FeTNfN3J4RzJVM3UxZ2N5Z2F3Q3JLbjd4MlFtZDJRZFcyWTJSTWQyMkZWOHRlRlZNTE9BNi1nU21ZbGZsZFFwMjNGRnVXYVNLb2x2ZV9HWUg4?oc=5",
+   "time": "2026-12-20T09:27:31+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "نفت"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "ca624cb911",
+   "title_fa": "محرک های بازار سهام در هفته آینده: نفت خام، FIIs و تولید ناخالص داخلی ایالات متحده"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran Has Technical Capability to Build Nuclear Bomb but Deems Nuclear Weapons Forbidden - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0RjSHd4em1CNjF6dEprcXRHVFZSRFVORGVUZGRGOW45azJLWlk2ZDUzY0pkeXBvWmc5ZmdtWkxaLWJaWS0xN0hYNVRuRG5RdGdGcEpzeHVicU01UHZQVndBYkZSVmtIMXlTMU1xUmd1cUxCbDVhVVJyeTIyTVBENEx6WTZWYXlWWV9Xc1ZHRFFXcXRwbFR1RDZpYjBXRHl5RnNaSnNkU2tYVU0?oc=5",
-   "time": "2026-12-20T09:22:33+00:00",
+   "time": "2026-12-20T09:22:22+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -859,23 +914,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "UN nuclear watchdog continues to monitor Iran - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZmFWaXNJRXl2dF90T0llSzdBUWJDeDRQYTgtbjB2WGk3MFpUdW91Q1VZdkh2YV80U0dsTXR6eWoxOEZlTnVINFR2RDlKZW93R3ZPRE5kWXFTV0g3bmFoT3ZMdHVjWGt0WHYxOUlxMHdjV1J5Nk9ZbmJPVEdsNklzNWdiU29majRQTUp0LWNiTQ?oc=5",
-   "time": "2026-12-19T22:25:21+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "a0731afda7",
-   "title_fa": "ناظر هسته ای سازمان ملل به نظارت بر ایران ادامه می دهد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iranian nuclear program – Moscow condemns the green light given to the UN to restore sanctions - beninwebtv.com",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb3ljZ1V5OElnWGRvSDFEd2U2S25aQWpiWjZ1TTdTZEltbS1OaU8wT2J2TTRpZmVCVVUzbDZLU3dFNEFnc1BVLUJrMExMX2NxNWdXeTBKR1UyTGRXNWRtVHMwVDVYZ2VLWllTalVyZGRpc3ZZRmRrV0l3R1VrVTFsbXJ5QXBZeVU0NXR0dHhLS1hEQ3lZRTM2clMtN3pBRzBHMjQtdC1KYVlmZC03ZjJDR0hOX0FjYUM5MldF?oc=5",
    "time": "2026-12-19T22:15:07+00:00",
@@ -943,6 +981,23 @@
    "title_fa": "جنگ روانی علیه مردم ایران"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Report: Iran escalates attacks on commercial ships as talks stall - Israel National News",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5USnBSckg0OTVIbjVudDFpeGkwU3ZqcTJ4Y2Jud29iZ2gyaDFxOG5qZEpNdEhDdTJ2c0NLTDFOai1EMmUtdTZnblFCbFhYLTQzOVNxdFZoa01QZw?oc=5",
+   "time": "2026-12-19T18:14:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c5496e8774",
+   "title_fa": "گزارش: ایران حملات به کشتی‌های تجاری را با توقف مذاکرات تشدید می‌کند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran warns ships against unauthorized routes after tanker fires - Tehran Times",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0RoeW5tVjZVelluc1F0cllmRjdZQzd5RFhYdnp3RkhsanBSb2FZQ3pod19FWXVZSy1MRlMwa1JJTjVCcDZCRFE3VWxmWF9IODFWRGItT2lmdFBuSDVYY1l4WV8xamJ3M0RrelJmY0FpVUVBbTNadU11RFdMT2RNRmdlOE02ODZzTWdvZ21oXzB3T0R6eldDUlJOOXYtelBlYm80OE1n?oc=5",
@@ -958,23 +1013,6 @@
    ],
    "id": "e9e8473d40",
    "title_fa": "ایران به کشتی ها در مورد مسیرهای غیرمجاز پس از آتش سوزی نفتکش ها هشدار می دهد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Turkey's Halkbank executive arrested on charges of violating Iran sanctions released - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjhjLVRtYVJDMGZRSjlQR3F6ZTFubWJWbEtvMElxbUo4YWl5WUtobGdHRG9CUTVuV2pOR3dhaVZCaGxULVZaSUNqNHBfbUtSMDRnSFhMc3BreU9oZmU4N1JZdFJsdUEzTzZCVi1rT3dYWVVvVWJHdjF3d2tYZ1I1UDg1dmNocFVDLXVySlFyeWgwSkh4TWFlcXVzZ1ZPSUo0TDM0QXlDcTVMa2Z3UmU1SmtUUDU5Nzl5aHotOUhBdw?oc=5",
-   "time": "2026-12-19T17:38:14+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "47a7ca088b",
-   "title_fa": "مدیر اجرایی هالک بانک ترکیه به اتهام نقض تحریم های ایران بازداشت شد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1081,6 +1119,23 @@
    "title_fa": "بازدارندگی هسته‌ای ایران: نشانه‌ای از قدرت یا افول؟"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran's Zarif rules out talks with US over a new nuclear deal - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDNmS3pENVRtZUdxc0tjZ3lCNGV3ZWY4b210eEhDQ3dhMnFRWlZXQWt3Q3JPSEZsVExBU0dkTjQyeVhERjNLRnNTeFhSd3dKSTVjU1hod2NVTkxHZHA3U1dBVm45V1pxelZ6azgzQWFkNGdPampzcTdDbU5nXzUyNFJwRjdxMGhQM1pUQ0VrcTRVZGtqR0ZReWRwazRqZTA?oc=5",
+   "time": "2026-12-19T13:33:27+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "1ba8b7e5d8",
+   "title_fa": "ظریف، وزیر امور خارجه ایران، مذاکره با آمریکا درباره توافق هسته‌ای جدید را رد می‌کند"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "US cuts access to billions of dollars in foreign reserves of African nation sitting on 48 billion barrels of oil - Business Insider Africa",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFV2SDJvaFhmc3NfSm9JZVJ3M0c2ZU1qZXRxYmRtOGYzSExGU1FCZGV0d2xGemhFLWJEZ2xTUHhDdlNCMFlwTF9SY3hpSjhBSkkxRWdTNnJ1aDlCeHlvZm1rVEN3MDFjTG1IR3BuZDZGS1dHMmtTZzkxRExLam96SnZaVDZ0ZDc1enpzWl9pWVJoXzkxN1ZIZXJQOWRMU0ZndzFPcVBuVjNWNk93dGFjY1NFYzdMZlhudmJPd2NvcDdVX3IwNjFland5a2trRFdxTnpqN2VTbw?oc=5",
@@ -1153,23 +1208,6 @@
    "title_fa": "جیمی کیمل می‌گوید که دونالد ترامپ مذاکرات جی."
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "EU to preserve Iran nuclear deal: Mogherini - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZzdJTkgxTjlQQ3BRRm1EY0tVNi1YSDRkejJhLUtXcjFwSjF5M0J4a1o0RENpWEI4UXgyczEzSGo4bGpRcUxEWFV4TjNmRHU5bDRIclowUlpyV0M2R2JRYXVYVEZtb1VfTkoxSzhsZnBEMFJUeC1hOXlCMUstNXZmSEtXa1RrY2Ra?oc=5",
-   "time": "2026-12-19T10:35:19+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "87929e2e22",
-   "title_fa": "موگرینی: اتحادیه اروپا توافق هسته ای ایران را حفظ می کند"
-  },
-  {
    "src": "GoogleNews·US data",
    "title": "Social posts tout a packed week of Fed liquidity, BOJ, US inflation, and jobless claims data - Digg",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNVNtYzM2N1puV2Z3TzFLbFdGNlpTVVREMXBTVzJSTmRHY2VGRTdRZjhfTmc5bGFySVJubmlkTFpyVkQ2SkIwMlVPWTBrMmJUTEE?oc=5",
@@ -1185,23 +1223,6 @@
    ],
    "id": "20cfa8cdb9",
    "title_fa": "پست های اجتماعی یک هفته پر از داده های نقدینگی فدرال رزرو، BOJ، تورم ایالات متحده و مطالبات بیکاری را نشان می دهد."
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold Rate Today in Warangal: 22K & 24K Gold Rates | 20 December 2026 - NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10TmRQSGlvN0V1WDFaM1VRTXgxOEdRa0RZV2F0R29qOThvYTVBTy1LTnRRR3p4Z0w1MmRNR1B3NVF6LUpaREZ6dkw0T3V1bUQ5bm0xU01nc0d2dVFOMV91MFhOTV9raHhnUmdZVkhSZGtmbGFL?oc=5",
-   "time": "2026-12-20T08:45:59+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "bf7c20a869",
-   "title_fa": "نرخ طلا امروز در وارنگال: نرخ طلای 22 هزار و 24 هزار تومان | 20 دسامبر 2026"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1234,8 +1255,7 @@
     "+",
     "+"
    ],
-   "id": "bb98bb1d54",
-   "title_fa": "ناظر جنگ موشکی: اوکراین برای سومین شب به پل کریمه حمله کرد و روسیه قطارها را متوقف کرد"
+   "id": "bb98bb1d54"
   },
   {
    "src": "Investing·economy",
@@ -1354,6 +1374,22 @@
    "id": "2646614c99"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices up with positive US, China trade talks - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYmtHVHNsZUo1akpkYzhTaGRFTFRlbnJPY3ZkN3c1c0hhU1lZLXVGd0w5aFB2TDFtZ0pHc2RkSXczYTVRdlp0MGlQUnNDOThQLU1YNWVnMk1sMmNVbVlEVVNGdHZhNXdCSkFIbFFneFYzSnE5c3B0S3FRNmlibW0teVFTX1Q3aThsNjYzcHhZYjNFSEk?oc=5",
+   "time": "2026-12-20T01:59:29+00:00",
+   "score": 3,
+   "tags": [
+    "نفت",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "1890cf39ac"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "US to expand Trump tariff refunds for small importers - The Korea Herald",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54SkQyVWNjMGliYU5YeVBid2RyYzZKX1NmVXlHUFZzVzBSNVJKTXlkSEVNNVR0eGp5VktkZDJYRXc0em5oQjEyc3I3Q1ZySXZWSTlBWjhwUQ?oc=5",
@@ -1368,36 +1404,6 @@
     "?"
    ],
    "id": "6646d9d5ff"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YbFphS1E1UC1mVmFHb2ZCTzVGVExuTW5NWkpZUjdEYzJzNmR6endRbmZnRGNpeWlLUTFsbk5rNDVEY09ta1NPX2haWkc4aTY1X05teVp6dkhYM2VFQ0FWS2pQU0VJQTI3ZTFUcGUxUEFKUQ?oc=5",
-   "time": "2026-12-20T01:27:42+00:00",
-   "score": 3,
-   "tags": [
-    "طلا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "e66ca20616"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "EU Naval Mission Finds Sanctioned Russia-Linked Tanker Sailing Without a Flag - The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZDY1bnlMdWRxcTJLQktScjdxeEpMem8wZUU5OGpkRDIxaXlBNHVZZTlIS2VOMW0zR0FiYzF2eXJjWHZzN0JPNV9mLUJ1eVpPS04xTmthWUtROWpVRDF1WEJrUC01Zl85TFVSNGhuSUoydlozQ1otcjgzOHBjOGRtazJVLUNtcU9HWVpqV013YmlWamJjZ2RtV2lva2lNYTlnc21yWk5uYVRVQUxra09RTUwzRzNFcFE?oc=5",
-   "time": "2026-12-20T01:09:02+00:00",
-   "score": 3,
-   "tags": [
-    "تحریم",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "50beea627e"
   }
  ],
  "calendar": [
@@ -1460,16 +1466,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (50)",
-  "GoogleNews·banks": "ok (42)",
+  "GoogleNews·Fed": "ok (49)",
+  "GoogleNews·banks": "ok (46)",
   "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (97)",
+  "GoogleNews·Iran nuclear": "ok (94)",
   "GoogleNews·trade": "ok (46)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (53)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
