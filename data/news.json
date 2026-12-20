@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:28:02.474412+00:00",
+ "updated": "2026-12-20T00:37:24.572258+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -566,25 +566,6 @@
    "title_fa": "پیش‌بینی‌های گاز طبیعی، نفت WTI، نفت برنت - با حمله ایران به نفت‌کش‌ها، نفت اوج‌های جدیدی را آزمایش می‌کند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "At least 200 attacks on ships in and around Strait of Hormuz since war began – AFP - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12MDcwNjljZWRlV0dqZXMza1YxbmIxZlQ5Zll0S3pvVGlCajBQTEYyMjVORDNJZ3J4MTRKRWhFU1RNQ3d3ajJrYldwSjNDVXlsTWc?oc=5",
-   "time": "2026-12-19T02:33:07+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "101606808b",
-   "title_fa": "حداقل 200 حمله به کشتی ها در داخل و اطراف تنگه هرمز از زمان آغاز جنگ - خبرگزاری فرانسه"
-  },
-  {
    "src": "GoogleNews·gold",
    "title": "Iran relies on gold for trade amid US sanctions - Chosunbiz",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmd4RUtNM0tVc0NFUG1GLVAwTkxMZ1ZQQWE0QWx0aFNyOFUtUXBySVdiOTZqMXVxQWZPZllxbTBZUjhEVUZXa1otalFOblRfcXdodFczb0lVWkpCX3pmMHhCRnZXdGlGQks1NzlQUFc4Tm0weXFYbDZiQ1pDLTF0N0RKbTk4NGFa0gGcAUFVX3lxTE9MN2g5WUJ6d3JFcjdqbTdSblAtTi16dTgwel9YdG1fems1anN6bWdCZ2VPdmpqZ2ZlcVpsNE1hdy1lVFlvakN6MVh4WERIM0Y1TTNmd0pBLU9UQmxjNzcyWUU1d2p4X1JXV29EZGtRWTRZQnBqZlYxWVhmbVRiWlUycS0yMlNZYUxkSTRkWlFhbFpMZnFrek9HUTNYaw?oc=5",
@@ -607,7 +588,7 @@
    "src": "GoogleNews·oil",
    "title": "Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off - Israel Hayom",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZtWlpqeEZKcnEzYnBpOWN4XzY3QUhFMXlVdkFGajJB?oc=5",
-   "time": "2026-12-19T20:42:23+00:00",
+   "time": "2026-12-19T20:52:05+00:00",
    "score": 5,
    "tags": [
     "ایران/خاورمیانه",
@@ -1255,7 +1236,8 @@
     "+",
     "?"
    ],
-   "id": "f502343171"
+   "id": "f502343171",
+   "title_fa": "انفجار دومین نفتکش غیر منطبق در شرق تنگه هرمز"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1408,6 +1390,22 @@
     "?"
    ],
    "id": "b331b35808"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "The War Behind The War: US Senate Tries to Kill Nvidia; Ignores UK and Taiwan involvement in getting chips to China - Todayville",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLWVVaWY3NTlSQmNIQ0xWZERMWFhZMndPTl9WSGFFekxuQmtwQndXQkJTVEpFV3IxM2RqcU9uaERBU2RGanRaNHhvUGtiSUpmR0hwUzU2RDROLU12dlFJemRJWlF1YUIwbGVJdHlUUmJJVHZkczJLTkt5TlpPckNFQlM1RE5qYVBoNWtMWUhjQ1RueWl5bGJLWlpsUndRZFAydE1LeTI5ZDhMSTM4TXVlY0JfaDVHZGZsdmphMnVBdTgxTXl0Zmh4YTJUSGdVRUxaeEQ2RjREV2k?oc=5",
+   "time": "2026-12-19T23:29:34+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "6adb6b9730"
   }
  ],
  "calendar": [
@@ -1686,9 +1684,9 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (62)",
+  "GoogleNews·Fed": "ok (61)",
   "GoogleNews·banks": "ok (44)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
