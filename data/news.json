@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:50:21.593225+00:00",
+ "updated": "2026-12-20T20:59:37.798911+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -66,27 +66,6 @@
    ],
    "id": "c5763d6938",
    "title_fa": "گزارش Deep Dive: The Run on ABC - چگونه یک وام دهنده 42 ساله نایروبی به اولین ورشکستگی بانک کنیا از سال 2016 تبدیل شد، سپرده گذاران چه چیزی می توانند انتظار داشته باشند و کدام بانک ها مهلت سرمایه بعدی را آزمایش می کند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump accuses Iran of secret nuclear enrichment, says sanctions to be cranked up 'substantially' - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0ZHeEpFZWl6OHIxdnZvaXgtcTBLQ2lNOFdjeTZvWnZURWZOS1h4QnR3c0JkNmZfbXVCYWpQQlhJOVRTb1pPLUJSTC0zNDFfMUUzc1FsNVlTemI1a3QtRGlrN05kNWtvYjFDTE16VzhfR2E5UVJNRkZCV2VwSENfU0tEcElnajJUSXpDTjlnLWljdFFEN1NDWElobkRjY3hSYzc0N3FqaEhPZEY4V2FPbVFmbjNTdVBwbHVDUVdHUG5mWDNoeERoV3piZmg?oc=5",
-   "time": "2026-12-19T21:46:18+00:00",
-   "score": 7,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "تحریم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "90769bed40",
-   "title_fa": "ترامپ ایران را به غنی‌سازی مخفی هسته‌ای متهم می‌کند و می‌گوید تحریم‌ها به طور قابل توجهی افزایش خواهند یافت."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -174,6 +153,25 @@
    ],
    "id": "8bb80a4870",
    "title_fa": "شفق نیوز..سپاه: دو نفتکش با مین های نیروی دریایی در حوالی هرمز برخورد کردند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says two oil tankers hit mines in Strait of Hormuz — Anadolu Agency - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFdHck4zdVBsQXNEbUxJRjBLaEY1Wm84SW1QZkpXS185OVhoOHZXa01FUGVyNGxSMjNpTU9lbGRkcXFPNVh2dnl3M3FtTmlTbWw3TUYzYmp2NEZCaXROQnhuMkZTRko1NnZwU01WSC1JcjZSbXp0dzg3bkl6dV9LSDJUSDBlVS1IRDc4ZzdYRS0welNmenNsRnRGaER5MzV1X1VkbzNMNkNmS1pQNXJjTUtTLVV5Z0dZRElLMjZMNFM?oc=5",
+   "time": "2026-12-20T17:28:40+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "a4a0501f3d",
+   "title_fa": "ایران می گوید دو نفتکش با مین های تنگه هرمز برخورد کردند - خبرگزاری آناتولی"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -473,23 +471,6 @@
    "title_fa": "سپاه پاسداران ایران می گوید در یک روز چهار نفتکش دیگر در هرمز منفجر شد"
   },
   {
-   "src": "Investing·economy",
-   "title": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
-   "link": "https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
-   "time": "2026-12-19T22:43:16+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "305e260450",
-   "title_fa": "ایران می‌گوید دو نفتکش دیگر به مین‌های هرمز برخورد کرده‌اند؛ حوثی‌ها بندر‌های عربستان در دریای سرخ را تهدید می‌کنند"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Nuclear: Iran will suspend its cooperation with the IAEA if the UN restores sanctions - beninwebtv.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV01tamMxM2xNMjRHbXBLS1IwTS1pT1Iyc3RIbU8zZHdzYllTNGNYNUxFajFuN1NfUDBVekJMai1CX1BkeW5VbkZ6c0tuX25Zd1p3RFhDdU9ZLWlFajhKUzh2YUJJTk50dTF6VzFxTk5QM2U2YkdNaUNpMUtDNnVyZE5qWHNncG9CdGpkQVlORU9pUm9rd094NThuNV9BRF9YZTQ1LXVTSkh0bmVCdUNjcg?oc=5",
@@ -600,6 +581,25 @@
    ],
    "id": "d8c725a391",
    "title_fa": "نفتکش عراقی توسط «پهپاد ناشناس» در آبهای سرزمینی هدف قرار گرفت"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump Proposes Shipping U.S. Crude to China for Refining, Tapping Chinese Refiners' Idle Capacity to Meet American Demand - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMazhEd1pXWFFWeVdJTC1NZnBrX2lLcGI0bEFDZ284RDNtQ0VpOG5pVnU3S2ROcjducThXRDZyY3ZQRF84Q1FQb3ZEWko0REk2RVFOenNMQ0dmbDZaNm5EdTVnXzFqNzNJdVA3eERNRGJhS19VZEE?oc=5",
+   "time": "2026-12-20T18:35:34+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "99edb920f5",
+   "title_fa": "ترامپ پیشنهاد ارسال نفت خام آمریکا به چین را برای پالایش، بهره برداری از ظرفیت بیکار پالایشگاه های چینی برای پاسخگویی به تقاضای آمریکا دارد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1174,9 +1174,9 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Macron calls on Iran to respect nuclear obligations - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmhIOE9IT1NKcmlZTWlCUGROOFhoS1FjZy1CdVRfY25faUNTVzVVNExDRk1NQ1JQcUYtQ1NpWVpJWjVNRDJOZzNwRERLdzQzbkwzOFN5MGRWN2JOaXpBM0pDbmU0OWNiOFJwWVM1RnhVNnpHSEJfMkVDMTBmaHJ1S3V0QWxLc2ZmRjVzYXhrelJ3NkUy?oc=5",
-   "time": "2026-12-20T03:05:25+00:00",
+   "title": "Time is of the essence, UN nuclear chief tells Iran - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM1hWYnpFcWozU2QtMHRHckdHUUlwOEEyNjQ4WXlYSFhCZllxTlBMdTRMMjlYVDRjWkNCZzYwM1pNSEhrTTdkTVlqc3Y4SXhwLVdKSW1ScVA5Mkd2azlzek9VM2xWdzV5N3FoR1pKekRCY3BSeXJ4TGV3T2ZVVWkyVm91LWItWlBKc01oTVZacDk3bVk?oc=5",
+   "time": "2026-12-20T02:58:12+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1186,8 +1186,8 @@
     "+",
     "+"
    ],
-   "id": "41d9bc44e5",
-   "title_fa": "مکرون از ایران خواست به تعهدات هسته ای خود احترام بگذارد"
+   "id": "e24aaa2cde",
+   "title_fa": "رئیس هسته ای سازمان ملل به ایران می گوید زمان مهم است"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1240,26 +1240,26 @@
    "id": "e940ffbb38"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "UN nuclear watchdog continues to monitor Iran - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZmFWaXNJRXl2dF90T0llSzdBUWJDeDRQYTgtbjB2WGk3MFpUdW91Q1VZdkh2YV80U0dsTXR6eWoxOEZlTnVINFR2RDlKZW93R3ZPRE5kWXFTV0g3bmFoT3ZMdHVjWGt0WHYxOUlxMHdjV1J5Nk9ZbmJPVEdsNklzNWdiU29majRQTUp0LWNiTQ?oc=5",
-   "time": "2026-12-19T22:25:21+00:00",
-   "score": 4,
+   "src": "GoogleNews·gold",
+   "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
+   "time": "2026-12-20T20:56:08+00:00",
+   "score": 3,
    "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
+    "طلا",
+    "ریسک بحران"
    ],
    "dirs": [
-    "+",
+    "?",
     "+"
    ],
-   "id": "a0731afda7"
+   "id": "ef3089e33e"
   },
   {
    "src": "GoogleNews·gold",
-   "title": "Gold Price Forecast: XAU Bulls Look to PCE and GDP Data for Relief and Softer Fed Rate Policy - FXLeaders",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcDkzLW9FRUhEQmMtblI2TU8wY21UUjdESnB6YXFyMFZLaGxkcUJ2UGVDQmJaeDNPS05jbkx6NEJuOWprTnpzZzVYMS1odGFDQzluSnIzaXR3amFORERRMF9KMVFaR1h3Y3FRTjFoalFRX3l4aDczeWJpbVpMWC00RkpaZzVReTdkYUVrTHR2WWxBWW1fdmRZSmFkWUN3SlllanJnME1YLXltazNwUzlsNXo0OGhPZnRzVGRHVm1BVlBXWWdFMXdXNmtib2xyNEVZ?oc=5",
-   "time": "2026-12-20T19:56:13+00:00",
+   "title": "Gold Price Forecast: XAU Bulls Look to PCE and GDP for Relief and Softer Fed Rate Policy - FXLeaders",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQzRIRGVDbVlOY09YV2RqNTNNRmxlaEpyb096U19NNVJsMkN4SHNJam5TQ0dKMkNlZGlERGNnQ1MzRVZqcmE3TzJJSWNrNm5TVEo3bXFkUUl4eEliczJWTmk5TGQtQWNISV83RG9JZ2IyMzdEYlRyY1VCQ1pJMV9HcnZ5ZjREOG9KejBEb1NOVnJtbWVfYlAtbEhPdC1qNi0zR0o5R25Rd0wyb3hfM0N3UVUxN00zeU1fU0s1SWxMRlVfNTRER25iWExn?oc=5",
+   "time": "2026-12-20T20:51:46+00:00",
    "score": 3,
    "tags": [
     "دادهٔ اقتصادی آمریکا",
@@ -1269,7 +1269,23 @@
     "?",
     "?"
    ],
-   "id": "5a21ff8c52"
+   "id": "07eff3e699"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Why the reported death of an Iranian scientist could deal a major blow to Tehran's missile program - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCQmQ5cG8zY2pGT0JaLThDMXhUWWROVkV0YlJNYldCMVpoUlVYblFpazhRbUhwV0ZJN2s2VkVmTnQ1TmhsRHhTeGhrcGFld0lxSEdMZVV4RjgxUWk4TnNUdnhLMFhRUnhyaWRuTjVn?oc=5",
+   "time": "2026-12-20T20:26:52+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "46bb276102"
   },
   {
    "src": "GoogleNews·oil",
@@ -1302,22 +1318,6 @@
     "?"
    ],
    "id": "1d0b797897"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-   "time": "2026-12-20T18:23:31+00:00",
-   "score": 3,
-   "tags": [
-    "طلا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "ef3089e33e"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1374,20 +1374,20 @@
    "id": "60e959c1ee"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises - Kathleen Hays Presents: Central Bank Central",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BWFV1aW1xeUJ6NkRaWGlqVjdnT2FlZEwzMzdrMjZoQUZPUE45dzdSM3gyNW1qNDN3YThJN2lWbk1tcGJvMnhVYTFGenF2VVVvRDJLODA3UzdGRWRWNEtNZlJRWDlNanlBU0tjWE9lTmxGYmF2c3VodFJDVQ?oc=5",
-   "time": "2026-12-20T17:10:05+00:00",
+   "src": "GoogleNews·geopolitics",
+   "title": "China Unveils Another Fifth Generation Stealth Fighter in Flight Testing: Single Engine Jet Seen Over Guizhou - Military Watch Magazine",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcTNnOVNsbHFaM0I2aUJHeFlNeEhJZlpRRWhjS2Fmc3NKSWg5a3RSekd4ZW9YNDBCbXZrMUJ2ckhFRTh5a1JibXJkTUpnSVBPb2U3dmVNZmptQVJtdDc2RjE5aEVCM2hzQWNqZERteS1idV9wY1JGR0U0a3FjN2VMUg?oc=5",
+   "time": "2026-12-20T17:15:11+00:00",
    "score": 3,
    "tags": [
-    "نفت",
-    "بانک‌های مرکزی دیگر"
+    "ژئوپلیتیک",
+    "چین/شرق آسیا"
    ],
    "dirs": [
-    "?",
+    "+",
     "?"
    ],
-   "id": "74b52df439"
+   "id": "583f6c4295"
   }
  ],
  "calendar": [
@@ -1450,16 +1450,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (51)",
-  "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (49)",
+  "GoogleNews·Fed": "ok (50)",
+  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (87)",
-  "GoogleNews·trade": "ok (52)",
+  "GoogleNews·Iran nuclear": "ok (84)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
