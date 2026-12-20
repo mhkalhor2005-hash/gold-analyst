@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:19:41.325171+00:00",
+ "updated": "2026-12-20T06:29:33.821947+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -42,21 +42,6 @@
    ],
    "id": "0c2f5ac2d1",
    "title_fa": "پل به مک‌اننی در فاکس‌نیوز می‌گوید که تورم ناشی از کسری بودجه، جنگ ایران و جنگ تعرفه‌ای همه چیز را گران‌تر می‌کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Paraguayan president impeached minutes after resigning following bank collapse - KRCG",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3h0aHZ5d2lnekQ2X003cGJ1R2VGWlNZU3dSOEFBaWdBY3dReFVhYWoyWUVLR2kzaHhqM0xJUzBKZE01UzJrS0QyaDZVNElLaEN1UWxMYngxeVdzWldPbHM0SUtLZV8tcU1ZbVRPS1RZbEIxMWxTamNMWTM1OFlJaTQ3RGc0d3BmVXpyQ01WMnV2Q3puMkpvX0pQZkx3eDRDYWk1Z1RtVzVyY0g3WmEzTUVzRWhXRU9PYXVIS3VKNkRual9ia1h6MmpISQ?oc=5",
-   "time": "2026-12-19T17:31:14+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "5b0f7d9fad",
-   "title_fa": "رئیس‌جمهور پاراگوئه چند دقیقه پس از استعفا به دنبال ورشکستگی بانک، مورد استیضاح قرار گرفت"
   },
   {
    "src": "GoogleNews·banks",
@@ -125,7 +110,7 @@
    "title_fa": "سپاه پاسداران ایران می گوید در یک روز چهار نفتکش دیگر در هرمز منفجر شد"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown - Chosunbiz",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5",
    "time": "2026-12-19T23:10:00+00:00",
@@ -191,6 +176,25 @@
    ],
    "id": "fda00ea3b4",
    "title_fa": "ایران به دلیل طوفان‌ها، تنگه هرمز را به طور موقت می‌بندد | اخبار خاورمیانه"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran's Revolutionary Guard Claims 4 Oil Tankers Exploded in Strait of Hormuz Within a Day - news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WbE9LVnd2a1BTM3gxeW5QTVJxVzBUTi1BLVloMkh6UlhJR2hJcm13NWtaSTZxWnVZam94OXJOdmdSMDg2WTNZME1hV0pGM0xFdVg3eDFuX3dUbGRvSVFhcTVWUndDY1d4VGF1dUp3?oc=5",
+   "time": "2026-12-19T19:14:24+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "115550d589",
+   "title_fa": "سپاه پاسداران ایران مدعی شد 4 نفتکش ظرف یک روز در تنگه هرمز منفجر شده اند."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -527,25 +531,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran’s Navy Says: how 11 outlets framed it - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXZPTXdXeHlYQ0p3YTdPNTh6ZmZtZlhDTVp0dF9DbGJuRVFRNk5fNmE5bXRicTJtVGRXdEhLQmJxc1NWSVEwMmltQl9uaTF5TjNrQkswS1RxYWU5M284TV9ZR0Y4X3RxY1oxNEcxTU54Ukg5RGRBYUtYWV92amxwMVhQM1RTaGJHWFF4cXFOM2ZYZUt6NGdhNGppaHlNVS1kMGlxNzVxZEhWVGdZZGsyMW9HeFFzOEFQSnBUcmVicFZEby12NGdYNzAtNUxvMnJZZ2NaR3VLVXdxZGNQS1pSNy02dTNVZUU5?oc=5",
-   "time": "2026-12-19T06:21:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "980ccd58e0",
-   "title_fa": "آتش گرفتن نفتکش پس از اصابت به مین در شرق تنگه هرمز، نیروی دریایی ایران می گوید: چگونه 11 رسانه آن را قاب کردند."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "UK-sanctioned Russian tanker makes 'mockery' of efforts to cut Putin's war funds - The National Scot",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVnB6MmhEOV9OQzl3ZjBud1hQQTN2WUMyNTlaLUVjYzE2X3BROThGWUI1SEJBLWpvbm9jRDR2T2xtSFBrT3diLXFyMmR0UDRpYlBVSUJBQ1dRT192a0dhT0xva09vSnpQWjA2Q3BYYUc2Q1RIYnVRcFI0cENHOGlZc1Q4NmIwMVR5MzIwUHB2Ql9BdzNwa0Nqc1Nn?oc=5",
    "time": "2026-12-20T05:05:34+00:00",
@@ -807,23 +792,6 @@
    "title_fa": "نیروی دریایی سپاه پاسداران انقلاب اسلامی می‌گوید چهار نفتکش در نزدیکی تنگه هرمز دچار آتش‌سوزی شدند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran bans vessel traffic in Strait of Hormuz due to severe weather – state media - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ONzBHZ1J3Y2ZVYkw4b3pNQS1BMjZncm5WcnNRUDY5WDZoTk9vWC1xSnZUenJxLUw1MFluTGsxdGdBZ2FVYlBXRGxDT0YydjJWakE?oc=5",
-   "time": "2026-12-20T01:24:59+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "dde80b1c90",
-   "title_fa": "رسانه های دولتی ایران تردد کشتی ها در تنگه هرمز را به دلیل شرایط جوی نامساعد ممنوع اعلام کرد"
-  },
-  {
    "src": "GoogleNews·US data",
    "title": "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high - AFP.com",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15WlRBSVBXTmFjUXY2YXllN0VYdzU3aWQxWUdaN0FnX0JrSmc4NFhPdWc5RnR3TE9GMU5UOGhVX1hnN092RjNYYUpSWQ?oc=5",
@@ -875,6 +843,23 @@
    "title_fa": "آمریکا تحریم‌ها علیه 6 شرکت و 9 نفتکش متهم به قاچاق نفت خام ایران را لغو کرد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Florida gas prices drop 46 cents in 11 days as AAA cites easing oil costs - WPEC",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQUXFIcEcxYzVYUHBTSmR6eU03REFxR3NLdjlITjJYMGc4c2tzWlV2Yzh0SGFVdlp4UWJtTWFpdk5EekE0VUVoVWZwb1Y3WnhwVno1VnpqUUJrR2t1bXFfSE10MUV1VHQ3aDlPVVZYdnR2alZVN21ZM2l3NXhfVTh2b2N4c0ZvMVRkYTdwcG5QWl9abThSSjhKdk9JNHk3aXUwZHhxWHhnRFVaVDFhMU5Pcy1TdVhFVENBLWhGQmFWQzFWUmxRYkpOY1N3UXRPY3c5U0xiT1dxTkloRjNNSmREMmF6NExnandwWk9CMzBnWGFUOW1CSUdtcmZnQ1hfRjJYN1dPZ3RGbEhBT1A4WElYMTIxS1hpeGtLQXpOZFlmaHdWVWtsM0R5c0ZPYm1qQXpuRXc0XzNyUWEtY3BKekU0?oc=5",
+   "time": "2026-12-19T19:34:22+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "bf67d6b671",
+   "title_fa": "قیمت بنزین در فلوریدا طی 11 روز 46 سنت کاهش یافت و AAA دلیل آن را کاهش هزینه‌های نفت عنوان کرد"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Psychological warfare against Iranian people - Tehran Times",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFVsSUNEejNtYlY0eVkzcnZSY3Q3bGFMbHZvQTdVd09iUFNkZTk3T1pmSlUwU1ZqWWo4MnVYR2V3NXkzWjhaNHkwaGhPVlpsRTNkTmVxMEhic0VMVEsyekZkSGJ1Y2pSeFIxWWF1VlRINUhzWWdDWGlpYVBrR1VZWlBBeGUtdy01c0xBdg?oc=5",
@@ -907,6 +892,23 @@
    ],
    "id": "e9e8473d40",
    "title_fa": "ایران به کشتی ها در مورد مسیرهای غیرمجاز پس از آتش سوزی نفتکش ها هشدار می دهد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Turkey's Halkbank executive arrested on charges of violating Iran sanctions released - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjhjLVRtYVJDMGZRSjlQR3F6ZTFubWJWbEtvMElxbUo4YWl5WUtobGdHRG9CUTVuV2pOR3dhaVZCaGxULVZaSUNqNHBfbUtSMDRnSFhMc3BreU9oZmU4N1JZdFJsdUEzTzZCVi1rT3dYWVVvVWJHdjF3d2tYZ1I1UDg1dmNocFVDLXVySlFyeWgwSkh4TWFlcXVzZ1ZPSUo0TDM0QXlDcTVMa2Z3UmU1SmtUUDU5Nzl5aHotOUhBdw?oc=5",
+   "time": "2026-12-19T17:38:14+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "47a7ca088b",
+   "title_fa": "مدیر اجرایی هالک بانک ترکیه به اتهام نقض تحریم های ایران بازداشت شد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1106,23 +1108,6 @@
    "title_fa": "آمریکا لغو تحریم‌های ایران را تمدید کرد و نهادها را در لیست سیاه قرار داد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil slips but Middle East tanker attacks reboot risk premium - ET EnergyWorld",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRElFSVVDNHVKalVBYlYwTXkyWWJiQTh1cnNMeHQybWxVVFhvNzhMUE5va1o4dnZjQUZlbEFqRHg2Y2JaUkdWVVhnTVF5VW1aZ1B6blI5MVgtbUNQdWw3eFFYQ0tINnJjY0dMY3h6VUJCSXNYa05OS1hrN0ViODFEbXFkS3g0QlN6Q2tWdWo0UGMySExUaFlCWXRiR1VZYkRuV0ZpT1FVelRiYVJoRTRFd0Eyd3hiV21SeFVpa25Eb0RVb0FsMkpnNEFBa9IB0AFBVV95cUxNOWZwOHNvUFBYdE5QcFAzSFk4MGRIRUJMQjdYX0lLYUt5akQybUNvWmJmQzhSX2JDcTk3TlNaUU1kVkd6SVpHSllhZjR6b2tabnYtRVgzanc4WHctU1FWSkZEOGFjcG5aQ3o3T0lDY0dHQ3dtMkd6QjJwLThGVlRqbFBtV3JaUjBlSFFtNEF1X1ZfZkJ6MEdtRW5fNTZqX3pSdUZmcnJXRWl1aUtCTkVqNWJWR2hXQmtQYjRIOVp5VjZoZUpMY2M4TmhsU0xuTUZD?oc=5",
-   "time": "2026-12-19T08:40:18+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "e70967d41f",
-   "title_fa": "نفت می لغزد اما نفتکش خاورمیانه حمله می کند حق بیمه خطر راه اندازی مجدد"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Should We Fear Nuclear-Armed Iran? - Rudaw",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVJFQTlhUzl0b3BBTzBHMkMwSmJ6NS1XQ1duUmxiUGlrcFFwWVVJamIyY2dQem5RSzJvQkFLX1V0cXZGUjhlME82SFE4cHRnQ0lLd3JOdzFmM0lpT2VTUlNEUDNSXzg4MTV2ZWFTUzV6dlVtZHYzMjktb0VEdTNESFZEWTFESmppZTZXQl9Lbw?oc=5",
@@ -1227,6 +1212,21 @@
    "title_fa": "آمریکا بازپرداخت تعرفه‌های ترامپ را برای واردکنندگان کوچک افزایش می‌دهد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YbFphS1E1UC1mVmFHb2ZCTzVGVExuTW5NWkpZUjdEYzJzNmR6endRbmZnRGNpeWlLUTFsbk5rNDVEY09ta1NPX2haWkc4aTY1X05teVp6dkhYM2VFQ0FWS2pQU0VJQTI3ZTFUcGUxUEFKUQ?oc=5",
+   "time": "2026-12-20T01:27:42+00:00",
+   "score": 3,
+   "tags": [
+    "طلا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "e66ca20616",
+   "title_fa": "فدرال رزرو آمریکا نرخ های بهره را افزایش می دهد: معنای آن برای قیمت طلا و بازارهای جهانی"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "EU Naval Mission Finds Sanctioned Russia-Linked Tanker Sailing Without a Flag - The Defense Post",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZDY1bnlMdWRxcTJLQktScjdxeEpMem8wZUU5OGpkRDIxaXlBNHVZZTlIS2VOMW0zR0FiYzF2eXJjWHZzN0JPNV9mLUJ1eVpPS04xTmthWUtROWpVRDF1WEJrUC01Zl85TFVSNGhuSUoydlozQ1otcjgzOHBjOGRtazJVLUNtcU9HWVpqV013YmlWamJjZ2RtV2lva2lNYTlnc21yWk5uYVRVQUxra09RTUwzRzNFcFE?oc=5",
@@ -1242,22 +1242,6 @@
    ],
    "id": "50beea627e",
    "title_fa": "مأموریت دریایی اتحادیه اروپا یک نفتکش تحریم‌شده مرتبط با روسیه را که بدون پرچم در حال حرکت بود، شناسایی کرد"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ckZybjM1UjEzWUljd2lUaEtNU3BJS3BNaUZtWkhEc0FLQzFYR2hfUF80MU1UY3NkOEdhNVNxSWlsRUtYZVBJbHdNV0VkRlBfUnA4Ym5icnVwZXYyTFhETk5pZ3VxTVlhYWRMTElZbkk?oc=5",
-   "time": "2026-12-20T00:52:28+00:00",
-   "score": 3,
-   "tags": [
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "1be52a9f1d"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1396,6 +1380,26 @@
     "?"
    ],
    "id": "59e611dc51"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Posts Biggest Weekly Gain in Two Months as Iran and Houthis Widen Attacks, but U.S. Pump Prices Keep Falling - Energy News Beat",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRk9raXFJZmk1R2RaZDJEYVotdldrWGIzSV82Ni1pN2hpN0pMTk9MTEdCaFJ5ck5ZVTg1QUl4VUxDeVpYMXB4V05FbjRBdjdzVldvcUpzMWNZMWpxeGhfckxPdEJFSlZzdEVJMlhpMmtkc0xtamlEUGhZN1FFanRzdFQ3T1J5UjVLaVZSbUNYeFpfQU1KZm1uRHd4c3JXZDkwNUtoUWItaDY1QUJJX0F1akRKaVRFWlhPc01RUGJzRkJWZTVKQng4V0pUZk5Rb1BfSC11NEZLMTJBbHJR?oc=5",
+   "time": "2026-12-19T17:47:05+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "اقتصاد داخلی ایران"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "d3d55de18d"
   }
  ],
  "calendar": [
@@ -1458,14 +1462,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (55)",
+  "GoogleNews·Fed": "ok (57)",
   "GoogleNews·banks": "ok (42)",
-  "GoogleNews·geopolitics": "ok (46)",
+  "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (83)",
-  "GoogleNews·trade": "ok (42)",
+  "GoogleNews·Iran nuclear": "ok (90)",
+  "GoogleNews·trade": "ok (41)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (1)",
