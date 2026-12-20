@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:39:58.141149+00:00",
+ "updated": "2026-12-20T02:49:22.656947+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -1276,22 +1276,6 @@
    "id": "6123bd19de"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Eisenkot Tells Modi Israel Will Not Allow Iran to Obtain Nuclear Weapons - www.nampa.org",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GTS0zVHhQU0JNTFFVYkdkOUY1MlZYQWpRVkFnMjBVRjFmUS1sZ2RnVkJEQThQOHg2OGg4VVJ0X2gtYkVnUDhod1NRVQ?oc=5",
-   "time": "2026-12-19T02:41:05+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b750010d59"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "US to expand Trump tariff refunds for small importers - The Korea Herald",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54SkQyVWNjMGliYU5YeVBid2RyYzZKX1NmVXlHUFZzVzBSNVJKTXlkSEVNNVR0eGp5VktkZDJYRXc0em5oQjEyc3I3Q1ZySXZWSTlBWjhwUQ?oc=5",
@@ -1402,6 +1386,16 @@
     "?"
    ],
    "id": "f9ab220e51"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLVF1NVBCVXFnZlI4cWRxVXk5Sm1nMVpiczhKUnhlOGIxUUFvVTZyclBsT29kVUFJcDhYTGJPWmJ0ME80NTJCX1dkbzhpRDM5aXhBWjB1TEhobmJSeEJMbXMzdHd4SWlHaWpIWHZsUC1CUC1WOGJKT2pIcEt1Vk42ZGxjVy1ZcFlpdVZoZkFpVVAtZXdJZlViaWo2d1A5aVNwNVdabFBaR3BQS2pkU3RpcVVyQngyNDJYS182VHBsMEhNWTlFczAwNXRRTFY3RVhoeG1lTnRCM0tPVms?oc=5",
+   "time": "2026-12-19T19:15:02+00:00",
+   "score": 3,
+   "tags": [],
+   "dirs": [],
+   "id": "2132e007e2"
   }
  ],
  "calendar": [
@@ -1686,8 +1680,8 @@
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (90)",
-  "GoogleNews·trade": "ok (42)",
+  "GoogleNews·Iran nuclear": "ok (89)",
+  "GoogleNews·trade": "ok (41)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (1)",
