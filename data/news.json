@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:44:38.878945+00:00",
+ "updated": "2026-12-21T10:54:01.619586+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -165,6 +165,25 @@
    ],
    "id": "813e788156",
    "title_fa": "محتویات صندوق امانات تحت پوشش بیمه سپرده FDIC نیست، بنابراین پول نقدی که در داخل آن ذخیره می شود، در صورت سرقت یا آسیب دیدن، بیمه FDIC ندارد."
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Two More Ships Attacked in Strait of Hormuz, Raising Fresh Concerns over Global Oil Supplies - Hindusthan Samachar English",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjhZaDVmdWxqbTJiTnhZT1ZUbXRIWFZGdVFtZEY3Q1ktdWhUcTFackxVTU9YaTViOGNqbHFmZDZQaXhWeGc0YWk5TWluUnpEMTFKaU1KQnRNelBPWUpxTHM5Y2ZZLVpobE9IZnZ5b014SU9PLVUwX20yVGRpMVdteGdtNjVPT1JoS0REZTVRbzg?oc=5",
+   "time": "2026-12-21T10:37:21+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "7f30b78c83",
+   "title_fa": "دو کشتی دیگر در تنگه هرمز مورد حمله قرار گرفتند که نگرانی‌های تازه‌ای را نسبت به عرضه جهانی نفت به وجود آورده است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -383,7 +402,7 @@
    "title_fa": "ایران ورود کشتی های جنگی و تجهیزات نظامی را از تنگه هرمز ممنوع می کند"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil holds gains as Iran and Houthi attacks on tankers fuel supply fears - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0ZIYnQzbDdGanp3Q3hiNEVob2pETlhaM0V3ZjE0WjI2TnVtc2ZfbG1xcV9XcVZyblVHYUd4eGUwcTE2QTZpWG9pUWtmTXl3RkI5WEpEaW5vZTV3UjMwSkZyLTFUZ0ZKSzJWTERaeG1ZblhOUzRVSDRBYzFjWGkxNlAtVXlRek5GTEdONHRNYVo0SmhUemozQTJaXzFWelE?oc=5",
    "time": "2026-12-21T07:01:58+00:00",
@@ -952,23 +971,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQV2VSVU5Fc2lrdllTNkxwa2ZPU3RBVG94ckI0WU1XU0FNWi1WR2ZhUU9CVGR0ekE3eXJjQXVjRXp2VzgyMU5HT19qUkdmcTkyeHFXWFR6SUdkUkdyXzhiUlg2X2dFVEUyVEUzekYzZWdGLS1pVl9OdkoyZnZRVUdEWTZoaUszTEwzN3psc05UY1FFczE2OWxHVlNiRy1jeTNtbFI0ck5vTVluYWFSNERhSUJVTkxVYkhVYXF3Y0ZBak1FOEYxTTdoSS0xX0VlY1FUYWFFcjhBSVBSWjE0aU9FZG5VYUdkM1JjMDJ1aUNXU2J4MnZWY2xlS1R3NGk2OGppMDctTXpuR1N1S21IT0QxbWZyUUVyUHpfZDN2TGVWeFVYbTd6cmRsaW01Z2NkTl93Wmc?oc=5",
-   "time": "2026-12-20T10:45:03+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "efe4275442",
-   "title_fa": "رئیس جمهور ترامپ کوین وارش را برای کاهش نرخ بهره انتخاب کرد. در عوض، فدرال رزرو آنها را دو بار افزایش داده است - و شاهد 2 افزایش دیگر در راه است."
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy - Crowdfund Insider",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVF4WG5NNXQwLTBNMWNVVkZBNC1waFRMMXZzTUVMWnA3elZCUnEzd25URFhqSk03UERjTnloUXhkZ0E3QmVJZ0lGUkNKMzdzOEpyZm85VWM1LXNIemFIUzVqMkVNU3FZcHdpcU1xcnQtM1hqdkV5MUQzN3FsM1NRaVhXTFViTDlrb0NTc0xQYm5tLVJLUm1KeDNaSUl4dzZGMGI0dWFIbE5YOWttT2M3WklpSzN1NXIwdEM4NjBtM1ZZTXpJbzEwZFM4b0xBTElQOExLLUhidV9ITXlpSUFJ?oc=5",
    "time": "2026-12-21T09:49:01+00:00",
@@ -985,6 +987,25 @@
    ],
    "id": "df97171dbe",
    "title_fa": "در حالی که ترامپ از سیاست پولی هاوکی انتقاد می کند، فدرال رزرو سیگنال افزایش بیشتر نرخ بهره در سال 2027 را می دهد."
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "Gold slides below $3,650 as Fed hike bets and Iran risks support USD ahead of US PCE data - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkV0c2xGMFR5YlFiWGdSN0R6WWcyNzI0cnVnaFVNeEhNZEZOUklrRlFaRm1MbGdNYU1QT0pqWlFLTjVhNEVZQlFhd1FaN1FhYVd6XzlRdTl6Q1ZnSDVPNDBBS3dfUFp6bWpaQTlOdmlHSzFBMmVIVVdNalRlanFUQmVrZnpNZGRydnZhamZWdXAwWHJBX0JOSEoyOTlFSUZIc2FIeVVQUEtKMV9TRkpvMVQ0b2Z6d283dV94N3ZvWFhGQlkzWmJN?oc=5",
+   "time": "2026-12-21T09:11:43+00:00",
+   "score": 5,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ایران/خاورمیانه",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "4f9dfd1fe1",
+   "title_fa": "قیمت طلا به زیر 3650 دلار سقوط کرد زیرا فدرال رزرو شرط بندی می کند و خطر ایران برای حمایت از دلار پیش از داده های PCE ایالات متحده است."
   },
   {
    "src": "GoogleNews·oil",
@@ -1177,6 +1198,23 @@
    "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjNwRHdvUnVNMkE5ZXBzUlBSb2hCSWRqTWYtMHI0NkZqc1pHYnZ3a0E1MjZHUzlKY01mOHNCWFJUNFYyQmhWd1VYRGJKaU12X0ZCaFJEOHM4WWVWa19KVkE1NkpYODNjUVZGY3Q4SDNFOG1pWFNZdTZfaVdoaTAwS2VhZm1jRjB0NVB6clVreUV1ZmM5RnowcUdiQVZkVm82R2tQY0VIdnBubks1djZJdUxFaTVFZ9IBuwFBVV95cUxPOElKaHVkS0gwNnB1VHJ6cDZCd3p0VWxjWE1ZdTBvMkZmMFBnYkxnWVZadzhjdEZJMldkNkZvM3dwNU1oR3RQdmNqdUlUMnRtTmxOSG5WUXp6dG44UFprSDdTVmQ5eEZrMVRNNGFnMjVRQWZWYXZxU2FNMW9CdEhfdlZqc0V1N1ByUnFvdEkyV09ZVDRmTzNUSm9RNy03a0RmSEhQd3pCbmFLQWJPbk1zbktnRXdBaUhwcnY0?oc=5",
+   "time": "2026-12-21T10:45:00+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "3b728ea034",
+   "title_fa": "گلدمن ساکس ریسک صعودی را برای نفت پس از سقوط قیمت 30 دلار می بیند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "UNCTAD: Five economic risks to watch in 2027 amid Strait of Hormuz disruptions - safety4sea",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcE1hbkpGYkxNaEFseVpseVVTR1dPdUU0QmYyZ2RkZmsyUmdVOHZHT0d4VjB2QWVMOWxIOVBSVFJZdnpRLTZlbmxDNWZuS1dTUUdCLW5Wc1EyNUtfY3NXXzI5WEc4UXEyaEQ4bGhRcU1GaTdSZ3ZDQTdIMGZVaF9ISVY0emVxMEJibG1QeGV6d0cxcVFfdXNLZkhjSnVWS2FNNXdr?oc=5",
@@ -1205,8 +1243,7 @@
     "+",
     "?"
    ],
-   "id": "d74744adb8",
-   "title_fa": "قیمت نفت با افزایش مجدد حملات خاورمیانه نگرانی های عرضه را دوباره افزایش می دهد"
+   "id": "d74744adb8"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1222,8 +1259,7 @@
     "+",
     "+"
    ],
-   "id": "a32b9866ad",
-   "title_fa": "«کارشناس هسته‌ای» ایرانی در «ترور بمب‌گذاری‌شده با خودرو» در حوالی تهران کشته شد"
+   "id": "a32b9866ad"
   },
   {
    "src": "GoogleNews·central banks",
@@ -1352,38 +1388,6 @@
     "+"
    ],
    "id": "4826717f40"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran army says another oil tanker caught fire after striking naval mine - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkNiaVlCRS1DbWJsbGtOb3BFcm5mTmxXXzNKbTBBVHVocHFITEVjaXFqWjZoWlJhcV9JMWw2WndUQzQzNHRhV0ptMDN2MzNfYnJFQVpGS2k2X2hkYmM4Sm14UmdyQWRGTzJUQlJyQkNrNkpKc2I5SjI5bVZkdkJMR1p6dy05RVE3LXZiT01UNFRLaGprUnJYTDNYemtSZFNVNkF2dEg4R0tfMnN4NW1z?oc=5",
-   "time": "2026-12-21T08:42:59+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "2afbf7dfe6"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Tanker Attacks Lift Oil $8 Above Budgets, Supporting Producer Cash Flow - Crux Investor",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVTE2S0lETWlGSmMwOEtlUlFuMmhPMVowSTZCeVNPMHNUMzVrczF2WjVYSTM4NDhSYjAxOVotMWZyNUctaDZ3d0dONmY1SGxiTTVmeUdJZ0FONi1qcmdpTjRLMzJQQmRiVkJGclNOUmlkMnJfdDctWDQyQ2UtQUxUZDdjYTY5bHJFWWJiSWsyc19aSi04Q0RMYmp4YlNRMlBIV29EYkE5NA?oc=5",
-   "time": "2026-12-21T08:20:03+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "7dbd159ea8"
   }
  ],
  "calendar": [
@@ -1446,16 +1450,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (68)",
+  "GoogleNews·Fed": "ok (66)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (52)",
+  "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (86)",
+  "GoogleNews·Iran nuclear": "ok (81)",
   "GoogleNews·trade": "ok (60)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (40)",
+  "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
