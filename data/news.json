@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:02:45.488447+00:00",
+ "updated": "2026-12-21T20:12:05.281470+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -1310,6 +1310,22 @@
    "id": "14a67ae280"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Caught Between Resilient Middle East Flows, Escalating Shipping Threats -- Update - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOFp3OVU2bGpNUERVWXpCMFUzM1M0aU1ZZU0yWkhuaUdYVlRxS2VlSHlFQWFycWJTaldEY2VkeDdRWWhJZmxITVhBNGE0ckpSb2NYTlRKV004SjFjWGNsQ25GcExRNG5mMEo5Snd4b1ZwM3pnNE5vNEdUSzEzMnFiUWNoZHZNUU9xVDdRLXRmQ2xicUZIcFU5eVFraUhQYk4wVU5sTWIyNjlGLUktb3J0dHNva3FocnNG?oc=5",
+   "time": "2026-12-21T17:46:01+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "d9a95be145"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Eisenkot-Trump meeting will focus on Iran's nuclear program, options for action, but regime can't be toppled from the air -- PM's office - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdDZOamdlY1B3MEl6MVFoY1ZacGIwYWV6MGhNVk50MGFiNkx0eW03NTQ0d1RXUnNKXzB4RW15azVnSVF1Zm1VM0pXd1JFT0g1Qnk0QU1kNlA5YmU4SjZHZ2tmOEhPWmFEQjMtZ1B3NzYyUno4Q2k4eFp1ZXYtNkdWcmFsUWhHdlpOaXk1b2xBTGxoOXpod3ZyWFc4amo3T2Z5MWlOY0p5bHhSMHVDcTJWenJXSVU4bHJHdG1MTUZMM2djU2lwVWhTTFhoRTgxdWYzUHJMSjJ4SWpBeF9VU2ZQWVF4V3pqbXJyRHhzT3RIdGMxX0ZxMjI2MzNvQ2FSLUw2ejRzSw?oc=5",
@@ -1392,22 +1408,6 @@
     "?"
    ],
    "id": "dfcb819f98"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iranian 'nuclear expert' is killed in car 'bomb assassination' near Tehran - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aTXN5UktZcVQyNXJLakJma0FnYWxRTVBPUXhRMTFGd1VYQ0p2dGxZcWFkUzd3ejUxblJFcDVCdjBZcHUwN00tWHRSbXRNbzJ3Nmxlb3lBbDB0Y0g4S1lIa3NJdkpYeGo5UktWNV8ycldFSFdRX1BwdG9vSXNURUk?oc=5",
-   "time": "2026-12-21T16:40:54+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "a32b9866ad"
   }
  ],
  "calendar": [
@@ -1471,13 +1471,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (91)",
-  "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (50)",
+  "GoogleNews·banks": "ok (48)",
+  "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (53)",
+  "GoogleNews·trade": "ok (55)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (1)",
