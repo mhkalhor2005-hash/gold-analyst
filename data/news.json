@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-21T06:01:35.951801+00:00",
+ "updated": "2026-12-21T06:10:55.270979+00:00",
  "items": [
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US no closer to ending Iran war despite Hormuz oil recovery, Rubio says - The Express Tribune",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV1UwNWZfSERxX2J3elBEYnFZWkxZN3VsMlg1NjZ4WjE1aFNoVklGWi0wZ3pPMzB3R3FLS0dIQ0xIRUo1ZHhtZjhDS19rX01rOUgxYkY4bnVuSmdtRDBYQ0FQcm52RzFsUHdsUHNUWkh6RDZaWXJrZWpxaWZnRzdnMlY2OGJQd29jeklLbWU2RU9jV3hwTVh1VUhXaWo3T28wdWJVQzFhMEtVOFU4bFNicE05ckZqMmc?oc=5",
-   "time": "2026-12-21T02:03:45+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "944af6d36a",
-   "title_fa": "روبیو می‌گوید که آمریکا با وجود بازیابی نفت هرمز به پایان جنگ با ایران نزدیک نیست"
-  },
   {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Set for Weekly Gain as Iran Expands Attacks Beyond Strait of Hormuz - International Business Times",
@@ -63,6 +42,27 @@
    ],
    "id": "80a00fcfd9",
    "title_fa": "افزایش قیمت نفت به دلیل افزایش نگرانی‌ها از بروز اختلال در عرضه خاورمیانه در پی حملات ایران و حوثی‌ها"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Deborah Ross Vows to Make Ending Trump’s Iran War and Reversing His “Reckless Tariffs” Her Top 2027 Priorities — Renews Push to Rein In Military Operations and Challenge Trade Policies She Says Are Driving Up Costs - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNQjBPX0U2TVl1OWpKUWw1Wm5faFl4eF9ld2hld3pMUjUwSThMOXYtY25PbnZEY3IzamZxQTdvbVA3akxKeDdILUtCdGhENU11bjc3c1ZFakc0bV9feWFsSVk0UWU5djFxblU1UXpVX1U0aHJUV0g0YmR2ME5NSkdMZFZ5cHFraWZJbjhNS3pmWjBmTzJ2S3hQMEZxcFJkbk5lREowT25PTkxoUHprMzhBRmUtSlN1RnZlTThPY0xaSUlETGVmbTRXd09mdTlJc0J5U2M4ZG1mTlZMYjFpZ0pzVFVvZHI3SXRYbXZqaGxyRUN5cEJ1TFFEOFBCRmZ3VWxmRFpNNy0tSjJoblhOTFhUOWMxcUVYWURmT0Q0dXRZYkk1NUt2TjduandiUHlXeks5R0d5QWF0YkhnTTg1dVhJVUFVZkNwdlZfODktc3NMRkFfdGdnZ0dPZWd3YjJpdmZEcGhVLVBXMnEtOWZWY1JQZVBiTmdTOWJpdGtfS2txS3dMSk4zclc3aA?oc=5",
+   "time": "2026-12-21T03:19:00+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "2bc679c34a",
+   "title_fa": "دبورا راس متعهد شد که به جنگ ترامپ با ایران پایان دهد و «تعرفه‌های بی‌ملاحظه» او را در اولویت‌های سال 2027 بازگرداند - فشار برای مهار عملیات نظامی و سیاست‌های تجاری را به چالش می‌کشد که به گفته او هزینه‌ها را افزایش می‌دهد."
   },
   {
    "src": "GoogleNews·oil",
@@ -120,6 +120,27 @@
    ],
    "id": "9c7613c505",
    "title_fa": "چگونه تلاش ساکو برای نجات Sh839m خود در بانک ABC شکست خورد"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Mary Gay Scanlon Vows Democrats Will “Move Quickly to Bring Down Prices” by Ending Trump’s Iran War and His “Tariff Wars” When Party Takes Congress in January - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNMUhaLUY0QXdmUUpGcWdRdXlobjhLbWVJcEF4MC1IQ0NPQVo1ZFN3WjZhODdnUXRaOGMyU2NGOEZZbXpIRjB2RWNTRFlvUnBHdUJjTE11Ui1JNW5xMENZaVlvSjRxdDlzX0F4dkNXY1BwWXlYMlA1SEtYWVVYalczUmNhVGE3X1g0bjJaUnVWWXk1MEtDRkI3TTF0RnB3a3FzdFJyR0xXZENRNmF1NS1nV2lnc0t6eE5kb3JDRnA5N2tqUzlkcXVmU0lJVmJxNkkycG4xanh1akFLTzNCVkFKaGVDSUJjZklBS0FYeHJfNm50WlgzSlVhX3BRdk05a1RtQWhScGJaYU5yZWN2QlJKLUlyb1lyUFJiMzk0eWdEdTJSakhVWjhBSVp2LWdGTzI3UE1pOVdkZ3dIbmNOMFE?oc=5",
+   "time": "2026-12-20T22:06:46+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "e70a28226f",
+   "title_fa": "مری گی اسکنلون متعهد شد که دموکرات‌ها با پایان دادن به جنگ ترامپ با ایران و «جنگ‌های تعرفه‌ای» او در زمان برگزاری کنگره در ژانویه، «به سرعت برای پایین آوردن قیمت‌ها حرکت خواهند کرد»."
   },
   {
    "src": "GoogleNews·banks",
@@ -461,6 +482,23 @@
    ],
    "id": "e2bb52ef27",
    "title_fa": "کشتی‌ها در تنگه هرمز مورد اصابت قرار گرفتند، ایران در بحبوحه محاصره آمریکا به دنبال مسیرهای جدید صادرات نفت است"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump - WLUK",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQZXM2YkVJYkVMMXo2MVZjREFubjhwaDJtTENUNU1WNkxoUlRYUGlSbGR5dmRPR25EczJoX3pxUVc5X2ZNZG91bzRMQzdrb194M1hTLXgzV1RreGNzX1FCMFlwdHp5eVhuM0hKTFdaTUZObV8tS0xzVEVOOGFBMXhlaHQwZFhKVmlycnJwQWRWLXJtTGJnb2RrdHhQR2xwVW9IbXJpOTJrUFg4Q1pJN1lQUnNTd2pGUVZBNWlKQS1GSHRJQ2dNWlUyUm1ZYlFOXzVFamF0VWNQVWREcVk2M1Nhc3ZmQVlpNjRfdGt3NWNCb2FJMUwxVUpreVRDMHUwd2F4bGVBTHpxT2VIZjBfMWNsN0xkbndkNWxMM0I2MXc1QVF0WUw1ZU54aDJYbzJMV0JjdEhjemQwWjlFZHpoa1BHNXJWcHI1Zw?oc=5",
+   "time": "2026-12-21T02:17:55+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "0d11a4071b",
+   "title_fa": "فدرال رزرو نرخ ها را افزایش می دهد و علی رغم فشار ترامپ برای کاهش نرخ بهره، افزایش بیشتری را پیش بینی می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -841,25 +879,6 @@
    "title_fa": "ایران حملات نفتکش ها را در تنگه هرمز تشدید می کند زیرا 8 کشتی در 24 ساعت هدف قرار گرفتند"
   },
   {
-   "src": "GoogleNews·dollar",
-   "title": "Fed Chair Warsh Reiterates Opposition to Forward Guidance As December Rate Hike Odds Remain as High as 83% - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemk1TFhaY0MwR1Q4bWdDUTAxalo0UGhZUkRzNDBmaG91TFFwNFUxaThGeG90cm95SXBRM3l1NlZrZFVWNjZuX2JCcGhaOHhkZWZqLTNsX0hsT3dLYmNmVGp3UXphVkF6WnJMc3BEMGxRblo3aUVMU25BblhoallvUDB1aXBjNGwxVWlCVjZTalRFXzVieWx6Si1sc3YtR3cwbmNpbXhtLWJjRzNmclpjQ1pjMEpPZldKckp1ZXRPV1NQY2dJM3luZlFRY3Y0X3JvTWJr?oc=5",
-   "time": "2026-12-20T14:18:34+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+"
-   ],
-   "id": "8e40200963",
-   "title_fa": "رئیس فدرال رزرو، وارش، مخالفت خود را با دستورالعمل پیش رو تکرار می کند زیرا احتمال افزایش نرخ بهره در دسامبر تا 83 درصد باقی مانده است."
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran nuclear talks put sanctions relief on the agenda - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkJhMEY1LV9OMlBMNFNIS0xSQUJlRjlMVTVUcW5jSjZHZGhVRm80QlhXa2FOTVpOakU3YjRFMXM0MVlsODQ2aUh5VG5CWjNGY3QzbnZxT0RvWVhvQ01FeGJsWmlZTFJUbkRadDUxX0t3TlFIUEFzSDF6NUVfWE9fRU5LaG1jV0RnWVN3X240bVJHQ09IcWlBVWNwRks5UQ?oc=5",
@@ -877,6 +896,57 @@
    ],
    "id": "5a90b3e75c",
    "title_fa": "مذاکرات هسته ای ایران رفع تحریم ها را در دستور کار قرار داد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Warsh Raises Fed Rates Despite Trump's Calls for Cuts - Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KT0NvM2NYZEtsc25NOERVUTBzaERaNG52bjNWNTFleXNkRkRfdnNBWjNfanhHdmhwa09WU3pPYUFPN2FBNTdoRUNfRHNCX1BOaTVwdFRyTU9tcjhfR2h5enVQMA?oc=5",
+   "time": "2026-12-20T10:36:21+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "06ab0d5e49",
+   "title_fa": "وارش با وجود درخواست های ترامپ برای کاهش نرخ بهره را افزایش داد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOeUJLcTJra3ktVkJqeV9oSVgxb2YxVTZRSkZJUzVVM3RXNDlWNm9TSlhEeHJLR3RSb0hfNFhTRkdUOUJWN0ZMZUdJLTRhZ3hJQ2c3QWQxSnlsellXUFNrbDczZkFSY2dsQkp6cldmdVY0eS01TnUzQjRHRU9USkd4RWwzSktrRmE3QW1JVW1udFR5eUxYaXBaY0VSLXlrOVRjNXN3VlpmWFhta3RJa1luWVJPUEp3a01OYUNxeUFGNlJ4ZmwzNW01ZXVjeklPTzVYSS1VTFRjTThhSDlwLTRuVUpqNjZSSmVWSjJiZkt3SkZYZVg1QnNiMFZXbExMVDA0c2NkbV9JN3dUS2E3VTVjUUZQLW9heEViaWlObjNHZUNHOHhiSzZpWXFB?oc=5",
+   "time": "2026-12-20T10:27:37+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "efe4275442",
+   "title_fa": "رئیس جمهور ترامپ کوین وارش را برای کاهش نرخ بهره انتخاب کرد. در عوض، فدرال رزرو آنها را دو بار افزایش داده است - و شاهد 2 افزایش دیگر در راه است."
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Warsh Raises Fed Rates Despite Trump's Push for Cuts - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OWFlwQlRBdVAxWkp5T2Y0ODB1YW1wRzE4UlBTWFdBcVBpVHVrdThKOXFIVW84OVd1R29ub2JGVTlQbTM1aUlGNzhjSGRDVFdGRTJ1bTB1aXc2TDJRbnlDLWhRMUc0RU9OS2c?oc=5",
+   "time": "2026-12-20T10:14:18+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0b35048dec",
+   "title_fa": "وارش با وجود تلاش ترامپ برای کاهش نرخ بهره را افزایش داد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1029,6 +1099,25 @@
    "title_fa": "روبیو می‌گوید تنگه هرمز 80 درصد احیا شده است، این امر به ترامپ و ارتش آمریکا اعتبار می‌دهد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zRVhFUUFVRTFOR1hRRzBxUW1mcDVOSUpHNUdFdjlXaUR6VFpFeVF6SWZ3RTVNYTJrbjlxTU9JYlNkZU1DM3h0cFFDV1NJZlQyTXVBcmkwQlpld09XLWFEWlgySmktZERJOC1tNzF1UGU5TjZ3Y2xKRFpZRQ?oc=5",
+   "time": "2026-12-20T13:22:47+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3",
+   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
+  },
+  {
    "src": "GoogleNews·central banks",
    "title": "Iran uses gold to circumvent US sanctions - vijesti.me",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGJ3OURzblh3SjJMLUNWTU9hQkdOMVRXUW5HT2Vrektnc25ySjlHd2hCS2U0Q3pUZzZObDllNTU4Y1gzVmw4VWRwTC1VUkM2N190WW1hZmUtRE1nSmNKZG5ramlfcVlWSDd2WXVwNjdwRGdUQlNlWkpwUVhfZUw3RUloQkY5YkV1OVBLSEVR0gF_QVVfeXFMTVRBZHRNaWNQWUJLNjlKdjZHeUxJV0hQcDB5Yl82TE50aXBDNGpNOUVzdmNhblNRODIwRDJSTk1Xb0FGcm5TcGxMWm1wclNtRE94c01td3A1Mm5iWEluWjROSzJGQU1LQmRiMVBPM1Vkd2RTNHB1c29ucHkwVDJFVQ?oc=5",
@@ -1049,20 +1138,20 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Shafaq News..Oil rises as tanker attacks revive Middle East supply fears - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS3NzSlNabHhVakRQSGtrMFczY1JiVDVBQ2psamNJWWVoME1MYkV6ay1JdjZ2UmhOSEFWQk1nRVBaY1kzRnYyVEJzR0E0Z3ptelBkSTVabkNjTkVla2VZQkUweHprUm9qeHBvdk9tOGNnVzMyQVVnWUhLRS05TFRnbWxHZzJ0R2V3TFBhcGdCZWJqcy1Sa3Rwcw?oc=5",
-   "time": "2026-12-21T05:57:36+00:00",
+   "title": "US military says redirected 170 ships, disabled seven in naval blockade on Iran - The New Region",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWLUNHTnBKY0cyZW51WThrTHU5U25SY3liQUJpSFhEYkNXNTlKZTNNSnByQi1CNTNHcUVCaHNPS19haGlpZ0xQX3ZWQQ?oc=5",
+   "time": "2026-12-21T06:09:35+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "نفت"
+    "ایران/خاورمیانه"
    ],
    "dirs": [
     "+",
-    "?"
+    "+"
    ],
-   "id": "c39ddefaea",
-   "title_fa": "شفق نیوز..افزایش نفت در حالی که حملات نفتکش ها ترس عرضه خاورمیانه را احیا می کند"
+   "id": "9402263034",
+   "title_fa": "ارتش آمریکا می گوید 170 کشتی را تغییر مسیر داده و هفت کشتی را در محاصره دریایی ایران از کار انداخته است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1150,8 +1239,23 @@
     "+",
     "?"
    ],
-   "id": "38aa024dab",
-   "title_fa": "قیمت طلا امروز: تحلیلگران می گویند با کاهش ارزش دلار در آستانه کریسمس، فلز زرد ثابت است."
+   "id": "38aa024dab"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? - The Berkshire Edge",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
+   "time": "2026-12-21T05:05:19+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "64a47049ec"
   },
   {
    "src": "Investing·commodities",
@@ -1167,8 +1271,23 @@
     "+",
     "?"
    ],
-   "id": "22b4da9953",
-   "title_fa": "افزایش قیمت نفت به دلیل تشدید عدم اطمینان در مورد عرضه به خاطر حملات در خاورمیانه"
+   "id": "22b4da9953"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices up as Middle East attacks stoke supply uncertainty - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "time": "2026-12-21T04:49:18+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "039fcbb1d0"
   },
   {
    "src": "GoogleNews·US data",
@@ -1186,8 +1305,7 @@
     "?",
     "?"
    ],
-   "id": "6bdc428bb2",
-   "title_fa": "نرخ سود اوراق قرضه دولتی ژاپن پس از افزایش نرخ بهره توسط بانک مرکزی ژاپن ثابت ماند؛ سرمایه‌گذاران منتظر داده‌های تورم هستند"
+   "id": "6bdc428bb2"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1203,8 +1321,7 @@
     "+",
     "+"
    ],
-   "id": "c1dcdbf5ac",
-   "title_fa": "وزیر دفاع سابق اسرائیل آیزنکوت را به ممانعت از حمله مشترک آمریکا و اسرائیل به ایران متهم می‌کند"
+   "id": "c1dcdbf5ac"
   },
   {
    "src": "GoogleNews·oil",
@@ -1220,8 +1337,7 @@
     "+",
     "?"
    ],
-   "id": "2e047b68f2",
-   "title_fa": "نفت خام برنت با قیمت 90.53 دلار در هر بشکه: تنش‌های خاورمیانه باعث افزایش قیمت نفت شده و حملات به نفتکش‌ها نگرانی‌ها را افزایش داده است"
+   "id": "2e047b68f2"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1268,118 +1384,6 @@
     "+"
    ],
    "id": "72dcda2e8e"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise on supply worries stoked by Middle East attacks - KLSE Screener",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHFGRU5xZTI1LW1STmpjeDI1QVYyQW1aR1VHM0FHUUVDazMyUG9EMnlTaVBtOS1tX3FrTVhxcm8tS0otVTJfNVZzTUJJLXI2MVFQS1k3ZHFJQVhPMXVuaDZqdFlYUUhmSmlVSkJsVmxBTFplZHNsb3ZmVU1md2lVVVd5RE9vbnpKMUhRSE5tM2VBMWVHS1NYc0NjZjBITTh4NzhVbG9DN3dDa1B4NHlwb09JYw?oc=5",
-   "time": "2026-12-21T03:09:51+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "9df353c760"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Xinhua News | Oil tanker attacked by unidentified drone in Iraqi waters - Xinhua",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mazFSb0N6TjNWMWc3cngtbWJ6aGw2VENQN0F0WlJqV2NaeDN0OTdOUXpocURuZjFNai1UVkc2eDUxa01keUtKSmVTaFlQNnlfb19WZ1RLWTYxTVZpbzdfY2VHZHZ1VS1ZV2VnQ2ZLYUc4QUFVU3RHeUkyLW4?oc=5",
-   "time": "2026-12-21T02:53:16+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "91c6f7bc29"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise on supply worries stoked by Middle East attacks - Business Recorder",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4teE9DaGdrR1VkUHhMNUd5S21kQ2pwMXphVXZHbW1UYS03aks2VWxMcjVwa3dTRDNxR3ZrVGUwU0k3MDJaN3RQUXAya09jbTdGM2VkRXd30gFWQVVfeXFMTi14T0NoZ2tHVWRQeEw1R3lLbWRDanAxemFVdkdtbVRhLTdqSzZVbExyNXBrd1NEM3FHdmtUZTBTSTcwMlo3dFBRcDJrT2NtN0YzZWRFd3c?oc=5",
-   "time": "2026-12-21T02:51:02+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "5a1fe59a67"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "🛢️ OIL PRICES RISE AS MIDDLE EAST ATTACKS FUEL SUPPLY CONCERNS 🌍 | FinSquawk on Patreon - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aaDNXbURXYW82a2dscDVGLTlRdlJ4Uk1OTDB5ckNJUV9FOFh0OTFMczFzbE9CVGZZUUFv?oc=5",
-   "time": "2026-12-21T02:11:58+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "8e08ba685e"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2Z3eGlERm8xZVJfbDdzMWJ3OXpmd3ROdzYxRHFSdUpaVEl0a2ZEWDBRQVpndjZpbE83WmktTXZHeThXZEV0ZFBkakVCbmREQVZHenJtd0RTZkRsMmtIbW1JUlhVX2ZEeVc3ZzkySTlmektQNlUzRXdNOVg5YmF3MXVBWll0X2p6MUVUUkNIYk1TTnotalNUTHhldTN0ZWJWZ2k3bWF2SHVmcnd5bGF2OG42VDlTS1ZobWVJ?oc=5",
-   "time": "2026-12-21T02:01:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "02de6f97ed"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise on supply worries stoked by Middle East attacks - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-   "time": "2026-12-21T01:31:14+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "5f1b8bb36e"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Crude oil prices rise above $90 on supply worries stoked by Middle East attacks - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMVkyRmR2S05UZ1h4T015dERDaVA0Q1VSV2xSQ1RBTEVqS2pOcVRlSU9vWlduNlAyYWZxVHFabTBwY3VRT0t2Rm4wSVY4UTA1VG5NZFBrbEpQNGRlNG9aWWc2YzFzcG9YZU50ZHcwdFZiWkNwNG9XdGJodU8yWmFCR2VucENXVnBGQjhsVV9lTlFfNjA5Y2Z5WkttNlJ1VjBiREN3cnlKdDdjZFQzSzdOTWRBSThLSExxbHZyQm1vcUdHRElPcjhjbjV4NXlVcl9INF9kcF9fS19fMnEtbTU4NF85SVp1NXl5MlNr0gHyAUFVX3lxTE9hVjFvMEdYWmRQMzREZU5ZVzlWc0JuYlVubEVlNkJoTy1KOWNDWFhhRVJEeDMxMzNCRE4zMkhXazdwaUtCMDFoTU84QUZtS2FQTTVxcHpJQmFCaVBVQ1pJanZMMS1VSnl3c2VGemNqT1Z6engzbVdocVIyTDZwVFhPTkVlY0RnMUkzai1rZUx2Y1dZNnR5X1hRVmJhTndpME15QUx6RURJWEhVMDYtT3hvOGN0RkxHdkg4STJPakN4UjBocDcyR0wtTWtpQkhkZklTVVJwN0prVkFpUTg0ZjVGUDVvSldoWnZnVmtjNHdiMG9n?oc=5",
-   "time": "2026-12-21T01:29:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "9454d97033"
   }
  ],
  "calendar": [
@@ -1442,19 +1446,19 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "HTTP 429 (0)",
+  "GoogleNews·Fed": "ok (62)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (81)",
-  "GoogleNews·trade": "HTTP 429 (0)",
+  "GoogleNews·Iran nuclear": "ok (84)",
+  "GoogleNews·trade": "ok (55)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·dollar": "HTTP 429 (0)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
-  "GoogleNews·مذاکره و تحریم": "HTTP 429 (0)",
+  "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
