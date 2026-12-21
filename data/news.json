@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:20:47.144859+00:00",
+ "updated": "2026-12-21T23:30:11.399246+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -936,7 +936,7 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low - Bloomberg.com",
+   "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5",
    "time": "2026-12-21T12:57:48+00:00",
    "score": 5,
@@ -950,8 +950,8 @@
     "?",
     "+"
    ],
-   "id": "c2d204400d",
-   "title_fa": "حملات پالایشگاهی تولید نفت روسیه را به پایین ترین حد در 23 سال گذشته رساند"
+   "id": "c824667fcb",
+   "title_fa": "حملات پالایشگاهی روسیه را مجبور به کاهش تولید نفت به کمترین میزان در 23 سال گذشته کرد"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1106,6 +1106,23 @@
    "title_fa": "در حالی که ترامپ از سیاست پولی هاوکی انتقاد می کند، فدرال رزرو سیگنال افزایش بیشتر نرخ بهره در سال 2027 را می دهد."
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "🇮🇱🇮🇷 Netanyahu says he ordered a MASSIVE STRIKE on Iran on his last full day in office... and blames Israel's new prime minister for calling it off Col. Larry Wilkerson doesn't doubt the order was real, and he thinks that's the damning part, because no leader - X",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ESXJ4a0UxdEF6b19wUW5JbURqWWM0TTlrQzItZ1FuZDVvRmtzNUhPZklLLXZlZk5Bcnl0N2FJN0VOQ3o1WWl4MGZYZVo0NERxTnBLRDBIZEVhV2lPUUxVQTI3M0JnLVpTcjVvWg?oc=5",
+   "time": "2026-12-21T23:22:43+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "740abba07e",
+   "title_fa": "🇮🇱🇮🇷 نتانیاهو می گوید دستور حمله گسترده به ایران را در آخرین روز کامل ریاست جمهوری خود صادر کرده است... و نخست وزیر جدید اسرائیل را برای لغو آن مقصر می داند."
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
@@ -1242,8 +1259,7 @@
     "+",
     "+"
    ],
-   "id": "d6e32752df",
-   "title_fa": "عضو کمیسیون امنیت ملی و سیاست خارجی مجلس ایران: ایران باید پنج، شش یا 10 بمب [هسته ای] تولید کند. ما به کشتی‌ها در بنادر حمله می‌کنیم. در خلیج فارس و «در نهایت باید این محاصره را شکست» با حملات موشکی. ما «قطعاً درگیر هستیم» - MEMRI | پژوهشکده رسانه خاورمیانه"
+   "id": "d6e32752df"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1390,22 +1406,6 @@
     "+"
    ],
    "id": "69659f49c2"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Caught Between Resilient Middle East Flows, Escalating Shipping Threats -- Update - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOFp3OVU2bGpNUERVWXpCMFUzM1M0aU1ZZU0yWkhuaUdYVlRxS2VlSHlFQWFycWJTaldEY2VkeDdRWWhJZmxITVhBNGE0ckpSb2NYTlRKV004SjFjWGNsQ25GcExRNG5mMEo5Snd4b1ZwM3pnNE5vNEdUSzEzMnFiUWNoZHZNUU9xVDdRLXRmQ2xicUZIcFU5eVFraUhQYk4wVU5sTWIyNjlGLUktb3J0dHNva3FocnNG?oc=5",
-   "time": "2026-12-21T17:46:01+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "d9a95be145"
   }
  ],
  "calendar": [
@@ -1469,13 +1469,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (99)",
-  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·banks": "ok (49)",
   "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (83)",
+  "GoogleNews·trade": "ok (84)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (1)",
