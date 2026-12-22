@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:29:56.968454+00:00",
+ "updated": "2026-12-22T02:39:22.598193+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -1364,22 +1364,6 @@
    "id": "da9944089b"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Crude Oil Prices Rise Amid Fresh Attacks on Middle East Shipping - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWoyR2VFTWJyNU5mQ1ctUEtZRGNSemJLTlFsUnhjOGs3T1JZOW51UDBhQmU1TkZyNGs5YjUxb0w2Sjk4OTV3WFZZTklaWml6SjBScDFIZXR5WDdlSGs3bUN4bWFhWnIwczVvLV80WXBJV3p6V2FXOGhybW92ZkNHcVFQQWhaTHlsRXA1Z3JBVWZpSkh0RVlRNw?oc=5",
-   "time": "2026-12-21T22:39:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "13b2611b29"
-  },
-  {
    "src": "Investing·commodities",
    "title": "Oil settles higher on increased tanker attacks, reported U.S. strike in Iraq",
    "link": "https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436",
@@ -1428,6 +1412,22 @@
     "?"
    ],
    "id": "381f1b2ca3"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "time": "2026-12-21T20:26:06+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "f286c39926"
   }
  ],
  "calendar": [
@@ -1491,13 +1491,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (90)",
-  "GoogleNews·banks": "ok (47)",
+  "GoogleNews·banks": "ok (46)",
   "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (99)",
+  "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (1)",
