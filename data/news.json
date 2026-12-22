@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:16:16.063230+00:00",
+ "updated": "2026-12-22T15:25:46.435378+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -21,6 +21,27 @@
    ],
    "id": "4189ea3316",
    "title_fa": "ایران به تشدید تنش‌ها در تنگه هرمز هشدار داد و آمریکا را به پنهان‌کاری بحران متهم کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - Houston Style Magazine",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTk5nYWRKT3ppdFFKeHJzYkNvakNiSGtpUV9YeU0zOEg4UXJBYktISkp2NEp4X2lXWGkwMzZFS003QjJBU2hkZWRJM3FiTjJnSGdES1dOTk5fZ0gtY3pfZDJGanBvYk9EaWVwXzcxS19ycTZuOVVRdTNzM0VGZE9MZDdERTN2MWZlWm9jd0F5YS1HVEJ4SlNKbWJQNjUyQ2dFVW5HSEFpU0szVjd1ajZmVURwZ0N3eHpKaV9KOGtkWU8zc21J?oc=5",
+   "time": "2026-12-22T03:48:48+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "82b4eeee90",
+   "title_fa": "ایران حملات خود را به فراسوی تنگه هرمز گسترش می دهد و تهدید می کند که ذخایر نفت را خفه می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -689,6 +710,23 @@
    "title_fa": "با تشدید حملات خاورمیانه، قیمت نفت 3 درصد افزایش یافت"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices jump 3% on escalating Middle East attacks - CNA",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUVweHAtOFN5cXBaTW5TYU9OamRjMU5adGhnQzNyZGFxNlZvLVUxZ2xBaEhjMDEyU1I3dmowd3ZCQ2l1MTV0RTRESndyWXlfUC1MbExpLXZLWl9lSnVPWnJ2aEJJY2hLMzlxQXZOME41ZFhBTlBmQi1FRThTWjZzRi0xN2VLV3ZPSm42Z3Z3Y0VzazJHR3ZkWndvZnZwdw?oc=5",
+   "time": "2026-12-22T14:43:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "8b82703bb8",
+   "title_fa": "با تشدید حملات خاورمیانه، قیمت نفت 3 درصد افزایش یافت"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnpOd3Rsc1o2U09UeV8zd1JnU0tySU5PcERETUZtNFFOMWZDLUhLMENEalNLWWhaSDY3TXZVZHN2em9sbnJWeFotNktsc0t3QVRGYzExeDdFRGdBa2pXczFzRjNTNmduaXRyNGNuajR3T05WWE4wUDBHY0tBQUcyLWNyaw?oc=5",
@@ -1215,8 +1253,7 @@
     "+",
     "+"
    ],
-   "id": "5259c026f0",
-   "title_fa": "جنگ ایران خطرات جهانی را آشکار کرده است که تنها قدرت های هسته ای در آن احساس امنیت می کنند"
+   "id": "5259c026f0"
   },
   {
    "src": "GoogleNews·oil",
@@ -1232,8 +1269,7 @@
     "+",
     "?"
    ],
-   "id": "9037b33a99",
-   "title_fa": "قیمت نفت با افزایش خطرات کشتیرانی خاورمیانه که جریان ها را تهدید می کند، افزایش می یابد"
+   "id": "9037b33a99"
   },
   {
    "src": "GoogleNews·oil",
@@ -1346,22 +1382,6 @@
    "id": "a64fc32a9c"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "US strategic oil reserves fall to lowest level in 44 years - Middle East Monitor",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYnpDQ1FtVzVDRklHSFJVNVhIMndiQ3dXVmRmLWlvX1dxdVZHQkVlRG5jeHZIVmRlbV95NGRwYngybmI3eWpoSnM4aFVXSGpQOVZXLTNyRkFKMTFYMGplNVNaX09WVDJ3WW1PUG9PMzdtT3Y1V3NFRkpuOWU3VTBiTC01TDNNUklJWjlxbmQ0YWJ5eUhLUktSN3ZoWVBSNzhSNXpxSdIBqgFBVV95cUxNUUVZaXY2YU9RWWxlSjhQZmJLYndQdThUUV9DamhFTktkY3pDcTdVOERkajhEMU9zLXE1NkR0QzNzQTc3VFBiZFZzd0lOaGNXYlZSNGFfQTdfOHRrMXZBR21RSXVfQldYeWZYb2Y5OGRsT1UyNHJGSExZRi1nMmdOdk0zNE01WFY2emYyZFVUWVAyVkRoeFdCQWl5QkNjaU9ZY29Ga0VOc0E0Zw?oc=5",
-   "time": "2026-12-22T07:56:00+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "خرید بانک‌های مرکزی"
-   ],
-   "dirs": [
-    "-",
-    "+"
-   ],
-   "id": "6ad53f7626"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Trump Sets 100% Anthracite Coal Tariff, No Relief for Peru, China - ClashReport",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObGlJd0REbjBwMU93ZmtpVjVyN1l2ME1JWmZmQVQxYVNqaTkxZXdOSTBkdENWVENLckg4VHRuWVB2WTRSMVQyeWtIMEZTMFdaNjUxLWx2eWs0VjM4MWFCRDdTa1JOVHpKVE8yVlBUbXNnTDRncFB3cFZqNXZZQ29VNFBfVTVmdzFDN0x6YkdNaGczTlhKSmQ3RVAxVW9VT1ZKOWdKWjllaF9MTVkxek5wcVFIYWVxMUI5?oc=5",
@@ -1378,22 +1398,6 @@
     "?"
    ],
    "id": "3c73de2358"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1ZXdFdPaE8tOWVrUXFKQndSRGRyVmlRVHZpVEpHaVpORkEzazVQdTdjblRhUjJtdUY0VXdRc2Nhd0pOUlQtbDBSRlJMWVdTMmktVUNieFRvMmliWV9Pc1Y4OS1TMkRqek40MUlacHR5V0k1cUhIR3JKbS0yc1Z5eVdWNWxuVGgyNWVvSjlROGUzWC1sT25RQW5aMVktS3IzN2xPcHN6RGdkeHhBdDJZYVFIZDZIdzhv0gG-AUFVX3lxTE1XMzJEckxQME1Balc0RGs1VlNqajRvN0FYSi1pOVRiNjZTcjhUQUFTN1NNR2VGc1l0VjF1QzdOMWdqU1N3SXUwd0NuZWlxTzVJR25GdmRHYmhDMGs4V2lBbk44SkVlMW5SZjdncGF6NGxMSUxyUWRhWWhLeFQ4U0d5SllBeXExQUtEY3BHc0t4Q3JvWVNNQ3lEM1YtY0JVYzBxV0I1aVBHangtdnRUb1Y5RW9MZ2Z5V3pqOVJjZkE?oc=5",
-   "time": "2026-12-22T07:30:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "5b91615723"
   }
  ],
  "calendar": [
@@ -1456,8 +1460,8 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (91)",
-  "GoogleNews·banks": "ok (46)",
+  "GoogleNews·Fed": "ok (92)",
+  "GoogleNews·banks": "ok (45)",
   "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
