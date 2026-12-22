@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:11:30.617166+00:00",
+ "updated": "2026-12-22T22:20:48.551865+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -21,6 +21,27 @@
    ],
    "id": "c403b2fe6f",
    "title_fa": "افزایش قیمت نفت در حالی که حملات کشتیرانی هرمز افزایش صادرات عربستان را خنثی کرد و بازده خزانه داری ثابت ماند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "China vows to shield firms from US Iran sanctions as trade truce deadline nears - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZllvcFZtRldaYk1HLXg2RXNld2JfNHExb3kxYnBvdXZTMGhBak4tNkRzeENXbVV1enpjdVc0ZGJCMWRmN0dmMGsyM181VDlodllBTlcyUFBFcVpaY09wd3EwbE15dFNxeTM4a25EcEhCU3BnLUtrMGphRWl1TWVpTjRia3Jnc0oxUkh3?oc=5",
+   "time": "2026-12-22T00:51:00+00:00",
+   "score": 7,
+   "tags": [
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "تحریم",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "+",
+    "?"
+   ],
+   "id": "b93251f3cc",
+   "title_fa": "چین متعهد شد با نزدیک شدن به مهلت آتش بس تجاری، از شرکت ها در برابر تحریم های آمریکا علیه ایران محافظت کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -140,6 +161,25 @@
    ],
    "id": "43c5bd3a34",
    "title_fa": "تشدید حملات نفتکش ها در خلیج فارس از قیمت نفت خام حمایت می کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Netanyahu Renews Call for Strike on Iran: Sanctions Alone Will Not Topple the Regime - شبكة يافا الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsdi1vTHFnUUhpOVZFV3JLVERKQzhSVzFremNCMUdlNVhoOVYxcjZhSDFqdmJXS19XYWN6MTJpTkVNQk11QV9OZ1pmd2szQ0JLZVFhY1h3?oc=5",
+   "time": "2026-12-22T16:48:14+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "14daa5ae36",
+   "title_fa": "تجدید درخواست نتانیاهو برای حمله به ایران: تحریم ها به تنهایی رژیم را سرنگون نمی کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -452,6 +492,25 @@
    "title_fa": "ارتش ایران می‌گوید نفتکش با مین برخورد کرد و نیروها پهپاد آمریکایی را در شرق تنگه هرمز سرنگون کردند."
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
+   "time": "2026-12-22T22:15:21+00:00",
+   "score": 5,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "نفت",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "78171b9835",
+   "title_fa": "اخبار طلا: ترس از تورم ناشی از نفت، طلا را جلوتر از PCE تحت فشار قرار می دهد"
+  },
+  {
    "src": "Investing·commodities",
    "title": "Brent set for 5-day win streak amid Mideast ship attacks; eyes on Trump-Eisenkot",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
@@ -469,25 +528,6 @@
    ],
    "id": "dae296cc60",
    "title_fa": "برنت در بحبوحه حملات کشتی‌های خاورمیانه برای برد 5 روزه آماده می‌شود. چشم به ترامپ-آیزنکوت است"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
-   "time": "2026-12-22T21:44:43+00:00",
-   "score": 5,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "78171b9835",
-   "title_fa": "اخبار طلا: ترس از تورم ناشی از نفت، طلا را جلوتر از PCE تحت فشار قرار می دهد"
   },
   {
    "src": "GoogleNews·oil",
@@ -547,7 +587,7 @@
    "title_fa": "نفت با حملات کشتی‌ها ثابت می‌شود و ترامپ-ایزنکوت با تمرکز دیدار می‌کنند"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·gold",
    "title": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXkzTW9YWUptUnQ1elh0YzBCVGFCNmVqcmd2cFVyT3dLZWYwUzhJMHhHMlJ3YzRmRkk4Vy0wMHJqUUtYVFNBZ29zeWZoVTRRbFJueG5KS0xSZ3dNZDA2NUdFOW00b1MzOW94S2M5UTJlMVJGOFY4d25sT2xxc3djR2VvS2w2OTEtMHhqb3dXeUF5SlRKcklXeEtyOHY1UGxiY2lzenhFNA?oc=5",
    "time": "2026-12-22T18:40:00+00:00",
@@ -564,6 +604,23 @@
    ],
    "id": "a300ee836a",
    "title_fa": "با افزایش قیمت نفت خام که انتظارات فدرال رزرو برای افزایش نرخ بهره را تسریع می کند، طلا سقوط کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "UK maritime agency confirms report of tanker attack near Iraq’s Basra Oil Terminal - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQamNZd2twWlN0TEFWbEMycW9uTXVPNWpNTy11VGM5cU5nbU5LalE2MzZtSC1la2VJcG5ndS1lX3JZd0k0cjMzNjZobTNPRkk1T0s5WnBiNlhSU2dJdHFqbGY1MklXaUJFS00zd3BkQkF4aTBKOG5nTmxVcVFxV2Z1OHZLMmpYVk82Q3JkeGlEMUNmOW9uRFpNLVdyNXpvRFR5U1hUTU04WlJpLWNzYjgxZzRrLWR5bDhRX1ZEajFFNzdKRk5nZlE?oc=5",
+   "time": "2026-12-22T22:17:08+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "4c376b6c25",
+   "title_fa": "آژانس دریایی بریتانیا گزارش حمله به نفتکش در نزدیکی پایانه نفتی بصره عراق را تایید کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -600,6 +657,25 @@
    "title_fa": "کاهش وال استریت به دلیل نگرانی های هوش مصنوعی، حملات خاورمیانه قیمت نفت را بالا می برد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot's advisor: Our priority is preventing a \"nuclear Iran\" and aligning the vision with Trump. - صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOcEFRSjBTUlk1eWFMenNwZFl3SFJuX0UyLTRQcVQtbkFKb1VtRE91bXZubGNqUHVmX085Y196U0oxMEswdUNjeDVwSnk1amMxRTZ1dTJrWHJGRWxTYkdwX0Y0a1BUSVNwUlM3MHNqSHNxWFgtc3R5NjYxZDhMNGl0d0NJVW8zYjFKdkUzZ093OWZvUFpUaU9XeTR5amloY0ZidEpiN0tocUI1SWs3eXlPZV9jV2VtcGRvZ0pycnhiUk9Wa2dObEE2Sko5NDVCdXBNNktTUnlZcG1pQW5HQ3ZMSTVVbVExR2dEd01aZXR6R2VIaHpfWm83VnVKNlZmZEpJeTNNamh6RC1aVXQ0eU9UbURJSQ?oc=5",
+   "time": "2026-12-22T21:35:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "7ea54b461e",
+   "title_fa": "مشاور آیزنکوت: اولویت ما جلوگیری از «ایران هسته‌ای» و هم‌راستا کردن دیدگاه با ترامپ است."
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "The Fed's Dec. 9 rate hike changes what you pay and earn on money - qz.com",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWF9oRmM3Y21HT21XMjJUOFU2OFFWOUM5bFZ6MlBLejRRUVZNMDdHMDlKcWVILXNrUWNUUERta3hZUjNaUThXT1Nzb1NNV2xtbkpyQno1eEdNd0oyc0lQc2Zqc01NSW9FV1NZZjlFdTc3aVVQQkI0aGN2MUhYZEpGZlliaU9RMkY1azZJLQ?oc=5",
@@ -632,6 +708,25 @@
    ],
    "id": "ff6ada5541",
    "title_fa": "اخبار نفت: حملات به نفتکش‌ها باعث شد معاملات آتی WTI و برنت به بالاترین سطوح خود در تقریباً سه هفته گذشته برسند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot Presses Trump on Iran and US Military Aid - Peradaban.id",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aYUhCOWNTT3NkX3pCMmt5T1lfdm1RQ3lFeVdoU185TU5QaVczUjZjM0h2aXo1REI3MXNpb1BiYm5vc0FsNzVWQlZVenQxQ2pMcnczd3JfVVJBdnptWm9XOHNWOUxfUms?oc=5",
+   "time": "2026-12-22T21:12:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "99197b1f67",
+   "title_fa": "ایزنکوت از ترامپ در مورد ایران و کمک نظامی آمریکا سؤال می‌کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -755,6 +850,25 @@
    "title_fa": "با افزایش ریسک حمل و نقل خاورمیانه، قیمت نفت افزایش یافت"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump, Eisenkot to meet for first time as Iran war and Gaza plan top agenda - WSMH",
+   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNbjRYZGlOeVlCeDFQaXpuU2x2Q0RaOEFTMVJYRENkbm5ZNFh5X3BvNHhnZ1loZ241SkxsQnlHcWpyREtxU0ZoQW1NWk0yWkp2dGNlZ05tYmlhSi1vUHIzZkEwekd2REVFaTM4Y21ZOUtHX2oweGJKdWxxUXNtd3Fjd0NfN1MwSGJQZ0VQOTNySm51bFk3T0JSN2tmUjhlZzI0NklzaHJqc3FRWTRKWnR5NlNuampLQ0Y4WXQ4dFZ3cWtYNVlWbkRObjRRX1lyTU11bzVNNzlZeUhyMmhCcUJnRm1fNjloXzh4cTZPdWdDY2pxV0tUTWZ1TTZGcGtaT0phMGNycUdVWlBjQ195TTZBNDBNNWkwamVZRmlSNFV4S0RqNlpudlBVdEdoUFIxOUhBTWkyZUxkb2dGTjhxVGRoTEE5cVFqa21QUUxFblhtMWpsX2JYa3cxWndUN1B2S1RkMHlDZk84cjBIb2t4WmdGT3BtYUFTa3BNWWc?oc=5",
+   "time": "2026-12-22T20:02:10+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1263107e84",
+   "title_fa": "ترامپ و آیزنکوت برای اولین بار در حالی که جنگ ایران و غزه در دستور کار اصلی قرار دارند با یکدیگر دیدار خواهند کرد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "UN reports ‘clear progress’ in talks with Iran on Strait of Hormuz mechanism - A News",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZTJlWGNTM0NyS2NKQjJCMHprZ3dqQU53Z2lOV05oNUh0VlVwZWd6MEFPNUN4RFdBbWRqM1FCNzVCMExZc2hZejRpbkFhQzRzSE4tR2FQNERDWnJhZmhUc2FfVFNjN2FhaXBDeS1IaGtvZEc5MkVFR2xvVVZfMVVkMWJScVYwb0lQVlZNU3duOEZHcUFUd0Q1TElTN2VldkhBQjBYRVZ4U3pUenM5OGNNanJhWXR4c2PSAbwBQVVfeXFMUE96VE9IQURQRjZzRUsyU1J4S3FubjBWSGY2VEFBZ1Ayek0yZGlSOTBFRTBub2MwTUZHa2NRejlscEwxSDBYWG5BM0hyZUVQZ3hpQWFLMlAxVmtTb1ZXQnpPblJSTl9Pbk5Fa3VQaUlJQ0U5RmZtRkJBWE1abG5MajBhdVhGOHJqU3FBSTdfX29oUG5YeHcxcTgtMlgwRG1UNHBYTnl6aWppTzRNaVlLLTFtLXlIYlZzSkNlWmM?oc=5",
@@ -855,6 +969,23 @@
    ],
    "id": "e9a37715b1",
    "title_fa": "نیروگاه هسته ای غول پیکر 680 مگاواتی آمریکایی در ازبکستان"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "UN: progress in talks with Iran on Strait of Hormuz — Anadolu Agency - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGhFcU11dlpRWFFjSm82Z2J6UUdneURvckROTk9ORFpaWWhQS2poQmp5OVR4YXpJSWdUVURjcHNySXU0S09ReUJpSENYTWtTSnk3cXRtVWVWa2xMcm5fbWVVWktGcHdrbVF3T2RKNGlrZ01WWjZFWE5xTVM5RWc0cUxJLVpwbVJpN1R5RFJCbUZ4U05XT0JRbWRfSkdxeGlna1NlUXZuSnN1TUZGZUE?oc=5",
+   "time": "2026-12-22T18:59:20+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c70e294352",
+   "title_fa": "سازمان ملل: پیشرفت در مذاکرات با ایران در مورد تنگه هرمز - خبرگزاری آنادولو"
   },
   {
    "src": "GoogleNews·oil",
@@ -1011,6 +1142,23 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Ship Attacks Resume in Iraqi Waters as Crude Exports Recover - The Washington Institute",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHFYcHBsZEJEVnNRbFBMRGs2aTl4UUhMbHhUb2stdE9jVWRDRkppdm5NZGJycXVMSXFUWkxiT2pveDdpeHdfanBjQURqS2p1bURLZjdycUJ3V1k1YXY3bVozNFdFNktybWpoQnlUMWNUd1JwaUdHS0VxNUo5NEdIQmlIanhqY3lISjhYeVFBNERBVEt4Wm5pTkZPY09NSkVvVVh3ZURsUXpuUQ?oc=5",
+   "time": "2026-12-22T17:12:16+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "7284f7448f",
+   "title_fa": "با بهبود صادرات نفت خام، حملات کشتی ها در آب های عراق از سر گرفته شد"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Oil prices jump 3% on escalating Middle East attacks - The Korea Times",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZ0ZFRKNGM5aHN2Q3ZfeUhhU2NPMkFqbmVjTlp0WEcyZ2RHTS1ldWJYQ01kQ1ZQNmtiWlJ2cXJqU3pETU1qTllHOXZEQWcwYVpWWHhab3hDelZ1SEFOYjladm9WcUFETDFFZUFnU2V4WGp0dzhuenUwTi1mR0Judl9GaGFWdkxPSFpOTzhQNVMwbk9nWnBKNi1zWdIBoAFBVV95cUxQZzJBRHVVMmJNaXlNOFNOV2NVSVV6WU9idHBVcnIzdVJTZzBPRzJlNkZXcElNLVBzSlBYWlp2T0o0a243NkJfcXNpYkx3R0VtWmtJVXlrT3V6MWJOTFlTZ19NaVlYNl9rYkFvWUtGdVBuUzFhb3UycGhSNG1QelM4dWp1UXJFamtjY1Z4ZW5UaXZCNjhSdlRyX3RYUkRWb2tu?oc=5",
    "time": "2026-12-22T16:38:00+00:00",
@@ -1091,8 +1239,25 @@
     "?",
     "?"
    ],
-   "id": "dae13c7866",
-   "title_fa": "تورم ایالات متحده انتظارات نرخ فدرال رزرو را در کانون توجه نگه می دارد"
+   "id": "dae13c7866"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump, Eisenkot to Discuss Iran’s Nuclear Program, Gaza | TOLOnews - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDcE5GSFlrZi1wZHhoWmVsZDNHZzFZanhHZ2xjS2sxZXhJLVdWZDdMb0tqbWlCdTdrMk5R?oc=5",
+   "time": "2026-12-22T15:41:48+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1841324a2e"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1108,8 +1273,7 @@
     "+",
     "+"
    ],
-   "id": "4e159e7b85",
-   "title_fa": "همزمان با حمله ایران به کویت با تنش بالا، نفتکش LNG در نزدیکی امارات مورد اصابت قرار گرفت"
+   "id": "4e159e7b85"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1127,8 +1291,61 @@
     "-",
     "?"
    ],
-   "id": "ca59f347fb",
-   "title_fa": "طلا به بالای 3600 دلار باز می گردد زیرا دلار آمریکا متوقف می شود و تورم PCE آمریکا در حال افزایش است."
+   "id": "ca59f347fb"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Macron Says Return to War With Iran ‘Is Not the Solution,’ Urges Nuclear Talks - ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONkFoYkw2U0doZGxmeTRramZhcVZaZmlCbEFNREhHbXFqYnpSd0NSYnJlb2dvTzhRNFFmcUNuU0xnUUQtcWpfR3kwNzU5b2VHSDV3QWFPclJSVFY5cWxiRDNrM2liSzl6VWM1SGQ1TTJVSzNIbmFyMGFxbjRFTUVUQldJV0RNaWNFQklwdEZvY3Y4alJOUTVYSmpmLVdTVDdNYmIwMG1ySWFWcVlCbWhlaWhDRDJDWDBIWVE0eGhwMkgyMjJ4?oc=5",
+   "time": "2026-12-22T15:12:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "ecbe586a42"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump to meet Israel's Eisenkot, who says 'Iran must not possess nuclear weapons' - Inquisitr",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FZDVtazRRN1FpSU5MVHoyN25vUXY2Ymx2SFViWndXQ1hxUjdoMV9pNjA5WV9sMTV1U2NsbWtUdklRbmd4ZktBcXF3cFJyamJRTFdyaF81ZjdHNDdkMjVwbjJVR2dKMzdhWHJF?oc=5",
+   "time": "2026-12-22T15:08:33+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "605b3af33f"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnpOd3Rsc1o2U09UeV8zd1JnU0tySU5PcERETUZtNFFOMWZDLUhLMENEalNLWWhaSDY3TXZVZHN2em9sbnJWeFotNktsc0t3QVRGYzExeDdFRGdBa2pXczFzRjNTNmduaXRyNGNuajR3T05WWE4wUDBHY0tBQUcyLWNyaw?oc=5",
+   "time": "2026-12-22T14:43:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "32a637bfbe"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1144,8 +1361,7 @@
     "-",
     "+"
    ],
-   "id": "d165385af1",
-   "title_fa": "وال استریت روی افزایش نرخ بهره فدرال رزرو در ژانویه شرط بندی کرده است. مودیز هشدار می دهد که انعطاف پذیری مالی آمریکایی ها بی نهایت نیست."
+   "id": "d165385af1"
   },
   {
    "src": "Investing·economy",
@@ -1163,8 +1379,7 @@
     "?",
     "?"
    ],
-   "id": "1faeccf3d4",
-   "title_fa": "بازده اوراق قرضه منطقه یورو در میان انتظارات افزایش نرخ بهره بانک مرکزی اروپا افزایش یافت"
+   "id": "1faeccf3d4"
   },
   {
    "src": "GoogleNews·gold",
@@ -1182,204 +1397,7 @@
     "?",
     "?"
    ],
-   "id": "a28c71c637",
-   "title_fa": "طلا به زیر 3600 دلار می‌رسد، نقره 2.5 درصد با افزایش بازدهی خزانه‌داری، ادامه شرط‌های افزایش نرخ بهره فدرال رزرو - گزارش Kitco AM"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices jump on ship attacks in Middle East - Transport Topics",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zdGZXMFJfLW5yb0xqRWVqVjB0ajh3RmlSX2FNYTU0NVZQbGZsYXlEaThheEMtN2hIN29YenRSQVBtcmRTVXJSVFEzODZsNXlyVnBUTEJhX0xkRnFValRSX0I3S1BCQQ?oc=5",
-   "time": "2026-12-22T13:45:03+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6bfa13c3df",
-   "title_fa": "افزایش قیمت نفت در پی حملات کشتی ها در خاورمیانه"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Dow Jones Top Energy Headlines at 7 AM ET: Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW9FU0RMWnJIbm1URC1RSWtfcjBoOHJqVzBRX09lX0V4UWk2M09yTjVmaml3VHhjNTRYRG96TU9zVXZ0Q0w5RUY5aFJwamExdkNZUU5RSzNuRUJyRm42ZS0wWGl6aFpIWXNIU19mR2pTV0xIMkp3Ml9HMFdNMmkzMVBqVlFGaW5Bb0hBS0NjdUZ1VnM?oc=5",
-   "time": "2026-12-22T13:05:09+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "86b03cd076",
-   "title_fa": "عناوین اصلی روزنامه داوجونز انرژی در ساعت 7 صبح به وقت شرقی: قیمت نفت با افزایش خطرات کشتیرانی خاورمیانه در حال افزایش است."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil tanker hit in Basra amid escalating Gulf maritime attacks - Middle East Online",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczFYTEdLc2V6SEtjZWRZbGJDZkVTUnE5Y0hnMUQ5eXoyQndOYXNkNUpZMTRLVUVlWXFVb2c0MmFLUW9rNWVnckc3N0hoMkp2RXJGOHo4a08tWm5LMThJR0ZaMjl0MHpIZlhaSGlOcVpkbXoycXRpYlJZWk5fQWRMM25rVGRxVGdWVjcxemxTWUpkQ1dfaTNz?oc=5",
-   "time": "2026-12-22T12:27:54+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "d5b3b21168"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "An oil tanker at Iraqi ports was attacked by two drones, according to a security source - Newsquawk",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTJvTmZRN0xMazhNT3hGYm43eFlVSFYtQkhCblNSZnNrWm1tVWhsdkdGOUpSYS12Tnk3dFkxY1RqNV82VzZwT2g4Z2duRlVzc2Q1d1hqZnhsWmFkNjRQaHNqQURrdi1wRzFEeThHdEhXR2IwbnNWcFE1QWItc3JuQ0tkQ1NaT0hxc0Z6Y2lmU3IwajA0VVl3bTgtSGEyYWstTldIT1ZfR2FHMU1tNkNxZG5ncG1mRG9JRWktS09oUkdnblBYbzhJWkNWbw?oc=5",
-   "time": "2026-12-22T12:22:04+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "d711e4da88"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Chair Kevin Warsh Just Said 7 Words That Should Have Dividend Investors Looking at Healthcare Stocks - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR0VPcGFUcTNIMXdEelBOTV82VDVIMmg2ejBLd2VuamJzM3pWeVBGSGlpWnF4Ujh6d3hMYkREZXZSMXZOZzF4NlNLbTBWYmxaaHhPbzlsU1RlaUwyMU1UdVNsMlh3RDBDOEFPMEFDRkR0eGQycTQ0YkJlX1VreXNaYXhyZWQ3ZXdYMmFIN185OFhwWWZ2U2xoSkNrSnhRV1VWZHp4emRpNTFtUWUwWFVrMjRNZS01bmRGNDVBTFNyT0NyUHR3S2JtTHpxQXpPc0k3NzhGMEE1LVJBYzEzOWdjSw?oc=5",
-   "time": "2026-12-22T12:15:01+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "2de361ac17"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump Sets Anthracite Tariffs at 100% for China, 15% for South Korea and Japan - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03UVpYRFkzVkJNNkhqTTgwNE9NeVc1NzFhYmNVNmF6RWZLajZycUoxTGRydmZVbTItWjBXak81MFRtdmY1bE1IVnNRTVlUNEk?oc=5",
-   "time": "2026-12-22T11:44:28+00:00",
-   "score": 4,
-   "tags": [
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "471f1af857"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Taiwan Lathes, German Instruments: Sanctions Evasion to Russia - statewatch.org.ua",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeV9VZDZiRFVwZHlXUU5tVEd5c05lYVZGMDVORHBxTDRDZG9Rb0dob19lTU93UEoyY1A0T1l2SEs5ZlZxemVDeHV5cTZMUEZDMnJQTVNnb185UGdSY29zcEswN21jTGttVExWMGNMTHBKZHJwNzdkWUxVOHNQZHlVVGMyUkhMTjBVRWVnUkxyMGNiSmkzd3YyMWZIc1JWdlAzc2JzdDlrS2t1YzMwSFZtT2h5d1hMVDdv?oc=5",
-   "time": "2026-12-22T11:44:04+00:00",
-   "score": 4,
-   "tags": [
-    "تحریم",
-    "روسیه/اوکراین",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "76a8460e45"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Chair Warsh: \"Changes to Communication Methods Coming Next Year\"... Focus on Potential Dot Plot Overhaul - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MVnFVbEdrU3NvcDVjR0p6bWg3d3hnd25zWDJGbmtFRklOWC1wSGFCQmQxYkFrQmw3ZWliTHM0VmxOemYzMHF3LW5zQ2hGTGpHOHlIclhRRHFZZFVuZWVRNGNn?oc=5",
-   "time": "2026-12-22T11:35:04+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "f40ccc83d6"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Climb as Renewed Middle East Shipping Attacks Raise Supply Concerns - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWhrdjlvWDB5WmhLem94c0hyMEhPZnRtN085eGkzdXo1OFRKMExTY2ZhUG5WMUZ4ajhZTUgzR0txaG95OWp6OWhFeWRJMGhXM1loQVBTN2N4ZUx0djdub295azdCbnJ4ek5wYTdkckdjTGhXNFh2V2s2djdJTFZ5dDdLNUhJaUxGNXpBQW4zVS1GZkUtZENEcF96NVZIaFpBamluNS1yd1dsbVIxNWc?oc=5",
-   "time": "2026-12-22T11:30:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "9baf3b3bab"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVp5cjRvSnNGZ1hGU2YySEJaRUxUNjBIeVdFdkJXU1R6YVJVOHZQb0c3ZkRVaFd4dlNtcmVDcjVOc2sxQkRPVEhlbUhUZ08xdHdXLU5UYVZoa1dyRmpUWEhlZjJucFR2MDVzMHRjZlFxTlpacmYxNnhMclNCRmlRNDNLR0dCbjBsMkM2WGRkajRrYmozTGVDSVJ3OWdZa0FORHpLbjJDNkM2a0RyQkE?oc=5",
-   "time": "2026-12-22T09:44:01+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "9037b33a99"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz Disruption: Economic Pressures and Risks for 2027 - Global Trade Magazine",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWJ4NWl6UFhOa3dHS1V2RklrV0R4ZjVCR0VabFBVV2VjVThrQmtuSE5KdXp1SElFQWZzY3U3XzN3eU51eVd0bWxvd2xnWDBkVkE3QkttTWlIdXZvdmloV1hoZ3l1NHdlbndxWnlFc012cTFKVGlxUWhjamo3a1BjMjlQMXZyQ0dlWENvM3Q5X2REby1wclRCbHlKWk9YZw?oc=5",
-   "time": "2026-12-22T09:41:17+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "e5e58ea236"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US Drone Shot Down As Violating Tanker Catches Fire in Strait of Hormuz - Tasnim",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN29SaFQ1RmtZVWFfby1abVIwcFQ0UFIxNDl0Z3pPRnJmNjdSVHFmZklvS1VXS0Z3eHY0ZkVSeTVmQ3NfSUVFZjBreVVDM2dudjVETHFuODV6cVV3ZGotalJkalpPemZEclh1UF8zX2F4MEx3R1pOUWx6ZDk5M1NYbXdaZHhxSUhwLXZuNEd4eUg1ZXdPZWVNTDZYRk9kNE5rcnFzWlZsY2tsb1RsZks2TVVVYzBET2tlMnFUc2VLT1RLd9IBxwFBVV95cUxObnczVzJQMkppaUhoX3p4M29ucHgxcDlVc3BmdWd5cDl3d3hDNTB0cDYxZXQxVFlZdzZsUzllR25oMnAzeHFESjRlT21JRUdCYWFsNmJURncyaVVSLWtrZGhkdEhsMm1IelNHNU1EMWtudjZUOUFBZmtid2dwX1pBcUcxbkJzMDFJbkhObm9PTm5uSDRsZ1d6NGhqdWs3NWVILTU4N05IN1Zaa0l2bDJkY3NyX05wbndfSG15VlViZWJocTdqVHdZ?oc=5",
-   "time": "2026-12-22T08:00:57+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "a64fc32a9c"
+   "id": "a28c71c637"
   }
  ],
  "calendar": [
@@ -1442,18 +1460,18 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (95)",
-  "GoogleNews·banks": "ok (46)",
-  "GoogleNews·geopolitics": "ok (59)",
+  "GoogleNews·Fed": "ok (96)",
+  "GoogleNews·banks": "ok (47)",
+  "GoogleNews·geopolitics": "ok (60)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "HTTP 429 (0)",
+  "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (52)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
+  "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
