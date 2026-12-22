@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:57:21.540662+00:00",
+ "updated": "2026-12-22T15:06:51.089644+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -867,21 +867,23 @@
    "title_fa": "با تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices jump more than 3% on escalating Middle East attacks - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMnR5NUJEWVU0Z2pBWlpkY3F6dUhySTNSVW9aV0pGY1A1LVZvWnJBZ1NLd2JkZFB0cEZQb2l5LWNiMFpEZ2IxS19kQW41cEc0d0dQUzdvUkplN0JlWGk5dUdaT3NWaG1SWXZoYXVvc0VWVzA2NHE2ZjZBOTBUSlE?oc=5",
-   "time": "2026-12-22T13:37:20+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump Hosts Israel’s New Prime Minister Gadi Eisenkot at Mar-a-Lago for First Talks on Iran War and Gaza Plan - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0cmhjcFo0VC1DQlFNR2hMZThCZzl1eGotUkw3cG40RzZySGl6Znd4SG5hZkJXeFpic2dPbkdrZnVNZ2ViQkdiRVltSElBcy01bkRpTEcycnUzSGNDc2NFZHNKSk1VMTNh?oc=5",
+   "time": "2026-12-22T13:31:04+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "نفت"
+    "ایران/خاورمیانه",
+    "ترامپ"
    ],
    "dirs": [
     "+",
+    "+",
     "?"
    ],
-   "id": "9c18fcfafd",
-   "title_fa": "با تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
+   "id": "f61a129cfb",
+   "title_fa": "ترامپ میزبان گادی آیزنکوت، نخست وزیر جدید اسرائیل در مارآ لاگو برای اولین گفتگو درباره جنگ ایران و طرح غزه است."
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1203,23 +1205,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil prices jump more than 3% on escalating Middle East attacks - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQODZic2t4TkVlbHVPWHNmNkhzMTdNS1hyQmhrVHNxZFk3MkhXNERkNm1ldENCM2lwQ25IYkZfSC1XLUxwOVNrRjYyU0NYNERUSVNuOWRsNlJ5aS1XMnVYcXcydWxjbGRqQ0N4Z3pKSmFZMEdBb0tYLXlpMUZFZFYyRWdLMnF5Y2hLSUg4XzR5TEhTUEl4eVdSZmhSc0prN2xRRy12OUdvcWJyREcydzVROUdtUkJRRnJKaVZ4RzdB?oc=5",
-   "time": "2026-12-22T10:08:26+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "7a1d1ab031",
-   "title_fa": "با تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Oil futures: Brent holds above $90/b as shipping attacks continue - Quantum Commodity Intelligence",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUG94WFRkZ05PamdWUTZmZ0lWMk1TZkFJd0FQZXpUc1AwaVZnQWhvYVpTY1RDUDl6RFBRTmx3cC1GMUd3dC1HanFPZHRJOHdZclJxdVEta053blJxb0hPTmdtM05xQzlsdDg5eTJWeTZrODRIZFJyZ3lfYll2V0h5MV9WNjFmZjkxMVI5WXExYUItTEhUWk1zcHN6dExOc1ViTzczVkc1N3RxUQ?oc=5",
    "time": "2026-12-22T09:58:20+00:00",
@@ -1249,7 +1234,8 @@
     "+",
     "+"
    ],
-   "id": "415a9afa29"
+   "id": "415a9afa29",
+   "title_fa": "آیزنکوت در مسیر رسیدن به آمریکا می گوید نتانیاهو در حین تحویل دادن به او درباره طرح حمله به ایران چیزی نگفته است"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1394,6 +1380,22 @@
     "+"
    ],
    "id": "329d6fe15a"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed's Review of the \"Dot Plot\" Gains Momentum, With Chair Warsh Leading a Push to Overhaul Policy Communication - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zc0xaYmViSUpVM3YtQ1htQ2pqZzlUUFU1QWdrNGNGOVBDMkxMQVVYZWRGY3F0TXA2c1JrSHk1OGFIa2dSNWxXeVdwOWdlMEozbU1BTVlrZ0l4ZkxJa3FCNHBmVkFDaEY4bmNTVnlZMlZ2SWRWQXc?oc=5",
+   "time": "2026-12-22T05:35:00+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "b2cc3a99e9"
   }
  ],
  "calendar": [
@@ -1465,9 +1467,9 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "ok (0)",
+  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
