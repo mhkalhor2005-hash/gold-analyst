@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:58:05.831911+00:00",
+ "updated": "2026-12-22T03:07:24.595328+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -694,6 +694,21 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency - Muslim Network TV",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZncyb1NwSzJxWjhpbElHbzZiaF81dVpQQjhzdXVsWnJEYmtIam5Kb2MzN0xTX0czT1NnUmtRakpIVHNITGdBX09xcXZyYXY2aElKWllrUkxUT3Y4UmFUai1WRnlKX3BPYlBtWkJkdXFNcEZqYnpRNVJEZ21GU01od1BfTHBTRmljejRZNTlEYzNhdXI5UVJyVXJoSUhVcWtEbTRONklGZmg3TkZaYkE?oc=5",
+   "time": "2026-12-21T12:17:09+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "726512f5da",
+   "title_fa": "اصابت گلوله ناشناس به نفتکش در تنگه هرمز: آژانس دریایی بریتانیا"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Strait of Hormuz Strikes Hit Bulk Carrier and Tanker in 90 Minutes - ClashReport",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS3h1VWpmQmV4dTBVOHRBY1RlVW1VRE5lVWZMRk92WWlib1dFQ01PMEwzdjNpY0NGbXVqcEZiWHhkN3V4UEdKTDhKZEp6RDFNak5rQktJVTVSN0U4THZBNWYyY0lSMGNwbVpLaUxDLXBLTUNMN1cyc0VwRml5Q0w4R09GOTZnRWszUW1neXBwcFNpdndrYnJ4QWN3cTVST0FvTlZMUkl0WlQ4T3lwQW5ZUFR3a1ZDajRSSldr?oc=5",
    "time": "2026-12-21T10:28:00+00:00",
@@ -854,21 +869,6 @@
    ],
    "id": "e82348a267",
    "title_fa": "نقشه برداری از هر کشتی برای عبور از تنگه هرمز از زمان آغاز جنگ ایران"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two Vessels Struck by Unknown Projectiles in Strait of Hormuz, Fires Reported - Kurdistan24",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNHRRWGlnSm1JYndrYkg2RlgtMXhuLUZWYlh3VkpaVlJKemtGN2FvWWtHSXV4SGxLdWppc1JScUdjb1lneFZDNnhPOHBnbUdxWkpycHhR?oc=5",
-   "time": "2026-12-21T05:24:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "602f11db4d",
-   "title_fa": "اصابت گلوله های ناشناس به دو کشتی در تنگه هرمز، آتش سوزی گزارش شد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1209,6 +1209,23 @@
    "title_fa": "ایران در آغاز جنگ بیش از یک میلیارد دلار طلا وارد کرد - Jerusalem Post"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Trade in Narrow Range as Strait of Hormuz Supply Concerns Vie With Rising Saudi Exports - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40Rm5XWDNSbV9ncnhsSWU2VldFaGRqaWR6NTdxb0R0NHgzRmNnQXkwYjVsemNaMkNqRmxjVmlGTl9YMlRzZ2dGcEpCY2Z3ajdNcGx0OVdFb3Y3WWJHS3FPQUhVRGpPcUNJR1BOMEEtTkt1RGgwNkE?oc=5",
+   "time": "2026-12-22T02:55:00+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0f2b150899",
+   "title_fa": "قیمت نفت در محدوده باریکی معامله می‌شود، زیرا نگرانی‌های عرضه تنگه هرمز با افزایش صادرات عربستان رقابت می‌کند."
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "US says Iran war is nowhere near resolution, 8 countries call end to ship attacks - Shipping Telegraph",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWxJbGhWS2lsSThOXzBPaklrV1FqU1FtSlczN2xja1Rxb01KZTdGWktoeHZKbXljcmZMLVlOMzdnMWtxNTJKQzNRemZYckVqZDJhb2p2R2Nnb1R1cFdBRmNIWlZBX0dvb0EtbXg3MndtUXNxSkU3SHQtbDZJLU1Lb2h0cUp2M1dkVkhKaXFZNnlObVl0cTdKU3hfdGwzUUZWODlOR2EtdTBQMGVFOTRWWWdEOXlTMVFWaEV4RjVZbktkQnV2bGxN?oc=5",
@@ -1256,8 +1273,7 @@
     "+",
     "?"
    ],
-   "id": "8d5312814a",
-   "title_fa": "با حمله کشتیرانی خاورمیانه به نگرانی‌های عرضه سوخت، نفت همچنان افزایش می‌یابد"
+   "id": "8d5312814a"
   },
   {
    "src": "GoogleNews·trade",
@@ -1276,6 +1292,24 @@
     "?"
    ],
    "id": "12b189831e"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "China’s US ethane imports jump almost 80% as Iran war cuts Gulf feedstock - IntelliNews",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3FVNWpfaExZVzdPcGYyOGNva2hHN3BoMWRlQ1ByZDlnTGJLZjI0N0Zwckt0Q0NtX0MyZ1FsanRxaWVWTUVzcTA3UlZtRzVtZHBUcC1mbU02dXVYX240Z2Jnc2l4SmpLRVc4MmQzX1BNTFFweHJ1b1psMENVcWl3US10SXlEU1NHVkg2WGt6dV9RWEE3b2prREV0WElwSV9wN2c?oc=5",
+   "time": "2026-12-22T00:55:05+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "d8995aec5a"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1392,38 +1426,6 @@
     "?"
    ],
    "id": "f286c39926"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iranian Army Says It Downed Second US Drone Near Strait Of Hormuz: how 5 outlets framed it - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2NDQzdEUzdhaVpYcUlmWkM2S3ZwOGhXbWp1X2NBMVhoTlVXQUZkREl0Z1RmakEyLUtOSk5qWVA2Rkk4NDB6RUZfcDYxa0FKNVJoelIyYnV3MGx1c3Y4TE1rMWIzT1pURmZRcGJTY1NiMzZ4MEpaZ0xBR3NMbEh0bFpnT2ZwV013a3FHU2JwZWw1VzBNVFBfU1BTR285RmgwM2ttYzZ4TDNrS0R0OHg1UlRzTEFmWmVXQUFZdWxiTHRwWmpySmM2WkN1TEthbWNjbXpUWExR?oc=5",
-   "time": "2026-12-21T20:24:21+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "2159181193"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Crude Oil Prices Rise Amid Fresh Attacks on Middle East Shipping - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNU5FTEJ6WU1TRFY3b2t3Ym95M1pNUW5zS3F2MThqNW1PSlY5MnhNSzJwN0Q5SDI5Qy1SbWpQMWdZSmttcHBacnhRX3VSNGtnMkplcVVuNjVRZ2JwQVNUenIyTjhMZG1KVHlkMTVTN1hERG1TeURaVGcwdlJYTkFIMTZ5M3JzQU1ncTJj?oc=5",
-   "time": "2026-12-21T20:13:47+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "36f440e7b5"
   }
  ],
  "calendar": [
@@ -1488,14 +1490,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (89)",
   "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "HTTP 429 (0)",
+  "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (47)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
