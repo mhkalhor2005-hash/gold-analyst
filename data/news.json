@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:13:15.583830+00:00",
+ "updated": "2026-12-22T07:22:38.393614+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -161,19 +161,23 @@
    "title_fa": "رگولاتورهای ایالات متحده تعمیرات اساسی بانکداری برنامه ریزی شده را پس از سقوط بانک سیلیکون ولی متوقف کردند"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "United Fidelity Bank shut in biggest US bank failure in over two years, Reuters reports - Digg",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10YjgxX3h5TWVqclFtNk40SXkzOVgxUXlPSEs5VXNsMlNzQVBUSjhzalprVHJ2c1BwaXhXdTlJMkk3Tk92UEdGcUFFeThjLTA4WWc?oc=5",
-   "time": "2026-12-21T07:19:52+00:00",
-   "score": 7,
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Steady as Hormuz Attack Fears Offset Rising Saudi Exports - Jordan News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONC1UcjV6b05jM1F6YUtXYlIwdzhycXFlU1F1Wk81bmpUSDY2QjZIZnE0dVlZLW8zNHBvTzlBVmVaeUI5c0h0eHlnRERlVzNXZ2xHUGFyQ0JiYmlsejNoQnZxZkUtMC1EbWU3Y3pfMU1TU1dxazBFbUFqU2t1UkROUTlka0hzM1VheXI3Yk1RWFZ5Qmp6NDltSWtJWXZPQ0EwVDYtaC1fWDNtbFlpdFA5MjRGaFB3aU9ROFljTg?oc=5",
+   "time": "2026-12-22T07:16:02+00:00",
+   "score": 6,
    "tags": [
-    "بحران بانکی"
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
    ],
    "dirs": [
-    "+"
+    "+",
+    "+",
+    "?"
    ],
-   "id": "6df943de8d",
-   "title_fa": "به گزارش رویترز، بانک یونایتد فیدلیتی در بزرگترین ورشکستگی بانک های ایالات متحده در بیش از دو سال گذشته تعطیل شد"
+   "id": "74f418c523",
+   "title_fa": "ثابت ماندن قیمت نفت در حالی که ترس از حمله هرمز افزایش صادرات عربستان را خنثی کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -573,25 +577,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran rules out passage of warships, military hardware through Strait of Hormuz - Tehran Times",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNelFVVEt3N0w3c1o1UFNrV0pOU0h1WkpQUkVRN0h1YXdWUE5QdzBVSzU2VTNqRzJ2YlptVlRrV3EyM0duT3N4YVNKa0djeFJPWmRBbWZ2MENSbVNWWWJyelUzM3ZfUHRmYUFmUkNmaXRfaExkSTlCV0pnY1QwWXFfOGFFX05wRU5fMGpxU1ViNThQdTY4cjhIT0JWTmZJQ3NLTXc?oc=5",
-   "time": "2026-12-21T16:04:18+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "b729abeac9",
-   "title_fa": "ایران عبور کشتی‌های جنگی و تجهیزات نظامی از تنگه هرمز را رد می‌کند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Fire on an oil tanker east of the Strait of Hormuz after hitting a naval mine - Newsquawk",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbE14SjR6ZUhud1pic2NvSUhITnlISWtQSlNSckJaRDNZS1pYVWh1cl9HQUYxZVFQTmZkY1M3c1A2MnFibWVKVDZDalUxMFRGZkwyT3QyX3VnSTgzVzc4Y2JGckZNb1hIamNpQWJteGhsVkJTSnBiSV9tendTd1c4QmMxZ0FTV0lpX05ERU9VdmhVcmRGVGlrQlhROUVaR1hkTjRjVUttdWZyUktfc2FrbDR3?oc=5",
    "time": "2026-12-21T15:50:06+00:00",
@@ -961,6 +946,23 @@
    "title_fa": "کارشناسان هشدار می دهند که سیستم درپوش قیمت روغن سمی است"
   },
   {
+   "src": "Investing·commodities",
+   "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
+   "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
+   "time": "2026-12-22T07:01:55+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "8d5312814a",
+   "title_fa": "با حمله کشتیرانی خاورمیانه به نگرانی‌های عرضه سوخت، نفت همچنان افزایش می‌یابد"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran's Missile Fury Returns! U.S. Patriots in Kuwait Under Fire | Firstpost LIVE - Firstpost",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb1AwRWN5NTJoelVoR2txdEgweHE0dmxybnhZaFhnVUhTc0d5S1VvSmhUYmxRVS1aT3R3Vk85SUQtdThkRVNQQ3JMSFJJSEtUVmFDZmVuaXZXemdROEEzWXVQRXJQZUg5MVRPcUhRR3NEbkQzQURGamdoSTBDM3U0ekppTWtmaXlPVnBNekE2TDdxRkxJeFJ2VGVUb0ZxN0xYeDdmX2dhSXBnU2lOdWF4VW91WU1DN0dGanVCeml3QUU3V3dYRlducGl5TUNrZm5JWVdr0gHTAUFVX3lxTE5vUDBFY3k1Mmh6VWhHa3F0SDB4cTR2bHJueFloWGdVSFNzR3lLVW9KaFRibFFVLVpPdHdWTzlJRC11OGRFU1BDckxIUklIS1RWYUNmZW5pdld6Z1E4QTNZdVBFclBlSDkxVE9xSFFHc0RuRDNBREZqZ2hJMEMzdTR6SmlNa2ZpeU9WcE16QTZMN3FGTEl4UnZUZVRvRnE3TFh4N2ZfZ2FJcGdTaU51YXhVb3VZTUM3R0ZqdUJ6aXdBRTdXd1hGV25waXlNQ2tmbklZV2s?oc=5",
@@ -976,23 +978,6 @@
    ],
    "id": "329d6fe15a",
    "title_fa": "خشم موشکی ایران بازگشت! میهن پرستان آمریکایی در کویت زیر آتش | اولین پست زنده"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "WTI falls below $81.50 as traders weigh rising Saudi exports, Middle East shipping attacks - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNklUY2hSRjBzQ21YRG53UlcyZlFtcXJYZ2VTU1pqU3BsZ3lqNXJ5WTlFTHhlbDdGaDdMTFpqX3JRemQyNl9ub3VxcUF0SmJaOE9QanNkOE81Ujc2cFRfTkt5NXBEckNZaUszUzVRMXhpYUZwSkhTaVlDQmU5TUwtVXIyUjQtUk02YjI1X3RMTDRrRjF5cEZoWUd3UThvYWpqdmNjWmZ4NzVjejdlWmR2dVh1bmVVSWp5MkFIN0g4Nk13dTViTjdQd1dB?oc=5",
-   "time": "2026-12-22T05:45:17+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "4ba8de8d63",
-   "title_fa": "WTI به زیر 81.50 دلار سقوط کرد زیرا معامله گران افزایش صادرات عربستان سعودی و حملات کشتیرانی خاورمیانه را ارزیابی می کنند."
   },
   {
    "src": "GoogleNews·Fed",
@@ -1135,23 +1120,6 @@
    "title_fa": "یورو به زیر 1.0700 با لفاظی های جنگ طلبانه فدرال رزرو کاهش یافت، داده های تورم PCE ایالات متحده ظاهر می شود"
   },
   {
-   "src": "Investing·commodities",
-   "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
-   "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-   "time": "2026-12-22T01:36:11+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "8d5312814a",
-   "title_fa": "با حمله کشتیرانی خاورمیانه به نگرانی‌های عرضه سوخت، نفت همچنان افزایش می‌یابد"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Trump Imposes 100% Tariff on Anthracite Coal; Taiwan, Japan, South Korea and Other Partners Capped at 15% - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmbXVVaHZiWGJNX0Ywb05mc3pIanFNbGVlUU5OXy05NTJwZk5OTm9wYVB6aDNJeW5jdlRuQ0lGY2RhZ0FvQldGeFhzekxXYW1iTmc4NWF4UEROWUpaQi1lNGRUalNkV3NVNl9tV2otcFFRbzBTVVE?oc=5",
@@ -1271,7 +1239,8 @@
     "+",
     "?"
    ],
-   "id": "5cc04c857f"
+   "id": "5cc04c857f",
+   "title_fa": "بر اساس گزارش حمله آمریکا به عراق، نفت با افزایش حملات نفتکش‌ها بالا می‌رود"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1287,7 +1256,8 @@
     "+",
     "+"
    ],
-   "id": "87cff322d7"
+   "id": "87cff322d7",
+   "title_fa": "بررسی سال 2026: چگونه جنگ ایران خاورمیانه را در بی ثباتی طولانی مدت فرو برد"
   },
   {
    "src": "GoogleNews·trade",
@@ -1374,22 +1344,6 @@
    "id": "d6e32752df"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices choppy as market assesses Middle East attacks and supply expectations - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOekJ2VFFCNEtaNnZGU1ZHNW1hRGxYZFJzNVEyei1DanBTTmlnZlFGTFpucGhSSU9uLUJvSUVpRENLWUpoa1ZxajBnc2xsSUYxdnUzUE9ZZXZVYzNuaTBva2xnZGUyc0pTT1c3WXdLOHAydHhjdXcyYzZrX0FuVjZ0SHRCUkxwWUxrSThkb2tiNUd0a1RqcUkyMW1KUXI4UkY5RTFYWEtaX05WNEJnakZraEJrVmh4a3lqa2R5MkJ2aEtBUFBteV9KT0g1eWh6TTExT2RSWExKV3hLU1Y4aU43ZlVYcXl1RjJFZm51MGh5OTEyTF9wVHgtZDdPM3FoMDNjZlVfX0hVQnFVUUdf?oc=5",
-   "time": "2026-12-21T19:17:38+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "67d9e5a5ba"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iranian Army Reports Downing of Second Drone East of Strait of Hormuz - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdnJDYUduclUycGRPTTZmaEpMclA1elRiMmVkbTVwLVZ3ekdmV0taeXhLcXM1VG1WVnNDTE56Wkh3cTdSTVBCVmtJSzFoeUpwMy03N01xZmNyOVdEeHVSOEtrN09BaDYtM3ozY1dBSEFOZWxvYnpvN1VsMUxNSWd3YXBvbl91akRlQmlYSUpjZnB3QUk?oc=5",
@@ -1420,6 +1374,54 @@
     "?"
    ],
    "id": "77e50ad2d8"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Faces a Tug-of-War Between Demand Fears, Supply Risks, Stratas Says - Hart Energy",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2Z0cG83UDc1RkVSdkxTWFVvWHNqcm55d2dwajUzVDZTbzlWa29QRjIzS3hxNnhnb1o1X2ZENi1PZ1VXOGh0ZFJZM2Jyb2lWUkRUcVpTZzRhQzhYT3ppWTBBLUJRdGh4YTRTaWRNOWdqWWRacDRfUmZ6cld6MDI0ZWpMT2hzT1NIVm4ySXRqMHY?oc=5",
+   "time": "2026-12-21T19:06:56+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "78602c867f"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s regime cannot be ousted by airstrikes, Eisenkot’s office says - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzN0FoalNnTHZhcXRCSHctczZDa01fVXNJNGhRS1hlc2dlaWJxT096dkxoNG55TnoyUEdrM2R1SW9RcS1wT0ZxVGcycTMxSDRfSkE?oc=5",
+   "time": "2026-12-21T18:41:10+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "48ec86800d"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Natick man gets time served in Iran sanctions conspiracy - MetroWest Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUFZSLWd3TmdPWElfVTA5eGFEQ19NdXQwSjlhMTB0eGwtc0NnUTlzVDNyWWJlY3pBZzhWVUc3dF9ZVFZCUVBrd1BGQ0dLckVacmdlQjRHREdfbnJyV054UGRfN1g1QWVVa28zLUtxM0NkQ3QwSk9GWnJJempqXzkwTTk2QWN4VDV1eVd5Ty11dEhxN2c2OHBFOGNUdVEteERDYmhEQzVHcldwbGtqbnBoZlppY093WS1hUDN6bnppQU1WSm1vMFB6QVJMcjlIZ1hfN1BXVFEzbktQNEVtMUJMOEFkZw?oc=5",
+   "time": "2026-12-21T18:35:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "31ac197f7b"
   }
  ],
  "calendar": [
@@ -1482,7 +1484,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (94)",
+  "GoogleNews·Fed": "ok (92)",
   "GoogleNews·banks": "ok (44)",
   "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
@@ -1491,7 +1493,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
