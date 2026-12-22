@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:57:40.589977+00:00",
+ "updated": "2026-12-22T06:07:00.339507+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -766,6 +766,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran's tanker war just put $90 oil back in play - Curzio Research",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xUXFQMXhwS1FONFVfbG1UWWo2Yi1LNEJsbmFnSlRqZ1ZBZHJtcEx5SmNJSmpJb2ZSMm4zWkMwXzFlR1ZBN0F2dFRWWUxKeVRDaHV0aTRZQ2VKbjdY?oc=5",
+   "time": "2026-12-21T11:00:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "e1452978a6",
+   "title_fa": "جنگ نفتکش‌های ایران، نفت 90 دلاری را به بازی بازگرداند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Likely Houthi attack kills 1 at Saudi port, 2 vessels struck in Hormuz | Daily Sabah - Daily Sabah",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOU9JWFpKanZfSFJVdEV3dVhBaEV4WFU4RXl1U2hzR0lRWGRfcjRmVTNoRUxGQVllRUpPZzhDZHBxQUM5WTg4SE9xMG94RlVIWHlhMjlFa0M5V2FYeGNVRnkxeXJxSVQtNVVENjhwLXFFMXFLdS1lNUtWaS11ZjRnQU9nVVRQcHM2Qi1oOFZfVmhNYmZ3MDFVdDFUeWQxMk5aZEtBXzR0VGttZVpXNzJTdtIBtgFBVV95cUxOYVdqZERhbl83WlVwdktZQ3QyMDA2LUxWMFNjYlJXRjBsVHgyY2NYdlpldlNidXNocGM2LVJIMzdzZHhJTkpyLTZXY1U3MGdkUHpoUWRHbUJ2QjVEM0hZMjB4cUY5bzNoU2hHclE2dGtaMjRjdUZQVGVDUXJfRTZIY3dwOExEZUd1eFN6bVFJSk5DQzZwdURnaE5KU2xKc2pyRmhpQnViTkR2ZkM2cnM0bkZadkRkZw?oc=5",
    "time": "2026-12-21T10:12:00+00:00",
@@ -1258,8 +1277,7 @@
     "+",
     "?"
    ],
-   "id": "0f2b150899",
-   "title_fa": "قیمت نفت در محدوده باریکی معامله می‌شود، زیرا نگرانی‌های عرضه تنگه هرمز با افزایش صادرات عربستان رقابت می‌کند."
+   "id": "0f2b150899"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1360,22 +1378,6 @@
     "?"
    ],
    "id": "a4b1d9e8a8"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-   "time": "2026-12-21T22:58:03+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "da9944089b"
   },
   {
    "src": "GoogleNews·oil",
@@ -1486,17 +1488,17 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (91)",
+  "GoogleNews·Fed": "ok (93)",
   "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
