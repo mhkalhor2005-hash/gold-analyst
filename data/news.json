@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:25:42.436375+00:00",
+ "updated": "2026-12-22T12:35:28.777179+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -104,19 +104,23 @@
    "title_fa": "FDIC قانون Genius Act را برای صادرکنندگان و متولیان استیبل کوین بانکی نهایی می کند"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "US Regulators Halt Banking Overhaul Planned After Silicon Valley Bank Collapse - the deep dive",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUJIMEdVTEhJUEpmMkF2TDZnVVlSdGJHaUhkMDZSWjh4RjdBU3l5azNDaWZkSzNidllvc2o5RFhuX3FzWC1FbFFSb3dsdFBDdVIzMFR3ZG9zMFBJbWE0cEVlVjVjTzBRSjJrRGZkYXFWR00yemFiOHZ6b0trSGJpVEFuZUVUT1JieFdSSGVybktmZ0pWQWROZDFjQnRoTVBBLVBTSA?oc=5",
-   "time": "2026-12-21T12:31:30+00:00",
-   "score": 7,
+   "src": "GoogleNews·Hormuz",
+   "title": "Brent crude holds above $90 as Iran escalates tanker attacks - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02ajdRdllFSVlBbHVWbDVtSXAwcFlSVXFHbUpiUS0tNXpNcWJUd09ueHNKeGdNa0E2WXRPUDdoaUJTLS1TRTVac2REb2hZbldGN3ZhUWdQYWI3UkZDUVZ5bHhRcTJDRnk4N0JyaUp3MA?oc=5",
+   "time": "2026-12-22T12:34:08+00:00",
+   "score": 6,
    "tags": [
-    "بحران بانکی"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
    ],
    "dirs": [
-    "+"
+    "+",
+    "+",
+    "?"
    ],
-   "id": "e46986d3f8",
-   "title_fa": "رگولاتورهای ایالات متحده تعمیرات اساسی بانکداری برنامه ریزی شده را پس از سقوط بانک سیلیکون ولی متوقف کردند"
+   "id": "4de3ecbda6",
+   "title_fa": "با تشدید حملات ایران به نفتکش ها، قیمت نفت برنت به بالای 90 دلار رسید"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -147,6 +151,21 @@
    ],
    "id": "54def41c8c",
    "title_fa": "آژانس انگلیسی می گوید تانکر گاز در نزدیکی تنگه هرمز مورد اصابت گلوله قرار گرفت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "LPG tanker with 5 Indians onboard hit by projectile in Hormuz - Rediff.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkZ5alhpckR0UnFTMlAyd1pUbVBhRkNzd0ZlZm1lRkxtOEZmU0lwT1cwLXBTbW5nU0paZFVVVEFyVXlzeDF3REhkZ2lWTENZc25tQ1ZrNHNxaGNscy13cVVrUkVsTFYtRHpBRjlseUtyX3dxMmtuVkVFcDBOenJJS2VqMUZkUkQ0MENkLXNyLXI4cUpHdWNua3llYVE2T25fY09JQ0Zjd2hUZTdrbEHSAbABQVVfeXFMT0EtZlNXa3QwMGc1bkh3M0w5YldWVnI0cHVDOVpNdnQyZ1JNZUVlVE8tS3l1ZHhsWUF5UlNTWmRtZHpQTlV4RmtYejEyREZZRURXUlVTZDk5cFRkM2hlUTZ6YlNlbVczTHJIeVBfMGhxYlRYUXlMRzBTODZ6YXRqMThZOXRGRllZNVlmWXJialFBUldBNzR6TTRwYy1NTkNQaHM3ZzF6U3M3a0QwR0dhTVQ?oc=5",
+   "time": "2026-12-22T10:17:21+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "8119da11de",
+   "title_fa": "تانکر LPG با 5 سرنشین هندی در هرمز مورد اصابت گلوله قرار گرفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -270,25 +289,6 @@
    ],
    "id": "53574e8a1a",
    "title_fa": "جنگ خاورمیانه: حملات نفتکش‌ها، تنگه هرمز را در وضعیت جنگ قرار داده است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says it shot down 2nd US drone near Strait of Hormuz - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2U3R3F4RndndnZ5eFdIQk9wZGlUai10Wml0NTNQcGNYY3BJNGxhY3RVVVJWV3QtVmtRSExIb1BLNlc4WWVjMnBXb1VCcWJuWWFwbkk4eHZyZkllUVFiVnZKOG9SR2FZTkQ4TDd5RVRLWTMtYTk5OEpBWjFRS3pJVkRHMGNTMWlieDVUSHctMXk4YXFVRktwYXJJeEI?oc=5",
-   "time": "2026-12-22T07:52:17+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "8d2f94fca5",
-   "title_fa": "ایران می گوید که دومین پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -528,25 +528,6 @@
    "title_fa": "ایران متعهد شد که محاصره آمریکا در تنگه هرمز را بشکند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
-   "time": "2026-12-21T19:56:05+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "8114d40724",
-   "title_fa": "افزایش پیشروی نفت با افزایش حملات ایران به نفتکش ها در خاورمیانه"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says it shot down 2nd US drone near Strait of Hormuz on Monday - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVVVXX1R2OTAyTzdVM1NaSVgxYkN5Q05uT0JNUWJXYjdRa1JsNVFKNk9lMDM3LXhQckZ2dXh3c1hBdFY5TUk0Vjl6Sk14TVl2YU5ocWRTc3VKdWdUVFFSWG5iMDVBOXRja19kU29RZk5zRldrX2dxdk5QVFhJbURmNzRCUXdtS3BiOXVhY1gwUVlWTFZfRDRXdDlqMEtMODJlam5DSFl4eUtHSk5uRTE0ZHZn?oc=5",
@@ -733,42 +714,21 @@
    "title_fa": "ایران سرنخ بزرگی را به دنیا داد که چگونه از تحریم‌های آمریکا جان سالم به در می‌برد: ۶۵ متریک تن طلا به ارزش بیش از ۵.۸ میلیارد دلار وارد کرد."
   },
   {
-   "src": "GoogleNews·trade",
-   "title": "'Shooting themselves in the foot': Carney warns Trump's 50% auto tariff threat would backfire on the U.S. — will work on trade deal over the holidays - Money.ca",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tNjA4M0JNc3NqZzdJWXVMY2ttbVpUQ01SbjJTR0tZd0xTaUZMMTh6ZWZPRmtCSTBzT1dkVURqUVhvZGFxRW9fVWoyaGxUMzg3MHQxbk93SHR0dzFQei1QNGsyS1owN2luOExFbFM1c19xTnd3emRESnVVaUU?oc=5",
-   "time": "2026-12-21T17:06:34+00:00",
-   "score": 5,
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker hit in Basra amid escalating Gulf maritime attacks - Middle East Online",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczFYTEdLc2V6SEtjZWRZbGJDZkVTUnE5Y0hnMUQ5eXoyQndOYXNkNUpZMTRLVUVlWXFVb2c0MmFLUW9rNWVnckc3N0hoMkp2RXJGOHo4a08tWm5LMThJR0ZaMjl0MHpIZlhaSGlOcVpkbXoycXRpYlJZWk5fQWRMM25rVGRxVGdWVjcxemxTWUpkQ1dfaTNz?oc=5",
+   "time": "2026-12-22T12:27:54+00:00",
+   "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
+    "نفت"
    ],
    "dirs": [
-    "+",
     "+",
     "?"
    ],
-   "id": "0f661e1eb2",
-   "title_fa": "\"تیراندازی به پای خود\": کارنی هشدار داد که تهدید تعرفه خودرو 50 درصدی ترامپ برای ایالات متحده نتیجه معکوس خواهد داشت - در تعطیلات روی توافق تجاری کار خواهد کرد."
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWxUY2ZEbUdwYkJidEV0VDhuX3oydkd3VlFuM1otLWIyeHplNXpxV0tnSXdLeVhVcFVuaG5KbXE3UTFKUXY5NTU4RmVEX3lNZ0JCaE56S3dMWlUtT05aUXlSRjhvYURUSF9PdGM2MGdIUEtfcWpSZDBxM0ZKMk50djBKaks?oc=5",
-   "time": "2026-12-21T12:30:00+00:00",
-   "score": 5,
-   "tags": [
-    "فدرال رزرو",
-    "ترامپ",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "+"
-   ],
-   "id": "c4a63f01d3",
-   "title_fa": "مشاور اقتصادی ترامپ از قبل فدرال رزرو را مسئول رکود احتمالی در سال آینده می داند"
+   "id": "d5b3b21168",
+   "title_fa": "یک نفتکش در بصره در بحبوحه تشدید حملات دریایی خلیج فارس هدف قرار گرفت"
   },
   {
    "src": "GoogleNews·Fed",
@@ -843,6 +803,25 @@
    ],
    "id": "471f1af857",
    "title_fa": "ترامپ تعرفه آنتراسیت را برای چین 100 درصد، برای کره جنوبی و ژاپن 15 درصد تعیین کرد."
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Taiwan Lathes, German Instruments: Sanctions Evasion to Russia - statewatch.org.ua",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeV9VZDZiRFVwZHlXUU5tVEd5c05lYVZGMDVORHBxTDRDZG9Rb0dob19lTU93UEoyY1A0T1l2SEs5ZlZxemVDeHV5cTZMUEZDMnJQTVNnb185UGdSY29zcEswN21jTGttVExWMGNMTHBKZHJwNzdkWUxVOHNQZHlVVGMyUkhMTjBVRWVnUkxyMGNiSmkzd3YyMWZIc1JWdlAzc2JzdDlrS2t1YzMwSFZtT2h5d1hMVDdv?oc=5",
+   "time": "2026-12-22T11:44:04+00:00",
+   "score": 4,
+   "tags": [
+    "تحریم",
+    "روسیه/اوکراین",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "76a8460e45",
+   "title_fa": "ماشین تراش تایوان، ابزار آلمانی: فرار از تحریم ها به روسیه"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1017,7 +996,7 @@
    "title_fa": "مرکز رسانه‌ای امنیتی عراق: نفتکش در بندر بصره مورد اصابت موشک ناشناس قرار گرفت - خبرگزاری دولتی"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Strait of Hormuz tensions threaten oil market as Brent holds above $90 - UkrMedia News",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfV1Q2R1lhN1pLUERhOXJSX0VaQnBDdXkzTkt3U0hyVkpUekZ5akpDeTlMRVhFYThYdmt4cXVwR3h3ZUh2MUJQcld6U21TT2tkbmhzTE9MY2ZSd3pkMkNUYV9RLUhPRllzVUE?oc=5",
    "time": "2026-12-22T08:01:56+00:00",
@@ -1122,25 +1101,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Aaron Parnas notes Trump after saying “we've won” Iran war is now declaring “we are about to win” Iran war - primetimer.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcTJBY2tVRm4tZ3RCX3JCZDdZeEN4UjhIelJnSkpVVG9mRjhCUGNESThPeHgyUDg1M2dJZkFDQU96VUR4ekFjN3kxQW9BSDNHc2hJUnp2Rk9rRmMyMTVkenNHN3dNdUk4Z3BReGtPX1pMYzRLTE9JQ21nWmFaSmk3ZWhLQXROWWNHc1NPN1VveVViR3FiTWJoMFQtQ1BrNElBbWc1SXMweEU3MFlRMk40NFhkOUNCOWJIcHZtVnZ5UFpjbTBTSk1WaThGSXRXdw?oc=5",
-   "time": "2026-12-22T06:44:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "a4571b75a1",
-   "title_fa": "آرون پارناس به ترامپ اشاره کرد که پس از گفتن «ما برنده شدیم» در جنگ ایران، اکنون اعلام می‌کند که «ما در شرف پیروزی» در جنگ ایران هستیم."
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iran's Missile Fury Returns! U.S. Patriots in Kuwait Under Fire | Firstpost LIVE - Firstpost",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb1AwRWN5NTJoelVoR2txdEgweHE0dmxybnhZaFhnVUhTc0d5S1VvSmhUYmxRVS1aT3R3Vk85SUQtdThkRVNQQ3JMSFJJSEtUVmFDZmVuaXZXemdROEEzWXVQRXJQZUg5MVRPcUhRR3NEbkQzQURGamdoSTBDM3U0ekppTWtmaXlPVnBNekE2TDdxRkxJeFJ2VGVUb0ZxN0xYeDdmX2dhSXBnU2lOdWF4VW91WU1DN0dGanVCeml3QUU3V3dYRlducGl5TUNrZm5JWVdr0gHTAUFVX3lxTE5vUDBFY3k1Mmh6VWhHa3F0SDB4cTR2bHJueFloWGdVSFNzR3lLVW9KaFRibFFVLVpPdHdWTzlJRC11OGRFU1BDckxIUklIS1RWYUNmZW5pdld6Z1E4QTNZdVBFclBlSDkxVE9xSFFHc0RuRDNBREZqZ2hJMEMzdTR6SmlNa2ZpeU9WcE16QTZMN3FGTEl4UnZUZVRvRnE3TFh4N2ZfZ2FJcGdTaU51YXhVb3VZTUM3R0ZqdUJ6aXdBRTdXd1hGV25waXlNQ2tmbklZV2s?oc=5",
    "time": "2026-12-22T06:42:28+00:00",
@@ -1208,40 +1168,6 @@
    "title_fa": "با وجود افزایش تنش ها در تنگه هرمز، قیمت نفت خام کاهش می یابد"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran possesses technical capability to build nuclear bomb says lawmaker Ibrahim - Zoom News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTNzNzVjbXEybWxOTXZId2tCRGJsdVd4blNwSkNtOEhScjhMMU5sLWhnM0E2SzNweWNkU0NzUi1kZW90bUZxVXhJSy1qTjktV3BDYVNUNWl1T0g0N1NKenBjVE1pdG4yWmloWUJ6bWZ6RS1IQlNrSFp0amlxb05JRFFKdU5sbFRtcHVZZ0dEU3pTVFM5OTREXzkxbUdZQzlhVnVhWGx1VF8wdkxVaS1RR1BkZTJhc2lEMnFPcVB3Z3DSAcYBQVVfeXFMTWV4OHJwMVpFbUZ0M2ROWXhGRmtuUzBCY3RSaGZFcXNGMjZfd2g4TXh2ODhSNHRJLU9MbHM0MG5yU1NrZ1Rtb29rNzRUdmFpNjVxQ01BcnFrV1dSMmdCVmx5X1JYOXFSeUtLV0R2bjB5VlgtdDZzWnQ2cVFEWTBILVl5UmZMLVdOUnYyR2xLejM5cnA4eEpDMGdHdGgyY1pEaVNBVDJVM2Vnemg0UVhaLVhrTEQwZ0E0OVIxM1ktdDFzWHBtd19n?oc=5",
-   "time": "2026-12-22T04:26:31+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "6758e30435",
-   "title_fa": "ابراهیم قانونگذار می گوید ایران دارای توانایی فنی برای ساخت بمب هسته ای است"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Nuclear Threat, Gaza Peace Plan In Focus As Israeli PM Gadi Eisenkot Heads To US For His First Meeting - Free Press Journal",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLXdOeUFSYUhVS1dwaUJiMzUwcXBBT1BpWHF2dW05cmZSNllSdGxZZUZLaFNReDZiXzlmOEIzMHNhMjJPNE9PSWxOcWxEVjB5ME1xOWU5SGs3bmJQS05Bd1ByM0JyZktRdF95Sk9td283WG1CMDBVMS1wYVUzNHBMdGVhRFpCRGltTFlFN2xUbFRDTXM1M1RQMGVWamhmT2Y2Y01tSW1rRmFPaTE5Y2RYQjB2TGxzQUJzSUVmTTJKM2V0ZUpBR1hzSUFjbDBqU2dfaVJyUlBKdDRPaTVMQ3NzZjNkMVN3U2R3aTlHMXpNTlBwNUFiNFhOTEhEZDXSAYICQVVfeXFMUDJNM0txUHE4RUhMNVM5WkQ2d1cxVE9JNGktZGdyZWRpQ0pLOUsteEpvSTZuN1VSVkJzbkFjVWxkTV9Qa2ZzZzVNS0F1MHY1NUF5ZnlKNUFYRDdhcnpIYkpZUTdFSUZKRE5kaHVCYk9zcDVhVkxlYU13R3BXcm4wVVVSLVN6cENXNGYyaWtPNjh1SW9IWmt0ZzZQQ2V6dWhBRkN4ZzVlYy14eENVNkNkTG1QeWE3a2J0THlXbWdhcTdKQjBtUTl4aXhvOGdTNkFfLWtGUHYwSUlQdFYybHp3b2lqeE5DSkRnM0c4NlVYQXIwcGhyTUpLblE3ZndPa3BfeDd3?oc=5",
-   "time": "2026-12-22T04:10:27+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "aae93e76da",
-   "title_fa": "تهدید هسته ای ایران و طرح صلح غزه در کانون توجه قرار دارند در حالی که گادی آیزنکوت نخست وزیر اسرائیل برای اولین دیدار خود به آمریکا می رود"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Update, December 21, 2026 - Institute for the Study of War",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaURBVjMxOUZiMkVZaVozcHFYTWpDQldVeHc3Slp4Qk41Wk5UR0JjckVKM2xRQVdZcTI3ZmZYS2dvenVqSUJOTV9SS0FCUmhiWERuRjRRMWhwZlc1RktvTDBiYWI2NmQyZFA2VWpyN3djaEZ0VWlybUpmR1ZiS1c4aWNmaGJudw?oc=5",
@@ -1255,7 +1181,8 @@
     "+",
     "+"
    ],
-   "id": "a2824fc09c"
+   "id": "a2824fc09c",
+   "title_fa": "ایران آپدیت، 21 دسامبر 2026"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1273,7 +1200,8 @@
     "+",
     "?"
    ],
-   "id": "f512deb356"
+   "id": "f512deb356",
+   "title_fa": "آیزنکوت اسرائیل برای دیدار با ترامپ؛ درباره تهدید هسته ای ایران گفتگو خواهد کرد"
   },
   {
    "src": "GoogleNews·US data",
@@ -1289,7 +1217,8 @@
     "-",
     "?"
    ],
-   "id": "741abadbe2"
+   "id": "741abadbe2",
+   "title_fa": "یورو به زیر 1.0700 با لفاظی های جنگ طلبانه فدرال رزرو کاهش یافت، داده های تورم PCE ایالات متحده ظاهر می شود"
   },
   {
    "src": "GoogleNews·trade",
@@ -1307,7 +1236,8 @@
     "+",
     "?"
    ],
-   "id": "12b189831e"
+   "id": "12b189831e",
+   "title_fa": "ترامپ بر زغال سنگ آنتراسیت تعرفه 100 درصدی اعمال کرد. تایوان، ژاپن، کره جنوبی و سایر شرکا در سقف 15 درصد قرار گرفتند"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1342,24 +1272,6 @@
     "?"
    ],
    "id": "3873ff40c9"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump, Eisenkot to discuss Iran war and regional security in first meeting at Mar-a-Lago on Tuesday - Just The News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcU1GczFYdXUzX1lCTWJWQkhPWVplVU10QmFob2JEMjY2VzVvamJnbjNEQWx0MWtoNGtVQXN1SklDclVINXpZcVN1R1o2RGs2Wm16QXRLNTBkMGN2Tkt2ek5wWXpkT3VWZzIyU0RUbG1XT0FjTkdrTURaaEs2M3A5N0Jpc2hLWHlZMnBPRk1sbEt6WV9XUzlTUjllX09CNU5MaHcxYzJxaDZoZWdWZmtCWGt0aVhzT3A0ck5FY0pR?oc=5",
-   "time": "2026-12-21T23:20:09+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "449a9fba3c"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1408,6 +1320,88 @@
     "?"
    ],
    "id": "dfcb819f98"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil settles higher on increased tanker attacks, reported U.S. strike in Iraq",
+   "link": "https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436",
+   "time": "2026-12-21T22:05:08+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "5cc04c857f"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "2026 Year in Review: How the Iran war plunged the Middle East into prolonged instability - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYWpPdXFsc1pTQXRaSUw1OExxU0xMbUhibGRQQjh2YWppdjBzYVFvOG5fdTFzY0wxUEZUSlMwN0E0dm5wVDlwRlhFcjdjdHFMVFppQzZXRjlRWU04NE5rX0RyOFQwZ0kta3kwV2FlTTZSd2pxcnZSWFpaWVVmanZVY0tWck85RFNPOVpLZkt5Y1JqaW0yVXRKdVRoRnZQZW1nZ1l2N0I0YTd5MEV1d0JUT01SRXFHZUdBV0pfNi1Gc3RjNXdLOUJJRFRNU08?oc=5",
+   "time": "2026-12-21T21:56:08+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "87cff322d7"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Congress sends Trump China chip curbs in 331-0 vote as he sets 100% anthracite coal tariff - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEZiVVRoOVIxa3FZdC0wRFZubzNXN3JHcWN1MjF3dzZsdnFQWDZLRGxnbm5hUEFWTzFlSk96a2M2elBhSGRRWG45Q2dCa2FIdHJ0NmlDSklMWVRLblA5RkdvS29WdG5KbEFjaUpmRHpuQnU5bVU3MHd6REVJZzFzX3QtSV9STU9ZTHJlZUJ1MVBQQS02aHpfcFhyamFjUmY3YjZEYmdGVWN5cFQzTW9MYmQ2WlJ3TDBkVXhZa2I1MGViWURSd1czN3pDVE1EZzBOamc?oc=5",
+   "time": "2026-12-21T21:50:57+00:00",
+   "score": 4,
+   "tags": [
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "381f1b2ca3"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "‘I am alive:’ Iranian scientist reported killed in Tehran car blast speaks to ynet, denies military ties - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15amV0SE84ZGhtVXlIV1otelluWUM2NnVXdklkNkZtd2g0a1VDMzdacHdtSUNobUoxeTU0Yi1DRk5oVmRlQ0s0aVRoNDJjdzl0OGdpcURn?oc=5",
+   "time": "2026-12-21T21:06:35+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e8a84e9bbd"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "time": "2026-12-21T20:26:06+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "f286c39926"
   }
  ],
  "calendar": [
@@ -1470,9 +1464,9 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (95)",
+  "GoogleNews·Fed": "ok (93)",
   "GoogleNews·banks": "ok (45)",
-  "GoogleNews·geopolitics": "ok (59)",
+  "GoogleNews·geopolitics": "ok (60)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
