@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:04:35.934406+00:00",
+ "updated": "2026-12-22T01:14:01.609310+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -21,6 +21,48 @@
    ],
    "id": "471b22a603",
    "title_fa": "ارتش ایران می گوید نفتکش با معدن در شرق هرمز برخورد کرد و یک پهپاد دیگر آمریکایی MQ-1 را سرنگون کرد."
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaERRV2pTQUR2SEFZXzdTRkd3c0RjbGZBaGhHa2cxVDRFb2huODFKN1BYWm5CY2VwRW1rRjkzd3IzaDI3VWpSY2NUVmRQYkxqdGRmbjNYdXRRbm4wdG5DdDRsb21ZclRUV0ItU3R4NklWQUVnbWJxc0VsX0dLMEx1RFhqb3MxaUYyMlktZlN1WENRaHZsc0c5bU1pRDJQeGtMUHNmdTJJQXZZM1lhcXo0UGM2VnFfUGdKMHVNTDNEajQzZ1YzUWk5ME9QcXN1VEVYUUlR?oc=5",
+   "time": "2026-12-22T01:06:47+00:00",
+   "score": 7,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "نفت",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "350480c331",
+   "title_fa": "قیمت طلا کاهش می یابد زیرا افزایش قیمت نفت باعث افزایش تورم می شود و نگرانی فدرال رزرو افزایش نرخ بهره را افزایش می دهد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "China vows to shield firms from US Iran sanctions as trade truce deadline nears - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZllvcFZtRldaYk1HLXg2RXNld2JfNHExb3kxYnBvdXZTMGhBak4tNkRzeENXbVV1enpjdVc0ZGJCMWRmN0dmMGsyM181VDlodllBTlcyUFBFcVpaY09wd3EwbE15dFNxeTM4a25EcEhCU3BnLUtrMGphRWl1TWVpTjRia3Jnc0oxUkh3?oc=5",
+   "time": "2026-12-22T00:51:00+00:00",
+   "score": 7,
+   "tags": [
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "تحریم",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "+",
+    "?"
+   ],
+   "id": "b93251f3cc",
+   "title_fa": "چین متعهد شد با نزدیک شدن به مهلت آتش بس تجاری، از شرکت ها در برابر تحریم های آمریکا علیه ایران محافظت کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -1223,14 +1265,13 @@
     "+",
     "+"
    ],
-   "id": "627616a47e",
-   "title_fa": "ایران می‌گوید که پشت حمله پهپادی به پایگاه هوایی در کویت است که توسط نیروهای آمریکایی مورد استفاده قرار می‌گیرد و دیگر اخبار خاورمیانه"
+   "id": "627616a47e"
   },
   {
    "src": "GoogleNews·oil",
    "title": "Crude Oil Prices Rise Amid Fresh Attacks on Middle East Shipping - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWoyR2VFTWJyNU5mQ1ctUEtZRGNSemJLTlFsUnhjOGs3T1JZOW51UDBhQmU1TkZyNGs5YjUxb0w2Sjk4OTV3WFZZTklaWml6SjBScDFIZXR5WDdlSGs3bUN4bWFhWnIwczVvLV80WXBJV3p6V2FXOGhybW92ZkNHcVFQQWhaTHlsRXA1Z3JBVWZpSkh0RVlRNw?oc=5",
-   "time": "2026-12-21T22:14:00+00:00",
+   "time": "2026-12-21T22:39:00+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1240,8 +1281,7 @@
     "+",
     "?"
    ],
-   "id": "13b2611b29",
-   "title_fa": "در بحبوحه حملات جدید به کشتیرانی خاورمیانه، قیمت نفت خام افزایش یافت"
+   "id": "13b2611b29"
   },
   {
    "src": "Investing·commodities",
@@ -1374,38 +1414,6 @@
     "?"
    ],
    "id": "77e50ad2d8"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Faces a Tug-of-War Between Demand Fears, Supply Risks, Stratas Says - Hart Energy",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2Z0cG83UDc1RkVSdkxTWFVvWHNqcm55d2dwajUzVDZTbzlWa29QRjIzS3hxNnhnb1o1X2ZENi1PZ1VXOGh0ZFJZM2Jyb2lWUkRUcVpTZzRhQzhYT3ppWTBBLUJRdGh4YTRTaWRNOWdqWWRacDRfUmZ6cld6MDI0ZWpMT2hzT1NIVm4ySXRqMHY?oc=5",
-   "time": "2026-12-21T19:06:56+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "78602c867f"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices choppy as market assesses Middle East attacks and supply expectations - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVNBSlZuNm42MU1YaVBFQTBDU2VuN3NWUjNocVNkY2lPdEpBOVZOM0hzUWMwWjlUQ3BIU2RjTnNEVEJlY19YNHdTNU1YZEFoNUZPYXZYSG9jOG1BU1RqRXBkNXpIWUVDdlJuRVpVRGVPZVFJZTBBeUQxTnE1aDN0T09TOUNsSTFqbEZLVTNnY3o?oc=5",
-   "time": "2026-12-21T18:45:18+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "67d9e5a5ba"
   }
  ],
  "calendar": [
@@ -1468,14 +1476,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·Fed": "ok (98)",
+  "GoogleNews·banks": "ok (47)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (95)",
+  "GoogleNews·trade": "ok (98)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (1)",
