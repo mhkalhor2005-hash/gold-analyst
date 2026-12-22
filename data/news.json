@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:06:01.376419+00:00",
+ "updated": "2026-12-22T21:15:07.145159+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -677,6 +677,40 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "UN reports productive talks with Iran on Strait of Hormuz - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkstS3hfR0xZWE5rM2xnNGhxWEdzMkdYUDBoWDRmWjY5V0dWYVdjMDRPSnNfM0tDQlhWQmZsb3lQYjZ1cnlkU2E2WnY2NXNPdTJsS0pydURmbXBpRktISGRqbEtHSUU2c3k2M3JfRG43dUZUOW5kUFIyN2x1a0FQbmpnSHVJZUNhRkFHU0M4ZzZPVklaaklJbDVXOWlla2RrdXMwX0lR?oc=5",
+   "time": "2026-12-22T21:06:43+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c0b1dada80",
+   "title_fa": "گزارش سازمان ملل متحد از مذاکرات سازنده با ایران در مورد تنگه هرمز"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil prices up more than 3% on escalating Middle East attacks",
+   "link": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
+   "time": "2026-12-22T20:54:24+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "227b9e0bb3",
+   "title_fa": "به دلیل تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Qatar's oil transport company announced that the LNG tanker \"Al Shaheen\" was targeted by an unidentified projectile while passing through the Persian Gulf and was damaged in the incident, reports ISNA - Newsquawk",
    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQVjM0YmlRUDAzd1NyM19yY3ctdF9PZ1R5amxSN2ZDN3o0ZDVzSGh1eko5MUdSNFdheHh6eG13OV9UT2J6dmxtOGRXU2xhQkM0Z1hTNGM3aHF6N3YtLWVUR0hfMF9ieXdacjdRdmtWd0NBMmlWdXBfZWd5Y2NPRUhhRktqcXZsSlRpOG4xSEozVldSQ092VTlMaTdyYmhFc3dsUjJ6YVBjemZ6b3FBbGR1eDE1SEtvN3lUSDVETWtUX1hKMjViM2MxZWlmYlVKTGdrVmtTREppdGc1VERWcmFTVkZiLWplUUwtU1h0dWdfZWxYN3NWZWJmZTZMVDNhOWpyU0JlQmh6MnlUQ1BJaXdEN0ttaWFDRkpfQ1VtTWdVQnljS0kxLW93NVFqMWpGa0JsemZSWXpTLWphMW93X1FvUWdna1IyLVlfS01nNmdGU3pRZw?oc=5",
    "time": "2026-12-22T20:25:19+00:00",
@@ -812,23 +846,6 @@
    ],
    "id": "b50549b62f",
    "title_fa": "با تشدید حملات ایران، سهام نفتکش های موجود در فهرست آمریکا افزایش یافت"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil prices up more than 3% on escalating Middle East attacks",
-   "link": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
-   "time": "2026-12-22T19:06:43+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "227b9e0bb3",
-   "title_fa": "به دلیل تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1226,8 +1243,7 @@
     "+",
     "+"
    ],
-   "id": "ecbe586a42",
-   "title_fa": "مکرون: بازگشت به جنگ با ایران \"راه حل نیست\" و خواستار مذاکرات هسته ای شد"
+   "id": "ecbe586a42"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1382,24 +1398,6 @@
     "?"
    ],
    "id": "86b03cd076"
-  },
-  {
-   "src": "GoogleNews·central banks",
-   "title": "Gold Breaks $3,600 as Bond Yields Bite, With Central Bank Buying Providing Only a Partial Floor - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQ1pna0lIQ0NSeC1RSFN3T3h2NlJFSkltTzdObi1teWVwTTBJMU1WMkFEd3NySk53NkFzenBZbVhub18zSkwyblBSZWtmTGhtdWEyS0RiMzh2Rlp2MjUzTEdfa2ItQ0QxR1hJUkxTRWExczlkdndHT1pOT1BmU1BqZUg2QjhFS1JMY3k0dVl4ZHhUdDVCaW9zZUg0SHBuaVRoUms4S3RBa3dQNTJlNlR5VmRnVHp5dy1xaXp5M1BlQkdRbzItVXc3N3VzYjc1ZUhRLVVVRmNUN0NzbWF2a1NPTFFRci1oMy0wTXFBOWViZTdyRjA4X2xPaw?oc=5",
-   "time": "2026-12-22T12:53:24+00:00",
-   "score": 4,
-   "tags": [
-    "خرید بانک‌های مرکزی",
-    "بازده اوراق",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "e313c2d014"
   }
  ],
  "calendar": [
@@ -1462,9 +1460,9 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (93)",
+  "GoogleNews·Fed": "ok (91)",
   "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (60)",
+  "GoogleNews·geopolitics": "ok (62)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
