@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:10:19.993340+00:00",
+ "updated": "2026-12-22T05:19:50.567361+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -496,6 +496,25 @@
    ],
    "id": "9398d9e9f0",
    "title_fa": "ایران می گوید که دومین پهپاد آمریکایی را روز دوشنبه در نزدیکی تنگه هرمز سرنگون کرده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "2026 event of the year: How the Iran war became agriculture’s defining crisis - Pro Farmer",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUNQaVE1TzlWNjNNUEQ0Q0pEZk5IdFI3RHg4NmJsRmc2NWN1al81R1JTbkRmckdWZzM1ZThFb0lyRlVPNGgzX2NwTUdHdTR5WlVKVExRelJxb3JXRGJXdmhOYnYyVjJONXBzd085V2F0WHg3ay04RVM4STktQi1odFZoSXktM2xSNkswWlhuR2JZdUtyelFNR0Y1MA?oc=5",
+   "time": "2026-12-21T18:23:35+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "66668e11bc",
+   "title_fa": "رویداد سال 2026: چگونه جنگ ایران به بحران تعیین کننده کشاورزی تبدیل شد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1264,8 +1283,7 @@
     "-",
     "?"
    ],
-   "id": "741abadbe2",
-   "title_fa": "یورو به زیر 1.0700 با لفاظی های جنگ طلبانه فدرال رزرو کاهش یافت، داده های تورم PCE ایالات متحده ظاهر می شود"
+   "id": "741abadbe2"
   },
   {
    "src": "Investing·commodities",
@@ -1414,24 +1432,6 @@
     "+"
    ],
    "id": "87cff322d7"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Congress sends Trump China chip curbs in 331-0 vote as he sets 100% anthracite coal tariff - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEZiVVRoOVIxa3FZdC0wRFZubzNXN3JHcWN1MjF3dzZsdnFQWDZLRGxnbm5hUEFWTzFlSk96a2M2elBhSGRRWG45Q2dCa2FIdHJ0NmlDSklMWVRLblA5RkdvS29WdG5KbEFjaUpmRHpuQnU5bVU3MHd6REVJZzFzX3QtSV9STU9ZTHJlZUJ1MVBQQS02aHpfcFhyamFjUmY3YjZEYmdGVWN5cFQzTW9MYmQ2WlJ3TDBkVXhZa2I1MGViWURSd1czN3pDVE1EZzBOamc?oc=5",
-   "time": "2026-12-21T21:50:57+00:00",
-   "score": 4,
-   "tags": [
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "381f1b2ca3"
   }
  ],
  "calendar": [
@@ -1494,16 +1494,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (95)",
-  "GoogleNews·banks": "ok (44)",
-  "GoogleNews·geopolitics": "ok (43)",
+  "GoogleNews·Fed": "ok (94)",
+  "GoogleNews·banks": "ok (45)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
