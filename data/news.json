@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:18:04.844145+00:00",
+ "updated": "2026-12-22T23:27:36.153997+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -585,21 +585,23 @@
    "title_fa": "با افزایش قیمت نفت خام که انتظارات فدرال رزرو برای افزایش نرخ بهره را تسریع می کند، طلا سقوط کرد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices up more than 3% on escalating Middle East attacks - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHMtSnhMWktMZlpOQmI5OVpVOVJCdFlZVVBQbUNnSnBobkxYRHFMZXN0QjJ4bnNNOGd2MnBab1ZNbm4tQl9MaTZ5cTJFZk9sa09KQnppaDAxNUoxT1pCdzZFeElRWjE0S0VSYWlMRW16MWRrTDNsRTJXOHZ6Sko4c0d1QVBXTUZxRERFV3ItaHhvOXZyZWU4T3YwS1Y0OWZQRlNTek9WQ0Jza0NEOThVTy1fd3NyeXRYNjdzWTBYU3FNcS1xRFE?oc=5",
-   "time": "2026-12-22T22:27:00+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Editorial: Trump’s war with Iran poised to slog into the new year - The Virginian-Pilot",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDRCOUhEWUloVFhhZFVvQlBVdklDQXRiQVhYN2JwV1dBUUU0Rkc4Ykw3SGZ3c0ZGUXZ2bmdlOUhiTEhKRFJjdUtQZl9HMTA4cllhekhGWVhYLTRGQTd3cl93cjBRWDBCd28zR25CWHE0cThCU0hPcnpRU01IQ3pjMFpSUlR4Vkx1N2xjWVAwSW1UbkNSQ3FmYkI0UkJrTGctOUdHWmxB?oc=5",
+   "time": "2026-12-22T23:16:01+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "نفت"
+    "ایران/خاورمیانه",
+    "ترامپ"
    ],
    "dirs": [
     "+",
+    "+",
     "?"
    ],
-   "id": "b6429ffc9f",
-   "title_fa": "به دلیل تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
+   "id": "35270c8a8c",
+   "title_fa": "سرمقاله: جنگ ترامپ با ایران آماده ورود به سال جدید است - The Virginian-Pilot"
   },
   {
    "src": "GoogleNews·dollar",
@@ -798,6 +800,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "time": "2026-12-22T20:54:20+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "56974cad1f",
+   "title_fa": "به دلیل تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Wave of Attacks on Gulf Shipping as Iran Strikes Back at U.S. Interests - The Maritime Executive",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGtOeTYzRFBjNml5TUVobTJDVm9ucWVEWXhhUXNJSHp4RDd5OXd0b2JFU08wU013S1RmWDE3XzJKSXhuUlI1Q0NMcVNkSF9BV2dCTW91c1RJR2tEUVVOWDBUSFFXSDFUOGUyNWN4UlQ4N1ZjSFdVZ00zWnN2Vk9UcUNMV09DYU9ucmpIZDYwdjZ2YVFZdDBuQzc5T19VblNVRFA1X2VZRV9PREg0bXc?oc=5",
    "time": "2026-12-22T20:50:00+00:00",
@@ -950,23 +969,6 @@
    ],
    "id": "b50549b62f",
    "title_fa": "با تشدید حملات ایران، سهام نفتکش های موجود در فهرست آمریکا افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-   "time": "2026-12-22T19:04:58+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "56974cad1f",
-   "title_fa": "به دلیل تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1454,7 +1456,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (90)",
+  "GoogleNews·Fed": "ok (89)",
   "GoogleNews·banks": "ok (46)",
   "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
