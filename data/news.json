@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:17:14.793958+00:00",
+ "updated": "2026-12-22T00:26:37.544481+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -617,6 +617,21 @@
    ],
    "id": "f94931a214",
    "title_fa": "ایران می‌گوید وضعیت تنگه هرمز قطعاً در آینده تشدید خواهد شد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency - Muslim Network TV",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZncyb1NwSzJxWjhpbElHbzZiaF81dVpQQjhzdXVsWnJEYmtIam5Kb2MzN0xTX0czT1NnUmtRakpIVHNITGdBX09xcXZyYXY2aElKWllrUkxUT3Y4UmFUai1WRnlKX3BPYlBtWkJkdXFNcEZqYnpRNVJEZ21GU01od1BfTHBTRmljejRZNTlEYzNhdXI5UVJyVXJoSUhVcWtEbTRONklGZmg3TkZaYkE?oc=5",
+   "time": "2026-12-21T12:17:09+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "726512f5da",
+   "title_fa": "اصابت گلوله ناشناس به نفتکش در تنگه هرمز: آژانس دریایی بریتانیا"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1242,8 +1257,7 @@
     "+",
     "?"
    ],
-   "id": "f286c39926",
-   "title_fa": "به دلیل اینکه حملات خاورمیانه بیشتر از نگرانی‌ها در مورد عرضه مازاد است، قیمت نفت بالا می‌رود"
+   "id": "f286c39926"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1392,22 +1406,6 @@
     "?"
    ],
    "id": "80d137df54"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Car blast near Tehran kills Iranian expert, 15 nuclear scientists dead so far - News9live",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFZzSXlKZzRxOWx4Smd5WEMtZFcyWkd0R1pzdXVvUDVKYkpZc01Fa1EwOW13R2pLRWZLMzlveFJqTlhMc0p5NTlyNTlEaVY0a2dzZVIxYWNaRG9kaGxPYUoxV3BMa3VSNGNMVHVGdldTbU1VbDlSZVRqTUtIVnFyYXhNTXd3TmxiYldRYlIwNzdZY3BpaVBfS0kwY212eERzT1NtZUR1R1Z3VG1qVk14Z0l6M0Rzd1RESXEzdtIBwgFBVV95cUxOZVprTjJYSlFJV2luckxWc2dwd3V4VU9CT3dxWXA2bVU4dmRpa3d6T05TcWQyemxEZndQQTFOZ3ZaM2xNSDlnSG0ydkF4SFBtWktNSnczWVc2aFdfYlh3MGUzVTdkWTRBVk1VSHVUUGdVOFNQY2dzd3A4ZWg5cGxnSV9BVHZiTmxDUWhkbzdsVmw2Wi1nbmNEUWk1ckRkR2RRREZnaEZYWTlFdHdJeGhPUW9yZzJsZkVTWVEtalBGZWNHZw?oc=5",
-   "time": "2026-12-21T17:56:12+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "14a67ae280"
   }
  ],
  "calendar": [
@@ -1477,7 +1475,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (89)",
+  "GoogleNews·trade": "ok (93)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
