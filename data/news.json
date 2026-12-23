@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:19:27.416597+00:00",
+ "updated": "2026-12-23T22:28:44.674149+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -217,6 +217,27 @@
    "title_fa": "بریف انرژی – نفت به دلیل بیانیه ترامپ سقوط کرد در حالی که ایالات متحده هشدارهای جدیدی به ایران صادر کرد"
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "Iran War Supply Disruptions Have Not Yet Produced U.S. Recession - Legis1",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oUHlnZDNHSzhrbHFDZlNnNERHZVdSR2xna2FPbEgwdU5jeUNDWnlxNUZIMjF3bFdTNEplNVRybmVOYmY0aW5pd0lUdjFsM3pPLVBCRXREbzVsQmxmclFWOXZ0eEZPOGM4ZDVZYVZxZm5VVTQxZlN6WGx3?oc=5",
+   "time": "2026-12-23T14:55:03+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "جهش نفت/تورم",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "f294f593fb",
+   "title_fa": "اختلالات جنگ در ایران هنوز باعث رکود اقتصادی آمریکا نشده است"
+  },
+  {
    "src": "Investing·commodities",
    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
@@ -320,6 +341,27 @@
    ],
    "id": "b582c69810",
    "title_fa": "با رد احتمال اقدام نظامی بیشتر علیه ایران توسط ترامپ، قیمت نفت کاهش می یابد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices ease after Trump says US has no plans to attack Iran - سانا",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02UXNmaU1EeE5pcG9sbmVlZ0dwT3gzb0swcDNyMHhDTGx3LW9PdExFb3cxa2daSVpNdU9aOEgxdkRmNmhWckpJMWJ3YjE?oc=5",
+   "time": "2026-12-23T07:10:14+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "bf24849635",
+   "title_fa": "پس از اینکه ترامپ گفت آمریکا برنامه ای برای حمله به ایران ندارد، قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -476,6 +518,23 @@
    "title_fa": "ایران: چهار نفتکش در نزدیکی تنگه هرمز آتش گرفتند"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "U.S. November PCE inflation rises 3.8%… exceeding Federal Reserve target - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jMWk2ZmlMbjRURVZYWVVFeDRiWklVeHV2YmdIZkFudVRGUWVuREktS0EyUTlmNFNCeUI1QTlrWVhQaHdMV0ZMeTJBN2ZpdWNEaDEzb2Z3b2xUcWtXQXZlcmZn?oc=5",
+   "time": "2026-12-23T20:55:00+00:00",
+   "score": 6,
+   "tags": [
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "6098f6e2d1",
+   "title_fa": "تورم PCE نوامبر ایالات متحده 3.8٪ افزایش یافت ... از هدف فدرال رزرو فراتر رفت"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran's Revolutionary Guard Claims 4 Tankers Exploded After Hitting Mines in Strait of Hormuz - news.sbs.co.kr",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWTlsbmJzMUZpRVRLek5VbEhNRWNiRFhyR3hLazYzdFhYRWROTUFBV0RjTGpTSjd2RTJ1SVJsdUhJQzIwUWQzS216aWpUd0o1X3M1enk3UWx4Z2lheEU4Y2ZhNmhsZk40LUh2dGJ3?oc=5",
@@ -544,21 +603,6 @@
    ],
    "id": "b64d697f7f",
    "title_fa": "در بحبوحه داده های تورم ایالات متحده و ملایم شدن موضع ترامپ در قبال ایران، طلا بالاتر می رود"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "U.S. core PCE inflation in November rises to highest in last 3 years - Xinhua",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JSkF2NGwxZzhGWU1XMWcycE01cmtjaktnaEdWSHFMMkxGZUlJVW13MkN1REkxNjJYdFExMUVPb0piTGloZjBBRnZOSF9XeFhWX1dYejliVzcyWEQ5Ni1iQTdhNUZQcHpmdnhVX1dMeWtUbThBYVZ0WXBJQ1M?oc=5",
-   "time": "2026-12-23T18:28:16+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "e32b0a6bec",
-   "title_fa": "تورم اصلی PCE ایالات متحده در ماه نوامبر به بالاترین میزان در 3 سال گذشته رسیده است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -818,7 +862,7 @@
    "title_fa": "برترین ها: همانطور که انتظار می رفت، تورم اصلی PCE ایالات متحده به 3.4 درصد در ماه نوامبر افزایش یافت"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·gold desks",
    "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUk4ydjk4OURTMFlGVmo5bnJDV0hSdVlmem1vam11MS1uMjREN2Nka2VDUnF5Q1g3a1lLNm5pMWRvYW5xZzVpWHJyVm1vTzBEY205czNTV1pEWXB4YWVZY0hzaktKOHNqLU5CRDJITUJYbE1fTTd2a1BKR3N0WTd6c1liSl83MEFUYWlWWG9mQmlhY3hlZEcyOEQxcUZvcTVzSWtDN00tUHI3QWg5SUJyVWN6TlVvS0E?oc=5",
    "time": "2026-12-23T13:31:59+00:00",
@@ -894,7 +938,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU1yaEJWb2lmV0tJaGxodER5YzhLbUc3M3JPQkp1MzF1VzRHeDMtNG40U2pRUU5OZWVNcWsxaG16cDZMNmRuc2pLU2dPRld1dHU3dHZyakR5YzQxX2V4RU9jVkl3TC03a3NkR3dWNGNlR2pYaGZ4eDdQRjdlNDVmZmZiUndTSm1mNTJCTWVrTDA4MWtoNjZQeldkR0ZWVDM1RkNzQTFmejJsRVhfUWgwT0hJZGFaM2M0YmRlREJOT0pNSGhaUENmVGpURQ?oc=5",
    "time": "2026-12-23T12:20:32+00:00",
    "score": 6,
    "tags": [
@@ -1240,7 +1284,7 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall as Trump Signals No Immediate Iran Strikes - grafa.com",
+   "title": "Oil prices fall as Trump rules out immediate Iran strikes - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUNLWTIta0lSSEFHaVFmNVd6SnlyTllBc0RWb3lwWVdxNWlTSTg5RHFtRmhZaUtPUFNZLWY1MGhkazkxRHFWVmRibzlPYURxTjFaeWpQejdoY0taT3RMdTdfZjd0dGpKQWVEYzQ2UDlMOC1jcm9ub2xoUzVEQTNxZHljZmRGT3FNd09kOQ?oc=5",
    "time": "2026-12-23T13:48:00+00:00",
    "score": 5,
@@ -1254,8 +1298,26 @@
     "-",
     "?"
    ],
-   "id": "2c804f0c81",
-   "title_fa": "کاهش قیمت نفت در حالی که ترامپ از حمله فوری به ایران خبر داد"
+   "id": "50e0906df8",
+   "title_fa": "قیمت نفت کاهش می یابد زیرا ترامپ حملات فوری ایران را رد می کند"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IcUEwQnAyQzNKM19aY0RsUUowbWM3T0JLMFQzYVNaeFVaSzBnYnhVMmV3T3NGX09LUWpqSjJHdllHZzhlcE5fMzAtRmpXRkNTeENyXy1abWZFbGZGRFlHM1VwbU9DVm5TY19aV2FNeWlFUQ?oc=5",
+   "time": "2026-12-23T13:26:34+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3"
   },
   {
    "src": "GoogleNews·oil",
@@ -1273,8 +1335,7 @@
     "-",
     "?"
    ],
-   "id": "c86f66ed36",
-   "title_fa": "پس از اینکه ترامپ اعلام کرد برنامه ای نزدیک برای حمله به ایران ندارد، قیمت نفت کاهش یافت"
+   "id": "c86f66ed36"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1292,8 +1353,7 @@
     "+",
     "?"
    ],
-   "id": "45f0524cec",
-   "title_fa": "ترامپ از امضای لایحه محدودیت‌های صادرات تراشه‌های هوش مصنوعی خودداری می‌کند و درباره «جنگ تجاری در مقیاس بزرگ» هشدار می‌دهد."
+   "id": "45f0524cec"
   },
   {
    "src": "GoogleNews·oil",
@@ -1422,60 +1482,6 @@
     "?"
    ],
    "id": "7de77d9cc3"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5",
-   "time": "2026-12-23T06:23:41+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "0bd9646122"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Why are inflation fears and Fed rate hike bets supporting the United States Dollar Index? - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdm1GdE9XMldXRXJQMlI1WXV3ZnJhRXZHQkp4UERMbWY4OTR5X2Y5TnNFWklxNEFmTjNPRWo4MDlYVHFqSzZtY2EtVHBJd2JoWmVjN3VLSjV2cTJKbklaa3lUTnFuUl9HZnMwRDA2SWNMQ08zbDFEbm91bTFhc3NiRjA5cWR6dVVnNTdFQk1QUWIyemJNbEFlUHBUaWgyRG5tVnBuaWM5Ym93cDNNYmd6M25fSFlUX1dkVENCVVVwSUVXbTlCOTRkdGM0TEpjUXA5ZVA0N1Z4XzhUOFhzTXU1dQ?oc=5",
-   "time": "2026-12-23T02:45:34+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "-"
-   ],
-   "id": "944eaf39a9"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tdVJmTFdSa01LQjJmTEVsOVpjQ0hQcGJydmdOT0F2VDNuTzBmUXoxb3g5ZWdCbjhSQzdPVDdtTkJXZUlNUHdIOGNhV1o2NU12blB3LWhmSlltamlUVHRWcFJFencyQnV5YnFOR011aXN6UQ?oc=5",
-   "time": "2026-12-22T22:40:35+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "9c094644d3"
   }
  ],
  "calendar": [
@@ -1547,7 +1553,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (68)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (52)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
