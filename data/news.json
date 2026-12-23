@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:25:47.480473+00:00",
+ "updated": "2026-12-23T09:34:45.121140+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -128,27 +128,6 @@
    ],
    "id": "b582c69810",
    "title_fa": "با رد احتمال اقدام نظامی بیشتر علیه ایران توسط ترامپ، قیمت نفت کاهش می یابد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices ease after Trump says US has no plans to attack Iran - سانا",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02UXNmaU1EeE5pcG9sbmVlZ0dwT3gzb0swcDNyMHhDTGx3LW9PdExFb3cxa2daSVpNdU9aOEgxdkRmNmhWckpJMWJ3YjE?oc=5",
-   "time": "2026-12-23T07:10:14+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "bf24849635",
-   "title_fa": "پس از اینکه ترامپ گفت آمریکا برنامه ای برای حمله به ایران ندارد، قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -286,6 +265,27 @@
    "title_fa": "گوستاوو گومز: رئیس پالمیراس قول داد که زیان های ما را پس از سقوط بانک پوشش دهد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Trump adviser warns of a Fed recession after second rate hike - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTkdrbTBWeUNQT3JKOXd2cmJybEhoZHptVGxPd3NtdXpFU241amRkVmdHY1B5bXpfdHRqcGxDeU9ZNWphLXZUN01zOUU1UmpqS2VfcXJ0QlEtUEtxOE40aEV3bC1IeVVNeG9SZFdGRW1xYlU5bzRKbVh6ai1EdXFJZF9UaG5xX3hSeHBuSk50cXVmbFRpVUJxWllTdkZaMUxBYUE?oc=5",
+   "time": "2026-12-22T21:36:00+00:00",
+   "score": 7,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ترامپ",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "3e2b7951a6",
+   "title_fa": "مشاور ترامپ نسبت به رکود فدرال رزرو پس از افزایش نرخ دوم هشدار داد"
+  },
+  {
    "src": "GoogleNews·dollar",
    "title": "Oil Prices Rise as Hormuz Shipping Attacks Offset Surge in Saudi Exports, Treasury Yields Hold Steady - Tekedia",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWlDNDlqMjNhLXR3UlYzb1pRdENRWnlxWkY0b2FWc3YwWEVBY2RVZXNpT3lBYUg4X29hQTZTQW5ZRTJ4Y2lDX3NxLTdnM1lSUGRkQUN3M2JGbXZDeUNMU0hJNEpaWVhINTVjNEgwQTBBMmpaa0xScE5ITzFtTDJxNHFPcTJLZjg2UTFZVi1nc2FsTDFHQXg1ZjZEN3VjYjNReG1HT2xwbnF0Vm9LYU44NEl0anBvQ1lhckhIbkpjNHJBWFk?oc=5",
@@ -310,7 +310,7 @@
    "src": "GoogleNews·Hormuz",
    "title": "Middle East, latest news. Tehran: oil tanker on fire in the Strait of Hormuz - Il Sole 24 ORE",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYl96bjdjWHhNTWtwNXVnOWtvREkyaG12b255V0tuSEFvNHlPVloxM21MdmZEblVhd0pxSDMyLTRkWnlENmhhTnBGYW5Fa1Z4M2ZtMzFGbVhFNjlGcnVGVmtWTTc1bjVRS1l3SExuRUdBRTVVYzVkd2Y5TXVoQVVNLW42dURFenlhU0ZSMFNmV1g5TU1UNWVTNUlYbTRPdXZCM1AyMWR3?oc=5",
-   "time": "2026-12-23T09:22:34+00:00",
+   "time": "2026-12-23T09:26:34+00:00",
    "score": 6,
    "tags": [
     "ایران/خاورمیانه",
@@ -551,23 +551,6 @@
    ],
    "id": "cf9613b208",
    "title_fa": "حمله دو تانکر LNG در نزدیکی بازار گاز اروپایی هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "🔥 TWO LNG TANKER ATTACKS NEAR STRAIT OF HORMUZ JOLT EUROPEAN GAS MARKET 🚢 | FinSquawk - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zT1JpMGJ4bXdMZjdkdnFFeGVmWHhIQVd5bV9Uc0lwS3JTTWxQbUdvUDBqZTNNZDk2eXZF?oc=5",
-   "time": "2026-12-23T01:17:04+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b66ab5ac7d",
-   "title_fa": "🔥 حمله به دو نفتکش LNG در نزدیکی تنگه هرمز، بازار گاز اروپا را متأثر کرد 🚢 | FinSquawk"
   },
   {
    "src": "GoogleNews·oil",
@@ -892,27 +875,6 @@
    "title_fa": "جنگ تجاری چین و آمریکا وارد عصر جدیدی شده است"
   },
   {
-   "src": "GoogleNews·dollar",
-   "title": "Dollar Slides to Two‑Day Lows as Treasury Yields Dip, Euro and Pound Rally, Oil Surges - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbnBONzh3N09tak5KTXBwZVZ1dGNCckhrTEhPRWRkSW8tT0gtaDFKRW9CU3FEWkZUbjZ0eHdlZEU1aTFKYnI2U3Q5RVNGMkNGeUZMSzhuMzZrelBoQzllbFZkQVpGWklWQzlvVTN3UkhlWVBBUEh0dVNvMGpWdFhPRF9fcHJ2VnRheUY3dGFPM1BKUFpmYXBqNktacDdzLVRtT1ZtTlJ0T0pmcHBtQWg1OVM0UENwVDllV1F5dHRfVVdoMUpIU0pmUHBR?oc=5",
-   "time": "2026-12-23T08:37:07+00:00",
-   "score": 5,
-   "tags": [
-    "نفت",
-    "جهش نفت/تورم",
-    "ضعف دلار",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "fb00bbcacb",
-   "title_fa": "با کاهش بازدهی خزانه‌داری، رالی یورو و پوند، افزایش قیمت نفت، دلار به پایین‌ترین سطح دو روزه سقوط کرد."
-  },
-  {
    "src": "GoogleNews·gold",
    "title": "Gold, silver prices today: Bullion cautious ahead of US PCE data, Fed rate hike fears - The Financial Express",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQS16cjFQRUF6NTF5TktBdDBlZUp2NTlyMkVJb3dIWDByV29NQXBhdUVYUXIybVQ2TThxOFRNeTdxUUpjdzBWYnUtWEFWdFg2SnM1ZmtfaEktTGNRdkwzU21tNXR5a3NJME5QZG5fOU4wSEVmVUlTQkd4SGhvWFJDZXpscFJZdy12WVo1TDRJblo0UUJjclQ5YVlfU242dTRZVlVlU1FyWi1xMm1OSTUtMVFrc2pFenZIdEN0eTlRcHNXSE5sdnUwUHNGUFBtTDFxdTh1amJSTnJPQdIB4AFBVV95cUxNQjJtS0Y1eDU0cWc5SjdfX2VHcVJPRl8xMFdQU2lydzZoNnFjOE9KUGFyLUhiZUN2WmQzdGl2MFNNdHk4eHRXT2F2V1MzNTV1cTVzOVM1YjU2RWF6blBPX1RpSW1IcHRTcmdERVFuNVF6YjRJa3lmMXJnR2t2TmpPRE5kR09HeWJCMXFuaGx4cEpEWmJqWDZoY2hBQzNURFRFRVlNSkEzRUxzZGNoZDBuc09wX2hLVUVnSmR2Sm1JZ1RUNmlBOXRDQXlVcl9XVFZIdldOa3pOODdlZHN5X0hpQQ?oc=5",
@@ -1084,25 +1046,6 @@
    "title_fa": "با افزایش حملات به نفتکش های خلیج فارس، نفت در 22 دسامبر بیش از 3 درصد جهش کرد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tdVJmTFdSa01LQjJmTEVsOVpjQ0hQcGJydmdOT0F2VDNuTzBmUXoxb3g5ZWdCbjhSQzdPVDdtTkJXZUlNUHdIOGNhV1o2NU12blB3LWhmSlltamlUVHRWcFJFencyQnV5YnFOR011aXN6UQ?oc=5",
-   "time": "2026-12-22T22:40:35+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "9c094644d3",
-   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
-  },
-  {
    "src": "GoogleNews·gold",
    "title": "Canada finds new buyers for oil and gold, but tariff-hit manufacturers lag - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3lHRF9Ka0VzSkh1OXZfaUxJRkttU1hEZU1qR1B4a3FyTEFjX05JUFN6a2xvMmdDTnFhSVJzSHlVd05xd1ZvNzZCdmdvSjNZcFZUWURSUV9oWHlhakgxYWR0bmhEWDV5Mk5BYTZLek1pYmJ5V0Jha3I0dEI2c080cjZURjZQbzFycFZsYUJ0dlFBc0NFUmU4WUVXWGx6N0RoalE?oc=5",
@@ -1141,8 +1084,27 @@
    "title_fa": "برنت در بحبوحه حملات کشتی‌های خاورمیانه برای برد 5 روزه آماده می‌شود. چشم به ترامپ-آیزنکوت است"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GR000M0R5U3hoSEVBOW81Q0MxNEZWcW5SZXF0NGRzYkJVVDQzOWp2bnpxc0VFbGRzaERLNGdObkg5bDJEWWY5bDhvZ1J3NS1kLU52d1NFd1ZQSVRvM3VpNjlCb1ZtOWQ0dWhkOWFOUnJUUQ?oc=5",
+   "time": "2026-12-22T21:33:40+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3",
+   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
-   "title": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
+   "title": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5",
    "time": "2026-12-22T20:17:36+00:00",
    "score": 5,
@@ -1317,7 +1279,8 @@
     "+",
     "+"
    ],
-   "id": "f824183c47"
+   "id": "f824183c47",
+   "title_fa": "رویکرد جدید ایران برای ردیابی و هدف قرار دادن نفتکش های سرکش در تنگه هرمز"
   },
   {
    "src": "GoogleNews·oil",
@@ -1333,7 +1296,8 @@
     "+",
     "-"
    ],
-   "id": "a4622f8d53"
+   "id": "a4622f8d53",
+   "title_fa": "کاهش قیمت نفت با کاهش تنش های ژئوپلیتیکی"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1466,6 +1430,38 @@
     "?"
    ],
    "id": "fa8e959906"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Accountability is long overdue: US Senator Jack Reed calls Secy of War Hegseth to testify on Iran war - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVVRTdm9ZTmpzODdEeGN6WXRnWHp3UTZxdjhxeVJRMi0yYTZ3WXVIZ3pLZWIyTnJXS3BIblBxVG9lV00yWTktbDlaR1ZGOHhCLUo0SGVZMW9wZ29jMUlPclBuaVg5dy1peXBiUm5BRDVzN3dzM1lfSG1fVmJoZ0ZLSmF6NEM2cGVYTmkxWkVFSTYyWENxSnVSZ19DVHJGZThubW8ta2FYQlp6cEtkck9ic1o1MC1TNUo5VENoNmR3Z2ZVRE0zU0ZaV0M4elN6elhReHhwYm1ZdkFoTk5kQ3UxMVAtakVPVU0?oc=5",
+   "time": "2026-12-23T04:25:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "21d18d4f8f"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Prices Rise in Iran, 23 Dec 2026 - CMB News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUxYZUJUcG0wMVBfM3VOZmFJeHI1aUc3TUdxWHBOdXZlc3FNUGU1cWlvZGFSeDhNNnJDR0JNS3NEOE1wZllJTGJTU1lrODNOUVVtZWJnM09jcEk2R1hWajlOV2psZjRKbGtLS2ZlS1NYSWRpTmppbGJJQ09jdzRXZ0doM2xsTHNpUWc?oc=5",
+   "time": "2026-12-23T04:05:03+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "71d85ef208"
   }
  ],
  "calendar": [
@@ -1528,8 +1524,8 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (85)",
-  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·Fed": "ok (80)",
+  "GoogleNews·banks": "ok (48)",
   "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
