@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:15:18.267847+00:00",
+ "updated": "2026-12-23T03:24:38.026197+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -25,27 +25,6 @@
    "title_fa": "با نزدیک شدن شاخص تورم فدرال رزرو، قیمت آتی افزایش می یابد. انویدیا با کاهش رتبه، نفت در حملات خاورمیانه جهش می کند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices fall slightly after Trump says no Iran attack plan - SRN News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzAxY2JqN3lodEJubWM4Q0k3TlNPUlAyN1pHZjk0R1RwTTNVSDJ4TDhkY2JwUU5HVjZMUlNLMlllNTQybzMzX19TdjdxOG8wUnY3bERteUJRQkpJYzlXWVlqX1FSb2J2aWJmempiaVQzd1c4T2t5NUtCY3VMcjU2Qm1rY0tGZWd4Unc?oc=5",
-   "time": "2026-12-23T02:57:43+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "53398783f5",
-   "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
-  },
-  {
    "src": "Investing·commodities",
    "title": "Oil prices fall slightly after Trump says no Iran attack plan",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
@@ -67,7 +46,7 @@
    "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Oil prices fall slightly after Trump says no Iran attack plan - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
    "time": "2026-12-23T01:58:06+00:00",
@@ -85,6 +64,27 @@
     "?"
    ],
    "id": "d88cc7cf40",
+   "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices fall slightly after Trump says no Iran attack plan - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaU0zeGVrbFhNdWJoMnZDbUNsaHlVbHA1RFNBdmdvVWFrSUgzcWZxdGE3Ulk3Sm5IUUhwcUw3MjVZY2thTzExVzEtYXU0dDlpck03S09JLW1PU09NMDhleXExTm96dHNZVFBiY05wTTgyTWt1QnN3cE91SDBvdk5vRTUyR0dYeVBySTdOSlo1eWxXMENOWmRJdUlpS2JET1RNYlVJUG9SV2tJaEZOYWVjR2VDMVVzMXFXa01oeGpzMEg5YWtZVnUyM1RJT0pHRi1CelRnaXNVaXI3NFUzSXlhbjBzVGItZVlyYUFFdlF3LWdTUDg?oc=5",
+   "time": "2026-12-23T01:57:46+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "56d297d463",
    "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
   },
   {
@@ -730,6 +730,23 @@
    "title_fa": "بررسی جنگ تجاری: در اینجا وضعیت وضعیتی است که تعرفه های 50 درصدی خودرو ترامپ در حال ظهور است."
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Brent crude settles at $93.90 as tanker attacks widen - Oil & Gas Middle East",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKZlMtc0pCNXUyZ216YjM4MUNmRk50cGwzbW5jZ1ZMc1BXRWV4RXhCTURSQWV1akJlRWN5MVlxbEtQNGlsb05rVkdVS0NGYndYSXlvZC1TT1BfV3JDUHhtVWZweTJ3MlRCVURjeFdSS1plbm5lZFN6QXNFa3FGUQ?oc=5",
+   "time": "2026-12-23T03:15:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "61810f5ec8",
+   "title_fa": "با افزایش حملات به نفتکش‌ها، قیمت نفت خام برنت به 93.90 دلار رسید"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Price Today (December 23): Brent crude below $94 but relentless attacks raise supply worries. What are - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOT20zVHpGRWJWX3FtU0lCWlZkWDU5VnlGVkpZMlRaaGFKYldNLWRSMVlnd2gtU0V3QlZRV3oxNlFwa3puY25FZTdQaDNndnJmN1hSWDVPRV9sQzgwS25EMUZtNXh3V2x3OHdTT2R6Ylc2MnBfaTVZVW1XNEJDQjlTWDFiZWZzeE4wZGpZcnQ0VUVlVzBEcGxrc3VPRjRPZGVjbllBVG9mUU9jZm11TFBqaEUwaUhOY1BCdmo0R0drTlktcHZTNjFqSzFoamFPZWtOSjd5czFfODFhUWVCdGJ0Y3hkX3lhdEZON1NPTURlOUZtMFQtT25pTUFqVEJKMDhFRjQ2UmRGUEhHWmZEaHRBV0doUEpaclJsSF96cXFrdXfSAaYCQVVfeXFMT0YyTnVMd2Jsd2xTbzg1cGdmZjJSc1h1LW5FcDNGWTNwNjJwOWhCMHhGckU3WWxjRklmb2xXdDBXNzRsczk2eUpiUTZDa2dFeHRGVzlwQ3RYQmpZY2UxaUdVZkdRNlpVVjc2Q0hjMmVHa2g3blVMNFVPa3IxWVJNVVQyWGtmMkdOSkM2M1NSamRSYS0yMWVzbTZORmJyUlpDUk1RNzRQUXNGYUlZVjBhNnVkODZUdjlyV1N6d0JOdmJhSGoyTU5nSEprc2ZIcEtJWXFzUElYOTNES0ZPMm50SkRXLXJObjFHcEpjQ2tUWThKX0dGTjg1cS1WVlgxWWVWbkZ6c0ZpQzZ6TW16bGh1THFvNlZRSGlFWGNpT3dTUmVsOFZObm13?oc=5",
@@ -1252,8 +1269,7 @@
     "+",
     "?"
    ],
-   "id": "56974cad1f",
-   "title_fa": "به دلیل تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
+   "id": "56974cad1f"
   },
   {
    "src": "GoogleNews·oil",
@@ -1304,22 +1320,6 @@
    "id": "0816bcebeb"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlFsN1lKQWJSb2VyaS1QNk1RZFBnUU9Eam5rd0F2ejc1bUxncFZNUnltRDR1bV9RdUtidDRNNWhFVXIyOVUxQ3k1aG9rNnJHV3dWSFJFdEw3a3JxY3I2UkdxU2xUWXc4TWJFX3N3U04xcmpxdkVRWGxNLW1nc0thU1o5cmFBUE4ya242Q1J3?oc=5",
-   "time": "2026-12-22T20:16:47+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6c7fa36754"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
@@ -1352,22 +1352,6 @@
     "?"
    ],
    "id": "1263107e84"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil futures: Brent extends rally as shipping attacks continue - Quantum Commodity Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVpRVEVvdmlpemtmUjBSOXYzS3oybkljc2I4eXhTaHRzbXJXbG9aN25SV3l0VGw5V1N2d1o5WUhqZzRLdlM4SjRrZFlwdTNacXZRcDFfOUNWd0tTWE5FeXE3bGdqaUFhLTVoQ0loRHR5Vmd4eTJDeWVfYi1QWTlYSmNOc1MtLVJSLUdIdkwxUUxnRW1EYTA2MnhlTFFzeTVjdEpISXNB?oc=5",
-   "time": "2026-12-22T19:59:18+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "170101b5b6"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1416,6 +1400,22 @@
     "+"
    ],
    "id": "c70e294352"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Dow Jones Top Energy Headlines at 11 AM ET: Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows | Shell ... - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYl84aW1Ic21uWmo3ckpicE8zMEJfdWJ1TUNZWm5Walo1RjJLcDlCQWxDR0ZSbW8zSVdrQVN5MVhtMl9qU2haWkJuRUVuVUxfUXNHenZxZ0FFcnJhQzhSYnFiQlpEdklSY3RwaVlEZVFCUEhPMThvVl94TWdCOEZkMHI0Q3prblZjT0hLT0w0cGxidmt1?oc=5",
+   "time": "2026-12-22T18:55:08+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "6bea06b585"
   }
  ],
  "calendar": [
@@ -1478,9 +1478,9 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (84)",
-  "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·Fed": "ok (86)",
+  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
