@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:29:27.098779+00:00",
+ "updated": "2026-12-23T19:38:48.649672+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -504,6 +504,23 @@
    "title_fa": "سپاه پاسداران انقلاب اسلامی از آتش گرفتن 4 نفتکش در نزدیکی تنگه هرمز خبر داد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike - CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3RYTWROWkhkSHdnX2x3VjNHLWxhVlRKdlNwS2dHZmcySWlUY2ZWR0V0d0JMOHFVS0p2ZVpiZkNfT3JyUXM3WjhXQzg5TWJvcVIxXzltMjY1SXo1bWtpLUk1VURNTHh1Y0llYXBianRvQmFzQzRvWkZTZHN4eVZVcG9ybG9wRVRwMHU5Um11MzhHQjQ0ZkRySkZEQWh0YjMxSFE?oc=5",
+   "time": "2026-12-23T17:26:40+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "95f98c5aef",
+   "title_fa": "تورم اصلی PCE به بالاترین حد در سه سال اخیر رسید و احتمال افزایش نرخ بهره فدرال رزرو در ژانویه را افزایش داد."
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Four Tankers Hit by Explosions in Strait of Hormuz - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14RjZVRV81RnNHSFFKd2daQ2lmNTAteVdzYjR6a25TR0laWGhZRDg3Zld1c3VTN1duY2h3NDQ1TjUxZ0JjUHVHWVA0b3JqYTFINDMtOUVTUnBwU3Q1TmppeWoyMlFWM2x2Qk1weHItV1ozajBRY0R2cklR?oc=5",
@@ -759,7 +776,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU1yaEJWb2lmV0tJaGxodER5YzhLbUc3M3JPQkp1MzF1VzRHeDMtNG40U2pRUU5OZWVNcWsxaG16cDZMNmRuc2pLU2dPRld1dHU3dHZyakR5YzQxX2V4RU9jVkl3TC03a3NkR3dWNGNlR2pYaGZ4eDdQRjdlNDVmZmZiUndTSm1mNTJCTWVrTDA4MWtoNjZQeldkR0ZWVDM1RkNzQTFmejJsRVhfUWgwT0hJZGFaM2M0YmRlREJOT0pNSGhaUENmVGpURQ?oc=5",
    "time": "2026-12-23T12:20:32+00:00",
    "score": 6,
    "tags": [
@@ -1292,8 +1309,25 @@
     "?",
     "?"
    ],
-   "id": "286418e53f",
-   "title_fa": "قیمت طلا و نقره امروز: شمش طلا در برابر داده های PCE ایالات متحده محتاط است، نگرانی فدرال رزرو از افزایش نرخ بهره"
+   "id": "286418e53f"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Fall as Trump Rules Out Immediate Iran Action - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFlxQjlwdS1jUzdheFRzU0VocVpraGc2Rzl3V0JiNVBuTmgtUzUzT0xiVkNTaGRabUd1bmFzSWlhdUZDMmdIVzFXQjY2UFMxWG50QUh2Snlid21saFo4RUR2dUYyU0lTRnhkRXBJOVZqOVRXLUZWWlhDRVpuYUQwTnd5Ml9YNTlJeEhGYkowMnZRdw?oc=5",
+   "time": "2026-12-23T07:40:38+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "7de77d9cc3"
   },
   {
    "src": "GoogleNews·oil",
@@ -1432,42 +1466,6 @@
     "?"
    ],
    "id": "9c5bb8b8b6"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "After First Meeting With Eisenkot, Trump Says No Immediate Plans to Strike Iran as Israeli PM Warns of Nuclear Breakout Risk - Algemeiner.com",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0FPdEpYYmlKaDlaMkNLckNMTkluckZaZnBBakRLUzZobVR4dGgxYjkwajh2algtdG82YUxFV0J3QzRkbzRzUmtFZm5pUzdSVU1JM3FJdDZiNm94YnRldVV1Wi1DMmRTMkk1bTVJcnctdl9hWm9tWWpFdnNGYnNQS0RvTFVQcHczZ3dXbFlqakZoakJiQVBaeHdkRDhPOXNsZGY3RURVNWJiX2xMWjE0VVFpcGl5T1BFbUpxbmR0VHJUZEs4bVdzdE9sem5NLTMxNUJOZE10cDI4elRPVUJJam5R?oc=5",
-   "time": "2026-12-23T18:06:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "5260d3d2f8"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iraq Forms Committees to Investigate Tanker Attacks, Sends Al-Amiri to Iran - Kurdistan24",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWM3b0Z3UnZUa2JkNktKc3RMaDl4S25YZ1pnaUw3dnNJQVgwZEN3Vk9DX0lxdDFNQ0J1Wk5HZUlxNEFIdXRVUTJ6ZVU2dHJfWS1IZVJ1RWhvbkZkVmlNV1lPT2dnTmlxbGJoMTdHLWkzanVvWnJPOHlzU1RzMHRha1llVHRKYnhPMTN1eVVNc3JZVk5JcDJqMmxITHBXQXdRdkNOM19QWW9MaHlncmg4ZmNzaDYtQWhPY0E?oc=5",
-   "time": "2026-12-23T17:50:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7a14a6c433"
   }
  ],
  "calendar": [
@@ -1530,16 +1528,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (87)",
+  "GoogleNews·Fed": "ok (85)",
   "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (72)",
+  "GoogleNews·trade": "ok (70)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
