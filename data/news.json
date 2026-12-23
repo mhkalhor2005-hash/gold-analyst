@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:41:45.183551+00:00",
+ "updated": "2026-12-23T18:51:03.369129+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -189,6 +189,27 @@
    ],
    "id": "3c82bdca89",
    "title_fa": "با کاهش نگرانی ترامپ از حمله ایران و افزایش ذخایر نفت خام آمریکا، قیمت نفت بیش از 2 درصد کاهش یافت."
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Fall After Trump Rules Out New Iran Attack... - Jordan News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaEkwSHhvQTBHRGR6WGxzaW9zXzM0NU5hNmVydDZyX1M2cXlTVXlrcTFkVk5iM0JjZFFDUjJSeFhYV255Rkk1dEVLTzB0emRPUDNoWHBhdU1uN2RfMUM1Q2VydnNwSE9uTVBhQ1llSEZKV190UWQ2RGRKVTNBeXM5VURTcXNNWm85b1JQdGRHT29UV0lNLU95S2tqdjMyU0ROZWMzZC1VeW0?oc=5",
+   "time": "2026-12-23T08:30:41+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "0df0431dac",
+   "title_fa": "قیمت نفت پس از رد حمله جدید ترامپ به ایران..."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -676,7 +697,7 @@
    "title_fa": "Dow Jones Today: Core PCE قبل از کریسمس به 3.4٪ افزایش یافت"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·gold",
    "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFE5c2ZuUUZYVmFEOGQ3M2tNSHZ4VkFxM045aWJSbEJYeDA0dnpmQXhacjZDdEJvMEx3YzkwUFRPR1ltMnRacF9jNXlaZkxPZllNYmJoYWVUZEYtZExiLW1MV3c0bEJFSEdkUm9tZnRaaDVQNkV0Tm56SzU0TzhrSXh1SmJadWdZRlZ3TTVJakx3VllCMWk2SUJlSWdkemhhemFxeDliNW9EOS0xMFNOMUpOUXJYcTIzejFpdQ?oc=5",
    "time": "2026-12-23T13:31:59+00:00",
@@ -735,7 +756,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU1yaEJWb2lmV0tJaGxodER5YzhLbUc3M3JPQkp1MzF1VzRHeDMtNG40U2pRUU5OZWVNcWsxaG16cDZMNmRuc2pLU2dPRld1dHU3dHZyakR5YzQxX2V4RU9jVkl3TC03a3NkR3dWNGNlR2pYaGZ4eDdQRjdlNDVmZmZiUndTSm1mNTJCTWVrTDA4MWtoNjZQeldkR0ZWVDM1RkNzQTFmejJsRVhfUWgwT0hJZGFaM2M0YmRlREJOT0pNSGhaUENmVGpURQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5",
    "time": "2026-12-23T12:20:32+00:00",
    "score": 6,
    "tags": [
@@ -1302,8 +1323,7 @@
     "?",
     "+"
    ],
-   "id": "f06a1060ad",
-   "title_fa": "جنگ تجاری چین و آمریکا وارد عصر جدیدی شده است"
+   "id": "f06a1060ad"
   },
   {
    "src": "GoogleNews·gold",
@@ -1322,24 +1342,6 @@
     "?"
    ],
    "id": "286418e53f"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall as Trump Rules Out Immediate Iran Action - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFlxQjlwdS1jUzdheFRzU0VocVpraGc2Rzl3V0JiNVBuTmgtUzUzT0xiVkNTaGRabUd1bmFzSWlhdUZDMmdIVzFXQjY2UFMxWG50QUh2Snlid21saFo4RUR2dUYyU0lTRnhkRXBJOVZqOVRXLUZWWlhDRVpuYUQwTnd5Ml9YNTlJeEhGYkowMnZRdw?oc=5",
-   "time": "2026-12-23T07:40:38+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "7de77d9cc3"
   },
   {
    "src": "GoogleNews·oil",
@@ -1394,6 +1396,24 @@
     "-"
    ],
    "id": "944eaf39a9"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tdVJmTFdSa01LQjJmTEVsOVpjQ0hQcGJydmdOT0F2VDNuTzBmUXoxb3g5ZWdCbjhSQzdPVDdtTkJXZUlNUHdIOGNhV1o2NU12blB3LWhmSlltamlUVHRWcFJFencyQnV5YnFOR011aXN6UQ?oc=5",
+   "time": "2026-12-22T22:40:35+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3"
   },
   {
    "src": "Investing·commodities",
@@ -1462,22 +1482,6 @@
     "+"
    ],
    "id": "7a14a6c433"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Expectations for additional Federal Reserve tightening keep Silver pressured by higher opportunity costs - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM21EUXc1WEkyQWUza0FmZW5vWElzNTBDaEJkZERpekktbXFvVzdGajQ3UV9saHZHbHdhdWZGZWZ6QkhhUk5Wd1NkSVRJbGNaVXNMbU91QjdQaE9pVjlCSzZ0TjcycU5HNVpCXzNMMG1uaG5MSjdoN2hRN0JsNVhLbE5TMmxaZjNHcXl0S09WVmI2Zw?oc=5",
-   "time": "2026-12-23T17:23:46+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "c59586ed12"
   }
  ],
  "calendar": [
@@ -1540,21 +1544,21 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (87)",
-  "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·Fed": "ok (89)",
+  "GoogleNews·banks": "ok (54)",
+  "GoogleNews·geopolitics": "ok (44)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (73)",
+  "GoogleNews·trade": "ok (71)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "ok (0)",
+  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
-  "GoogleNews·gold desks": "ok (100)",
+  "GoogleNews·gold desks": "HTTP 429 (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
