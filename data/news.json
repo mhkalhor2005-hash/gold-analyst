@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:38:00.001974+00:00",
+ "updated": "2026-12-23T22:47:38.390631+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -23,6 +23,27 @@
    ],
    "id": "6cf62e8ac5",
    "title_fa": "ترامپ می گوید تمدید آتش بس تجاری آمریکا و چین از تشدید تعرفه ها جلوگیری می کند"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
+   "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
+   "time": "2026-12-23T22:31:23+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "8010f97562",
+   "title_fa": "در حالی که ترامپ می‌گوید هیچ برنامه فوری برای حمله به ایران وجود ندارد، نفت به یک راهپیمایی پنج روزه دست زد"
   },
   {
    "src": "GoogleNews·oil",
@@ -215,27 +236,6 @@
    ],
    "id": "66963bfa25",
    "title_fa": "بریف انرژی – نفت به دلیل بیانیه ترامپ سقوط کرد در حالی که ایالات متحده هشدارهای جدیدی به ایران صادر کرد"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
-   "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
-   "time": "2026-12-23T14:52:44+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "8010f97562",
-   "title_fa": "در حالی که ترامپ می‌گوید هیچ برنامه فوری برای حمله به ایران وجود ندارد، نفت به یک راهپیمایی پنج روزه دست زد"
   },
   {
    "src": "GoogleNews·oil",
@@ -565,21 +565,6 @@
    "title_fa": "در بحبوحه داده های تورم ایالات متحده و ملایم شدن موضع ترامپ در قبال ایران، طلا بالاتر می رود"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "U.S. core PCE inflation in November rises to highest in last 3 years - Xinhua",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JSkF2NGwxZzhGWU1XMWcycE01cmtjaktnaEdWSHFMMkxGZUlJVW13MkN1REkxNjJYdFExMUVPb0piTGloZjBBRnZOSF9XeFhWX1dYejliVzcyWEQ5Ni1iQTdhNUZQcHpmdnhVX1dMeWtUbThBYVZ0WXBJQ1M?oc=5",
-   "time": "2026-12-23T18:28:16+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "e32b0a6bec",
-   "title_fa": "تورم اصلی PCE ایالات متحده در ماه نوامبر به بالاترین میزان در 3 سال گذشته رسیده است"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Fourth oil tanker explodes in Strait of Hormuz - Breakingthenews.net",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdXNReDViVWVCQzkzNVltRzVqZk1WYktSdFpIWEF5cGdIRWRoWmN5VmF4b3liUUV5N2RZUGE4ODBUVDVQeUVIbjdDa3VaLW9lME80endDS1d2OS1Bc0MwUkZ1Vy00NGpWNllaVFA0a1NjWkphQnRINTlkWDNZZ0NSRS11c0M0dFMzODBiTHJHeTBwVWRjU1E?oc=5",
@@ -837,7 +822,7 @@
    "title_fa": "برترین ها: همانطور که انتظار می رفت، تورم اصلی PCE ایالات متحده به 3.4 درصد در ماه نوامبر افزایش یافت"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·gold desks",
    "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUk4ydjk4OURTMFlGVmo5bnJDV0hSdVlmem1vam11MS1uMjREN2Nka2VDUnF5Q1g3a1lLNm5pMWRvYW5xZzVpWHJyVm1vTzBEY205czNTV1pEWXB4YWVZY0hzaktKOHNqLU5CRDJITUJYbE1fTTd2a1BKR3N0WTd6c1liSl83MEFUYWlWWG9mQmlhY3hlZEcyOEQxcUZvcTVzSWtDN00tUHI3QWg5SUJyVWN6TlVvS0E?oc=5",
    "time": "2026-12-23T13:31:59+00:00",
@@ -1256,25 +1241,6 @@
    "title_fa": "قیمت نفت کاهش می یابد زیرا ترامپ حملات فوری ایران را رد می کند"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IcUEwQnAyQzNKM19aY0RsUUowbWM3T0JLMFQzYVNaeFVaSzBnYnhVMmV3T3NGX09LUWpqSjJHdllHZzhlcE5fMzAtRmpXRkNTeENyXy1abWZFbGZGRFlHM1VwbU9DVm5TY19aV2FNeWlFUQ?oc=5",
-   "time": "2026-12-23T13:26:34+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "9c094644d3",
-   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uOHlYMTlkWEpwMU5pSEtKaV9rNml4V05PWjZKbXpmMzFRQ2M2d3l0dlVIVWM2V1V6dFJTdnNCOC05Si1FT1kzcmhyUTdURGpuMXA4Y25IaXctWEV5aGM2LWFqSTAzSFF4RmtZQQ?oc=5",
@@ -1309,7 +1275,8 @@
     "+",
     "?"
    ],
-   "id": "45f0524cec"
+   "id": "45f0524cec",
+   "title_fa": "ترامپ از امضای لایحه محدودیت‌های صادرات تراشه‌های هوش مصنوعی خودداری می‌کند و درباره «جنگ تجاری در مقیاس بزرگ» هشدار می‌دهد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1327,7 +1294,8 @@
     "-",
     "?"
    ],
-   "id": "ccf63be3f0"
+   "id": "ccf63be3f0",
+   "title_fa": "پس از اینکه ترامپ اعلام کرد که هیچ بازگشت فوری به درگیری تمام عیار با ایران ندارد، قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1474,6 +1442,40 @@
     "-"
    ],
    "id": "944eaf39a9"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Gold ticks higher despite stronger than expected PCE inflation reading (GLD:NYSEARCA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdnhMcmNqYUQzMVlsOFg4MkJ4dm1aOEt1R1RYekw1Y3JmN0xsWlhacThQeXFENmNTNjhjb2JFaXpJRGxRem51WU5oMG44T3Btc1lCeHQzVHNNTDFtS09kYTh1b3pTcHRJMFdsYlZwMi0yZ0wyR3hBVnRVcGRaNFVBMlNrbHF4eEZJaVJZUmlJNE5kV1ZPblprWUQ1UklMVGdzSlpxTHN6VTRpRnZV?oc=5",
+   "time": "2026-12-23T22:25:11+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "طلا",
+    "صندوق‌های طلا"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "b16fc66949"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Easing Middle East Tensions Hammer Crude Oil Prices - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbDFoMk1mVUYxR0duMzBVckh3cUYzNk9Cdm5pUE1aQl9MWEktaUtxOG1Id2d4cnhvcEJxNG9tOEl5ejNNOUJxZVJtMDlMejJ1Qk1jWkVlcmZCMEJZVm5pNTNNbWhOLVNjeE9peGRBcVp6d0RtcHcwOUtFdmp1YkctNkpib2trVnI3UW1F?oc=5",
+   "time": "2026-12-23T21:58:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "64eee46173"
   }
  ],
  "calendar": [
@@ -1536,16 +1538,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (87)",
+  "GoogleNews·Fed": "ok (82)",
   "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (47)",
+  "GoogleNews·geopolitics": "ok (45)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (69)",
+  "GoogleNews·trade": "ok (67)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
