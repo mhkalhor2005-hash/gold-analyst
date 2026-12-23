@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:32:20.189781+00:00",
+ "updated": "2026-12-23T21:41:48.269311+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -529,6 +529,23 @@
    ],
    "id": "e264a1e48f",
    "title_fa": "سپاه پاسداران ایران مدعی شد 4 نفتکش پس از اصابت مین در تنگه هرمز منفجر شدند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC Navy - PressTV",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSVlaUTEydE0yQkY1T3dhTFdfZGlOU2c0V0psOWYyQkJvUzFpRXhxcU1LTVE3M2o4Y1M0cVRsNmphazhlLTZuVmdrWkRHVmN0SmZWQVl6NU55dkZ0N2ZMTmZEOVFrYl9qU0NMZHF4MFJxWTNBUk1PUXRNd0FsMFJlUW4tNWlOcW9wRXRtZ1k1dXBfTGFGYWlYRnBVY2dvWTNRaENocl9NZkNfNVhsMTltRzZRTjhlR1JFRlozX3BTQldobWliS3pzTjVZZ29MOFlBeUE?oc=5",
+   "time": "2026-12-23T20:07:22+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "df28b1dbe2",
+   "title_fa": "نیروی دریایی سپاه: دو نفتکش دیگر پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفتند."
   },
   {
    "src": "GoogleNews·US data",
@@ -1294,8 +1311,7 @@
     "-",
     "?"
    ],
-   "id": "c86f66ed36",
-   "title_fa": "پس از اینکه ترامپ اعلام کرد برنامه ای نزدیک برای حمله به ایران ندارد، قیمت نفت کاهش یافت"
+   "id": "c86f66ed36"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1460,24 +1476,6 @@
     "?"
    ],
    "id": "0bd9646122"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Why are inflation fears and Fed rate hike bets supporting the United States Dollar Index? - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdm1GdE9XMldXRXJQMlI1WXV3ZnJhRXZHQkp4UERMbWY4OTR5X2Y5TnNFWklxNEFmTjNPRWo4MDlYVHFqSzZtY2EtVHBJd2JoWmVjN3VLSjV2cTJKbklaa3lUTnFuUl9HZnMwRDA2SWNMQ08zbDFEbm91bTFhc3NiRjA5cWR6dVVnNTdFQk1QUWIyemJNbEFlUHBUaWgyRG5tVnBuaWM5Ym93cDNNYmd6M25fSFlUX1dkVENCVVVwSUVXbTlCOTRkdGM0TEpjUXA5ZVA0N1Z4XzhUOFhzTXU1dQ?oc=5",
-   "time": "2026-12-23T02:45:34+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "-"
-   ],
-   "id": "944eaf39a9"
   }
  ],
  "calendar": [
@@ -1542,15 +1540,15 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (84)",
   "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (46)",
+  "GoogleNews·geopolitics": "ok (45)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (65)",
+  "GoogleNews·trade": "ok (66)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
-  "GoogleNews·فارسی": "HTTP 429 (0)",
+  "GoogleNews·dollar": "ok (52)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
