@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:41:48.269311+00:00",
+ "updated": "2026-12-23T21:51:11.671086+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -215,27 +215,6 @@
    ],
    "id": "66963bfa25",
    "title_fa": "بریف انرژی – نفت به دلیل بیانیه ترامپ سقوط کرد در حالی که ایالات متحده هشدارهای جدیدی به ایران صادر کرد"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Iran War Supply Disruptions Have Not Yet Produced U.S. Recession - Legis1",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oUHlnZDNHSzhrbHFDZlNnNERHZVdSR2xna2FPbEgwdU5jeUNDWnlxNUZIMjF3bFdTNEplNVRybmVOYmY0aW5pd0lUdjFsM3pPLVBCRXREbzVsQmxmclFWOXZ0eEZPOGM4ZDVZYVZxZm5VVTQxZlN6WGx3?oc=5",
-   "time": "2026-12-23T14:55:03+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "جهش نفت/تورم",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "f294f593fb",
-   "title_fa": "اختلالات جنگ در ایران هنوز باعث رکود اقتصادی آمریکا نشده است"
   },
   {
    "src": "Investing·commodities",
@@ -499,19 +478,21 @@
    "title_fa": "گوستاوو گومز: رئیس پالمیراس قول داد که زیان های ما را پس از سقوط بانک پوشش دهد"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Finalizes Genius Act Rule for Bank Stablecoin Issuers and Custodians - JD Supra",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT29WalRpTjl5RURvVERZT1Z1VHczcFFBVUxwOVJMU1F2OXYtZmRJZHRFTFFkZFBXVVhXRkVwQ0NaMy02dTBnNFNENmVTSjZkTDNIcm9CbjZmSFpwcW80dFVIMzlFbHhLSDdTWVRNNDMyNXA2YU5aTXNvaDVQOFU0WDNVSGtVR3M4U1E?oc=5",
-   "time": "2026-12-22T21:42:16+00:00",
-   "score": 7,
+   "src": "GoogleNews·Fed",
+   "title": "U.S. November PCE inflation rises 3.8%… exceeding Federal Reserve target - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jMWk2ZmlMbjRURVZYWVVFeDRiWklVeHV2YmdIZkFudVRGUWVuREktS0EyUTlmNFNCeUI1QTlrWVhQaHdMV0ZMeTJBN2ZpdWNEaDEzb2Z3b2xUcWtXQXZlcmZn?oc=5",
+   "time": "2026-12-23T20:55:00+00:00",
+   "score": 6,
    "tags": [
-    "بحران بانکی"
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا"
    ],
    "dirs": [
-    "+"
+    "?",
+    "?"
    ],
-   "id": "307455fdf0",
-   "title_fa": "FDIC قانون Genius Act را برای صادرکنندگان و متولیان استیبل کوین بانکی نهایی می کند"
+   "id": "6098f6e2d1",
+   "title_fa": "تورم PCE نوامبر ایالات متحده 3.8٪ افزایش یافت ... از هدف فدرال رزرو فراتر رفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -684,21 +665,6 @@
    ],
    "id": "598eb73f25",
    "title_fa": "انفجار چهار نفتکش در تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Monthly US PCE inflation slows in November, but price pressures remain elevated - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-   "time": "2026-12-23T16:30:46+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "129f0f82f8",
-   "title_fa": "تورم ماهانه PCE ایالات متحده در نوامبر کاهش می یابد، اما فشار قیمت همچنان بالاست"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -913,7 +879,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU1yaEJWb2lmV0tJaGxodER5YzhLbUc3M3JPQkp1MzF1VzRHeDMtNG40U2pRUU5OZWVNcWsxaG16cDZMNmRuc2pLU2dPRld1dHU3dHZyakR5YzQxX2V4RU9jVkl3TC03a3NkR3dWNGNlR2pYaGZ4eDdQRjdlNDVmZmZiUndTSm1mNTJCTWVrTDA4MWtoNjZQeldkR0ZWVDM1RkNzQTFmejJsRVhfUWgwT0hJZGFaM2M0YmRlREJOT0pNSGhaUENmVGpURQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5",
    "time": "2026-12-23T12:20:32+00:00",
    "score": 6,
    "tags": [
@@ -1104,25 +1070,6 @@
    "title_fa": "سومین نفتکش در تنگه هرمز به معدن اصابت کرد و سوخت"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "NVIDIA Chips Found in U.S. Military Attack Drones, Smuggled Past Iran Sanctions - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sWEs5VTZ1UWlud055Umg2cVgyeTQtOXhRblFFMl9yRGd2T2Q2QWVMLVE5djNUTVpqamx1Y2YxRVE3NnJMeUlRZjhTMmRhc2ljWGFNQURoZmFRMkdmRXVLbFhFcVFWQmM1cnloVnYxREgyT3NnN3c?oc=5",
-   "time": "2026-12-23T04:05:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "2a56f2de6f",
-   "title_fa": "کشف تراشه‌های انویدیا در پهپادهای تهاجمی ارتش آمریکا، قاچاق در تحریم‌های گذشته ایران"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 3rd oil tanker caught fire after striking naval mine east of Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWlgtMkkxSXVhdFVKUzluV0JEcVRPRmFaMlNjMXYzSjRiR2sxWGpuQ2tOR2ljTEhLWFo0TlFfX051aFp5OUNWYk5QM01KZkdZLXRNTWJtNnVtdjlUejBpQk82NjBPWEZseE50ZDhwM3dZTG1Held6Yjk1TG5KdlV0RlNJN0lzQkQzd0tyR01sWVM2V255bWVMb29KOVRpcE1MSWI2ZDJCNER2STQwMEZ2Nml4ZWNCbHNienNpdUFJYUpzRHp6MkI3Z3ZYbElZLVN1cTZZMkV3?oc=5",
@@ -1311,7 +1258,8 @@
     "-",
     "?"
    ],
-   "id": "c86f66ed36"
+   "id": "c86f66ed36",
+   "title_fa": "پس از اینکه ترامپ اعلام کرد برنامه ای نزدیک برای حمله به ایران ندارد، قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1329,7 +1277,8 @@
     "+",
     "?"
    ],
-   "id": "45f0524cec"
+   "id": "45f0524cec",
+   "title_fa": "ترامپ از امضای لایحه محدودیت‌های صادرات تراشه‌های هوش مصنوعی خودداری می‌کند و درباره «جنگ تجاری در مقیاس بزرگ» هشدار می‌دهد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1347,7 +1296,8 @@
     "-",
     "?"
    ],
-   "id": "ccf63be3f0"
+   "id": "ccf63be3f0",
+   "title_fa": "پس از اینکه ترامپ اعلام کرد که هیچ بازگشت فوری به درگیری تمام عیار با ایران ندارد، قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1476,6 +1426,58 @@
     "?"
    ],
    "id": "0bd9646122"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "Why are inflation fears and Fed rate hike bets supporting the United States Dollar Index? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdm1GdE9XMldXRXJQMlI1WXV3ZnJhRXZHQkp4UERMbWY4OTR5X2Y5TnNFWklxNEFmTjNPRWo4MDlYVHFqSzZtY2EtVHBJd2JoWmVjN3VLSjV2cTJKbklaa3lUTnFuUl9HZnMwRDA2SWNMQ08zbDFEbm91bTFhc3NiRjA5cWR6dVVnNTdFQk1QUWIyemJNbEFlUHBUaWgyRG5tVnBuaWM5Ym93cDNNYmd6M25fSFlUX1dkVENCVVVwSUVXbTlCOTRkdGM0TEpjUXA5ZVA0N1Z4XzhUOFhzTXU1dQ?oc=5",
+   "time": "2026-12-23T02:45:34+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "-"
+   ],
+   "id": "944eaf39a9"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tdVJmTFdSa01LQjJmTEVsOVpjQ0hQcGJydmdOT0F2VDNuTzBmUXoxb3g5ZWdCbjhSQzdPVDdtTkJXZUlNUHdIOGNhV1o2NU12blB3LWhmSlltamlUVHRWcFJFencyQnV5YnFOR011aXN6UQ?oc=5",
+   "time": "2026-12-22T22:40:35+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Sanctions now cover a fifth of global crude tanker capacity - Splash247",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0psbEE5NmM4YTM3bkJSS1RGZ3QtUkZsenVWRWUyNUZyZU95MHpjYkZCek9STnc2MHpKbl91dkgxUElvai1jcFdnMUFvV2dmZ0piTTRjcEhpQU95QXF2TG92UURselNaaEVGd09XS0U3cFhpQUpBcmwtZlpsWVl5cEpTNDB6Q2pwZkE?oc=5",
+   "time": "2026-12-23T20:58:06+00:00",
+   "score": 4,
+   "tags": [
+    "تحریم",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "67e86b8478"
   }
  ],
  "calendar": [
@@ -1538,20 +1540,20 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (84)",
+  "GoogleNews·Fed": "ok (86)",
   "GoogleNews·banks": "ok (53)",
   "GoogleNews·geopolitics": "ok (45)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (66)",
+  "GoogleNews·Iran nuclear": "HTTP 429 (0)",
+  "GoogleNews·trade": "ok (67)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (52)",
   "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "ok (0)",
+  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
-  "GoogleNews·بانک مرکزی و سکه": "ok (0)",
+  "GoogleNews·بانک مرکزی و سکه": "HTTP 429 (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
