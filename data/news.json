@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:22:51.169966+00:00",
+ "updated": "2026-12-23T21:32:20.189781+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -512,23 +512,6 @@
    ],
    "id": "307455fdf0",
    "title_fa": "FDIC قانون Genius Act را برای صادرکنندگان و متولیان استیبل کوین بانکی نهایی می کند"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "U.S. November PCE inflation rises 3.8%… exceeding Federal Reserve target - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jMWk2ZmlMbjRURVZYWVVFeDRiWklVeHV2YmdIZkFudVRGUWVuREktS0EyUTlmNFNCeUI1QTlrWVhQaHdMV0ZMeTJBN2ZpdWNEaDEzb2Z3b2xUcWtXQXZlcmZn?oc=5",
-   "time": "2026-12-23T20:55:00+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "6098f6e2d1",
-   "title_fa": "تورم PCE نوامبر ایالات متحده 3.8٪ افزایش یافت ... از هدف فدرال رزرو فراتر رفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1311,7 +1294,8 @@
     "-",
     "?"
    ],
-   "id": "c86f66ed36"
+   "id": "c86f66ed36",
+   "title_fa": "پس از اینکه ترامپ اعلام کرد برنامه ای نزدیک برای حمله به ایران ندارد، قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1476,6 +1460,24 @@
     "?"
    ],
    "id": "0bd9646122"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "Why are inflation fears and Fed rate hike bets supporting the United States Dollar Index? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdm1GdE9XMldXRXJQMlI1WXV3ZnJhRXZHQkp4UERMbWY4OTR5X2Y5TnNFWklxNEFmTjNPRWo4MDlYVHFqSzZtY2EtVHBJd2JoWmVjN3VLSjV2cTJKbklaa3lUTnFuUl9HZnMwRDA2SWNMQ08zbDFEbm91bTFhc3NiRjA5cWR6dVVnNTdFQk1QUWIyemJNbEFlUHBUaWgyRG5tVnBuaWM5Ym93cDNNYmd6M25fSFlUX1dkVENCVVVwSUVXbTlCOTRkdGM0TEpjUXA5ZVA0N1Z4XzhUOFhzTXU1dQ?oc=5",
+   "time": "2026-12-23T02:45:34+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا",
+    "دلار جهانی"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "-"
+   ],
+   "id": "944eaf39a9"
   }
  ],
  "calendar": [
@@ -1538,17 +1540,17 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (86)",
+  "GoogleNews·Fed": "ok (84)",
   "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (65)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (52)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
