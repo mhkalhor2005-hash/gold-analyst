@@ -1,20 +1,28 @@
 {
- "updated": "2026-12-23T19:38:48.649672+00:00",
+ "updated": "2026-12-23T19:48:07.113237+00:00",
  "items": [
   {
-   "src": "GoogleNews·banks",
-   "title": "Protestors in Paraguay demand President Santiago Pena’s impeachment after ueno bank collapse - The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0Zzl5N2Q5YWZpVzZTSFlyQlVydnA1clF4TXBIWkxMVlU0MDdiYWRLRE05ckhESmx5V0xINXoxOHZSMkNMVFRfMzJhazVGSDNzdHYxM3ZadFpsRi1UeHc?oc=5",
-   "time": "2026-12-23T18:22:54+00:00",
-   "score": 7,
+   "src": "GoogleNews·oil",
+   "title": "Oil prices slip as Trump's de-escalation remarks cool Iran fears - rajasthan.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaG00MkRrakJLaFg5alhVQ3ZySWZiTi02cTVySDFkUUstWWVpTkpMTjg3WWQ2amFfVXZhaXB1a1J4S29JaVZSM0pVcFBRZDJXMGtBX0tLVU96YmFsVElkQkR1NWgwXzdzNGxkaWtSRnJLdVdVbFVuOU8zNUVuaFl6QWl1YVNyUjRvMXhHSldPNmxlVDNxWUcwNlJ2WlAwSVJnZjlyZjdMOG9oUzB5VlZWdlBhVUZwRzQzX2p2LVloXzlERW11dHFhY1FucnJFUdIB0wFBVV95cUxQVVpLVS1EOWxlcWVDS1I2emlHeU5zV2VOSVJpMUxfMkZScE1VdlB0dTlZWnBQcHNwM1ZVVzdkbFFhWlVMeDhjYlR2RncyaHhyRmNvSGFwTmE1eGoya2haNUtfR2VTaWRyTlFPdExJdzdqcFFQbVByYjR2bGNfV0FDN3U5ZlFvektPa1pDcUNsdVFsanRQUHROdmRfTEpDOWZkY1pSX2tGb3lGNElfcXFpZzZFZFBJODlHMmgxUGtVSDVMWm5oZFJVb1JVMFRiaGdCQ2hj?oc=5",
+   "time": "2026-12-23T18:01:51+00:00",
+   "score": 9,
    "tags": [
-    "بحران بانکی"
+    "ژئوپلیتیک",
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
    ],
    "dirs": [
-    "+"
+    "+",
+    "-",
+    "+",
+    "?",
+    "?"
    ],
-   "id": "1590c519ee",
-   "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
+   "id": "7ff2422461",
+   "title_fa": "قیمت نفت کاهش می یابد زیرا اظهارات ترامپ برای کاهش تنش نگرانی های ایران را کاهش می دهد"
   },
   {
    "src": "GoogleNews·oil",
@@ -536,21 +544,6 @@
    "title_fa": "انفجار چهار نفتکش در تنگه هرمز"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Monthly US PCE inflation slows in November, but price pressures remain elevated - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-   "time": "2026-12-23T16:30:46+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "129f0f82f8",
-   "title_fa": "تورم ماهانه PCE ایالات متحده در نوامبر کاهش می یابد، اما فشار قیمت همچنان بالاست"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk - The Defense Post",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaUwzbHRfQ2ZCZnRJekxORHFObWxfbkRjVWJqbDdVWGUzaW9NMG5mMXEyaC1XSDU2WW9qc1M0TWpHdVdVWnFiRDl4X3ExeHhHblBlU3d6Y09BRm1NYXlPRy1wQVNvWmRmNHc?oc=5",
@@ -719,7 +712,7 @@
   {
    "src": "GoogleNews·US data",
    "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFE5c2ZuUUZYVmFEOGQ3M2tNSHZ4VkFxM045aWJSbEJYeDA0dnpmQXhacjZDdEJvMEx3YzkwUFRPR1ltMnRacF9jNXlaZkxPZllNYmJoYWVUZEYtZExiLW1MV3c0bEJFSEdkUm9tZnRaaDVQNkV0Tm56SzU0TzhrSXh1SmJadWdZRlZ3TTVJakx3VllCMWk2SUJlSWdkemhhemFxeDliNW9EOS0xMFNOMUpOUXJYcTIzejFpdQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUk4ydjk4OURTMFlGVmo5bnJDV0hSdVlmem1vam11MS1uMjREN2Nka2VDUnF5Q1g3a1lLNm5pMWRvYW5xZzVpWHJyVm1vTzBEY205czNTV1pEWXB4YWVZY0hzaktKOHNqLU5CRDJITUJYbE1fTTd2a1BKR3N0WTd6c1liSl83MEFUYWlWWG9mQmlhY3hlZEcyOEQxcUZvcTVzSWtDN00tUHI3QWg5SUJyVWN6TlVvS0E?oc=5",
    "time": "2026-12-23T13:31:59+00:00",
    "score": 6,
    "tags": [
@@ -1309,7 +1302,8 @@
     "?",
     "?"
    ],
-   "id": "286418e53f"
+   "id": "286418e53f",
+   "title_fa": "قیمت طلا و نقره امروز: شمش طلا در برابر داده های PCE ایالات متحده محتاط است، نگرانی فدرال رزرو از افزایش نرخ بهره"
   },
   {
    "src": "GoogleNews·oil",
@@ -1466,6 +1460,26 @@
     "?"
    ],
    "id": "9c5bb8b8b6"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "After First Meeting With Eisenkot, Trump Says No Immediate Plans to Strike Iran as Israeli PM Warns of Nuclear Breakout Risk - Algemeiner.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0FPdEpYYmlKaDlaMkNLckNMTkluckZaZnBBakRLUzZobVR4dGgxYjkwajh2algtdG82YUxFV0J3QzRkbzRzUmtFZm5pUzdSVU1JM3FJdDZiNm94YnRldVV1Wi1DMmRTMkk1bTVJcnctdl9hWm9tWWpFdnNGYnNQS0RvTFVQcHczZ3dXbFlqakZoakJiQVBaeHdkRDhPOXNsZGY3RURVNWJiX2xMWjE0VVFpcGl5T1BFbUpxbmR0VHJUZEs4bVdzdE9sem5NLTMxNUJOZE10cDI4elRPVUJJam5R?oc=5",
+   "time": "2026-12-23T18:06:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5260d3d2f8"
   }
  ],
  "calendar": [
@@ -1528,16 +1542,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (85)",
-  "GoogleNews·banks": "ok (54)",
+  "GoogleNews·Fed": "ok (84)",
+  "GoogleNews·banks": "ok (55)",
   "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (70)",
+  "GoogleNews·trade": "ok (68)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
