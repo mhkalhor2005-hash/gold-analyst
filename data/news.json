@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:50:23.428888+00:00",
+ "updated": "2026-12-23T01:59:56.081449+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -23,6 +23,48 @@
    ],
    "id": "cdb9d1bf6d",
    "title_fa": "با نزدیک شدن شاخص تورم فدرال رزرو، قیمت آتی افزایش می یابد. انویدیا با کاهش رتبه، نفت در حملات خاورمیانه جهش می کند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices fall slightly after Trump says no Iran attack plan - StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTJyYUZ5WmNLS0RsemFycTdrVDNJREVrYzZHU3ZtU3B5Q3BQMm5wYloxbmRlUnhwZVB2LTVYc2JkTHRvRzk4WjBvQ2NUNHJ2UlJ1V3FBeGxQWVp2MEZra1dCSEpWaE9OOU9EZjFIRFQ1dmJsQ3N3V19mQS1EN3J5SS1URXdFdDUtd25YNjdKWWlTWUxndDdhbXJibVJjdDdSNXYxZ0Yzb1lzZEZMOWxTelFYTQ?oc=5",
+   "time": "2026-12-23T01:58:52+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "0d0286e26d",
+   "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices fall slightly after Trump says no Iran attack plan - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHRRclpReXVaQ2xWNzZuYnRMTTRsME9VQWg5LUFOcnlnLUhnWkJURGhJdDVWTFVkQTh5SEZYV2xONGY2ZTBPSTFfZXJIRF9IbUlyXzd4RWM0MW9XcDE3VFpXYTZ4S19JZmJmYUdOTzU2ZmNESUVZZGN0S0duRWNVaE9mWFFYRHV2dVQxdUtwZ25kb2R4MWxBS2pxaVRVMDhwZ0JvNmdWbG9JaGl4dU9GM0w2TVY?oc=5",
+   "time": "2026-12-23T01:54:12+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "3b16f95cc7",
+   "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
   },
   {
    "src": "GoogleNews·banks",
@@ -839,7 +881,7 @@
   {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran’s nuclear programme tops agenda at new Israeli Prime Minister’s first meeting with Trump - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkNudnRMV0FqUW9hZHd0R1NJakM5aFJSWml3bk9MaTJmYnVYblNzNmQwVC1qQkxqcjUzNEplc0FidmotdzhKRW4xajktb0tVWWJscERwdm56T1R1ZHF0N2FNM1BnSEtkQVZNeU5fYWYydlNqcThlTUFmY0xkTzVjZ0pLaUhXSTE5Q2pJaXV6SzFvbEN6Y3ZKTXAwNVdNSlRmWHBXaUI3Z25wcXZzSERlZ3NyVjdPcFZJdS1sSjA0TFk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaG5xWTZlZFlSYldvYWZ5T1lsTXdBeTZWRTlQZy03X0RFWVdBa0pjUUJtTVh5c2dCaHRzYm9iVWMwZEV4aWJ6OTExY2V2OVROczNocldHZ3RTd1licWlPVnFZWDhfS3ZaX2tEZ0huUGxxTkZmLWlkWEFkNnVLMGhrWndZNnZYMzBaclUxcXliYXNQUkFMQnNBMTcxT1hxVS1TSmZOcGVPb0M1UUVQSnd2dVkyMXdfa0tidmRmdlU4ZjF5UXBER3RudFppdmUwd0t6d2tTd2QxWWFTTXBh?oc=5",
    "time": "2026-12-23T00:02:33+00:00",
    "score": 4,
    "tags": [
@@ -1219,8 +1261,7 @@
     "+",
     "?"
    ],
-   "id": "0816bcebeb",
-   "title_fa": "خبرگزاری ایسنا گزارش می‌دهد که شرکت حمل‌ونقل نفت قطر اعلام کرد نفتکش LNG «الشهین» هنگام عبور از خلیج فارس هدف پرتابه‌ای ناشناس قرار گرفت و در این حادثه آسیب دید."
+   "id": "0816bcebeb"
   },
   {
    "src": "GoogleNews·oil",
@@ -1236,8 +1277,7 @@
     "+",
     "?"
    ],
-   "id": "621c8a585e",
-   "title_fa": "با افزایش ریسک حمل و نقل خاورمیانه، قیمت نفت افزایش یافت"
+   "id": "621c8a585e"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1368,38 +1408,6 @@
     "?"
    ],
    "id": "c33ac41f9b"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Brent Crude Tops $93 on Houthi Strike Claims and Reported Tanker Fires Near Hormuz - Investorideas.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXMzUTdhQmJPQ1lZUU1HV0NJUkJRdHl5RFYzaVZMcURydy1LNWs5QW5CYkE2SjBpYU9JaVJrcktvX1dIZ0dhU0diUVEtV2VDN3RvSFFyOEhKWF9aYWxxNWwtOW5qaWZDbklRYnRhQzZGSTl0dDVJY0lXMEhHNmRTelNYSU5MVDBIa016Ml9BaDdEaDVVdGo2dzZ3akZ4Z1Q5akV6TjhwRFNBbHRvUmFKeXEybw?oc=5",
-   "time": "2026-12-22T18:34:00+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "9fc52916ed"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices jump 3% as escalating Middle East attacks renew supply concerns - Oil & Gas 360",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZjEyVU1mYWEwTXVpMFI2NkNhSE5DWGhhV2ZYNlZSWHBVcFZ0ZTYyeUlrNTJtOEVGMDRtR012RjVFRHhHY1A3SGZ2MUxBbXRFRDhFZ1h6WXNlZXJscVZUTFlwMVo2RXNnOHhhQ1dOSElMR3RaU09MMHBFdW5kZmlOTU0zZTY1dXVLSS1mRE5RTEhFeGRiNmgwbmp2eFp0UGhZLVRQVWRR?oc=5",
-   "time": "2026-12-22T18:09:38+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "38ad39b4e9"
   }
  ],
  "calendar": [
@@ -1462,9 +1470,9 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (89)",
-  "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·Fed": "ok (87)",
+  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
@@ -1472,7 +1480,7 @@
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (48)",
-  "GoogleNews·فارسی": "HTTP 429 (0)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
@@ -1482,7 +1490,7 @@
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "ok (20)",
+  "FederalReserve": "HTTP 404 (0)",
   "calendar": "ok (7)"
  }
 }
