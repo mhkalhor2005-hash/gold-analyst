@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:15:51.322628+00:00",
+ "updated": "2026-12-23T23:25:15.030542+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -65,6 +65,27 @@
    ],
    "id": "bfcf82df9d",
    "title_fa": "رئیس جمهور آمریکا، ترامپ می گوید از طریق تنگه هرمز نفت بیشتری نسبت به قبل از جنگ صادر می شود"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil futures: Crude retreats as Trump rules out immediate strikes on Iran - Quantum Commodity Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEZrQ1pGVk1ETjZDaElmRVEyNmtRUE42eXY1TzNhRDdHcXRld0NtVUlsanZOdEg0dTRrWjdJZVRLRUdvakdKZXZETkMxUXhiNU1MZXhlczhwSFM0dERWZTRscDc0RzNkZmRpazBZcGt0Mnl6bTBvcjl1dDRRenpqS2R4OXNVS2ZEekhjRWtNdllsSXdHcEt4NXU1STRqZHhPVjh1UG5IRF9QaHdDeVIzQnoxazE?oc=5",
+   "time": "2026-12-23T21:04:48+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "9c216b1aee",
+   "title_fa": "معاملات آتی نفت: در حالی که ترامپ حملات فوری به ایران را رد می کند، نفت خام عقب نشینی می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -194,27 +215,6 @@
    ],
    "id": "1590c519ee",
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil futures: Crude retreats as Trump rules out immediate strikes on Iran - Quantum Commodity Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEZrQ1pGVk1ETjZDaElmRVEyNmtRUE42eXY1TzNhRDdHcXRld0NtVUlsanZOdEg0dTRrWjdJZVRLRUdvakdKZXZETkMxUXhiNU1MZXhlczhwSFM0dERWZTRscDc0RzNkZmRpazBZcGt0Mnl6bTBvcjl1dDRRenpqS2R4OXNVS2ZEekhjRWtNdllsSXdHcEt4NXU1STRqZHhPVjh1UG5IRF9QaHdDeVIzQnoxazE?oc=5",
-   "time": "2026-12-23T18:16:45+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "9c216b1aee",
-   "title_fa": "معاملات آتی نفت: در حالی که ترامپ حملات فوری به ایران را رد می کند، نفت خام عقب نشینی می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -362,6 +362,27 @@
    ],
    "id": "b582c69810",
    "title_fa": "با رد احتمال اقدام نظامی بیشتر علیه ایران توسط ترامپ، قیمت نفت کاهش می یابد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1VzaW1QZXh2bEdxbWlUMnlKLUxHWFd1a3BLLVlmOGNTVnRuRERFMTFBRkN3NFo1UjdLZmt4eFlkajFPSkNKOG5vSlc2S2xVMVBhbUZ2MFNXMXhGMlFWQTg0TWRmSnVBcndSMjl3Rl9tVGxpSUNfM1FWd3NhTTFhR1E4dTk?oc=5",
+   "time": "2026-12-23T05:38:00+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "a957d642f2",
+   "title_fa": "کاهش قیمت نفت در حالی که ترامپ از حمله فوری به ایران خبر داد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1296,12 +1317,11 @@
     "-",
     "?"
    ],
-   "id": "0520975d90",
-   "title_fa": "پس از اینکه ترامپ گفت هیچ برنامه فوری برای حمله به ایران وجود ندارد، قیمت نفت نزدیک به 3 درصد کاهش یافت"
+   "id": "0520975d90"
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall as Trump Signals No Immediate Iran Strikes - grafa.com",
+   "title": "Oil prices fall as Trump rules out immediate Iran strikes - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUNLWTIta0lSSEFHaVFmNVd6SnlyTllBc0RWb3lwWVdxNWlTSTg5RHFtRmhZaUtPUFNZLWY1MGhkazkxRHFWVmRibzlPYURxTjFaeWpQejdoY0taT3RMdTdfZjd0dGpKQWVEYzQ2UDlMOC1jcm9ub2xoUzVEQTNxZHljZmRGT3FNd09kOQ?oc=5",
    "time": "2026-12-23T13:48:00+00:00",
    "score": 5,
@@ -1315,25 +1335,7 @@
     "-",
     "?"
    ],
-   "id": "2c804f0c81"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IcUEwQnAyQzNKM19aY0RsUUowbWM3T0JLMFQzYVNaeFVaSzBnYnhVMmV3T3NGX09LUWpqSjJHdllHZzhlcE5fMzAtRmpXRkNTeENyXy1abWZFbGZGRFlHM1VwbU9DVm5TY19aV2FNeWlFUQ?oc=5",
-   "time": "2026-12-23T13:26:34+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "9c094644d3"
+   "id": "50e0906df8"
   },
   {
    "src": "GoogleNews·oil",
@@ -1542,16 +1544,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (84)",
+  "GoogleNews·Fed": "ok (85)",
   "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (44)",
+  "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (70)",
+  "GoogleNews·trade": "ok (69)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (52)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
