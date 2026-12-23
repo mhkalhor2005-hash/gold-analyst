@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:18:43.937169+00:00",
+ "updated": "2026-12-23T02:28:20.421150+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -25,6 +25,27 @@
    "title_fa": "با نزدیک شدن شاخص تورم فدرال رزرو، قیمت آتی افزایش می یابد. انویدیا با کاهش رتبه، نفت در حملات خاورمیانه جهش می کند"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices fall slightly after Trump says no Iran attack plan - WHTC",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjdTd1lZbWt6eWYzSjBLeUNiaHRZUV84Nk9ZTUxxSXB3NnBlQkw5WEpISmFVWDg5azB0SHQ4c28ydDJyRmlCa1g4VTA4YTBPS0xZZG1iVkkxQVNvaVZaX3FYelQ0THBOR2cwdHdYdkpwRjR5dk5QYVQyeTdzWGNjMm1XRTZjOWE2UldYaVo4QkpoeVFB?oc=5",
+   "time": "2026-12-23T02:19:32+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "8ccb0b7b21",
+   "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
+  },
+  {
    "src": "Investing·commodities",
    "title": "Oil prices fall slightly after Trump says no Iran attack plan",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
@@ -46,7 +67,7 @@
    "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil prices fall slightly after Trump says no Iran attack plan - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
    "time": "2026-12-23T01:58:06+00:00",
@@ -88,36 +109,6 @@
    "title_fa": "قیمت نفت پس از اظهارات ترامپ مبنی بر عدم وجود طرح حمله به ایران، اندکی کاهش یافت"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Nairobi’s first bank failure in a decade tests the regulator’s nerve - Africa Confidential",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSnh3bWNvMUFFU05fczhZM1pqUHVBakIxVDgwemJwTXNFWEk2NEp3VW9mXzd0b3VvQjFxeFFjRWRnX0drSUlwaFY5YVFqZEpCanhEcWpxWEJBYUdQZ1g4S3VDQmNLbnZ1Rjg3OTlLeXhPUUY2RWlaRFhUM2F1OWIyRkdsN05OMGtfN3lRRkZKdVdYNXVVeUwxN3g2bTRfeHk2YlFQMWVxMUpITkRrRkdRWkpUdkYwell4WUdZ?oc=5",
-   "time": "2026-12-23T00:33:45+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "18148ac7d9",
-   "title_fa": "اولین ورشکستگی بانک در نایروبی طی یک دهه، اعصاب نهاد نظارتی را به چالش می‌کشد"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Gustavo Gómez: Palmeiras president promised to cover our losses after bank collapse - 懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wS1pTVERDcWt5YjFZNU9qbHRwSU11Rnp1QzRESmk0aFc5Z1RTSDFXYzFnRDViOEFhVTY4eGFBU1Zsc001UldqTWo4czFZaDg5T09WWDdxbw?oc=5",
-   "time": "2026-12-22T23:39:00+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "586415e16e",
-   "title_fa": "گوستاوو گومز: رئیس پالمیراس قول داد که زیان های ما را پس از سقوط بانک پوشش دهد"
-  },
-  {
    "src": "GoogleNews·dollar",
    "title": "Oil Prices Rise as Hormuz Shipping Attacks Offset Surge in Saudi Exports, Treasury Yields Hold Steady - Tekedia",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWlDNDlqMjNhLXR3UlYzb1pRdENRWnlxWkY0b2FWc3YwWEVBY2RVZXNpT3lBYUg4X29hQTZTQW5ZRTJ4Y2lDX3NxLTdnM1lSUGRkQUN3M2JGbXZDeUNMU0hJNEpaWVhINTVjNEgwQTBBMmpaa0xScE5ITzFtTDJxNHFPcTJLZjg2UTFZVi1nc2FsTDFHQXg1ZjZEN3VjYjNReG1HT2xwbnF0Vm9LYU44NEl0anBvQ1lhckhIbkpjNHJBWFk?oc=5",
@@ -137,21 +128,6 @@
    ],
    "id": "c403b2fe6f",
    "title_fa": "افزایش قیمت نفت در حالی که حملات کشتیرانی هرمز افزایش صادرات عربستان را خنثی کرد و بازده خزانه داری ثابت ماند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Approves Final Rule Of Assessments, Dividends, Assessment Base And Large Bank Pricing - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMG1kRHgxQWJObWtGM3NKZGN6N0ViUGZDdlB0MWZGYXFwNW92TUNJVjAyZHM0NEJOZkhtbzBsa2diTHVSMlR3Sm14Q0xzb2tjOXl0MnUtRzhpQnJ1bWRxT1V3OERxV0hWbzMyaE1xbTVnYVJ1bGFrRlo3Nm5tMFAyZWpMaVlRZmR5Q01aT0N1RGdxUldSQnR0N1lEbVBzSjJ5NkF5dUN6SzlCNHlfTmR5ZkZxaUlMVWRGb09GRU1XUlVZWWR2c3hiSnNPNjY4NUlMOTdfanozTDFSSXBicG9xTVlhaDJyY1luUHB1NXkxdzdyZw?oc=5",
-   "time": "2026-12-22T09:24:24+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "f043844346",
-   "title_fa": "FDIC قانون نهایی ارزیابی ها، سود سهام، مبنای ارزیابی و قیمت گذاری بانک های بزرگ را تصویب کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -507,21 +483,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "4th LNG vessel this month hit close to Strait of Hormuz - montelnews",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHp4a3FjQWN3ZUJhMmZ0eEVraGpEMDVwRldKeThPZ3RlbVV5cm8wZENwV0tPS0g1TjlTLUViNEhkakNMRWdQdnB2dFNYdlBHaHdGVXJ1Mmx6REluZ0ZwY0N1cXItMjRsY2JERVZSaWJnQzE5amtXcGxxWmR3eWlZcDdRY253cHdSUXgwSVhNNF90ejBsdEs4Nk9QUQ?oc=5",
-   "time": "2026-12-22T13:54:51+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "6347dcef9c",
-   "title_fa": "چهارمین کشتی LNG در این ماه نزدیک به تنگه هرمز برخورد کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "IRGC Reports Four Tanker Explosions in Areas to East, West of Hormuz Strait - Tasnim",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcmp2Z2lyQU5mTzNsN1Fkem9JRUIwdVNjZG15dVk3X183U2VIdFhpbVN3a2t3d2xEWlhQRW9RaElrYWdodENKam9lY0d6X1M1c0hVU2VEdlU5a1pZZXBlalV4NW5GdmdHWlBEcFZXN0xUZDlBdGZBMWVuaU5uMS02NEJvOFJpYXJSdi16d2ZBQ0U0MlVUbmVicVhYUzdaSU1Fd1FnMTJ5Z1NrOHdNRmpMNVVWLUJyVUZGc2h3aFpMNmsyWlBobFHSAcsBQVVfeXFMUGZkMlZaS1o1UnItNktTRTdWYWR4RW8zbzJIUmRqcnVZbmpvdWFxNzBiU2N6elFGY1NfM3NvY2RIbGJZM1dOOHhJbHZDMEFhOHY0dTAtSld6ZVhLVEgzUWZFM0MxempIZUhUaGFtaEVYNlQxQzJUUnV0Tm1WS0dZNkRjZE1mT2E2TWM1UHJfTTI5WnRMUXBvRkVyNklacDcxcUU4bW1QVHdiMGZyREpaaEZZZzdIR2taTFZkUjVDUUlmMy1ndFRiRzlIZEE?oc=5",
    "time": "2026-12-22T13:40:46+00:00",
@@ -796,6 +757,23 @@
    ],
    "id": "091731a9bf",
    "title_fa": "بررسی جنگ تجاری: در اینجا وضعیت وضعیتی است که تعرفه های 50 درصدی خودرو ترامپ در حال ظهور است."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tankers pass through the Strait of Hormuz - The Daily News | Texas' Oldest Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR094Sk9nc0lzR25lT3pqbmFLZThUT0FvOHZFT0dLRFFXa1ZNa0F1MDFibUZkbFJ2WTY0WjlPZXRNak9fSFhGTjZ6RlRNX2pyeUlPTFNyUVRzT3NEVzRQeFpZajA4cUFpUDN1TVpiZkFPNGhQRFRJWThJV0J0eTFZZFJURUluakVtV0FKNHZreU8zdWdXX2lmVHkwN0JsOU02QVNfRkpVd1dQSDRhMjlsc2JEVDRmU0xWbG9XN1RCWkJSQXNXXy1obFo0M1pqblZ2bGFHYnNpcw?oc=5",
+   "time": "2026-12-23T02:19:27+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "819a5d4941",
+   "title_fa": "Oil tankers pass through the Strait of Hormuz"
   },
   {
    "src": "GoogleNews·oil",
@@ -1080,6 +1058,25 @@
    "title_fa": "آژانس دریایی بریتانیا گزارش حمله به نفتکش در نزدیکی پایانه نفتی بصره عراق را تایید کرد"
   },
   {
+   "src": "GoogleNews·gold",
+   "title": "Gold price slides to near one-month low as oil surges - Mining.com.au",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VQkhnU2Zld1FCUDFaUFN4eEUzNVVLR096WkhZalViSjU3UU1IcWxGVFh2cHFfUl9nSWpjTXdSV2l2ZUluUDhfUEZXWXBZS1BXbElVVlo3V0tucnFsZmJxRW9pZ1ZYV0N6VFN2bE53?oc=5",
+   "time": "2026-12-22T22:04:20+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "جهش نفت/تورم",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "a5d50a89bb",
+   "title_fa": "با افزایش قیمت نفت، قیمت طلا به پایین‌ترین حد در یک ماه گذشته رسید"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
@@ -1237,25 +1234,6 @@
    "title_fa": "گزارش سازمان ملل متحد از مذاکرات سازنده با ایران در مورد تنگه هرمز"
   },
   {
-   "src": "GoogleNews·gold",
-   "title": "Gold price slides to near one-month low as oil surges - Mining.com.au",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VQkhnU2Zld1FCUDFaUFN4eEUzNVVLR096WkhZalViSjU3UU1IcWxGVFh2cHFfUl9nSWpjTXdSV2l2ZUluUDhfUEZXWXBZS1BXbElVVlo3V0tucnFsZmJxRW9pZ1ZYV0N6VFN2bE53?oc=5",
-   "time": "2026-12-22T21:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "جهش نفت/تورم",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "a5d50a89bb",
-   "title_fa": "با افزایش قیمت نفت، قیمت طلا به پایین‌ترین حد در یک ماه گذشته رسید"
-  },
-  {
    "src": "Investing·commodities",
    "title": "Oil prices up more than 3% on escalating Middle East attacks",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
@@ -1269,7 +1247,8 @@
     "+",
     "?"
    ],
-   "id": "227b9e0bb3"
+   "id": "227b9e0bb3",
+   "title_fa": "به دلیل تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1285,7 +1264,8 @@
     "+",
     "?"
    ],
-   "id": "56974cad1f"
+   "id": "56974cad1f",
+   "title_fa": "به دلیل تشدید حملات خاورمیانه، قیمت نفت بیش از 3 درصد افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1416,6 +1396,38 @@
     "+"
    ],
    "id": "c70e294352"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Dow Jones Top Energy Headlines at 11 AM ET: Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows | Shell ... - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYl84aW1Ic21uWmo3ckpicE8zMEJfdWJ1TUNZWm5Walo1RjJLcDlCQWxDR0ZSbW8zSVdrQVN5MVhtMl9qU2haWkJuRUVuVUxfUXNHenZxZ0FFcnJhQzhSYnFiQlpEdklSY3RwaVlEZVFCUEhPMThvVl94TWdCOEZkMHI0Q3prblZjT0hLT0w0cGxidmt1?oc=5",
+   "time": "2026-12-22T18:55:08+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "6bea06b585"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVgzLVF1VHV6Z1VJemJzbi0yVnVaWF91U0w3ME5ONjNLcE5WZHhSaC1hakY1NDJ2Zi1XdE9xall3NzNOX0I5cUxadEhpNFAzZ0tyTk84a2Exd2l4eVdPYUdEV1N0d1JpeE5vTFRJUWFpXzlobFB3T05uaUQzSVJBYW5qSW9tNDUyendqcHV6OVRCQTVfVkww?oc=5",
+   "time": "2026-12-22T18:39:51+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "c13c17d982"
   }
  ],
  "calendar": [
@@ -1479,7 +1491,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (87)",
-  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·banks": "HTTP 429 (0)",
   "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1487,7 +1499,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
