@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-23T19:57:33.768371+00:00",
+ "updated": "2026-12-23T20:07:07.900988+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlY4MGVUTHpkMFlXWVVibTlKZlUzSTVoR1pOcHFqZk53Z3lmRXNXd2YtS3F0Q0ZfUE5zV0hYTTdobGxoTlhrSzJsU3VpNVpEQktnbm9xVGRTZ0dLZExNUXNNZElaR3lVRzJfYjVTdzBadE1MSGdRa0tZNDhiTjhfT1d4bG5WdmJCcExfQURzZ2t5QmlKRE0xUG9hb3A0R2lHQU5hajhDdlTSAa4BQVVfeXFMT05sRnYyQ2xkNVZhYXFmN3Z3S3FtUFZQS0NxN0x0VUlpZEFmX1lJQlJtd25xWEFjX243MU5IYW4wRFA1aWxXTldCWTJmOWUtUi11dF9NYjlYQ19ON09DZzNvYmp4U0JXVkpkTFdxTGpGSFhNb3VHLXd2LThNeGRzQmg1WTNCME91VVZldG1OZ01peXFZZU1oQlo4WUFvRHowd3RiUjJ2MFVjVEdyRF9B?oc=5",
+   "time": "2026-12-23T20:00:00+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت",
+    "چین/شرق آسیا",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?",
+    "+"
+   ],
+   "id": "cbbccd0f0a",
+   "title_fa": "با تشدید جنگ تراشه های ایالات متحده، چین به ممنوعیت صادرات زمین های کمیاب چشم دوخته است"
+  },
   {
    "src": "GoogleNews·banks",
    "title": "OCC Opens GENIUS Act Application Window As FDIC Finalizes Stablecoin Issuer Rules - Legal 500",
@@ -30,21 +51,6 @@
    ],
    "id": "8cb8b0175c",
    "title_fa": "اجرای قانون GENIUS: FDIC قانون نهایی را صادر می کند و OCC شروع به پذیرش برنامه های PPSI می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Protestors in Paraguay demand President Santiago Pena’s impeachment after ueno bank collapse - The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0Zzl5N2Q5YWZpVzZTSFlyQlVydnA1clF4TXBIWkxMVlU0MDdiYWRLRE05ckhESmx5V0xINXoxOHZSMkNMVFRfMzJhazVGSDNzdHYxM3ZadFpsRi1UeHc?oc=5",
-   "time": "2026-12-23T18:22:54+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "1590c519ee",
-   "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
   },
   {
    "src": "GoogleNews·oil",
@@ -639,6 +645,23 @@
   },
   {
    "src": "GoogleNews·US data",
+   "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
+   "time": "2026-12-23T14:55:10+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "c76ab07631",
+   "title_fa": "تورم PCE: قیمت ها در ماه گذشته 3.8 درصد افزایش یافت و شانس افزایش نرخ در ژانویه را تقویت کرد"
+  },
+  {
+   "src": "GoogleNews·US data",
    "title": "November PCE inflation rises 3.8% annually, remaining sticky above Fed target - Fox Business",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xV20xTFhQNlN2ZEhvQkdLUXFtY3dzRTEwcEladkp0dEw5UUxMN3p3blRBNmFabHNBOHA0cldZZ2U5LWFyek1COHN3YzRsSWFQWU1BSGhWcDFKR2c?oc=5",
    "time": "2026-12-23T14:44:14+00:00",
@@ -685,23 +708,6 @@
    ],
    "id": "d908832e84",
    "title_fa": "ارتش ایران از اصابت سه نفتکش دیگر به مین های دریایی در نزدیکی تنگه هرمز خبر داد"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
-   "time": "2026-12-23T13:50:02+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "c76ab07631",
-   "title_fa": "تورم PCE: قیمت ها در ماه گذشته 3.8 درصد افزایش یافت و شانس افزایش نرخ در ژانویه را تقویت کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -812,7 +818,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU1yaEJWb2lmV0tJaGxodER5YzhLbUc3M3JPQkp1MzF1VzRHeDMtNG40U2pRUU5OZWVNcWsxaG16cDZMNmRuc2pLU2dPRld1dHU3dHZyakR5YzQxX2V4RU9jVkl3TC03a3NkR3dWNGNlR2pYaGZ4eDdQRjdlNDVmZmZiUndTSm1mNTJCTWVrTDA4MWtoNjZQeldkR0ZWVDM1RkNzQTFmejJsRVhfUWgwT0hJZGFaM2M0YmRlREJOT0pNSGhaUENmVGpURQ?oc=5",
    "time": "2026-12-23T12:20:32+00:00",
    "score": 6,
    "tags": [
@@ -1176,25 +1182,6 @@
    "title_fa": "کاهش قیمت نفت در حالی که ترامپ از حمله فوری به ایران خبر داد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IcUEwQnAyQzNKM19aY0RsUUowbWM3T0JLMFQzYVNaeFVaSzBnYnhVMmV3T3NGX09LUWpqSjJHdllHZzhlcE5fMzAtRmpXRkNTeENyXy1abWZFbGZGRFlHM1VwbU9DVm5TY19aV2FNeWlFUQ?oc=5",
-   "time": "2026-12-23T13:26:34+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "9c094644d3",
-   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uOHlYMTlkWEpwMU5pSEtKaV9rNml4V05PWjZKbXpmMzFRQ2M2d3l0dlVIVWM2V1V6dFJTdnNCOC05Si1FT1kzcmhyUTdURGpuMXA4Y25IaXctWEV5aGM2LWFqSTAzSFF4RmtZQQ?oc=5",
@@ -1307,7 +1294,8 @@
     "+",
     "?"
    ],
-   "id": "fb00bbcacb"
+   "id": "fb00bbcacb",
+   "title_fa": "با کاهش بازدهی خزانه‌داری، رالی یورو و پوند، افزایش قیمت نفت، دلار به پایین‌ترین سطح دو روزه سقوط کرد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1364,24 +1352,6 @@
    "id": "286418e53f"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall as Trump Rules Out Immediate Iran Action - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFlxQjlwdS1jUzdheFRzU0VocVpraGc2Rzl3V0JiNVBuTmgtUzUzT0xiVkNTaGRabUd1bmFzSWlhdUZDMmdIVzFXQjY2UFMxWG50QUh2Snlid21saFo4RUR2dUYyU0lTRnhkRXBJOVZqOVRXLUZWWlhDRVpuYUQwTnd5Ml9YNTlJeEhGYkowMnZRdw?oc=5",
-   "time": "2026-12-23T07:40:38+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "7de77d9cc3"
-  },
-  {
    "src": "GoogleNews·gold",
    "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold? - Livemint",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5",
@@ -1418,6 +1388,24 @@
    "id": "944eaf39a9"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tdVJmTFdSa01LQjJmTEVsOVpjQ0hQcGJydmdOT0F2VDNuTzBmUXoxb3g5ZWdCbjhSQzdPVDdtTkJXZUlNUHdIOGNhV1o2NU12blB3LWhmSlltamlUVHRWcFJFencyQnV5YnFOR011aXN6UQ?oc=5",
+   "time": "2026-12-22T22:40:35+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3"
+  },
+  {
    "src": "Investing·commodities",
    "title": "Brent set for 5-day win streak amid Mideast ship attacks; eyes on Trump-Eisenkot",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
@@ -1434,6 +1422,24 @@
     "?"
    ],
    "id": "dae296cc60"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil Surges as Tanker Attacks Intensify - Rigzone",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjRuTE0yTHBsUVI5Zkw4bkJ6c1ZObjl6aGZmcktHMmU5YU44d3NnQ2x5RE5pVS05LTZQNE5CY0d5bFkwanZpSzF5SXFBOWpIN1ZoSGYxYTVqUnR1cW9GQWRBdk1qTGt1ZEFsejh1cnlBOWRaR3FWcGxEelNyNHR1UkNEcDFxcjNjRTFaQVdSbndlcFk0dFVlNDROb245Q0huV3c?oc=5",
+   "time": "2026-12-22T20:45:00+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت",
+    "جهش نفت/تورم"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "2617dd49b0"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1528,16 +1534,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (82)",
+  "GoogleNews·Fed": "ok (81)",
   "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·geopolitics": "ok (44)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (67)",
+  "GoogleNews·trade": "ok (66)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
+  "GoogleNews·dollar": "ok (52)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
