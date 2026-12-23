@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:09:53.758059+00:00",
+ "updated": "2026-12-23T22:19:27.416597+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -457,21 +457,23 @@
    "title_fa": "گوستاوو گومز: رئیس پالمیراس قول داد که زیان های ما را پس از سقوط بانک پوشش دهد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "U.S. November PCE inflation rises 3.8%… exceeding Federal Reserve target - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jMWk2ZmlMbjRURVZYWVVFeDRiWklVeHV2YmdIZkFudVRGUWVuREktS0EyUTlmNFNCeUI1QTlrWVhQaHdMV0ZMeTJBN2ZpdWNEaDEzb2Z3b2xUcWtXQXZlcmZn?oc=5",
-   "time": "2026-12-23T20:55:00+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran: Four oil tankers catch fire near Strait of Hormuz - Nessma TV",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXlqSzFmOGxOV0pPdUw3M19PMXpHZ1lMNW1wTmhMdUs0NVRIT1pGeWZ2WVE5S2QzMXM4eFNvMFZnQndOZi16OVhCaW9qU0wwUDhyeEdqVW9qWEpGRXR1TGxlNkotWUhiSGw2a1NFdVlSczZWQXZFcGxzOHpsOGNvZTlrUXZrTEx0Z3RINlhFbC0tMlpWbnBpN1lhb19oUdIBowFBVV95cUxPUlRCRFhLX19oWk83endZZzdUVnpRcmxnU01saFl0Y0RyVDJkbnpud0pJcUZDcmIyMGtkbElBNmk2WjlUSEpNb3ByS3VjRXZRRm15ZmwzU3NxbEpwMDhudTFLcVBUcWM2MXZMbTQ2TDFMWFZnTXFWLUNaZDAzVDgzckF2VWMyXzFFR3RfZFRnY19YZnNPbks0M0NfZWJ0d0FTZlNV?oc=5",
+   "time": "2026-12-23T21:10:17+00:00",
    "score": 6,
    "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا"
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
    ],
    "dirs": [
-    "?",
+    "+",
+    "+",
     "?"
    ],
-   "id": "6098f6e2d1",
-   "title_fa": "تورم PCE نوامبر ایالات متحده 3.8٪ افزایش یافت ... از هدف فدرال رزرو فراتر رفت"
+   "id": "543a09fe45",
+   "title_fa": "ایران: چهار نفتکش در نزدیکی تنگه هرمز آتش گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -506,6 +508,21 @@
    ],
    "id": "df28b1dbe2",
    "title_fa": "نیروی دریایی سپاه: دو نفتکش دیگر پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفتند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Shafaq News..IRGC: Four tankers hit mines in Hormuz - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DSFpKbVdnX240VkpyNFNfSGRYc1NiNWVCWS04cmVBS091bkVPcF9vdE1fUHhEX01ieUVud0FWTE5OYWQ2SVBtVl9lNnVCSVllcWp1bWxOdTF6M2pyLVhKMzV2ZVdldkctNDVtNXltZlJDMm9KUG01Zk5ERQ?oc=5",
+   "time": "2026-12-23T19:57:59+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "6647ebed58",
+   "title_fa": "شفق نیوز..سپاه: چهار نفتکش در هرمز با مین برخورد کردند"
   },
   {
    "src": "GoogleNews·US data",
@@ -647,6 +664,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Third oil tanker attacked off Iraq’s Basra port - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9POGZJaEN1eHZ1UWkxRkZmS3pvN3B2TWNXNUZLUjJCVXI0anQwREtzWV9NUEtTU1pIamFHUjBEZExMa255YVVxYTB6M2tkNmJCV0E?oc=5",
+   "time": "2026-12-23T16:31:55+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "6845e720c3",
+   "title_fa": "سومین نفتکش در بندر بصره عراق حمله کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk - The Defense Post",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaUwzbHRfQ2ZCZnRJekxORHFObWxfbkRjVWJqbDdVWGUzaW9NMG5mMXEyaC1XSDU2WW9qc1M0TWpHdVdVWnFiRDl4X3ExeHhHblBlU3d6Y09BRm1NYXlPRy1wQVNvWmRmNHc?oc=5",
    "time": "2026-12-23T16:22:43+00:00",
@@ -697,7 +733,7 @@
    "title_fa": "تورم PCE، معیار مورد نظر فدرال رزرو، در ماه نوامبر 3.8 درصد افزایش یافت"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·US data",
    "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
    "time": "2026-12-23T14:55:10+00:00",
@@ -858,7 +894,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU1yaEJWb2lmV0tJaGxodER5YzhLbUc3M3JPQkp1MzF1VzRHeDMtNG40U2pRUU5OZWVNcWsxaG16cDZMNmRuc2pLU2dPRld1dHU3dHZyakR5YzQxX2V4RU9jVkl3TC03a3NkR3dWNGNlR2pYaGZ4eDdQRjdlNDVmZmZiUndTSm1mNTJCTWVrTDA4MWtoNjZQeldkR0ZWVDM1RkNzQTFmejJsRVhfUWgwT0hJZGFaM2M0YmRlREJOT0pNSGhaUENmVGpURQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5",
    "time": "2026-12-23T12:20:32+00:00",
    "score": 6,
    "tags": [
@@ -1275,8 +1311,7 @@
     "-",
     "?"
    ],
-   "id": "ccf63be3f0",
-   "title_fa": "پس از اینکه ترامپ اعلام کرد که هیچ بازگشت فوری به درگیری تمام عیار با ایران ندارد، قیمت نفت کاهش یافت"
+   "id": "ccf63be3f0"
   },
   {
    "src": "GoogleNews·oil",
@@ -1294,8 +1329,7 @@
     "-",
     "?"
    ],
-   "id": "12cdd77351",
-   "title_fa": "با نرم‌تر شدن ترامپ در قبال ایران، نفت کاهش می‌یابد"
+   "id": "12cdd77351"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1426,56 +1460,22 @@
    "id": "944eaf39a9"
   },
   {
-   "src": "Investing·economy",
-   "title": "Wall Street gains, oil dips after US inflation report",
-   "link": "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
-   "time": "2026-12-23T21:48:58+00:00",
-   "score": 4,
+   "src": "GoogleNews·Fed",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tdVJmTFdSa01LQjJmTEVsOVpjQ0hQcGJydmdOT0F2VDNuTzBmUXoxb3g5ZWdCbjhSQzdPVDdtTkJXZUlNUHdIOGNhV1o2NU12blB3LWhmSlltamlUVHRWcFJFencyQnV5YnFOR011aXN6UQ?oc=5",
+   "time": "2026-12-22T22:40:35+00:00",
+   "score": 5,
    "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "نفت"
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
    ],
    "dirs": [
+    "-",
     "?",
     "?"
    ],
-   "id": "92e9872811"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump warns Iran to behave or face renewed military action - Israel National News",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5T3RHSng4VDRsQkpaaW9YR3R1Mjl6Tm10YVMzRUlYaTdzaDBWOEp4TENteXNuUHIyanVsNmxLTHpSRXJVT01ZM2JqNmR2WnFkSEw2Y0lEZXhYUQ?oc=5",
-   "time": "2026-12-23T21:43:27+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "4d4a023608"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Slain chemist worked on Iran’s covert nuclear and missile programs - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdS15aS1DMjRkWEtxaFlmdVRXT0pWRUctSndUcnRIQ2lXZDJoNFR4RkQyN0dYdDJrd0FBNFNoc192VXpfeGoxLU83b3JTWlFDX1E?oc=5",
-   "time": "2026-12-23T21:34:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "c27a0e2c60"
+   "id": "9c094644d3"
   }
  ],
  "calendar": [
@@ -1538,7 +1538,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (100)",
+  "GoogleNews·Fed": "ok (85)",
   "GoogleNews·banks": "ok (53)",
   "GoogleNews·geopolitics": "ok (45)",
   "GoogleNews·US data": "ok (100)",
