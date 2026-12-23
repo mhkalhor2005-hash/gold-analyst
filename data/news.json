@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:54:49.269405+00:00",
+ "updated": "2026-12-23T18:04:08.623706+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -1060,25 +1060,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2dZM2tMMm1xdHdHOWhodnFTZ00zU050ZVZBV21lejJVTGxvUDVpb3hwbnBHVG5adi04VkVZeXphejc1X1Y3MnRCOWdyelVVWlltV2VyRTFPX0lpdGM5WE9UT3EyOGlybmJJcVZRb08ydU9YSVBtMS1vZUFsV0FZeURmbTl5b09YMDdJbDQwWkNxZHJXU1RxYkttcVUwSE9fb0RIUmNfSEFOdEZXZHZfTWVxb3nSAboBQVVfeXFMTWdiY3VoeVlydUZKUHQ3U2twcmU1TG1CWmZ1cFpMX2dPRklWYjdfSE54bm51LTM5QzFwRDVSeUJVdWd2TDdpRGRaWng2ano3a2hyMXpRbjNFZFk4RjlDXzhFRWp0eXA4akdKMXNGS3haMWREbFZWeDhKMl9jUnNlVXhOWnRUdEVZSldSejd1OGJxeTFrWHBaSVhGZjN1REp0RVR6UjYwcl94NFlpZmlfVmtBbFoxLVpUQTd3?oc=5",
-   "time": "2026-12-23T15:30:00+00:00",
-   "score": 5,
-   "tags": [
-    "نفت",
-    "چین/شرق آسیا",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "+"
-   ],
-   "id": "6890cc21d6",
-   "title_fa": "چین برای مقابله با لایحه تراشه های ایالات متحده، ممنوعیت صادرات زمین های کمیاب را بررسی می کند"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Oil falls 3% after Trump says no immediate plans for Iran strikes - Al-Monitor",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkRvNlAxQ19RYXdQOXlzSDZpWTRBanMwclFiQV8xRE5YdVV4SGVobmp2WVQ5ek9VZkNtb19iZWt0VG5oN24xeXFOUDlDYUxWWWN5ajJURVA0VERGYXRUZVJUWnd4dFhRQWstUHhRTmtwQkU5OEZ6TU1sVjNZWkh3Z19vTUlsWmFWVWxuNlQyTDhGY2FnNGxERG5SRWJvNHdMcnJQLS1KMWs?oc=5",
    "time": "2026-12-23T14:53:01+00:00",
@@ -1323,7 +1304,8 @@
     "?",
     "?"
    ],
-   "id": "6b7a444ef1"
+   "id": "6b7a444ef1",
+   "title_fa": "با کاهش قیمت نفت، طلا بالاتر می رود. داده های تورم ایالات متحده چشم"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1484,6 +1466,22 @@
     "+"
    ],
    "id": "7a14a6c433"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Expectations for additional Federal Reserve tightening keep Silver pressured by higher opportunity costs - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM21EUXc1WEkyQWUza0FmZW5vWElzNTBDaEJkZERpekktbXFvVzdGajQ3UV9saHZHbHdhdWZGZWZ6QkhhUk5Wd1NkSVRJbGNaVXNMbU91QjdQaE9pVjlCSzZ0TjcycU5HNVpCXzNMMG1uaG5MSjdoN2hRN0JsNVhLbE5TMmxaZjNHcXl0S09WVmI2Zw?oc=5",
+   "time": "2026-12-23T17:23:46+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "c59586ed12"
   }
  ],
  "calendar": [
@@ -1546,16 +1544,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (88)",
+  "GoogleNews·Fed": "ok (86)",
   "GoogleNews·banks": "ok (54)",
   "GoogleNews·geopolitics": "ok (44)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (78)",
+  "GoogleNews·trade": "ok (88)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (52)",
+  "GoogleNews·dollar": "ok (51)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
