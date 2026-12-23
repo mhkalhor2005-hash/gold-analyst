@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:15:38.056749+00:00",
+ "updated": "2026-12-23T00:24:53.164772+00:00",
  "items": [
   {
    "src": "GoogleNews·US data",
@@ -23,6 +23,21 @@
    ],
    "id": "cdb9d1bf6d",
    "title_fa": "با نزدیک شدن شاخص تورم فدرال رزرو، قیمت آتی افزایش می یابد. انویدیا با کاهش رتبه، نفت در حملات خاورمیانه جهش می کند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Gustavo Gómez: Palmeiras president promised to cover our losses after bank collapse - 懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wS1pTVERDcWt5YjFZNU9qbHRwSU11Rnp1QzRESmk0aFc5Z1RTSDFXYzFnRDViOEFhVTY4eGFBU1Zsc001UldqTWo4czFZaDg5T09WWDdxbw?oc=5",
+   "time": "2026-12-22T23:39:00+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "586415e16e",
+   "title_fa": "گوستاوو گومز: رئیس پالمیراس قول داد که زیان های ما را پس از سقوط بانک پوشش دهد"
   },
   {
    "src": "GoogleNews·dollar",
@@ -143,7 +158,7 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 2 tankers catch fire after hitting naval mines in Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0hqcDBHWE1IMWZSdlhGQnZ0TlU3Ry1PamdFUFF3MzNVX1lUbGV0Y1M3ZGlHWFNkdE5LYTloaWp5RUQtaUtqLU5vYnVtbWQzblozWHZObWJlc0l5NFpwbGVKNmtwdXZ2LXR2cHZhbll2RUt4MUtPYmh0SmM2Q2VoSXZtTVVhMkhDd1h3Z1FSeDZWSXExLS0tSG5feWlsVkJybEZXRnhWXzE1M1BoWkY4VENjd3hlU2kxcU50V0RB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3REazRrenIzWnRxZlJVUUJwcUtjSEFOdjg3M2VQMmNwX3ZmRTlyaXhxdlBGT1BLMGUtdC1KVURNekZHMWZPbU5CS3dnTkNVZ19aX3JSdHdwM0xRZXlQSDJUUUdoa3dHeFZaRmYwRGpTSkhhbHJoODdwY2RwQWJNVEJVaktaZ0d1cGpHSkNiR2U2cVM0WjV5S2dVVWlud01PMWk4dnRnajdWcEQzNU1YcWFWb3ZEM2F5?oc=5",
    "time": "2026-12-22T21:02:01+00:00",
    "score": 6,
    "tags": [
@@ -682,6 +697,42 @@
    "title_fa": "بررسی جنگ تجاری: در اینجا وضعیت وضعیتی است که تعرفه های 50 درصدی خودرو ترامپ در حال ظهور است."
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Steadies After 3% Jump as Middle East Ship Attacks Sustain Supply Fears - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBidUJ5a3lJYTZmUm10dWJDMGRkUVk0Xy11U29jOGRoSHlFV3c3S0JUS1lWaXpuSXpKaUpaYzg2OFVEa2M4WGstNjR0Y09adjQwRDRCZQ?oc=5",
+   "time": "2026-12-23T00:17:38+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "8ecd9b7b27",
+   "title_fa": "نفت پس از جهش 3 درصدی ثابت ماند زیرا حملات کشتی های خاورمیانه به نگرانی از عرضه ادامه می دهد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s nuclear programme tops agenda at new Israeli Prime Minister’s first meeting with Trump - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkNudnRMV0FqUW9hZHd0R1NJakM5aFJSWml3bk9MaTJmYnVYblNzNmQwVC1qQkxqcjUzNEplc0FidmotdzhKRW4xajktb0tVWWJscERwdm56T1R1ZHF0N2FNM1BnSEtkQVZNeU5fYWYydlNqcThlTUFmY0xkTzVjZ0pLaUhXSTE5Q2pJaXV6SzFvbEN6Y3ZKTXAwNVdNSlRmWHBXaUI3Z25wcXZzSERlZ3NyVjdPcFZJdS1sSjA0TFk?oc=5",
+   "time": "2026-12-23T00:02:33+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "7cc4fa251b",
+   "title_fa": "برنامه هسته ای ایران در اولین دیدار نخست وزیر جدید اسرائیل با ترامپ در راس دستور کار قرار گرفت"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "UKMTO confirms report of tanker attack near Iraq’s Basra Oil Terminal - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWpiNkx0ZWtSRUxCS0VQTDBIbXVYVl84UWxtcE51cWtVTjgzR245ZmNhWGxvNmVENnJUR0JlMUlXMFJCSlI1V2tOcXhfUjBhelJQZEFRb2gxOFJVTXVlNjZFS0JNNS11ZnFkOUI1TlgwWS1mdWVMWkw0ZTh3Q1MzRV95dmRHR2xGSWgyZUNRWUxtQ3pPQjhSWU42cjBHd0ZfbFhUNHFPRVFKRDJ1TnA2UA?oc=5",
@@ -1200,8 +1251,7 @@
     "+",
     "?"
    ],
-   "id": "c33ac41f9b",
-   "title_fa": "افزایش 3 درصدی قیمت نفت در پی تشدید حملات در خاورمیانه"
+   "id": "c33ac41f9b"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1217,8 +1267,7 @@
     "+",
     "?"
    ],
-   "id": "9fc52916ed",
-   "title_fa": "قیمت نفت برنت به دلیل ادعای حمله حوثی ها و آتش سوزی های گزارش شده نفتکش در نزدیکی هرمز از 93 دلار گذشت."
+   "id": "9fc52916ed"
   },
   {
    "src": "GoogleNews·oil",
@@ -1234,8 +1283,7 @@
     "+",
     "?"
    ],
-   "id": "38ad39b4e9",
-   "title_fa": "با تشدید حملات خاورمیانه که نگرانی های مربوط به عرضه را تجدید می کند، قیمت نفت 3 درصد افزایش یافت"
+   "id": "38ad39b4e9"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1318,22 +1366,6 @@
    "id": "b2fd3c2cdd"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Escalation of Tanker Attacks in the Middle East Supports Crude Oil Prices - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbXB0emZmblE5eEp5VVFsWGhyUjFkQXd3Vmw5OEM5RklFZG9RQTZOVXp1TkZTMklwZnNMMVhRMHhpTGR3YTJKZ2laTElSMDJaMkhnMnRiRGZuQjI3UWdEVlJhUThhbldOTTRXYXZBQkhfNjJXMWUwWWtVdHpFd3A1c0p4MTNqMHNUckJaV2VtVGRvdkZrUW94Tkc5TkFFSDNCQ3A5WVdPODlqS2Ftam96blZWZ01jRWxWb0pJdEJZc2QwUmtTT0hpUENqZEQxQQ?oc=5",
-   "time": "2026-12-22T16:32:27+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "df5c83ef4f"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "Federal Reserve to deliver more tightening in first half of 2027 - Financial Times",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
@@ -1364,40 +1396,6 @@
     "+"
    ],
    "id": "fa7fa805b9"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "US Inflation Keeps Federal Reserve Rate Expectations in Focus - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazBWVXlUa1l1ZFBoNkxPNGdtRjl4VDZSR1BhMDk4djdMUC1HUUc3bm93ZzJKRlk5YWNnUHdGUEFlVU9Cay1TcmRja0JSY2RZdkcyM1JsazR4VU12ZlFOaHNqQ3RRNUJZaWpLMG9Xc0s1cFdCZmVyXy0xb05sVFdJVm9JRlRfZk8zV01CZW54RklvUzVxODkzV1ZNQUVnUXlv?oc=5",
-   "time": "2026-12-22T15:42:00+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "dae13c7866"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump, Eisenkot to Discuss Iran’s Nuclear Program, Gaza | TOLOnews - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDcE5GSFlrZi1wZHhoWmVsZDNHZzFZanhHZ2xjS2sxZXhJLVdWZDdMb0tqbWlCdTdrMk5R?oc=5",
-   "time": "2026-12-22T15:41:48+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "1841324a2e"
   }
  ],
  "calendar": [
@@ -1460,16 +1458,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (89)",
+  "GoogleNews·Fed": "ok (88)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (58)",
+  "GoogleNews·geopolitics": "ok (59)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
