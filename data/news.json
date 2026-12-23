@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:04:08.623706+00:00",
+ "updated": "2026-12-23T18:13:35.548207+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -1452,36 +1452,38 @@
    "id": "dae296cc60"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iraq Forms Committees to Investigate Tanker Attacks, Sends Al-Amiri to Iran - Kurdistan24",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWM3b0Z3UnZUa2JkNktKc3RMaDl4S25YZ1pnaUw3dnNJQVgwZEN3Vk9DX0lxdDFNQ0J1Wk5HZUlxNEFIdXRVUTJ6ZVU2dHJfWS1IZVJ1RWhvbkZkVmlNV1lPT2dnTmlxbGJoMTdHLWkzanVvWnJPOHlzU1RzMHRha1llVHRKYnhPMTN1eVVNc3JZVk5JcDJqMmxITHBXQXdRdkNOM19QWW9MaHlncmg4ZmNzaDYtQWhPY0E?oc=5",
-   "time": "2026-12-23T17:50:00+00:00",
+   "src": "GoogleNews·oil",
+   "title": "Energy futures tumble as Trump downplays prospects of renewed strikes on Iran - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkFyUldxMmxrREh3NzI4SC0tcnJKd2dfOXBPZXZYRC10ZmRLRXJMUFpnSS03UzJDYzd1VEZjbncxZ096b2phSU1tbkVSazZYUHNFN29KU1dnampsejFON2NzVXVtVVU1VlZscEJDR2VBRUtRa2NGbDA2Y2VWVDE4REp4NVVfUDhULVhtRDNQY3FLTzQ2Z2tnNnptNTEwMThBbjhLb3hJeXJILUpGRE1aYTZZbVE5VlFX?oc=5",
+   "time": "2026-12-23T18:11:46+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "ایران/خاورمیانه"
+    "ایران/خاورمیانه",
+    "ترامپ"
    ],
    "dirs": [
     "+",
-    "+"
-   ],
-   "id": "7a14a6c433"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Expectations for additional Federal Reserve tightening keep Silver pressured by higher opportunity costs - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM21EUXc1WEkyQWUza0FmZW5vWElzNTBDaEJkZERpekktbXFvVzdGajQ3UV9saHZHbHdhdWZGZWZ6QkhhUk5Wd1NkSVRJbGNaVXNMbU91QjdQaE9pVjlCSzZ0TjcycU5HNVpCXzNMMG1uaG5MSjdoN2hRN0JsNVhLbE5TMmxaZjNHcXl0S09WVmI2Zw?oc=5",
-   "time": "2026-12-23T17:23:46+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
+    "+",
     "?"
    ],
-   "id": "c59586ed12"
+   "id": "214ecf6976"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Brent Crude Slips as Iran Tanker Fires and Chemical Weapons Claims Linger - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUkJkR2txa0ZTRkVnY0VVZHpPbFdmVlVQS0FUTVpmUVdra0xSbjJmUnlQSWpBY1dsa0gzSjdVSmJCMTJvaXJEb1pZT0hDQVpRNGNueHN4UmluUlowVGdpTW9Yc2NubV8xcVJIZzRUTUdZeE9kMGJDdmxYNVhtei12MjRYdVcxNDhRRG1HdHVzVXhYYVVZb1lLMThkNThyZF9VRWJzdExYVkVCdVpM?oc=5",
+   "time": "2026-12-23T18:07:45+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "9c5bb8b8b6"
   }
  ],
  "calendar": [
@@ -1551,9 +1553,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (88)",
+  "GoogleNews·trade": "ok (77)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (51)",
+  "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
