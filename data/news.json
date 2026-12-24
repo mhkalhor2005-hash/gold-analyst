@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:14:08.434087+00:00",
+ "updated": "2026-12-24T16:23:37.644622+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -393,6 +393,21 @@
    ],
    "id": "d73b0f0eb6",
    "title_fa": "پس از اینکه ترامپ اقدام نظامی فوری علیه ایران را رد کرد، نفت سقوط کرد"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "OCC Opens GENIUS Act Application Window As FDIC Finalizes Stablecoin Issuer Rules - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdzQxWHltUHYtT0tHZkNwQ1gyeHdpX3VOekZXeWVfbm9BSjJVcmJuUWNwUTBZU2hFWXY2Tndka2k1MWNWVjlMSDBOVGVOVm9CUGhvQllqV1Jwd1M1OVBMOER6QXUwQUlKR1dLdVhxWTNqOTZ0ekVUOXBCM3RmT1hlSmZLNy15Y0VZOExSaF9XcjROVGhGVk5NMXZGb2x5a3JiMFRhcmc4NXlKRGk0cXFLenlrZW9ER3pzSVRWWk94Nl85TVg1VDZNLVFwVmRiVGVsZ3F5REVDWEw1bTNzTEhJeXhLY2ZaZ3hf?oc=5",
+   "time": "2026-12-23T19:48:40+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "bd4e25367b",
+   "title_fa": "OCC پنجره برنامه GENIUS Act را باز می کند زیرا FDIC قوانین صادر کننده استیبل کوین را نهایی می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -899,6 +914,25 @@
    "title_fa": "Core PCE به بالاترین حد سه ساله رسید. با ضعیف شدن شاخص نیمه هادی فیلادلفیا، جلسه شب آتی شاخص تایوان 397 امتیاز برخلاف روند افزایش یافت"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices After Trump’s Iran Remarks: What Comes Next for Crude - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSFZGRy00MjdZZWQyOWFVaDQ2MDdZYmtSdXFtNFotMk9iUXRGaFR6bzJ2TjAtSklJaE1SQzlMMl9fYkV5bVE3RXZreFV3RG5SWVl2VnFOQzR5eWpReTduc0pydVhfb20xckFTTW5uWVVjSFpoV2lLQVRiU3ZEb05odHZ1NTFFMmUwcXhRSkI0aThuWmpjMjE1bHFWaXcydw?oc=5",
+   "time": "2026-12-24T16:12:57+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "ff6a7cfc6f",
+   "title_fa": "قیمت نفت پس از سخنان ترامپ درباره ایران: چه چیزی در آینده برای نفت خام پیش می آید"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "US, China extend trade truce by six months until July 2027 amid tariff tensions - The Pioneer",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRVRMTlIweWc5d3JNV0dXcDN3ZFpKOGV0b29KeXlsYjY0cXczd3F4TU42M3ZUeHczSjUzdTVVYXRneDhkVzJicW9DVUtSUEYydWhkVXhIQmFiUmo0dmNJME9TTFhGUTI2b21IcTZseW45dEEydnduUWRadGV1anlmaGFjZGo4aWd5SkNxN2U5OTE4MzNsWDdXUVBGRFpnSE0taE1CdUk3Zk82LXdoamfSAbsBQVVfeXFMTjNDN0E0NkNwd3JmdDhMeHNwN2pqVEdabXF3bHNsR05rby1OWVBCYzFCOVRyMHhMZ1ozbndJekxYZHF5dnJyd2dsSXlPODQ4OW5MUm43ZFgtaHlTbWJyT21NU09EM2hKZmdjTlpZZHpLdlotR3A1aS1ybHFyb1RYZFF3SndpR1hadmdLZHlINU1sOTU2VUZBUWRwWk01Q0NiUURrY01KdklTQkRtOWtfMkRDZlRlemZFWXpHZw?oc=5",
@@ -1313,8 +1347,7 @@
     "?",
     "+"
    ],
-   "id": "9a6e148ebd",
-   "title_fa": "ایالات متحده و چین آتش بس تعرفه ای را تا جولای 2027 تمدید کردند"
+   "id": "9a6e148ebd"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1332,8 +1365,7 @@
     "?",
     "?"
    ],
-   "id": "0899b26ea4",
-   "title_fa": "ترامپ می‌گوید فدرال رزرو مشکل بزرگ‌تری از چین در شب کریسمس برادساید است"
+   "id": "0899b26ea4"
   },
   {
    "src": "GoogleNews·oil",
@@ -1384,24 +1416,6 @@
     "?"
    ],
    "id": "07133b2fcc"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Trump says the Federal Reserve, not China, is America's most serious problem, but he handpicked its chairman - We Got This Covered",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjNOamZfOHNFUDlHQjJFOVFYc3BPcHJxVXo3Mm4zM2tDRGRMdU90Wi1WWERKTDJ0ZURhZFVFa2xaOEtmb1YxUUlsLWw1OFc2OUxXVFdlMU95ekppZjR4SjVVQWVwWjZFMFI2U1p0U3VSMkRmd2Z3a2Izb1Bsd0QwYVNuRWcwZU9SQkFHVUY0c3lJUDlGalhRa18zLVVoQm5pUXloX1JkQ2Q4dEJzWlN5cUlmQmpIOUJJVE1xVk5nUjVDcGxNRkZ2Z3dfNWNmRzJCWkRRUkp3?oc=5",
-   "time": "2026-12-24T15:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "چین/شرق آسیا",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "905e44ee26"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1482,22 +1496,6 @@
     "?"
    ],
    "id": "794b45970e"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
-   "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "time": "2026-12-24T13:56:34+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "bf0cf8a5ce"
   }
  ],
  "calendar": [
@@ -1561,15 +1559,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (53)",
+  "GoogleNews·banks": "ok (54)",
   "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (78)",
+  "GoogleNews·trade": "ok (79)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (45)",
+  "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
