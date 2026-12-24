@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:08:51.435960+00:00",
+ "updated": "2026-12-24T23:18:13.145835+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -168,6 +168,21 @@
    "title_fa": "رویترز با کاهش نگرانی های ترامپ از ایران در بحبوحه حملات نفتکش ها، نفت ثابت می ماند"
   },
   {
+   "src": "GoogleNews·banks",
+   "title": "FDIC \"Framework For Cybersecurity\" Highlights How Financial Institution Information Security Programs Can Better Respond To Evolving Cyber Threats - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQbHF6akEwa0dJQjc2czkwWjI0eHhaU3BEaWJhdWhhWlljRjZ6bm9sa3hTVXBpUlhiM3N6NFBkaS1aOXZaSXNmTVd3STVOeTJQMmFCa3RocGZYak9jemtsemprQkw1XzYzaTdVdWhlUGctcGo0SFd6bkJqWVdPenRSMlhUcDhJeUxFTXlOZncybGthajNJWlRjazIzR3RDRHFURmZCWTlCUXJMVldsd1R1Nk9Mb1dFS2kydncyWFNFNDdmLVVKemF4WjhnZzlpS2xkempwYjVwRlZmb2tSdmRJeWlFeWltTk12RUhQOTMycUVmN01CVnI2WGZqRzFrSFJycEN1Qmx0WXg3djNIOUg4cDJOSmV0NzhOVWozVmtRNXBwUkw0MVVsWnB6MS0tOEotbGVURGdjZHBLNGtR?oc=5",
+   "time": "2026-12-24T04:44:01+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "c0dad2fdbd",
+   "title_fa": "FDIC \"چارچوب امنیت سایبری\" نشان می دهد که چگونه برنامه های امنیت اطلاعات موسسات مالی می توانند بهتر به تهدیدات سایبری در حال تحول واکنش نشان دهند."
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Idaho Statesman",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQjBsUTlhVFJFcTlydW9Idjg0dFBYSnNpMzk4SEdZMlFfWVZHYXZFZkNFcFlTaWE2VXI2NE0tS3UzSE5DckhBTmVmeTkzZWt1Y3oxdlIzajMxczJxMTE4dnJJQlpNcnQyQ0F1bHkzdllNWEhrRU03Z0YtYUFzM2htWk5seTc1UQ?oc=5",
@@ -210,25 +225,25 @@
    "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Wichita Eagle",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xTnNwM3FBN0RHODJ6Tklld0lhWnZ4NVZyb1E1d2NoM0kyaWtLSEFSa1QxSW9xZWQwRW9uMEM4WGlJUk9YOXltQnk1QTFya3ZmQ2JmNDdsWFlBRE1aUEh4eU13LUhjbU5fZTcxNjNNbVlZV1I3aU5PQThxcw?oc=5",
-   "time": "2026-12-24T01:52:00+00:00",
+   "src": "GoogleNews·trade",
+   "title": "US, China avoid fresh tariff war, extend trade truce until July 2027 - MSN",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1FPU1A4dG0yRzhLblFhSklDMHBDNGJyYXdvbjNpeWtFOEJvYTBQZWVqQTVfSURzUjN5RjV4dzh3NjFDRTdKajUtRmxFRWJ4QkhjU3FOd1hZdm5oWkRnMThzYVVMYnhHdUFpQi1qcU9yOWl2d25LZHlmTFAyLXdEOUxZUC1YS0t4eEFpZS1WZWVXQTFFT2FFZ3IxOV9xOFNGdFRqWDlKd3lRQWZTUEt5dnlEa01IUQ?oc=5",
+   "time": "2026-12-24T00:53:22+00:00",
    "score": 7,
    "tags": [
     "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری"
    ],
    "dirs": [
     "-",
     "-",
     "?",
-    "?"
+    "+"
    ],
-   "id": "91e9a0053c",
-   "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
+   "id": "859fc0e0b3",
+   "title_fa": "آمریکا و چین از جنگ تعرفه ای جدید اجتناب کردند، آتش بس تجاری را تا جولای 2027 تمدید کردند"
   },
   {
    "src": "GoogleNews·oil",
@@ -301,27 +316,6 @@
    ],
    "id": "ada6be0287",
    "title_fa": "یک نفتکش دیگر پس از اصابت به مین دریایی در منطقه ممنوعه نزدیک تنگه هرمز آتش گرفت"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnp3MFZ6eGgyamFuYlpjWHlrM3RzME03WkNYcHFiQzFoNkMxYkRYSGw1VU9PbzhJSmxvaDgxdlU4Vm9rRWFNNmFhYnhkdnZqcUlHejdnOEhZN0lNVl9Bcnk2LXMtcEhRbnNhb2QwazQwdmhYZTJHRkdjNkxfRkt4VHYxUnZSZmlPS0FvS21BUEctakpteTRGU0pWNllJUHNzNkhyMDFSck5saGktbU9HNUQ0amZzNE9ZMklMWg?oc=5",
-   "time": "2026-12-24T19:17:45+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "933292d39b",
-   "title_fa": "ترامپ به کنگره رفت و قول داد با وجود ترس از جنگ تجاری، سرکوب تراشه چین را امضا کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -867,6 +861,25 @@
    "title_fa": "اظهارات ترامپ درباره ایران نگرانی های بازار نفت را کاهش داد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHRGTno1SFFPc2JGbGYzYU4wYzVDZEhlQ2RRZWU0OTI3QkpJdDZ5TEtJOHJkVDVJTmZzOFc0VGVULWQwVWtZampWdmI3dkdjLThtc3o3UUNGRmtXdmhHZ1NheF9RTHVVRHBRUUlTWHc0U2x2N0piRXE1ZnFSRlJYNVAtRF90eko4LW5JZUprNXAyS2hQaXl1bE9UdTZ5T1Q3NXRmMVNILUtBa1lWQ0NLSEE4T051Y0lWUi1nU2xYMlRIWGtoZnhQVElpUkotQjJCNjBHRTRfWmN3al9lSFlqR3pUZmxvbjlUR2c?oc=5",
+   "time": "2026-12-24T12:10:39+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "نفت",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "55f6f136e8",
+   "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
+  },
+  {
    "src": "GoogleNews·geopolitics",
    "title": "Tariff Truce Does Not Mean Tech Unlocking: Taiwan Institute of Economic Research Says AI Contract Manufacturing Compliance Costs Soar, Second-Tier Players Under Pressure - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxaGhCN0FrX3NmQTVRbHp5V2FyMW5mTnlYaEZtS0w0ekZYT01hVUhVaHRtZUxsV2t5VEVPMFg1X3JUTVhLVVpIZFpQVnhqMDNXV0VXbDBnQTNCMlkteHNUOWFFQlZQc3g3VGFZOE5YdkZVT1hnaHc?oc=5",
@@ -922,25 +935,6 @@
    ],
    "id": "b6e3fe20fb",
    "title_fa": "سهام با تمدید آتش بس تجاری آمریکا و چین و سقوط قیمت نفت - ABC News"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Shares advance on US-China trade truce extension and oil prices fall - The Herald Journal",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUjNaSy1ZeFZ4cGFJcGJkT2hWcFZlZnZqc0JsS2VjWlRxRXFBQ2lxVnlMUV9NSWFqOU9jS2lIeDFWMTVOQmJESUlKUzF6OXhuNWkwQk44cG1vd1o5OEZuNVdQQkxVUmVNT0h5cS0wZUJSYWZhemFDcWlvcXpWZ19PVlBadXZqZ2pyM1RTM0hQX0R6YmtEbkVmaGJuei1zWWNScnNtX0ttQU40ZHlxbmdIRTExZVdpX2I2R19fRE9abHlkb256dGp1SjI2ZUFFU3IwMjZjNGI2VkltVmp6Q0c1RkhSRFMwbDhELWww?oc=5",
-   "time": "2026-12-24T09:22:22+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "55f6f136e8",
-   "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1114,25 +1108,6 @@
    "title_fa": "چین گزارش 2026 منتشر می کند که مستند تضعیف قوانین سازمان تجارت جهانی و دامن زدن به جنگ جهانی تعرفه ها از سوی ایالات متحده است. خواستار حذف تعرفه های یکجانبه است"
   },
   {
-   "src": "GoogleNews·gold",
-   "title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHpfbHdYMDU2SndCclpVQWxTYVYyWFBjMlBDNG5yX1YzQWZBajBYTnBUTnlhZXl1ZlBfZF95NlFPdkRrdl9sei10Vk90V0dhWUtrc1UtSmZuVEllNFNOaThaSHJaeHRQbW0tWHU3UFl2eGtSNzdsVW9FREt5T0dueXFwQ1FocjF5QlBGeDQtemZ1ZHlYdnNvMUFWc1g4WDBJRnZVSHNVQ3pYWTZ6WTRoVE9YdmdRU0hCY29NQ2YyZF9wc1V3?oc=5",
-   "time": "2026-12-24T00:49:00+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "cb82fc362c",
-   "title_fa": "طلا نیوز: روز سه‌شنبه پایین‌ترین قیمت طلا را آزمایش کرد زیرا PCE داغ شرط‌های افزایش نرخ را ثابت نگه می‌دارد"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "United States and China Extend Tariff Truce Until July 2027 - teleSUR English",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PNWkxWHZPTGI5WkhVVUxSN1k5UTdyNUFMUVNJYk5LV2l2UGhzOE1HRno3YjZBLWpydndpX1ZqaUlfU0FwVG9zX3J5WFJkZW5sQ1VrUVBldlBkaHNUMHoxWTlZd3Rrampja0NHWnJrZjVZcXk3dHJJUi1yaw?oc=5",
@@ -1150,23 +1125,6 @@
    ],
    "id": "9a6e148ebd",
    "title_fa": "ایالات متحده و چین آتش بس تعرفه ای را تا جولای 2027 تمدید کردند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV3JlNzZLTkt5cjRkSVV1VFZHYnZJRmxENGxLZE8wbk81RlZkZFFDN1kyZGIyZFQ3WjBDRFFjOEZmc0FTSkFmbWN6b1lHRUhOTWlxVXFENDNlaVZaUU1sa09jTF9vTGl1S1RGZWUxYXhUMjU1dHBfNk9jSk13d1ZfZGRYWHM3Z2NjMlJFbWlBYnE2Qnp0RXdfSDZvbzZqOEp2MzA3ak11VXlQZFNfVmdSMDFTWdIBuAFBVV95cUxQd0ZiS1ZscnlwX1FOSW9DNER6emxMLU80MG91aTJyV0xZN3BHak5ON000eG9ad2JCWS16SzVVNXNuU0ppMjY4TG9BbUk4cWR6R0ZwQnJfVHpNdUxxWVdHckxjNHdpQnVQZDExOC15MmZKUEFHRFB0cGw2S0cwNTY2eVRkX3A1WWQwVDh0RmwxRFhYWGJFd2ppejQ0c1dMdGluX09XTDByRGZOelliZjhPUHl2cm55OWY1?oc=5",
-   "time": "2026-12-24T22:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "0b155507c4",
-   "title_fa": "فراتر از هرمز، نقاط خفه کننده هنوز انرژی جهانی را گروگان نگه می دارند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1335,7 +1293,8 @@
     "+",
     "?"
    ],
-   "id": "f62252833a"
+   "id": "f62252833a",
+   "title_fa": "زمان بازگشت هسته ای ژاپن به پایان رسیده است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1351,7 +1310,8 @@
     "+",
     "?"
    ],
-   "id": "fafb0bf1d2"
+   "id": "fafb0bf1d2",
+   "title_fa": "نفت با تمرکز حملات به کشتیرانی خاورمیانه ثابت می ماند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1480,6 +1440,38 @@
     "-"
    ],
    "id": "9417cac6d9"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
+   "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
+   "time": "2026-12-24T17:34:56+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "bf0cf8a5ce"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker Attacks Snarl Iraq Oil Shipments Near Basrah - Energy Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Dd2xFcTVhejZSeUpoUjI2aGhYOFRuX01WRE1oNVFXN2ZwaEtXTkdNX0RHYm0wMkticEIzLVBqSVV1VVdFRW1pbDRjY3AxdXBTc1ZrWWhGLUptOVpBRUM0aUp6dGt6TzdlWWJSSzk4c1kyUQ?oc=5",
+   "time": "2026-12-24T16:54:16+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "4ab733874d"
   }
  ],
  "calendar": [
@@ -1542,14 +1534,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (99)",
-  "GoogleNews·banks": "ok (58)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·Fed": "ok (100)",
+  "GoogleNews·banks": "ok (57)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (72)",
+  "GoogleNews·trade": "ok (71)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (0)",
