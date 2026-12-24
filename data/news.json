@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:27:41.527016+00:00",
+ "updated": "2026-12-24T12:37:13.660065+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -71,6 +71,27 @@
    "title_fa": "ترامپ می گوید تمدید آتش بس تجاری آمریکا و چین از تشدید تعرفه ها جلوگیری می کند"
   },
   {
+   "src": "Investing·commodities",
+   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+   "time": "2026-12-24T12:12:24+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "83a822631e",
+   "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5",
@@ -89,27 +110,6 @@
     "?"
    ],
    "id": "22e39e039c",
-   "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-   "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "time": "2026-12-24T11:30:23+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "83a822631e",
    "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
   },
   {
@@ -155,25 +155,19 @@
    "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Euronext Markets: Real-time Stock Market Data | live",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnR3ODJreWg3YjN2OXJrazRpTE1Xa2pwTjBKNWplT2tnNXR3ZU1DbkFOY2hBT0NaajdfcWh3bkltSFpPSEV1TmZhcEdEYllhM2pNV1dleEptdXA5WEU4eG5hUEFoVkw4bHBiZlZyWDZMdW95V2gtS0I0ZFdxRmpzMG1VQVMxMEtpckVGd2cwV19QM2FwQk9WaW9XYWlnMWlK?oc=5",
-   "time": "2026-12-24T11:04:01+00:00",
+   "src": "GoogleNews·banks",
+   "title": "Aave App now takes your paycheck, but its 7.25% yield isn't FDIC insured - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzRqUFJnVU1DbXJVZk9rOHAtZW4wbG0wTGg5YXNFUkw3S2NiZEdhblh0RFNVU3RtNk43UXp4NG1OOEdzaklnc0c4YlVnNTdfMlBHQjZ6VERlNTVLMG90NXZRLTQ2eVRVLTNub3RwRjhDd1h0X19nLWhUR2RBTW00TVVNbFdiMW04bzBoSGVDY09hTjlRLTNXOUU2Wmo?oc=5",
+   "time": "2026-12-24T10:29:33+00:00",
    "score": 7,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
+    "بحران بانکی"
    ],
    "dirs": [
-    "-",
-    "-",
-    "?",
-    "?"
+    "+"
    ],
-   "id": "60449ee5b9",
-   "title_fa": "نفت ثابت می ماند در حالی که ترامپ نگرانی های ایران را در میان حملات نفتکش ها کاهش می دهد - Euronext Markets: داده های لحظه ای بازار سهام | زندگی می کنند"
+   "id": "bda8597508",
+   "title_fa": "برنامه Aave اکنون چک حقوق شما را می گیرد، اما بازده 7.25٪ آن بیمه FDIC نیست"
   },
   {
    "src": "GoogleNews·oil",
@@ -396,6 +390,23 @@
    ],
    "id": "d3495c05eb",
    "title_fa": "پس از اینکه ترامپ اعلام کرد برنامه‌ای فوری برای حمله به ایران ندارد، قیمت نفت کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker hit off Oman as Iran claims Strait of Hormuz mine strikes - DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yNXNjSFUtZWl6azQ3VlBncjNCYVd2a3pCbEdrUjVqemF0RjNYOWZYVkUxdFpOVDJJUVhZU0JvQmtNOU1uM25xOW9WVXNUTkp3UGdFbjJnb0JoczVXVFlDSDVsQzdhTVhreUFSekxR?oc=5",
+   "time": "2026-12-24T12:30:20+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "aae715e5ae",
+   "title_fa": "در حالی که ایران مدعی اصابت مین به تنگه هرمز است، نفتکش به عمان برخورد کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1308,8 +1319,7 @@
     "?",
     "+"
    ],
-   "id": "c5bfd39a75",
-   "title_fa": "آتش‌بس تعرفه‌ای به معنای باز کردن قفل فنی نیست: موسسه تحقیقات اقتصادی تایوان می‌گوید هزینه‌های انطباق با قرارداد تولید با هوش مصنوعی افزایش می‌یابد و بازیکنان ردیف دوم تحت فشار هستند"
+   "id": "c5bfd39a75"
   },
   {
    "src": "GoogleNews·gold",
@@ -1472,24 +1482,6 @@
     "+"
    ],
    "id": "9a6e148ebd"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5",
-   "time": "2026-12-23T14:10:55+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "bcb5cce9d6"
   }
  ],
  "calendar": [
@@ -1554,7 +1546,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (56)",
-  "GoogleNews·geopolitics": "ok (52)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
