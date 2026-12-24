@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-24T23:37:05.333860+00:00",
+ "updated": "2026-12-24T23:46:29.243972+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "Trump rules out immediate military action against Iran; Brent crude holds above $90 amid lingering supply disruption risks - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFo2OEk4bktjRGlCN1ZZNnJ5WmoxOGdmLVcySEI5bENTMzZpdC1Wcm1mWU9seVFwVFhuNkFhbVZmVDRHNUZmd1MzeFVRLUs5c3NJUGNpaTNVVl9rT0FQVjBTSXgxS18zLVU5VGlsbUllUTNKYUNlQVR4U2hCUEdvS0EwcWRZcHRtX0ZyWklNY1dubng4SkVHLXRxdnlYa2Y4Y29ITHUwOU1ZeEpHLUdV?oc=5",
+   "time": "2026-12-24T23:04:43+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "c043ff1468",
+   "title_fa": "ترامپ اقدام نظامی فوری علیه ایران را رد کرد. قیمت نفت برنت در بحبوحه خطرات اختلال در عرضه، بالای 90 دلار باقی مانده است"
+  },
   {
    "src": "GoogleNews·trade",
    "title": "Trump Administration Extends U.S.-China Trade Truce Six Months to July 2027, Easing Rare-Earth Pinch for EVs While 2027 Car Price Warnings Grow - AutoSpies",
@@ -166,27 +189,6 @@
    ],
    "id": "39eaec6144",
    "title_fa": "رویترز با کاهش نگرانی های ترامپ از ایران در بحبوحه حملات نفتکش ها، نفت ثابت می ماند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QNnF2blFxaXlkRkxQdlhfb0NTNlR2SXZGc3k1ZFpNUnVvaW9iUTUtN2tvOVdRN0VDajNhakFkanliY1dDakdRdDc3R05oV293dVpoYkZZRnFMdE85ZUFHUmdzdWpUQ0U2LUQxMDJKWXBFX3gzNFNpZNIBfkFVX3lxTE5KY0dpOXlyQ29TRG90WW9KTlhSSE8xZWFnTlpLZkw1RmZrVXRIZld2V3M5SUFtM1FodlgyemdBdGpGT2g3d09CeDdRWFV4dDlqLVVQdHRnQWV0RVZqVWFubWV0eEUtaHhwTTlTMjVNZ3gxV3pObEN2b1lvVjFjQQ?oc=5",
-   "time": "2026-12-24T04:29:00+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "ccffa430dd",
-   "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -705,6 +707,27 @@
    ],
    "id": "508bc830b2",
    "title_fa": "جنگ تجاری ترامپ در آستانه بازگشت به خود اوست، زیرا درگیری جدیدی با چین در حال شکل‌گیری است"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "【TMGM Financial Recap】Gold Rebounds: False Christmas Rally Warning as PCE Inflation Persists and US Dollar and Treasury Yields Remain Strong - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWlhcnNIV1NXS2k5NElaTFQ5Vk1LTHpWamtiX3BrOGdxeWNoSmYwUmNnV3JWMGZhYklyWGhPamY5MDUtSG5kT3JKSHF0bDhfbDJBbG93UmhaZlp4c042S3JTLXlfLTYyTDdCRjRjaFFoWXN5dUx0RUdUSXMtNGlOaWM5VnNMNDNsUFB0c1NVcG8?oc=5",
+   "time": "2026-12-24T02:43:20+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "ژئوپلیتیک",
+    "بازده اوراق",
+    "طلا"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "2c6869ff5a",
+   "title_fa": "【جمع مالی TMGM】بازگشت طلا: هشدار نادرست رالی کریسمس با تداوم تورم PCE و بازدهی دلار و خزانه داری آمریکا قوی باقی می ماند"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1314,8 +1337,7 @@
     "+",
     "?"
    ],
-   "id": "fafb0bf1d2",
-   "title_fa": "نفت با تمرکز حملات به کشتیرانی خاورمیانه ثابت می ماند"
+   "id": "fafb0bf1d2"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1460,22 +1482,6 @@
     "-"
    ],
    "id": "bf0cf8a5ce"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Bessent mocks Iran’s new oil minister over crude sales, blackouts - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45VFdONllRSWxzVF9nT1I1QUV0UW04dFdteFpucnhfNWxfZlFwZVR2Q2xHQ05sRUxUQ2VvV3d4MEtqLV9pam01M0hkdllsdkRtS3c?oc=5",
-   "time": "2026-12-24T17:13:06+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "593e03f6cc"
   }
  ],
  "calendar": [
@@ -1538,7 +1544,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (100)",
+  "GoogleNews·Fed": "ok (99)",
   "GoogleNews·banks": "ok (58)",
   "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
