@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:06:49.519529+00:00",
+ "updated": "2026-12-24T07:15:56.210192+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -433,6 +433,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz - The Express Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGpHdlg3OUNzT0RfcDdfQ0M1REV3QWtLZ0wyWDNhcGxVUmM0ODQtY1M5TzhHWTZPMExxMGQ2U2Y3NVdLdEItOWFLbXNQcnNXU3RyM1RBMXJ5RTgxVW9jeHZERGxLSkdOM0czU01OUVduSDZmWGgyWi1ZalNZX0l4U0RJYTRIRS02MnY5dDMyYXZlWFlvRXZGT0Vyby1vN2poeFhZN0VGOU1fTVpEQmgwYTM4RGNnc284NWE1WVpZeE1TQdIBygFBVV95cUxNR2NCcmRQNmt4cmhRbVlSTW0yVExTOE51NFhZRGJScm1URGQxQjh4OW5EUVY1UEp3bmIxQ2d2VEpsYUxpNllpazB3RjdIY3h6SjRsbUtuUUV2TGE2bmIzYVM5eGhqRmRQNjJXcmZJaFJpOU04U19CODljenk0NnZOMjAwQWMxaENKU1BuSk1PN3JhMy1WLWZSdUktc3A0eUZFazhhN0ZXMV8taTBkVnZvaGNXNGc4Sm9lSFloS0stbmZaYVZlenQ1eTd3?oc=5",
+   "time": "2026-12-24T07:08:10+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "589ff400ac",
+   "title_fa": "ایران می گوید 4 نفتکش دیگر پس از اصابت به مین های دریایی در نزدیکی تنگه هرمز آتش گرفتند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Iran reports four new tanker fires after sea mine strikes in Hormuz - TRT World",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50WWpWT2g0N1NnaWlZeUljb0EzUHVndzNVbFM2TFBlTU5rSHVzeUhNdXc0amhvSDVfMFVfczU0M21RRFVRSG5VQV9hT04xaEowMWJpQ1NSLXc?oc=5",
    "time": "2026-12-24T07:00:25+00:00",
@@ -760,21 +779,6 @@
    ],
    "id": "6098f6e2d1",
    "title_fa": "تورم PCE نوامبر ایالات متحده 3.8٪ افزایش یافت ... از هدف فدرال رزرو فراتر رفت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Shafaq News..IRGC: Four tankers hit mines in Hormuz - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DSFpKbVdnX240VkpyNFNfSGRYc1NiNWVCWS04cmVBS091bkVPcF9vdE1fUHhEX01ieUVud0FWTE5OYWQ2SVBtVl9lNnVCSVllcWp1bWxOdTF6M2pyLVhKMzV2ZVdldkctNDVtNXltZlJDMm9KUG01Zk5ERQ?oc=5",
-   "time": "2026-12-23T19:57:59+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "6647ebed58",
-   "title_fa": "شفق نیوز..سپاه: چهار نفتکش در هرمز با مین برخورد کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1528,7 +1532,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (99)",
+  "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (57)",
   "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
