@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:00:48.277201+00:00",
+ "updated": "2026-12-24T17:10:38.481618+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -269,7 +269,7 @@
    "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Myrtle Beach Sun News",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHZxWUY0R05EOFFfM3Bxazc2SGd3SlhlV2tXa0Jldy1Hd0RZX2RtcFJ4a3dZa0Z6ZUVSLVVSUkU0a2pxRlFYbXdqSHlweTVwX0g4U1B3aUFqbW1kQXFNMU45NnNSWmoyUll3SzFodXJlS29lNF9FR3BmdFdQaU9ZQU9SY3VRN1BJVnc?oc=5",
    "time": "2026-12-24T01:52:00+00:00",
@@ -493,6 +493,23 @@
    ],
    "id": "a63589514e",
    "title_fa": "توافق تجاری آمریکا و چین در حالی تمدید شد که ترامپ و شی جین پینگ تشدید تعرفه ها را به تعویق انداختند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Says Four More Tankers Hit Sea Mines Near Strait of Hormuz - The Diplomatic Insight",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnpTakhsZTdmb1RpNXl5R2dKcmQ2Y2RpeHpZb0E5TVFoWkxQWmtkYk1WZTNVQWpWR2Y1aXVEd3RDQkVtT3JSMFU4cWNWc2JDUTlXOTB6RWNWby0yVjgxOFU0Zmp5NWJ3bzFsTV9qVTRzM3RFN0Zmb0dqVlRwTGRNTnVoZ1dIUGpLeXRBMENnRUM?oc=5",
+   "time": "2026-12-24T13:24:16+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b325648414",
+   "title_fa": "ایران می گوید چهار نفتکش دیگر در نزدیکی تنگه هرمز به مین های دریایی برخورد کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -910,25 +927,21 @@
    "title_fa": "تورم PCE نوامبر ایالات متحده 3.8٪ افزایش یافت ... از هدف فدرال رزرو فراتر رفت"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-   "time": "2026-12-23T20:16:41+00:00",
+   "src": "GoogleNews·Fed",
+   "title": "Core PCE Surges to Three-Year High; Taiwan Index Futures Night Session Rises 397 Points Against the Trend as Philadelphia Semiconductor Index Weakens - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVTR6WWdhRmVvU0FsNWdXWHowTnBoUDNxYkpKVGRwaXNIVmc2bXVvTk51bWhvTVpFZU9QQ2dnQV9jTWFaX2I0RkVMdE91VlBSMmd1OElkTnhHYm9NZ3g0aHVQYUhzRS0xNFFzOGZUNXp0WHk0MVE?oc=5",
+   "time": "2026-12-23T17:25:00+00:00",
    "score": 6,
    "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
+    "دادهٔ اقتصادی آمریکا",
+    "چین/شرق آسیا"
    ],
    "dirs": [
-    "+",
     "?",
-    "+",
     "?"
    ],
-   "id": "b78edd84bd",
-   "title_fa": "اختصاصی | ترامپ می گوید لایحه محدود کردن صادرات تراشه به چین احتمالاً باعث جنگ تجاری می شود و قیمت سهام را پایین می آورد"
+   "id": "7e46f399be",
+   "title_fa": "Core PCE به بالاترین حد سه ساله رسید. با ضعیف شدن شاخص نیمه هادی فیلادلفیا، جلسه شب آتی شاخص تایوان 397 امتیاز برخلاف روند افزایش یافت"
   },
   {
    "src": "Investing·commodities",
@@ -1024,6 +1037,25 @@
    ],
    "id": "55f6f136e8",
    "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Tariff Truce Does Not Mean Tech Unlocking: Taiwan Institute of Economic Research Says AI Contract Manufacturing Compliance Costs Soar, Second-Tier Players Under Pressure - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxaGhCN0FrX3NmQTVRbHp5V2FyMW5mTnlYaEZtS0w0ekZYT01hVUhVaHRtZUxsV2t5VEVPMFg1X3JUTVhLVVpIZFpQVnhqMDNXV0VXbDBnQTNCMlkteHNUOWFFQlZQc3g3VGFZOE5YdkZVT1hnaHc?oc=5",
+   "time": "2026-12-24T12:08:50+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+"
+   ],
+   "id": "c5bfd39a75",
+   "title_fa": "آتش‌بس تعرفه‌ای به معنای باز کردن قفل فنی نیست: موسسه تحقیقات اقتصادی تایوان می‌گوید هزینه‌های انطباق با قرارداد تولید با هوش مصنوعی افزایش می‌یابد و بازیکنان ردیف دوم تحت فشار هستند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1159,25 +1191,6 @@
    "title_fa": "ارزش سهام اروپا به دلیل خوش بینی آتش بس تجاری آمریکا و چین و کاهش قیمت نفت"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "Tariff Truce Does Not Mean Tech Unlocking: Taiwan Institute of Economic Research Says AI Contract Manufacturing Compliance Costs Soar, Second-Tier Players Under Pressure - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxaGhCN0FrX3NmQTVRbHp5V2FyMW5mTnlYaEZtS0w0ekZYT01hVUhVaHRtZUxsV2t5VEVPMFg1X3JUTVhLVVpIZFpQVnhqMDNXV0VXbDBnQTNCMlkteHNUOWFFQlZQc3g3VGFZOE5YdkZVT1hnaHc?oc=5",
-   "time": "2026-12-24T08:08:50+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "چین/شرق آسیا",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+"
-   ],
-   "id": "c5bfd39a75",
-   "title_fa": "آتش‌بس تعرفه‌ای به معنای باز کردن قفل فنی نیست: موسسه تحقیقات اقتصادی تایوان می‌گوید هزینه‌های انطباق با قرارداد تولید با هوش مصنوعی افزایش می‌یابد و بازیکنان ردیف دوم تحت فشار هستند"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil Prices: What Comes Next After Trump Holds Off on an Iran Strike - Around Prague",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUZ5MlM5UjlQTGRpbHI3cTNXSVFYZmM3RkZFNXdjRklSRjFyYjVjN3llcUhQMnlNeFRHY0FCMGlteGp5MnFDVThBSjBkd09wYzNvZUE3bVFiejVZU0RyN1pKVUVBZndBQUJGLWE2b0o0NmFJQWZ5aldBNjdPa000Z0ZzWEh0d3FMMjY5SWtCRnZvOFdJU2t5MGFvcnRhV04zQzhn?oc=5",
@@ -1236,9 +1249,9 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil falls as Trump rules out immediate Iran action - WHBL News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2tsZ0NqYlJGRDhVZG1McnRHZGxhREdvaEtyVldwWWZJTi1JbmtGREI2blZKVWJRSHR0NzJtS05fYzJXeVNHS3YwbzFzT0R5TlF3bkI3Vk1Sd3dPM0tpV3h6azZkcXViWE90c3M0S2lvQW5hTFN4X0U5cmNRd0RydmpQMUZnRjk0U1BGNERMajhjU2FISi1sMXRqZnZFMENrYWRrN3pSdWttSmpYQ3RVZA?oc=5",
-   "time": "2026-12-24T06:57:11+00:00",
+   "title": "Oil falls as Trump rules out immediate Iran action - WTVB",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0oyb1Zta3RQOW9PdmZzbFRjRW9MOFBJWEc4eGo3Sm1QY3dCNUFucVIxbkMycDAyaE9jNFFqMDB5bXpKZGxJUnBhVnp6U0xtZVVtSm9XQ2VCd0Robjlmdi1QZFJQVTFjVElrdUtBRm9NS29jcnRhcmVfMmd3Vm5oV0JqZkxGLU1paXhlSTNLWUI4bEhnbDQ0N2J4SWV5SDN2X1k2NW1uM29QalFFWVFzd0NTRQ?oc=5",
+   "time": "2026-12-24T06:02:23+00:00",
    "score": 5,
    "tags": [
     "ایران/خاورمیانه",
@@ -1250,7 +1263,7 @@
     "-",
     "?"
    ],
-   "id": "81ad99772d",
+   "id": "feb3591273",
    "title_fa": "قیمت نفت کاهش می یابد زیرا ترامپ اقدام فوری ایران را رد می کند"
   },
   {
@@ -1326,8 +1339,7 @@
     "?",
     "+"
    ],
-   "id": "81211cc668",
-   "title_fa": "چین گزارش 2026 منتشر می کند که مستند تضعیف قوانین سازمان تجارت جهانی و دامن زدن به جنگ جهانی تعرفه ها از سوی ایالات متحده است. خواستار حذف تعرفه های یکجانبه است"
+   "id": "81211cc668"
   },
   {
    "src": "GoogleNews·gold",
@@ -1382,6 +1394,24 @@
    "id": "4ab733874d"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - Tampa Free Press",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRG9jMnUxYVZtanoxc0FZMUJUdTB3T29JSWsweUZUUEtTRkVxenJqOXNlRmxaaGRjMzdOVmtJZVB1VEN4aVg3SEFmNXNwRzgycEVHSFFOQTBfQXBXZkR0bmwxQXpLa2QtejlBTDZCNkhxclV5VlVfZlVGREs0SThreWtsN1J3VFB2NGxfeXd3YTdhZENzNmFnQ2NkcDZuY1E1UVRnazVIZ0lGNlRhdHc?oc=5",
+   "time": "2026-12-24T16:09:03+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "0899b26ea4"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Did US-Israel Policy and the Shift from Netanyahu to Eisenkot Move Oil Prices? - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFhrQU1qanJKa25fVGMtbE8tNmNLdUt1MDU1MnVuZXVlNE1rZ0RSbzZvaDAzNzlqZkNnQ183S3ZISEF0My00N0JtSHN0QkVnMC1PWERuODZYLTVZVmRsZV9KbXFHYmNaTG9rd21UWVphRlFBY3RmNnZmVDdULW1USks3TDJFUWlGSXo3VGZQejJvY29sajNxakE4T0NaeWZsMWFLRWRxUWJQbFVrcUNv?oc=5",
@@ -1432,6 +1462,24 @@
    "id": "07133b2fcc"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Trump says the Federal Reserve, not China, is America's most serious problem, but he handpicked its chairman - We Got This Covered",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjNOamZfOHNFUDlHQjJFOVFYc3BPcHJxVXo3Mm4zM2tDRGRMdU90Wi1WWERKTDJ0ZURhZFVFa2xaOEtmb1YxUUlsLWw1OFc2OUxXVFdlMU95ekppZjR4SjVVQWVwWjZFMFI2U1p0U3VSMkRmd2Z3a2Izb1Bsd0QwYVNuRWcwZU9SQkFHVUY0c3lJUDlGalhRa18zLVVoQm5pUXloX1JkQ2Q4dEJzWlN5cUlmQmpIOUJJVE1xVk5nUjVDcGxNRkZ2Z3dfNWNmRzJCWkRRUkp3?oc=5",
+   "time": "2026-12-24T15:00:00+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "905e44ee26"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says it destroyed US unmanned vessel in Strait of Hormuz - NewsCord",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iaTI2Q2lCY2UwaGlVc0NfTmlQano1MVVCVFZsMTY2T0JhUU1CaXR6NzdMX1AzVnFGREh2X25EckgwN1c5am41Wk5JX1VQbG1yRmJEWm5fZ3ZCbVFyeVlwQlZOa0pzN1c3R2JEdXBPMFF0N2RHS2RtTl9WdHFzSU0?oc=5",
@@ -1446,54 +1494,6 @@
     "+"
    ],
    "id": "b42efb8227"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
-   "time": "2026-12-24T14:20:00+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "7745525368"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran steps up attacks on shipping in and around Gulf as year draws to close - The National",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmIxVkxuYUJqMzJqeW9GRENvQzB6dXRyR3A1dWJKSW5sQlpZbmkwT3czZTN0c2hmREJyRVFiRnlJaC1RMHEwRl9iZGI5dDJ0MXJheUJydkZnd0RJYk5jWFJmSkRFVEhPWEZRUDgtRmxQQ2lVYzlFM1RFVnNFR3dmaXpzVjBnZkZUMlhmc2JuV1hlbjM4aWE0RmVLUm5aNXFEeG5LX2tPTXBWUlFGeFlwVmFtUW1LMnl3aGU5Yi1xMU1iQ21vOWZldw?oc=5",
-   "time": "2026-12-24T14:19:57+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "07fac301be"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "US Inflation Stays Hot as Markets Reprice the Federal Reserve’s 2027 Rate Path - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1ZKdVZxNUJuWjZMWkU3d0hMVEFEc1JhZnBac1FBZmVkN05lVFF6OEU3Tm4zSHBpV2pSdUktTmFSUURsSUZOU0Jab09NcTJ5bUVYY3cyTjFoSEppd3RQYlVna0szcG9aeHZXMmpON0dQT1RXT0haNV9QT19yUkROa0ZmLUNpYkxjOXpoVlktM0tNeU4wUnJJNE9hdGlLNXROU29EY0pCbkZvQ1BTLVBOcE9aTWJnUQ?oc=5",
-   "time": "2026-12-24T14:14:00+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "56bfa603bd"
   }
  ],
  "calendar": [
@@ -1558,7 +1558,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (56)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
