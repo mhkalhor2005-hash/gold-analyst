@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:27:24.756263+00:00",
+ "updated": "2026-12-24T04:36:52.894225+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -1150,6 +1150,25 @@
    "title_fa": "نیروی دریایی سپاه از انفجار دو نفتکش در تنگه هرمز علیرغم حمایت آمریکا خبر داد"
   },
   {
+   "src": "Investing·commodities",
+   "title": "Oil falls on Trump comments ruling out immediate Iran action",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+   "time": "2026-12-24T04:06:38+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "c5289edabb",
+   "title_fa": "با اظهارات ترامپ مبنی بر رد اقدام فوری علیه ایران، قیمت نفت کاهش یافت"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil prices fall as Trump signals no imminent action against Iran - Khaosod English",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3ZxQUNvMDl1bjE1QWVqN3BnXzA0U2VNc0drVkY1dzBiT1dCQmNFZkdNRWhrUFEyVnFMc3J1bG95MmZUTXQxb2JneEw5QTZBeWhBTzdydkhXeWItZS1BTTd4eG5YamZrOG5vZkNhM1FuallIcGtCMTJZb2JkZWwtYThMbm9KN1I2Z0JJU0J3ODh4OFB6TmJhcDlIZFhHdnNkWDJOLVhSZW04OUFfYi1XeGVFeVNuRUhBY0syZW5TSVd1TXdI0gHKAUFVX3lxTE5rZ3NxV3VkVjZSU1MxNEphTUJqNWVSb2RDVGt1cVlDMjFLT1M1VzdCQUhuU3NSVDl4aVpFREt2TU9nZk51alowaU5rd1o2ekR4SWltYnhJX0ZPV0pSWXc4VkY3NXh0NUJCSkRaejFHaTI0eUliTEdVUEJuckJ6b3hsLXk5MzhnOUVzQXRyRFY1Q0lfOVBvMHFMV3ZfS3MzRXNZRlpMZXdxSTFpblR3OFRtcjNtUVNfVE0zMExyMERncTg1M3FKSVVjd0E?oc=5",
@@ -1298,8 +1317,7 @@
     "?",
     "?"
    ],
-   "id": "9259a2611a",
-   "title_fa": "بازارهای نفت در حالی که ترامپ از خویشتنداری در قبال ایران خبر می دهد، افزایش ها را معکوس کردند"
+   "id": "9259a2611a"
   },
   {
    "src": "GoogleNews·oil",
@@ -1354,24 +1372,6 @@
     "?"
    ],
    "id": "0520975d90"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices fall as Trump rules out immediate Iran strikes - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUNLWTIta0lSSEFHaVFmNVd6SnlyTllBc0RWb3lwWVdxNWlTSTg5RHFtRmhZaUtPUFNZLWY1MGhkazkxRHFWVmRibzlPYURxTjFaeWpQejdoY0taT3RMdTdfZjd0dGpKQWVEYzQ2UDlMOC1jcm9ub2xoUzVEQTNxZHljZmRGT3FNd09kOQ?oc=5",
-   "time": "2026-12-23T13:48:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "50e0906df8"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1544,14 +1544,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (99)",
-  "GoogleNews·banks": "ok (58)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·Fed": "ok (100)",
+  "GoogleNews·banks": "ok (57)",
+  "GoogleNews·geopolitics": "ok (50)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (73)",
+  "GoogleNews·trade": "ok (74)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (49)",
   "GoogleNews·فارسی": "ok (0)",
