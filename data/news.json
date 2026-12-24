@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:23:37.644622+00:00",
+ "updated": "2026-12-24T16:33:01.885960+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -275,7 +275,7 @@
    "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Myrtle Beach Sun News",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHZxWUY0R05EOFFfM3Bxazc2SGd3SlhlV2tXa0Jldy1Hd0RZX2RtcFJ4a3dZa0Z6ZUVSLVVSUkU0a2pxRlFYbXdqSHlweTVwX0g4U1B3aUFqbW1kQXFNMU45NnNSWmoyUll3SzFodXJlS29lNF9FR3BmdFdQaU9ZQU9SY3VRN1BJVnc?oc=5",
    "time": "2026-12-24T01:52:00+00:00",
@@ -991,6 +991,25 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHRGTno1SFFPc2JGbGYzYU4wYzVDZEhlQ2RRZWU0OTI3QkpJdDZ5TEtJOHJkVDVJTmZzOFc0VGVULWQwVWtZampWdmI3dkdjLThtc3o3UUNGRmtXdmhHZ1NheF9RTHVVRHBRUUlTWHc0U2x2N0piRXE1ZnFSRlJYNVAtRF90eko4LW5JZUprNXAyS2hQaXl1bE9UdTZ5T1Q3NXRmMVNILUtBa1lWQ0NLSEE4T051Y0lWUi1nU2xYMlRIWGtoZnhQVElpUkotQjJCNjBHRTRfWmN3al9lSFlqR3pUZmxvbjlUR2c?oc=5",
+   "time": "2026-12-24T12:10:39+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "نفت",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "55f6f136e8",
+   "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "European shares rise on US-China trade truce, falling oil prices - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSU1BczN2TmNtZllETEwwVjdYRjFvTFhOLXo5cFFfOGJaMmh2VjZ1eDgyNm9BeU1zdk5icTB0U3FHTGJYS3M4Um4xMk9Fa0pIOEl4ZVA5R2F6RHhNMktjY2JwclA0UXRJVEk5V1FGUUV1VzFCRk9aOU5TMGtjbDVFcldwc1NueGh1cUhLVFZKUXpsSTlpRDFXOFZQUzJHQk9HTkxPeWtuZTFfdERQYk82LUg2dVppbEpVSE8tZGt3WFRtb1R6SHVSRzljUjcxVzRqclpSREhic9IB3AFBVV95cUxObFNPdHBHcGc1d0dsbWxUbU9lQ2lVcER1ZGtPaU5CemlLMkF4M2JBZlZXaTM3WTgya3BpUF90bnpxQi1mUERjeFRoblJsa0JOVk94VV94UG1ZUkRXbFVmd1lXNFZpVkJkR2FGVmRzRnl6U2JNeTVlamJfRG12Smc4T3dVVGViQ0NaeWVDdi1IQ2pCRFFUdWczSUFKdXUyYXhsZmRiWV9FdF9aRnQ4ZTZobGJiWUR4TGE2SVlxemxNclNaOHJlNVBINVB6TmtvMzVnZDBROGVTN2E1VWNv?oc=5",
    "time": "2026-12-24T09:58:17+00:00",
@@ -1045,63 +1064,6 @@
    ],
    "id": "a9deaf8890",
    "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Shares advance on US-China trade truce extension and oil prices fall - The Joplin Globe",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMVFMTkJNeUduRnNmcHA1ZDAxYmhoQkdGN3l0TGNEUlVVank4OXAxcFRFNER2NUJFMkltcjBXdVRRdGNnU2lJaHVFZXhHa1JYTm5oSmlnVG5mYVFpTVdDbHlpSVQxUlhTSTNDeFItbHZVMERzbmZ5Q1l5SGRPanZEODhNc29BaWhMZllwcjg3Y3hWWEM5NldxMjU3MEZZSVhHYU0tb05VVnRzXzlTTkp4ejBiOC1uNGJBVUFyQXpPZU5jWTZLQ2toUGFwWEZQakNFbV9iRjg1YWxxR3VaS3pfcWxsS3ZyRTh0ZTlaNGh5NElTcVdmN2RPSXM3dlVFRDdH?oc=5",
-   "time": "2026-12-24T09:22:22+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "55f6f136e8",
-   "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Shares advance on US-China trade truce extension and oil prices fall - Black Hills Pioneer",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX3h2QWdoSFVnY3k2X1ctTmd4R3RCVmZueDQyeHZXSUxyelJIanU1a2FYVUV4UEh2R3FQeGhWTVI1WmxpVkxqX2NiUWxucHAwWm5oSVk2cnJieEM5SzFtbVZDWFc3eDJHZGlMOV9zaXVHLVlycXVoZ0p1cFM3cGV3ODE3RXlZdzJiUWFpZHJKVVo3UExoQU9hb3d2VFFsUG9SOUtCTXJlMGtHNlh1WV9POFBIdUp6czBVWW5iMUZ6a1RmY0hRdXB6UTBYNUwxOUR4eU5zWTVLdnAxVW1JdlUyME52M0FoV0FBR2xLdUtMOA?oc=5",
-   "time": "2026-12-24T09:22:22+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "8f75e3cb07",
-   "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Shares advance on US-China trade truce extension and oil prices fall - Eagle-Tribune",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWjBUcjZfMzR4bDdtVHN6VE9oeGp0VGlXMkhrQnZMWEFQckY4c1Q2anlJeHBsYVF2Z1hEU05sZFNaMXdRLTFaaEFWVEtGMm5iT00wbDNBLWVGV0Q3V1hTdGl1cjMwTTZMM3JLV2hsS2tQSjE5eUNCRUZpS21SU3h0UVc0bThtY2VvQ0JlckQxemRnZlAwaGYyMlpwNjA5ZEVFSm9uUEduZXl1b2ZKbVM0RnFGSHZMSE92VVc2d25SS29obllINkF3X0ZDU1F2Z25USXMwZVdOYjdULU9nZnRCdldEaGo0TURyVS1NcVdMdWw?oc=5",
-   "time": "2026-12-24T09:22:22+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "7716e58d09",
-   "title_fa": "سهام با تمدید آتش بس تجاری آمریکا و چین و سقوط قیمت نفت - Eagle-Tribune"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1347,7 +1309,8 @@
     "?",
     "+"
    ],
-   "id": "9a6e148ebd"
+   "id": "9a6e148ebd",
+   "title_fa": "ایالات متحده و چین آتش بس تعرفه ای را تا جولای 2027 تمدید کردند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1365,7 +1328,8 @@
     "?",
     "?"
    ],
-   "id": "0899b26ea4"
+   "id": "0899b26ea4",
+   "title_fa": "ترامپ می‌گوید فدرال رزرو مشکل بزرگ‌تری از چین در شب کریسمس برادساید است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1496,6 +1460,40 @@
     "?"
    ],
    "id": "794b45970e"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
+   "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
+   "time": "2026-12-24T13:56:34+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "bf0cf8a5ce"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDR6aUFoa0VMd1dxRlhic0JSOXJoSTJSUlJtbUFLcTh5Y1NGalM5UjdkVC0xZWN4UnRHckR4bVhIZDNTZTBjcFV1ZFJxOVV1NkFEbmZhOEZPam5iWUdZU2xGQU03T0dKRjJEbTM2dVpLTERtYVpHOHR5VEFael9Tc2Z0b2FSVW9FejFYWTZEYjdqS3NWRzNGY01RQlBFWkdKT0RqSmVNZVVkc0ZCVDFrSjgyVGo?oc=5",
+   "time": "2026-12-24T13:54:45+00:00",
+   "score": 4,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "ade78fd3fa"
   }
  ],
  "calendar": [
