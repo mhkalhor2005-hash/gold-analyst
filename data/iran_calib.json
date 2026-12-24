@@ -45,7 +45,7 @@
  },
  "bubble_rev": {
   "median_2y": -1.15,
-  "dev_now": 0.37,
+  "dev_now": 0.57,
   "half_life_days": 2.9,
   "half_life_by_era": {
    "2014-2018": 3.5,
@@ -70,7 +70,7 @@
      "n": 415,
      "median_change": -1.15,
      "gave_back_half_pct": 50.6,
-     "same_dir_pct": 27.2
+     "same_dir_pct": 27.5
     },
     "stable": false
    },
@@ -112,7 +112,7 @@
    "-1..1": {
     "n": 1254,
     "median_5d": -0.12,
-    "toward_median_pct": 45.2,
+    "toward_median_pct": 45.3,
     "stable": true
    },
    "1..2": {
@@ -286,9 +286,9 @@
   }
  },
  "coin_vs_gram": {
-  "coin_bubble": 2.44,
-  "gram_bubble": -0.78,
-  "spread": 3.21,
+  "coin_bubble": 2.64,
+  "gram_bubble": -0.57,
+  "spread": 3.22,
   "lo": 3.13,
   "hi": 13.07,
   "zone": "normal",
