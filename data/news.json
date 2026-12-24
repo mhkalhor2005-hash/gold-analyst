@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:11:49.477237+00:00",
+ "updated": "2026-12-24T22:21:40.884253+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -206,7 +206,7 @@
    "title_fa": "FDIC \"چارچوب امنیت سایبری\" نشان می دهد که چگونه برنامه های امنیت اطلاعات موسسات مالی می توانند بهتر به تهدیدات سایبری در حال تحول واکنش نشان دهند."
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Idaho Statesman",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQjBsUTlhVFJFcTlydW9Idjg0dFBYSnNpMzk4SEdZMlFfWVZHYXZFZkNFcFlTaWE2VXI2NE0tS3UzSE5DckhBTmVmeTkzZWt1Y3oxdlIzajMxczJxMTE4dnJJQlpNcnQyQ0F1bHkzdllNWEhrRU03Z0YtYUFzM2htWk5seTc1UQ?oc=5",
    "time": "2026-12-24T01:52:00+00:00",
@@ -1241,6 +1241,23 @@
    "title_fa": "کاهش نگرانی های عرضه باعث کاهش قیمت نفت خام می شود"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Fed’s Inflation Problem Runs Deeper Than the Iran War - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGMtYWN1ZGJ3TUdibEZhd2s3QngtdVYtZUU2SmVpY1M1aXgtNml3djE2NVBMUmkwek80eGl1RDA5M0V2ZWlwTHF4ckJFWGd2RjNxQWNDa2xVNVlGOWNxT01nR2lMX3JtNVVnTFlOMGEwRk1LczNNXzZXWVd0M0lZUHlpbXpJdGRVazVNNS1UVnNZa3VCeUsxNW5aWC1Hdw?oc=5",
+   "time": "2026-12-24T21:02:25+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "7c3e0c8611",
+   "title_fa": "مشکل تورم فدرال رزرو از جنگ ایران عمیق تر است"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iranian army says it shot down US drone near Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTFPT1NUbmRad3BnXzVRN1pTTlJ4c256UC10OVhUUmhlT1BXd3BiZjVBVnF5Y3p2T3lmRndQTVNaNlhUeDNoNTQwSlVROEhXT1JSOGlqWU90UjdjbllmbWJXUjRxaEQzbVFJTC00aFpfMXM5VTdVS1ZJRGFzeFFndkNRTzUzaDhkN1NOdEIwNmlsV21nNkdZSjJSZGtSN2FRemZ1bC1XemlFQQ?oc=5",
@@ -1322,8 +1339,7 @@
     "+",
     "?"
    ],
-   "id": "f62252833a",
-   "title_fa": "زمان بازگشت هسته ای ژاپن به پایان رسیده است"
+   "id": "f62252833a"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1468,22 +1484,6 @@
     "?"
    ],
    "id": "4ab733874d"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Macron urges diplomacy to end Iran war in call with Pezeshkian - Region - World - Ahram Online",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnBGbDExRTh3YmkyajJQcnh0azItV2kxZXc4eDVKVThuQVFSMWNULW1Xb0cydXlqdXZ5WGZYaUFKc0lDYmIta2t6RnlNdlhxcmp5b3huSXdzOTdhWGVKRFpUdmdSVTk1OWJjN0lmVHZwTnFJWmhsTnFIaFVaczVSSzNWeTFuc1MzX2FJcEtJRDN5a2JWOUVkLVdrb0htZ1ZhVzFRYVZ2MGF4U28zNDEteE9jX1lTWlZ1azV6bQ?oc=5",
-   "time": "2026-12-24T16:23:44+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b06fa077ef"
   }
  ],
  "calendar": [
@@ -1553,7 +1553,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (73)",
+  "GoogleNews·trade": "ok (71)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (0)",
