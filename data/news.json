@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:09:44.432185+00:00",
+ "updated": "2026-12-24T09:19:07.049605+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -132,6 +132,21 @@
    ],
    "id": "6066ec2dd3",
    "title_fa": "قیمت نفت نزدیک به 3 درصد سقوط کرد زیرا ترامپ اقدام نظامی فوری علیه ایران را رد کرد"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Proposes Rescinding Four \"Outdated\" Policy Statements - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTldxYlVsaC1oQ2RYRHFrSlRUS3pMR1RDQTJrSGNCS3k0NHVCZ3hyQTYxblluOVgzZ1UxZVh6clNOb0NYUG1XdWlyd0ZVOE52NjllZ01YbDFOSzZtV1Z2MjQyM2xSZkNPNDhYVkpZMUdqbzhsM0hPRjROQ1RLUUxXUUhmd0JWdm1nSURqbHZfY1NtZDZLRnlzTENiTjVRNDFmMlF5YjFJN2dYSjlNQ3lMVTNWOV9wa1ViNHJIb3JvR3hWbWgyVzZr?oc=5",
+   "time": "2026-12-24T01:10:09+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "f6fccfcb70",
+   "title_fa": "FDIC لغو چهار بیانیه خط مشی \"منسوخ شده\" را پیشنهاد می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -333,27 +348,6 @@
    ],
    "id": "d3495c05eb",
    "title_fa": "پس از اینکه ترامپ اعلام کرد برنامه‌ای فوری برای حمله به ایران ندارد، قیمت نفت کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUxNUENTRTdZODMtazRXVlNZY2lQTjV5X2FQVXM5a3pNQW81b3U0enRCN1ZYWG85OE0tTzY1YXNseEQyZDlubG8zU1ZYMU9MTXU3aks5VVVhSGp2d1lGWTU2N21vdTV2VlBaQ2xNWXJ0UDBVRnIwOHExWUJHUG4yM1MtYndMNmVnM1J0Wk9ZVGxEQXdkYWNldzMxQldmazN2SmMtVFJOVTFBR2ZQUktsVzMyb09xYlFTQTA1ejZEQlVMM2c?oc=5",
-   "time": "2026-12-23T11:32:00+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "3c82bdca89",
-   "title_fa": "با کاهش نگرانی ترامپ از حمله ایران و افزایش ذخایر نفت خام آمریکا، قیمت نفت بیش از 2 درصد کاهش یافت."
   },
   {
    "src": "GoogleNews·gold desks",
@@ -588,23 +582,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Four more tankers catch fire after hitting naval mine in Strait of Hormuz: Iran Army - PressTV",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZlExbzdpYWVqaGZhUkMzVDZZTWdJN1puY0JBSng3cFI5MmRQV3ltZXVaRDhOdFozRGpTMHZyT0hfazFZbFNkNU9NbzI4VEZ2Ui11b1FQenRxeEdmMURINVZpVEtDT0ZMT1Y1OVNNUWRjZFY5cWVBblZQakM4cHNQQ25QQk5zWjNfN1lZbXpzZDVRQUZxd3ZidXVmWndlaTV2MTQydkg0VDVEbnZQTUdFcjV3Y3ZmVlFQVndPdTh2S0Q3dVp3UWZ0UFB5VDNCRzg?oc=5",
-   "time": "2026-12-24T05:20:32+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "e3d5a10e6d",
-   "title_fa": "چهار نفتکش دیگر پس از برخورد با مین دریایی در تنگه هرمز آتش گرفتند: ارتش ایران"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Strait of Hormuz Latest News Update: Mine Blasts Set Tankers Ablaze as Iraq Sends Team to Tehran Over Attacks - International Business Times Australia",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13N3UtVTltWG5SM09yOFk3MllxNEVocnBZeWM5UDZpRVNUMk1Cc25YdHFQcGp4STZKd1dzZjQybjAxSXRsY0hpSEJKZTJTNFVidEZHNHh0YXR0Sy04UHkwYV81bjBJekhGODBraGhfWkpFVEhIY3JfR1dvVWs?oc=5",
    "time": "2026-12-24T04:41:47+00:00",
@@ -638,6 +615,25 @@
    ],
    "id": "e8be23efa8",
    "title_fa": "عربستان سعودی دو موشک حوثی‌ها را در حالی که نفتکش در تنگه هرمز مورد اصابت قرار گرفته بود، رهگیری کرد - Mid-Day"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices fall more than 3% as US rules out immediate attack on Iran - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZTdITFJwa3BUN0FuMHpkLWY1dmZ1NWUwZEoybmQ1TFdqN3VMWE8td2w2RUhXaEs4Zi1UVVVwYnpPbjRsdEdHUkRyeTJuTVpta0NhanotSkpIbmxYM0NCYm1IQ2hXRWJUeHcxRHBMeXJiMFZnallNVkdJZEtDRmhPZGhteVUtV29MNVF5TEIteTFFeFd3ZEhKaWxSSVpjNFYya1E?oc=5",
+   "time": "2026-12-24T03:21:35+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-"
+   ],
+   "id": "88dd2f88cb",
+   "title_fa": "با رد حمله فوری به ایران توسط آمریکا، قیمت نفت بیش از 3 درصد کاهش یافت"
   },
   {
    "src": "GoogleNews·trade",
@@ -1150,6 +1146,25 @@
    "title_fa": "ارزش سهام اروپا به دلیل خوش بینی آتش بس تجاری آمریکا و چین و کاهش قیمت نفت"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "European shares gain on US-China trade truce optimism, lower oil - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYkY4TlViWmExVkNUQ3NGWDgxRkNWTl94cjI3ajVCWXlieG1iaFBQZ3pGcFN4TS1FX0FKYmEwM3paQXp2bEhKWk13UGpZODhoalllUTl2ZGg1WXhwWXduUG1FM3NkNVUxS0dOX3BGeFdXRWlxUUxFbGViY1R3R25kck5DbkZvWFp6WlBQb01oeHNaYTQxTXBLQ0JOd01tTHhnRGw4?oc=5",
+   "time": "2026-12-24T08:32:39+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "نفت",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "3ce3d632dd",
+   "title_fa": "ارزش سهام اروپا به دلیل خوش بینی آتش بس تجاری آمریکا و چین و کاهش قیمت نفت"
+  },
+  {
    "src": "GoogleNews·gold",
    "title": "Gold, silver prices today jump as oil cools—Can 5% yield & Fed rate hike fears cap gains? - The Financial Express",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTEZoOHRmdGlpczdzU29UMmYwcHNDbU41Z3FseFVXX2VCNUhpb0FKbmQ1THdJdWowNE1CTDlBZUptNlJhdFhKeTdoSkxNVmYyaEFqbE9FMVJjZjdhendVN1BMbzV2VkFQZkg5MWlncVIxLTl4TTlPdm0wUzdzbzlZNkFWVHpwUV9WbUJuQnN3anJrNmN4VEFGREV4c2t5MTN6bDBlTUN0X1hJVWs0TnRQS2hRZXR0OHlnVTZSd2FBbXVfbE5JZVBIRG1sVGlKV0w2NE9XSC1CNW9UakE0SjhYb9IB5wFBVV95cUxNanA4SDE5azJybjdvTVRTczAtNmVrMnNiZjVGNWt3S2FzRlJzeEZmY1ROYUJONm5sMUpFUmlncEZqT1lKa1hhTHRzaUFBeDBBbndPbXRod21nbmhJZmxCYUZsT1VBVzlvUFJ5UFYzMFFXVUQ1SUVjSU9TNC1uLVZKRGRTdnFycy1HU3VJVXpDdWxRZmlUU0VYaTdYRHJudHZMdmZ6T3dOd2tlY3BnenR0azJ3ZHkzZHBiMV8yZzNYazZZeldOV1dhZUswa0YtNkl1TXBMdlVHQ1JLUXFJSU1rTUxwWXU1ZEU?oc=5",
@@ -1298,8 +1313,7 @@
     "-",
     "?"
    ],
-   "id": "dc468f04b4",
-   "title_fa": "با اعلام ترامپ مبنی بر عدم اقدام قریب‌الوقوع علیه ایران، قیمت نفت کاهش یافت"
+   "id": "dc468f04b4"
   },
   {
    "src": "GoogleNews·gold",
@@ -1390,24 +1404,6 @@
     "?"
    ],
    "id": "bcb5cce9d6"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IcUEwQnAyQzNKM19aY0RsUUowbWM3T0JLMFQzYVNaeFVaSzBnYnhVMmV3T3NGX09LUWpqSjJHdllHZzhlcE5fMzAtRmpXRkNTeENyXy1abWZFbGZGRFlHM1VwbU9DVm5TY19aV2FNeWlFUQ?oc=5",
-   "time": "2026-12-23T13:26:34+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "9c094644d3"
   },
   {
    "src": "GoogleNews·oil",
@@ -1540,9 +1536,9 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (56)",
-  "GoogleNews·geopolitics": "ok (55)",
+  "GoogleNews·Fed": "ok (99)",
+  "GoogleNews·banks": "ok (55)",
+  "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
