@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:50:52.874404+00:00",
+ "updated": "2026-12-24T20:00:12.533270+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -269,7 +269,7 @@
    "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Wichita Eagle",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xTnNwM3FBN0RHODJ6Tklld0lhWnZ4NVZyb1E1d2NoM0kyaWtLSEFSa1QxSW9xZWQwRW9uMEM4WGlJUk9YOXltQnk1QTFya3ZmQ2JmNDdsWFlBRE1aUEh4eU13LUhjbU5fZTcxNjNNbVlZV1I3aU5PQThxcw?oc=5",
    "time": "2026-12-24T01:52:00+00:00",
@@ -1249,6 +1249,40 @@
    "title_fa": "ایالات متحده و چین آتش بس تعرفه ای را تا جولای 2027 تمدید کردند"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Easing Supply Concerns Knock Crude Oil Prices Lower - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFNnZFMwVjlsc081VlNzVnJJbVVkY256b25EbWdxMU5mc28taUtXSTIyZlkxcnB4N3NCSmhWVE9KTjdxTjZYRmpqTDI4d0ZHTVltQUhXcDJ3TE1Za2s1ZWVjcU15eHc0OTExeDl6UWVxc1pVS21sdlJpVUhlMU1iWjE5c3kzRlhUaDNsNVJsanR2c19jQnFCcC1EMA?oc=5",
+   "time": "2026-12-24T19:43:35+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "4cfb3e4ac4",
+   "title_fa": "کاهش نگرانی های عرضه باعث کاهش قیمت نفت خام می شود"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Dips Amid Easing Supply Concerns, U.S. Inventory Increase - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTBmYnJZWm1lXzhzSmZxSUhyR2FzZU91MktmdFJKSk85NnV1TFpmeXBTOWJRNTZQVVVqUmhkeUlSZ1Y3YWZiYjJaMWtRVTJIbE9VZWJTa2NjamdtRUxVS2ZJVmQ0Y0V5S2RsSG45alVweDk4QWFCWV81S1N4OTdyNXNvbmM3Q1ZKWF9Ra1Nzb2tzUnl1Mng3bnZOLTE?oc=5",
+   "time": "2026-12-24T19:36:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "75b2a148bf",
+   "title_fa": "کاهش نفت خام در میان کاهش نگرانی‌ها در مورد عرضه، افزایش موجودی انبارهای آمریکا"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Netanyahu: Iran Is Seeking to Rebuild Its Nuclear Capabilities - 8AM Media",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFJNNlJKUUJBVHlvTXY4OW5tbzRVTUZLMzVuMmNnSHJ6UjR3WGJqNlJHZDhKRGlaUDhQOWFrZndsZUkwYVpDbXpfQzVlVDgyYlhRaEpNdEJSUUdONzBDdmpobXh5bUhDdDRiNkNiMUZqYUM1Nl9BTTZadDhfOXZyV3dOZWVkbDZRYmhLcg?oc=5",
@@ -1313,8 +1347,7 @@
     "+",
     "-"
    ],
-   "id": "e5cd57d800",
-   "title_fa": "نفت با افزایش ذخایر ایالات متحده کاهش می یابد، خطرات در خاورمیانه کاهش می یابد"
+   "id": "e5cd57d800"
   },
   {
    "src": "GoogleNews·oil",
@@ -1330,8 +1363,7 @@
     "+",
     "-"
    ],
-   "id": "9417cac6d9",
-   "title_fa": "نفت با افزایش ذخایر ایالات متحده کاهش می یابد، خطرات در خاورمیانه کاهش می یابد"
+   "id": "9417cac6d9"
   },
   {
    "src": "Investing·commodities",
@@ -1399,9 +1431,9 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - Tampa Free Press",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRG9jMnUxYVZtanoxc0FZMUJUdTB3T29JSWsweUZUUEtTRkVxenJqOXNlRmxaaGRjMzdOVmtJZVB1VEN4aVg3SEFmNXNwRzgycEVHSFFOQTBfQXBXZkR0bmwxQXpLa2QtejlBTDZCNkhxclV5VlVfZlVGREs0SThreWtsN1J3VFB2NGxfeXd3YTdhZENzNmFnQ2NkcDZuY1E1UVRnazVIZ0lGNlRhdHc?oc=5",
-   "time": "2026-12-24T16:09:03+00:00",
+   "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamp5VzV1MTJHREd6RGpaVnFPYnRfU2FMSW9fS2pJZWRqNTRHcHB4MV9Jemw0SFhfRzRnX0ZOY0QyeXJMcmx6WVB2dHhHM1NuQWdtOUJRcWlpeWtncmxVc2RpdThDc1RuZWlvamNmRWNUUEhlOVV5cWI1V3ljZnA3OGNPZnB2UQ?oc=5",
+   "time": "2026-12-24T16:18:18+00:00",
    "score": 4,
    "tags": [
     "فدرال رزرو",
@@ -1464,38 +1496,6 @@
     "?"
    ],
    "id": "07133b2fcc"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says it destroyed US unmanned vessel in Strait of Hormuz - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iaTI2Q2lCY2UwaGlVc0NfTmlQano1MVVCVFZsMTY2T0JhUU1CaXR6NzdMX1AzVnFGREh2X25EckgwN1c5am41Wk5JX1VQbG1yRmJEWm5fZ3ZCbVFyeVlwQlZOa0pzN1c3R2JEdXBPMFF0N2RHS2RtTl9WdHFzSU0?oc=5",
-   "time": "2026-12-24T14:35:22+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b42efb8227"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
-   "time": "2026-12-24T14:20:00+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "7745525368"
   }
  ],
  "calendar": [
@@ -1559,13 +1559,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (57)",
+  "GoogleNews·banks": "ok (56)",
   "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (78)",
+  "GoogleNews·trade": "ok (74)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (0)",
