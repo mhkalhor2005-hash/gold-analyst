@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:50:02.182940+00:00",
+ "updated": "2026-12-24T22:59:19.223201+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -882,25 +882,6 @@
    "title_fa": "اظهارات ترامپ درباره ایران نگرانی های بازار نفت را کاهش داد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHRGTno1SFFPc2JGbGYzYU4wYzVDZEhlQ2RRZWU0OTI3QkpJdDZ5TEtJOHJkVDVJTmZzOFc0VGVULWQwVWtZampWdmI3dkdjLThtc3o3UUNGRmtXdmhHZ1NheF9RTHVVRHBRUUlTWHc0U2x2N0piRXE1ZnFSRlJYNVAtRF90eko4LW5JZUprNXAyS2hQaXl1bE9UdTZ5T1Q3NXRmMVNILUtBa1lWQ0NLSEE4T051Y0lWUi1nU2xYMlRIWGtoZnhQVElpUkotQjJCNjBHRTRfWmN3al9lSFlqR3pUZmxvbjlUR2c?oc=5",
-   "time": "2026-12-24T12:10:39+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "55f6f136e8",
-   "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
-  },
-  {
    "src": "GoogleNews·geopolitics",
    "title": "Tariff Truce Does Not Mean Tech Unlocking: Taiwan Institute of Economic Research Says AI Contract Manufacturing Compliance Costs Soar, Second-Tier Players Under Pressure - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxaGhCN0FrX3NmQTVRbHp5V2FyMW5mTnlYaEZtS0w0ekZYT01hVUhVaHRtZUxsV2t5VEVPMFg1X3JUTVhLVVpIZFpQVnhqMDNXV0VXbDBnQTNCMlkteHNUOWFFQlZQc3g3VGFZOE5YdkZVT1hnaHc?oc=5",
@@ -956,6 +937,25 @@
    ],
    "id": "b6e3fe20fb",
    "title_fa": "سهام با تمدید آتش بس تجاری آمریکا و چین و سقوط قیمت نفت - ABC News"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Shares advance on US-China trade truce extension and oil prices fall - The Herald Journal",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUjNaSy1ZeFZ4cGFJcGJkT2hWcFZlZnZqc0JsS2VjWlRxRXFBQ2lxVnlMUV9NSWFqOU9jS2lIeDFWMTVOQmJESUlKUzF6OXhuNWkwQk44cG1vd1o5OEZuNVdQQkxVUmVNT0h5cS0wZUJSYWZhemFDcWlvcXpWZ19PVlBadXZqZ2pyM1RTM0hQX0R6YmtEbkVmaGJuei1zWWNScnNtX0ttQU40ZHlxbmdIRTExZVdpX2I2R19fRE9abHlkb256dGp1SjI2ZUFFU3IwMjZjNGI2VkltVmp6Q0c1RkhSRFMwbDhELWww?oc=5",
+   "time": "2026-12-24T09:22:22+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "نفت",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "55f6f136e8",
+   "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1540,7 +1540,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (98)",
+  "GoogleNews·Fed": "ok (97)",
   "GoogleNews·banks": "ok (57)",
   "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
@@ -1549,7 +1549,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (70)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
