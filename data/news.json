@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:11:22.449063+00:00",
+ "updated": "2026-12-24T14:20:40.031286+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -69,6 +69,27 @@
    ],
    "id": "6cf62e8ac5",
    "title_fa": "ترامپ می گوید تمدید آتش بس تجاری آمریکا و چین از تشدید تعرفه ها جلوگیری می کند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices extend losses as Trump rules out Iran military action, US stocks surprise - rajasthan.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa19tUEhsM2todF9vbkUtTmIxZ292cHdmdkpwRElJcm4yU1VXYWtpZTNid0wxX2lON0FZU2VNeHZSSEVra19rQXQtY1pIZjF3QnBobFhlMzNrVUY3OGJSRFYtbDV4Y2l6VXptN0luMy1JejU4ay1TN1NXWHIybldURFFtV1RIbElNcGtjc3Z1emNaS1pqc0h0UFUwYk1Gc1FVQV94bUpwS3F0UkVLZ1NhZXBzSHpEc0thX1F5N3ZNYTctWklWaHpkcG1kV2dwZmQ2YXlDcHlFQzc4YW00MjdwMWRxay1CNUkx0gHuAUFVX3lxTE9ONEZUMzJMdDhHMjdlS1VoX01La2dFRENTN0RPdlE3ejBZM1ZQMlo1bTBTWjhiT21pMnVWNGRLaGd4VEN6TV9LVkQ2cDMxcmhXb0Z6N0pWTjBKMVZhMVVhR1NUZ2pFbU1MYm1xS0kwdHptWVpLUTlyWTlUcVRZX0VPeHFrVXk3ZlZ3S1ZHZkJoV29iQUJjc3hsZEEwX3RCOEt0bTUzT3RoVUxqSjVoUTdfaEJiZ0pqVlQ3Y05pV1NmZGRvZkFWWXpINEpLbWJ2R05YQXhwQkZ4a3ZnMlViY1U2U3hYTGxWZXR3a3ZZRnc?oc=5",
+   "time": "2026-12-24T12:35:07+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "756f0867b0",
+   "title_fa": "قیمت نفت با رد احتمال اقدام نظامی ایران توسط ترامپ، موجب تعجب سهام آمریکا شد"
   },
   {
    "src": "Investing·commodities",
@@ -153,27 +174,6 @@
    ],
    "id": "39eaec6144",
    "title_fa": "رویترز با کاهش نگرانی های ترامپ از ایران در بحبوحه حملات نفتکش ها، نفت ثابت می ماند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices extend losses as Trump rules out Iran military action, US stocks surprise - rajasthan.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa19tUEhsM2todF9vbkUtTmIxZ292cHdmdkpwRElJcm4yU1VXYWtpZTNid0wxX2lON0FZU2VNeHZSSEVra19rQXQtY1pIZjF3QnBobFhlMzNrVUY3OGJSRFYtbDV4Y2l6VXptN0luMy1JejU4ay1TN1NXWHIybldURFFtV1RIbElNcGtjc3Z1emNaS1pqc0h0UFUwYk1Gc1FVQV94bUpwS3F0UkVLZ1NhZXBzSHpEc0thX1F5N3ZNYTctWklWaHpkcG1kV2dwZmQ2YXlDcHlFQzc4YW00MjdwMWRxay1CNUkx0gHuAUFVX3lxTE9ONEZUMzJMdDhHMjdlS1VoX01La2dFRENTN0RPdlE3ejBZM1ZQMlo1bTBTWjhiT21pMnVWNGRLaGd4VEN6TV9LVkQ2cDMxcmhXb0Z6N0pWTjBKMVZhMVVhR1NUZ2pFbU1MYm1xS0kwdHptWVpLUTlyWTlUcVRZX0VPeHFrVXk3ZlZ3S1ZHZkJoV29iQUJjc3hsZEEwX3RCOEt0bTUzT3RoVUxqSjVoUTdfaEJiZ0pqVlQ3Y05pV1NmZGRvZkFWWXpINEpLbWJ2R05YQXhwQkZ4a3ZnMlViY1U2U3hYTGxWZXR3a3ZZRnc?oc=5",
-   "time": "2026-12-24T06:35:05+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "756f0867b0",
-   "title_fa": "قیمت نفت با رد احتمال اقدام نظامی ایران توسط ترامپ، موجب تعجب سهام آمریکا شد"
   },
   {
    "src": "GoogleNews·oil",
@@ -940,25 +940,6 @@
    "title_fa": "تورم اصلی PCE به بالاترین حد در سه سال اخیر رسید و احتمال افزایش نرخ بهره فدرال رزرو در ژانویه را افزایش داد."
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk - The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaUwzbHRfQ2ZCZnRJekxORHFObWxfbkRjVWJqbDdVWGUzaW9NMG5mMXEyaC1XSDU2WW9qc1M0TWpHdVdVWnFiRDl4X3ExeHhHblBlU3d6Y09BRm1NYXlPRy1wQVNvWmRmNHc?oc=5",
-   "time": "2026-12-23T16:22:43+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "77f0a530f9",
-   "title_fa": "تنگه هرمز بر اساس اعداد: نفت، کشتیرانی و خطر نظامی"
-  },
-  {
    "src": "GoogleNews·US data",
    "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
@@ -1100,25 +1081,6 @@
     "?"
    ],
    "id": "55f6f136e8",
-   "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Shares advance on US-China trade truce extension and oil prices fall - Corsicana Daily Sun",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNek9Cbl9uSWJxZERxQ1Q3Q2FCak5UcXV5eTA4d0dsMHpRMHVuTS1XSGplclJkV2JtcVZIaGhtWklaUThQZ0dJZTRoWm0wU084a0tmb3NWWTFnM29ubG84U3ZTMTF6d2ZMVER4UW14R3hDWHFCa2FhdnlJcDRFYjlHVTUyY2RaOVJfQ3o5QnExU2p2RDNzcFlMUGgtVTJzSU1HbTNWNjEzTXdiaEtzWmt6dGNnbTZWblBSTmJ4QlNWVTFQMmcwNUdVOFhOYjlYTmVVS2ZoakdQdTRFV21xNmlXQ192Ql9KaEd4WFRELVpGQVJwWmM?oc=5",
-   "time": "2026-12-24T09:22:22+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "ea3448ae6a",
    "title_fa": "با تمدید آتش بس تجاری آمریکا و چین، سهام رشد کرد و قیمت نفت کاهش یافت"
   },
   {
@@ -1327,7 +1289,8 @@
     "?",
     "+"
    ],
-   "id": "3054d0332b"
+   "id": "3054d0332b",
+   "title_fa": "آتش بس تعرفه ای آمریکا و چین 6 ماه تمدید شد، اما قبوض تراشه ها و زمین های کمیاب هنوز در حال سوختن هستند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1345,25 +1308,8 @@
     "-",
     "?"
    ],
-   "id": "6c34a128bd"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QNnF2blFxaXlkRkxQdlhfb0NTNlR2SXZGc3k1ZFpNUnVvaW9iUTUtN2tvOVdRN0VDajNhakFkanliY1dDakdRdDc3R05oV293dVpoYkZZRnFMdE85ZUFHUmdzdWpUQ0U2LUQxMDJKWXBFX3gzNFNpZNIBfkFVX3lxTE5KY0dpOXlyQ29TRG90WW9KTlhSSE8xZWFnTlpLZkw1RmZrVXRIZld2V3M5SUFtM1FodlgyemdBdGpGT2g3d09CeDdRWFV4dDlqLVVQdHRnQWV0RVZqVWFubWV0eEUtaHhwTTlTMjVNZ3gxV3pObEN2b1lvVjFjQQ?oc=5",
-   "time": "2026-12-24T04:29:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "198123149b"
+   "id": "6c34a128bd",
+   "title_fa": "با اظهارات ترامپ مبنی بر رد اقدام فوری علیه ایران، قیمت نفت کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1384,7 +1330,7 @@
    "id": "dc468f04b4"
   },
   {
-   "src": "GoogleNews·gold",
+   "src": "GoogleNews·Fed",
    "title": "Gold subdued as US inflation data fuels Fed rate hike bets - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTNfcVR1T2JTWVE2aGdFbGNFdmhoZVQwZFd1NlE0dXNUT3NZazF4dE16NVBrNFd2ZDJXMld3TzZDakpzWU0xLWRmalF6MG40TXYwSmZ0d282MEJEdldJbmt5aW9sNTRWUWVPaGlmcHhkclZyaTExVkkyUENjUlZsZ01YNkJhZHpoWG1vRU44LWk4TmRKRDlZbEZNVjBXeUYtaG5uTlllbWs5a1JjVW90aGNFNFUxc3YtS3ROU2xTRTlaQURnSFdvOFdFZHMyc1FCNHdB0gHYAUFVX3lxTE9hMjBJbXNTdUVIQkhHbE8tVklNU1ZrTGpJM3ZlUDFrYXpMVVprRFNuMkUwUFNnVUE2RW9kMV9qUU1EY0YzNXEwa3VvUTFnclh3d013LTE5MV9TcG15VkZJaEhGNlRGRUFSa3pLREhBWmZELWpIZEhSeWJVbWRVUGQwNHdISVY5Yml2VWlKWGtVZV9rZGtuOFZXcS13M0xIazZDVDl6eUQ4clpQdVFodl9SRXotRjRhWFJ1bUVqRm1zWkdwUWNpdC1IZ0paaTVPZ1hpUWtUQUt2Vw?oc=5",
    "time": "2026-12-24T02:09:37+00:00",
@@ -1400,6 +1346,24 @@
     "?"
    ],
    "id": "e9c3728dc7"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQVF4VUM1NVFnM3pjeDRLcVVZalY0SFd2NURHRTczdF9TbFNyVTEyNXFZNm93TXcydHlPcnRhSTNtdGp2cFdsakZGVWlWOFJ4c1p2eWVYZUNPMHNWZXFBa0lDZm9lZFNva3IyTmdRcnV6alpkMUEtTkJrQ0ZfTFJMdFhxTnZZZ1NIOTJKME92N1VZZXB1RUNvYXMwX0dIcFM3SmtrTG9NaEloVDU4bm0xNWFtUFFvWGtRVkRCdlF5YTd1aGlvVDhOb3hSZlh3RnlFR1ZFTDgwSlBSRHR0X1NaM3BNZ1pFQlBnTmdqWFl1YmFHRlp4SUF3Zm85MEFMajB4S3FiZUY4WGpYNGJyTXk4?oc=5",
+   "time": "2026-12-24T01:49:38+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "198123149b"
   },
   {
    "src": "GoogleNews·trade",
@@ -1457,6 +1421,24 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Oil Falls as Trump Eases Iran Strike Fears - Rigzone",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGt2b3R5eURNV29Galg4aG9NSDNNbENuZkhfUFNBMExyRmpwajdxQklHVG5rcDBKaHJwdFlJazlBNDNIVmZuN1B0bzJwbnlOODY0ejl2QThXdVhMWDI0cnNFUlUycnN3UUc0c0V1OUlQUXptS0JZNWRheXdIQ3hvU0lTQlRnNHdKVXFSanpGZmY4dFRKSWpaTUJfMDl5QVRsNTlqOXJaVQ?oc=5",
+   "time": "2026-12-23T21:42:00+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "9966bdb9a6"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Brent Holds Steady at $90.48 as Iran Supply Risk Recedes - energynews.pro",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcjJ2bUd5dUxaVWdWYi1HY3owOEhwbXhIUnp1RFFzYXVkMkNjMWpRdjJzNG5jRGdtZXp1dlUtLXl2TlNYVU9PYUI2Vl9UZ05RbDQ2TlFNSkpTOTQxQkdSZGxNLUJXZEhhS3p2TVZEQ1hVR3c5blR4ekxmS3lfUDY5Y3lCZw?oc=5",
    "time": "2026-12-24T14:04:17+00:00",
@@ -1486,6 +1468,24 @@
     "-"
    ],
    "id": "bf0cf8a5ce"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDR6aUFoa0VMd1dxRlhic0JSOXJoSTJSUlJtbUFLcTh5Y1NGalM5UjdkVC0xZWN4UnRHckR4bVhIZDNTZTBjcFV1ZFJxOVV1NkFEbmZhOEZPam5iWUdZU2xGQU03T0dKRjJEbTM2dVpLTERtYVpHOHR5VEFael9Tc2Z0b2FSVW9FejFYWTZEYjdqS3NWRzNGY01RQlBFWkdKT0RqSmVNZVVkc0ZCVDFrSjgyVGo?oc=5",
+   "time": "2026-12-24T13:54:45+00:00",
+   "score": 4,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "ade78fd3fa"
   }
  ],
  "calendar": [
@@ -1549,14 +1549,14 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (57)",
-  "GoogleNews·geopolitics": "ok (57)",
+  "GoogleNews·banks": "ok (56)",
+  "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (70)",
-  "GoogleNews·central banks": "HTTP 429 (0)",
+  "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
