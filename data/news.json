@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:03:28.440074+00:00",
+ "updated": "2026-12-25T12:12:42.757599+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -103,6 +103,21 @@
    ],
    "id": "1590c519ee",
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Two more tankers catch fire after hitting naval mines near Strait of Hormuz: IRGC - MorungExpress",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlhER3pScFFBbllONUlNY1dFc28tOGRmSG55X0dvWnBVcHA0aWNGYjdCdjlsclRFc3pFMmZ1ODFCNkduNEd4NHN4OWN1dUs0SEhiSHFkVFVTRlpna0VOOVQ1bVF6VVVEMWdDazQwTUd5VHZTRlpEMjQtX1kyQXdScXlTaERuaVd4U0U1NmEzQ1Q1M01nRTJubm42SFFTbjhERXFQQ3FqeTlNcV9ITDZ3?oc=5",
+   "time": "2026-12-25T12:05:12+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "51239cefd1",
+   "title_fa": "دو نفتکش دیگر پس از برخورد با مین های دریایی در نزدیکی تنگه هرمز آتش گرفتند: سپاه"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -647,25 +662,6 @@
    "title_fa": "توافق تجاری آمریکا و چین در حالی تمدید شد که ترامپ و شی جین پینگ تشدید تعرفه ها را به تعویق انداختند"
   },
   {
-   "src": "GoogleNews·central banks",
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaVpXcUpBalVCdlB3WjdtMTlWR1BwRks4WjVWYW5LTEp1ME1UWEtTV0JNNVZVQmNnbGx0STVBNFhqNzRlTXR2QVk1bVNwTGdUaktTNlZqdnF2MUprcnpKc0Q3QjVuN2pRVzV4Tk9ERlVQdw?oc=5",
-   "time": "2026-12-24T23:53:27+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "9c094644d3",
-   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil Ends Flat as Trump Dials Back Iran Threat; Brent Still Set for 48% Annual Gain - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IamhVSVJjNmVQTWJDbk1LZ0lvZXFra2NiUW00cXVmUTVNemQwQ0pzYWxHQWVjOFpPVHFURVBCUFROamdGLUhJTXRZdFpBQlQ2NUZMU01WWjZ5eWdHSXN6THM2NW9yM05hM1dicENQU3lSUXk0OVE?oc=5",
@@ -778,25 +774,6 @@
    ],
    "id": "8bdf150692",
    "title_fa": "آتش بس ترامپ-شی تعرفه های 24 درصدی را تا ماه ژوئیه کاهش می دهد"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Tariff Truce Does Not Mean Tech Unlocking: Taiwan Institute of Economic Research Says AI Contract Manufacturing Compliance Costs Soar, Second-Tier Players Under Pressure - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxaGhCN0FrX3NmQTVRbHp5V2FyMW5mTnlYaEZtS0w0ekZYT01hVUhVaHRtZUxsV2t5VEVPMFg1X3JUTVhLVVpIZFpQVnhqMDNXV0VXbDBnQTNCMlkteHNUOWFFQlZQc3g3VGFZOE5YdkZVT1hnaHc?oc=5",
-   "time": "2026-12-24T12:08:50+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "چین/شرق آسیا",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+"
-   ],
-   "id": "c5bfd39a75",
-   "title_fa": "آتش‌بس تعرفه‌ای به معنای باز کردن قفل فنی نیست: موسسه تحقیقات اقتصادی تایوان می‌گوید هزینه‌های انطباق با قرارداد تولید با هوش مصنوعی افزایش می‌یابد و بازیکنان ردیف دوم تحت فشار هستند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1287,7 +1264,8 @@
     "+",
     "?"
    ],
-   "id": "fafb0bf1d2"
+   "id": "fafb0bf1d2",
+   "title_fa": "نفت با تمرکز حملات به کشتیرانی خاورمیانه ثابت می ماند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1432,6 +1410,22 @@
     "-"
    ],
    "id": "bf0cf8a5ce"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Netanyahu: Iran trying to rebuild nuclear program since October - JFeed",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNG41aXVYM0RkMS1uQ0R2UkNnb05jVjQxRmNiSEhjbHJpTnlNVFNOMHlNU0gyV3NLSlVFUTJHOUZVVHJIU3UzenV6S3plME9oWFd4UTdYLV9KV2NIRWlpdE9zazgzam4wZXhITUhKNkNuSEtYZXRKUlA4ekZ6T0RYeVhYWDFNUVZqM1FKck5JdEhWTGVSam5QVGVWM1hCRXI4NnhEeg?oc=5",
+   "time": "2026-12-24T16:42:15+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "513f5fa112"
   }
  ],
  "calendar": [
@@ -1494,17 +1488,17 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (78)",
+  "GoogleNews·Fed": "ok (77)",
   "GoogleNews·banks": "ok (58)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (89)",
+  "GoogleNews·Iran nuclear": "ok (92)",
   "GoogleNews·trade": "ok (85)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (41)",
-  "GoogleNews·فارسی": "ok (2)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
