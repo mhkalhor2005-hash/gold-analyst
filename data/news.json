@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:50:26.847043+00:00",
+ "updated": "2026-12-25T12:59:44.631001+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -67,25 +67,10 @@
    "title_fa": "قیمت نفت ثابت است زیرا ترامپ از ترس ایران در میان حملات نفتکش ها کاسته است"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "Protestors in Paraguay demand President Santiago Pena’s impeachment after ueno bank collapse - The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0Zzl5N2Q5YWZpVzZTSFlyQlVydnA1clF4TXBIWkxMVlU0MDdiYWRLRE05ckhESmx5V0xINXoxOHZSMkNMVFRfMzJhazVGSDNzdHYxM3ZadFpsRi1UeHc?oc=5",
-   "time": "2026-12-24T12:51:19+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "1590c519ee",
-   "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
-  },
-  {
    "src": "GoogleNews·Hormuz",
-   "title": "Two more tankers catch fire after hitting naval mines near Strait of Hormuz: IRGC - MorungExpress",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlhER3pScFFBbllONUlNY1dFc28tOGRmSG55X0dvWnBVcHA0aWNGYjdCdjlsclRFc3pFMmZ1ODFCNkduNEd4NHN4OWN1dUs0SEhiSHFkVFVTRlpna0VOOVQ1bVF6VVVEMWdDazQwTUd5VHZTRlpEMjQtX1kyQXdScXlTaERuaVd4U0U1NmEzQ1Q1M01nRTJubm42SFFTbjhERXFQQ3FqeTlNcV9ITDZ3?oc=5",
-   "time": "2026-12-25T12:05:12+00:00",
+   "title": "Two more tankers catch fire after hitting naval mines near Strait of Hormuz: IRGC - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd3luWFRiVEJxWnZ4bW9jdEZaalhmYTlqS1QydmlLazZ6aDlUVHRRVjhpY1lWTWJZRWJOckY2MkVFVlVxZF9IZVlkeGZ2YlNLWW5LVmhrYnBreC1ENlpIQmdTZkR5THoweUdlbk5BbDRSWmZQb0tHUFl5MUM5R2hIM1RqVUtCYndQSUtVSzVjMmlCNG80TWdvM3hzUFJVSV8tZWdHTVFzZTRvSzNOQnBWQUJxQWVuVHJuMGJaRlpSd1doRm1CeXhLTlRQekwtU2ZVQW5NS3NzNlg?oc=5",
+   "time": "2026-12-25T12:14:00+00:00",
    "score": 6,
    "tags": [
     "تنگهٔ هرمز/کشتیرانی"
@@ -462,27 +447,6 @@
    "title_fa": "نیروی دریایی سپاه مدعی شد 3 نفتکش در پی \"اصابت مین های دریایی\" در هرمز آسیب دیده اند."
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnp3MFZ6eGgyamFuYlpjWHlrM3RzME03WkNYcHFiQzFoNkMxYkRYSGw1VU9PbzhJSmxvaDgxdlU4Vm9rRWFNNmFhYnhkdnZqcUlHejdnOEhZN0lNVl9Bcnk2LXMtcEhRbnNhb2QwazQwdmhYZTJHRkdjNkxfRkt4VHYxUnZSZmlPS0FvS21BUEctakpteTRGU0pWNllJUHNzNkhyMDFSck5saGktbU9HNUQ0amZzNE9ZMklMWg?oc=5",
-   "time": "2026-12-24T22:48:19+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "933292d39b",
-   "title_fa": "ترامپ به کنگره رفت و قول داد با وجود ترس از جنگ تجاری، سرکوب تراشه چین را امضا کند"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQnp6U3FRTS1fZ2lVLU95cGNseU9ieDJiandYdGRxal9PR0VLZXBkOTA0VU5Wd25ieVR2M0RrTUJBR0JqRGs1bkR1SlhtZGUtWkF0TTRQZUEwcGlSbjBrREVVdlZfVkpDWU04ZVRtS3dsU3gyamExSG1mZXpRNlR3VWQ2MThoMmh4ZEpDb29pZHhHSDlYaDJkZlJCUmtxR2pCQ0hKNzBNREJRQXdad0N4WVdEbWJWaUYzNEphNFZQbzkyYlBPaUllcGFGbVhmWEcwSHdqdFpn?oc=5",
@@ -574,27 +538,6 @@
    ],
    "id": "9719f7fbe1",
    "title_fa": "افزایش شاخص سهام ایالات متحده در حالی که مدیر ترامپ به دنبال جلوگیری از افزایش بیشتر تعرفه ها با چین است"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Trump warns of China trade war after unanimous House vote - Wonderwall",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOaTJ4dmw4Yy1kTjBrVjNDb2RnaXhuSjk4S0JoMkhUWDZ6VzFFZjZnU2NJbjVKZkZfNC0xTXlKWDRkWFVpNG9lSU16ZHo1SHVoUlJjS21Sek5HLW1MaFN0UUx1VVlkRldRR0c3dVh5LW1JY25DYk5jemF0Vi1OdHZQRldYbmlXcVc1ODJxVGRsbWppR0Q5STN1V2lrOHRPVXJ0NnNPTlVVMVJnOEgwRFV3Q0FSWkdPVTRoZ2N2WVlFTV85RkpuRlFnNHczbUJMOGRyZnVZQ2gweWNQYU5xSHdQWS01ZHV4bWI0VVYxWWtiem9CSS1jODVlYk5qLWs1RkY5Q1VyVHhDeDkzVUFnQjBBQW0zWGlzUkNOejlxdEl6TE9udw?oc=5",
-   "time": "2026-12-24T15:42:52+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "e41e5f1747",
-   "title_fa": "ترامپ پس از رای وحدت رویه مجلس نمایندگان درباره جنگ تجاری چین هشدار داد"
   },
   {
    "src": "GoogleNews·dollar",
@@ -790,6 +733,40 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran says facilitated Chinese ships’ passage through Hormuz - Inquirer.net",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPak0yQUp3c01OZWk3djNRemFkSnUzbXAxd19xa2l6eG5IdzJ5MHVNV05yYVlEYnRFc3RpSHMyaDYzOWNrUVBncmxxX0haVmN2YkZ3LWYzekdTSHZJQ1A3U1dmM2RkRDdCcHJSdkN5bnJiWGxtM3VsQU9tbC1kWldLUTd5WTY5Q29QSE1RM3F4V1ZPd2tqRXNSM0NOX3VjQU150gGmAUFVX3lxTE1uXy1sSXdaSUtVY1pmR1gxSm53UjZzQmZqMHVVYzdjSWlGLVdISVB3cWlEV3p5MHpnakRaSjZMLWFkRThKdHVYcW5tRkgyVHEyNk5UT0U1blNZVnF5dUlNR2ZHZFZleC1Jb2Nsb3NCUXBIZFZvZ3QzLVI3a3R1a1N6SVRiUkhxdE5Ubjc3R0l0OGdqdEpjOW9XOGRCczBEcEVyZVBnQkE?oc=5",
+   "time": "2026-12-25T11:44:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6db5b66020",
+   "title_fa": "ایران می گوید عبور کشتی های چینی از هرمز را تسهیل کرده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iranian army says it shot down US drone near Strait of Hormuz - Muslim Network TV",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1ZVUE1OTlF2NzBjdTUtRTh2NV80YUIwV0dEcjF4RnZrR2JWRk5RSmhxaVNWQ0hUQWoyX25laTZwc2d3UFdzMDU4dVAyZXY0eEhqZEwwcUYzTm44RnRkOWEtWlphZWhhbEVRNjRpdDZHWXZLbEowY2owRC1rUldhV0w2RjdRekFzMDVBa1ZoVlhacFlXU1E?oc=5",
+   "time": "2026-12-25T11:37:30+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "cc26e62eb4",
+   "title_fa": "ارتش ایران می گوید پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Fire breaks out on Two oil Tankers east of Strait of Hormuz - وكالة سبأ",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91UzdjR2t4TDJWUVVDTU9LZEd0MlpXRWVFdlFIT1lfUks0V2xJeFUtU3V6UTI0QkctZWFvWmtwcy0yTFhwR2ZUbnk5X3phdG8?oc=5",
    "time": "2026-12-25T11:18:31+00:00",
@@ -804,6 +781,23 @@
    ],
    "id": "712585b617",
    "title_fa": "آتش سوزی دو نفتکش در شرق تنگه هرمز"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+   "time": "2026-12-25T11:06:15+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "2d4b1a88e6",
+   "title_fa": "تورم PCE امروز: داده های جدید افزایش دیگری را محتمل به نظر می رسد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -823,25 +817,6 @@
    ],
    "id": "a6b297abbd",
    "title_fa": "ترامپ به دنبال پیروزی بزرگ بر ایران است و قول می دهد از دستیابی این کشور به سلاح هسته ای جلوگیری کند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "The dark profile of the Iranian chemist who blew himself up in his car, worked for Tehran's nuclear and missile program - Balkanweb.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjV2T3NTYkVTZGFScG5meG56aUV6MmtzbmkwLUVMVWZkejJYUkZZRGxac3JIXzNtMzNKWXJkeXVhZVdhc3FRaEtYbTE3RUJtNUFPdHRFUExBbmljSkw0cFMxSmo3OWF1a3JFcVpTdy14aW9qWlJpQzh4UDdCQ0U2WjRqQlloYWc2RnJRbGd5QjlSM1RaX0xwNzJDb1Ezb2JDSGxnN1FxR0lvYVFObDdPQ2Rhck50dUxFWXlYTldqSE9SeEw5dDhEeWxmUjdzb01kRVlBb09abnJuVGxnblVRbGJHT3g4MnJWYzZFRjJRVjZxS2VWYVE?oc=5",
-   "time": "2026-12-25T08:07:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "77850ca6b6",
-   "title_fa": "مشخصات تاریک شیمیدان ایرانی که خود را در ماشینش منفجر کرد، برای برنامه هسته ای و موشکی تهران کار می کرد."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -876,23 +851,6 @@
    ],
    "id": "a6a3e7f8a3",
    "title_fa": "ایران مظنون به استفاده از حملات نفتکش ها برای توقف فشار عراق علیه شبه نظامیان است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iranian army says it shot down US drone near Strait of Hormuz - Muslim Network TV",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1ZVUE1OTlF2NzBjdTUtRTh2NV80YUIwV0dEcjF4RnZrR2JWRk5RSmhxaVNWQ0hUQWoyX25laTZwc2d3UFdzMDU4dVAyZXY0eEhqZEwwcUYzTm44RnRkOWEtWlphZWhhbEVRNjRpdDZHWXZLbEowY2owRC1rUldhV0w2RjdRekFzMDVBa1ZoVlhacFlXU1E?oc=5",
-   "time": "2026-12-25T07:09:02+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "cc26e62eb4",
-   "title_fa": "ارتش ایران می گوید پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1126,27 +1084,6 @@
    "title_fa": "فراتر از هرمز، نقاط خفه کننده هنوز انرژی جهانی را گروگان نگه می دارند"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "News headlines | From Trump's big lie About Iran's nuclear program to Moscow's warning about the plot to arm Kyiv - Parstoday English",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRWJvNHNoeFpSVnl2SlJMZjVSS3czV3gyekJFTk45Rk1sRTlndEtNSnp0MWFlNlFtYjhGMWowTTUzRFR1RHBvcTNrQ2FCN0VmaktpZnctUFE4eDNHdFF0eHd6WURBanpzSmdjVVlOeVNPYmdiZU9rOHBCMGc2NWx3SXhIWmNFbmVDTDJseGJZRXdaOGdDcllPNm5XNnZNeDg5SC1DWEtUTzlkd25QNEVpcWtsUHlJS0N1NXJBVnRPbk5uNXNDekdRZ2MxRExYdUw0MklzLW5rM0J4ODZOTEZUWk1kcm1TVGxR?oc=5",
-   "time": "2026-12-24T21:51:01+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "3719ddae4e",
-   "title_fa": "عناوین اخبار | از دروغ بزرگ ترامپ درباره برنامه هسته ای ایران تا هشدار مسکو در مورد توطئه تسلیح کیف"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iranian army says it shot down US drone near Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTFPT1NUbmRad3BnXzVRN1pTTlJ4c256UC10OVhUUmhlT1BXd3BiZjVBVnF5Y3p2T3lmRndQTVNaNlhUeDNoNTQwSlVROEhXT1JSOGlqWU90UjdjbllmbWJXUjRxaEQzbVFJTC00aFpfMXM5VTdVS1ZJRGFzeFFndkNRTzUzaDhkN1NOdEIwNmlsV21nNkdZSjJSZGtSN2FRemZ1bC1XemlFQQ?oc=5",
@@ -1279,7 +1216,8 @@
     "+",
     "+"
    ],
-   "id": "b1bdef8984"
+   "id": "b1bdef8984",
+   "title_fa": "عراق خسارت حمله نفتکش ها را قبل از مذاکرات ایران 700 میلیون دلار اعلام کرده است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1295,7 +1233,8 @@
     "+",
     "-"
    ],
-   "id": "e6ce6095f3"
+   "id": "e6ce6095f3",
+   "title_fa": "کاهش نگرانی های عرضه باعث کاهش قیمت نفت خام می شود"
   },
   {
    "src": "GoogleNews·oil",
@@ -1311,7 +1250,8 @@
     "+",
     "?"
    ],
-   "id": "75b2a148bf"
+   "id": "75b2a148bf",
+   "title_fa": "کاهش نفت خام در میان کاهش نگرانی‌ها در مورد عرضه، افزایش موجودی انبارهای آمریکا"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1344,6 +1284,22 @@
     "+"
    ],
    "id": "9df3032145"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Claims More Tankers Ablaze in Strait of Hormuz - SupplyChainBrain",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdXBWd2FMclhiSGZBQWxRMTA2QUFvM1AwWktjT01ZTml2c3pCX2hzazZGSVRNVjd6c3JBaTJCZFVwVUQ5Rnh6a1pPWkdaRGxvQzBNeFJneTNOOFp0LUlzektjVGlMa3dTRzBCLW1xYV9KaW42R2FSRnhxSURJMnA2MUh0NVAyMURiWmF4U0JSaUdTNm5wMklpN0FrVXhKa1ZTVk5UbkZ4N1JBTktBRXRNZndJbzRfN290bjlFMk1NaGdHUDRkTUlELXhhYmw?oc=5",
+   "time": "2026-12-24T18:50:31+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d461f72346"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1424,6 +1380,38 @@
     "+"
    ],
    "id": "513f5fa112"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Macron urges diplomacy to end Iran war in call with Pezeshkian - Region - World - Ahram Online",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjgzeUJFOUVtYUhZdHB0X0Y4eHhrR3BCdWtSYnVXdFVYclRELU8tYXlhY0YxeEprWmd6MWZQNk1CcWJxZVc0Ql8yU1RkNEs3ZnhzbEhSYjZxUktXSTFSX2RkdTZZTEpMTzN5SVhwQUprM05iVEV3Z0ZZbDBwZkNWeUhFOWU1TjdQb0hLZjVRUVF2VkFVbERiSDFTXzVoQ25UMzE3VU45OHRJelowdTlsejBR?oc=5",
+   "time": "2026-12-24T16:23:44+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b06fa077ef"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "time": "2026-12-24T16:21:33+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "dfcb819f98"
   }
  ],
  "calendar": [
@@ -1486,16 +1474,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (70)",
-  "GoogleNews·banks": "ok (58)",
-  "GoogleNews·geopolitics": "ok (53)",
+  "GoogleNews·Fed": "ok (75)",
+  "GoogleNews·banks": "ok (59)",
+  "GoogleNews·geopolitics": "ok (48)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (90)",
+  "GoogleNews·Iran nuclear": "ok (98)",
   "GoogleNews·trade": "ok (85)",
-  "GoogleNews·central banks": "ok (99)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·central banks": "ok (96)",
+  "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
