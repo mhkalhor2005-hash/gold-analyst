@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:58:54.148335+00:00",
+ "updated": "2026-12-25T16:08:34.475420+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -624,27 +624,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "US Equity Indexes Rise as Trump Admin Seeks to Avoid Further Tariff Escalation With China - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSTE0WmhUSHRZdEJvaGlRbTNaQV9HOUNuRE8xNFhRMW15M0tIV0QzZWJBMXJGNnJZQXByY1ZkUE82RVBlQnZKa3JYcEx5VHl5STBIdDVXWjJiNEFBNGdsX3pvLWM2eFpScGp2cDYwSk1mUlE5SHZVUF9Ta1ZjU2dzWFdEN0pwazBlZVZqRExRUG1CcU41d3BMb0s2MUV5eC13ZmFFZEhHRzlRamVZMWszWVNkYkhZb2ZsWWotVDRFNWFUc2hhQzRBQklSRkRPZDNXS3MtWEt5Y1dtdw?oc=5",
-   "time": "2026-12-24T16:08:11+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "9719f7fbe1",
-   "title_fa": "افزایش شاخص سهام ایالات متحده در حالی که مدیر ترامپ به دنبال جلوگیری از افزایش بیشتر تعرفه ها با چین است"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "China Accuses US Of Trade Bullying, WTO Violations Despite Extended Tariff Truce - Arise News",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaWFScjU3QXpkZkJZc05YeWhGZVgtRExPcGdmNzNJNFVXSGdGUXlJSGh3RXh6UXVYRmxucVhCaDhxYkZEa2dTdV9LYks3SzVHN1ZKTW9nZXJFdWFueW4xUDJfS2ZQY25OYmptV3hjcGdEdlJBUHktaF9EbGlnbDhwblJyVVU3ZGZOMHFkenNtTDNxemlqNDZBWnpoQjc5UGlHTUNr?oc=5",
    "time": "2026-12-25T14:23:13+00:00",
@@ -756,23 +735,6 @@
    ],
    "id": "ff6a7cfc6f",
    "title_fa": "قیمت نفت پس از سخنان ترامپ درباره ایران: چه چیزی در آینده برای نفت خام پیش می آید"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Says It Secured Safe Passage for Chinese Ships in Strait of Hormuz - Kyiv Post",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iNzh6bVRiNFh4UG1wZUNKT3FENGI1UUZFMXlEVUxXZzc0WmtpUUQtdXdscG1IOFotYS1uNU14RnpqR1RLaEFqMjNkOA?oc=5",
-   "time": "2026-12-25T14:56:37+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "51a43b504f",
-   "title_fa": "ایران می گوید گذرگاه ایمن کشتی های چینی در تنگه هرمز را ایمن کرده است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1269,7 +1231,8 @@
     "+",
     "+"
    ],
-   "id": "ad58abba4e"
+   "id": "ad58abba4e",
+   "title_fa": "ارتش ایران می گوید پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
   },
   {
    "src": "Investing·commodities",
@@ -1285,7 +1248,8 @@
     "-",
     "?"
    ],
-   "id": "1ee8af4ce0"
+   "id": "1ee8af4ce0",
+   "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شده است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1414,6 +1378,38 @@
     "+"
    ],
    "id": "9df3032145"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Claims More Tankers Ablaze in Strait of Hormuz - SupplyChainBrain",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdXBWd2FMclhiSGZBQWxRMTA2QUFvM1AwWktjT01ZTml2c3pCX2hzazZGSVRNVjd6c3JBaTJCZFVwVUQ5Rnh6a1pPWkdaRGxvQzBNeFJneTNOOFp0LUlzektjVGlMa3dTRzBCLW1xYV9KaW42R2FSRnhxSURJMnA2MUh0NVAyMURiWmF4U0JSaUdTNm5wMklpN0FrVXhKa1ZTVk5UbkZ4N1JBTktBRXRNZndJbzRfN290bjlFMk1NaGdHUDRkTUlELXhhYmw?oc=5",
+   "time": "2026-12-24T18:50:31+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d461f72346"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Falls On Higher U.S. Inventories, Risks Easing In The Middle East - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHA1MC02Zl9sa0hFbk94YUNFNVJVcFM1MjVndlItQVA4YUQxUzlFc1V4VlVkb1JJeGxUSXN4OG5tRHRHQmhXaUNUOE5VZWJkMHFtb1BYMEhGdFRiZTBZbC1vRGtwMHM0M1NpSkpmUWkyQnptdDZSN2ZLY2E5dHpIOF9oWXduOUJJQTJkRzVIbmQ0d1VNb09tU05BZUZBTGhLLWVhZFVpU0ozUkhiWUwzVXdDdTFZNlRXQVptTQ?oc=5",
+   "time": "2026-12-24T17:54:21+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "e5cd57d800"
   }
  ],
  "calendar": [
@@ -1476,16 +1472,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (76)",
+  "GoogleNews·Fed": "ok (70)",
   "GoogleNews·banks": "ok (59)",
-  "GoogleNews·geopolitics": "ok (53)",
+  "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (81)",
+  "GoogleNews·Iran nuclear": "ok (80)",
   "GoogleNews·trade": "ok (94)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (34)",
+  "GoogleNews·dollar": "ok (33)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
