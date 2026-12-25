@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:23:10.458751+00:00",
+ "updated": "2026-12-25T09:32:32.839409+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -154,6 +154,23 @@
    ],
    "id": "8b7e32db85",
    "title_fa": "دو نفتکش دیگر با مین های دریایی در تنگه هرمز برخورد کردند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says 3 tankers caught fire after hitting mines in Hormuz Strait - Daily Sun",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWV1NWd3Y2hTckdRRktvMm1LZm9uZHZZWmFPVzBDZ1dLaVF6NVBobkVEN3E1M3JZUFNERmpmWHgza2V4WGoxN1Q4UDkxUWZkbFE4TDVnVksxSTRFbDNPdUVtb0VrWXBGaERBLUpDM3dabkxydHFBMHQwcWF4dTZlUGs1Ri1hMFN1YnNidjlNRE5VSTFGNnk2V2ZJbzNWVXJrdmNQa0FTd3RjSG8?oc=5",
+   "time": "2026-12-25T08:46:37+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f36fa13b29",
+   "title_fa": "ایران می گوید 3 نفتکش پس از برخورد با مین در تنگه هرمز آتش گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -716,6 +733,25 @@
    "title_fa": "سهام با تمدید آتش بس تجاری آمریکا و چین و کاهش قیمت نفت - بازارها و شرکت ها - تجارت"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMi1jNzFyTHNVa1Z6Z3RaS0V5b0MzbVBVNUVLeUJVc2JfNGdHem1QMFpyR2s0SVNRbFZsSE1kWXJnUUNGaUFHQjRkTDY2ZnlweUdsY2h0SUZMOHJKcmxwQ0hhc2tVUG01X1JhN0NQNFFyMnFPUkozci16QWRtWG5vUXJTXy14U2dGTE9zWWRld2hqNVZrUVpiR09ob0QwNElBUFVaZ19ibEs1SGZVUmxKcmZIOTZGU1o5bm9Velc5aVgxTFRPbnpVME11Q284bzV3bm5PcE1GUWFGUE9kSmlkUkdRR21oN196M1ZrQ2hhSV9kdHR3RnBwOVo4a0Vid3A3d2dFRHh3dGp4NlBFTWtKbGQ2Q0E2TFNTM0oxSkFzX2RqcjdfNkhDZDZHYjR4UHgtM08tY1VhWS15clJr?oc=5",
+   "time": "2026-12-24T09:39:55+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "a93a27b6c7",
+   "title_fa": "کوین وارش، رئیس فدرال رزرو، در مورد نرخ بهره، رئیس‌جمهور دونالد ترامپ، رئیس‌جمهور آمریکا را با 7 کلمه توهین کرد و وال استریت عاقلانه است که به آن توجه کند."
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0JaLTZYSkdwU21ORU9mNXZNbDh5VVRiVFZIWTF5ekZXQjdTUXFZTEtwSjdhNkZBaVdNQVA4ZnFYYVZSVTJLOVE5bXFMTVJQZk9QQkdrRGI1Z0Y4TzczbWZSQTF6UGZtRGQ3cTJOdHI1R2JsNjZ3akFxcXl2dUlyNkx2N1JmYzZidnNGTVBiQkZILWJhZkhWYUFTdVYzeFFSUXNsMQ?oc=5",
@@ -735,44 +771,6 @@
    "title_fa": "تورم ایالات متحده پایدار است، آتش بس واشنگتن-پکن تمدید شد - بازارها چه چیزی را متحرک می کند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Shares advance on US-China trade truce extension and oil prices fall - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaEtvT3lBS0NfLVpyUnViQUppb0lnc1hWVkE5SnNQUTN6eVdOZi1IVklrRXd2aE9BYnRtb1ZHeE51b21DckhPY3QtNVFNZGhiOEk3bXZob3ZFazd6eWJQbEhtZkdsSWRMQVRIelc3dHRMdlozUkRXQVd5cnFlLUU0aF9vSEd3ZzUzcWNvNXNmU1c3WkJ2WFo5S0pQNFFUcENDY3c?oc=5",
-   "time": "2026-12-24T09:28:26+00:00",
-   "score": 5,
-   "tags": [
-    "کاهش تنش",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "b6e3fe20fb",
-   "title_fa": "سهام با تمدید آتش بس تجاری آمریکا و چین و سقوط قیمت نفت - ABC News"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZ2lFMHZzbWh2SHgxWnNlWnR6M0pIRm5heWFtaUdYLWlPaDNwNGNzNnBqMVA1ckd5ZmctQ1lHLU9NNXdQNkc1NWFwbVRJZHNhQXFZMG5ycHhzSmJROUFUUER5ZVNMQkJDTFBhMU5uRlRfUjBkRGRHSjNJRFBhYl9pamEwSWw3UU9LcVNaVElyQVM3R3pEMWRPQXBhNzIyVEtrcWt0TEVQTG1kcXFrU0JuMGpYX2dhM2lyY3pSTlBRR0Z5bzQ3RHRydzJjV0k4QXZxUUNxQlY4QWFYalp2emt0M1I1ZVFCRW9ma0ZNVlgwWGp5ak8tV2hoZnRhOTZ4T3NWcEkzVDJJODRhZHNnckVGNGcxMkRaVXFZb19vaURPdHlRX1M1eXh5TUdBeDRZMjZOUTF6X25Wc1lQbVI4bWVTTTJ6TWhqZw?oc=5",
-   "time": "2026-12-24T09:27:49+00:00",
-   "score": 5,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "a93a27b6c7",
-   "title_fa": "کوین وارش، رئیس فدرال رزرو، در مورد نرخ بهره، رئیس‌جمهور دونالد ترامپ، رئیس‌جمهور آمریکا را با 7 کلمه توهین کرد و وال استریت عاقلانه است که به آن توجه کند."
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump seeks major victory over Iran, vows to prevent it from acquiring nuclear weapons - سانا",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NUmRwS0JYR1p5VUdzZFZUVXFHcVZmZTh5bVRwZENPRmhFblJQbDc4UXZVT3Nfak82QTlkRWpldF9tbVdrTlJRUWxnQWJPZnlXT1BR?oc=5",
@@ -790,6 +788,23 @@
    ],
    "id": "a6b297abbd",
    "title_fa": "ترامپ به دنبال پیروزی بزرگ بر ایران است و قول می دهد از دستیابی این کشور به سلاح هسته ای جلوگیری کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Three oil tankers catch fire in eastern Strait of Hormuz: Iranian Army - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZTloRERCbkQybDhNa0tnNnM3aVczZncwNk9ZU01fMl9LMVFYRXFmdEloNnFFODlIM0tPNnFneGczcTJYdk8wcm9Vb1hqNGgwbDI5MWFYYTlOU0l6Yk1RWHZiNXk2bVlOT094TEU4ZjdmUk0wTzFNQU9DbWUtakN1WC1KMENMUTZuNEdQYUJPNkJNSXNIS2dfcXpxRTR0bmZmWE9QTzBHbw?oc=5",
+   "time": "2026-12-25T08:05:00+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "34a7a463e2",
+   "title_fa": "آتش گرفتن سه نفتکش در شرق تنگه هرمز: ارتش ایران"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -881,23 +896,6 @@
    "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شده است"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Why oil prices face a supply-versus-war test in 2027 - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbG5Cem9nODZacGNoY2RTVk9XbWE0Z1BxMjgyNFNTUGZSRUplaTF5NTJMc09yVnlONVBKeEdEZXUwQ3FHTEhYdURwN29OaW85RE9CNkdOVW9qVk5YZVMxNTlob0hGRENfNjR6cHhucVRQLVczamR2VEhudTRaY1NyZmdzcy1KTHhwb2RZWmpZYVRfbHg4bVE?oc=5",
-   "time": "2026-12-25T05:43:41+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "c8bdb98eb9",
-   "title_fa": "چرا قیمت نفت در سال 2027 با آزمون عرضه در مقابل جنگ روبرو می شود؟"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iranian army says it shot down US drone near Strait of Hormuz - The Express Tribune",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RGTnlMMnM1cE9PZm1wNnVJNEgySVhPdUZ6ZVJBc1Vta0M2a1dlcUdFc0w0cEt3cDdJQV9hQlBwMms4Z0pwUkpueU1YTndhQ1BwUWViWGw5clh3TUF5V3g1ZUplaVo1NlhBX2VEeFlvbFRLTndHOWZCamNkOU1rS294QTBsajZhYlRRQklYVVA4SkhSRVVqY1c1Rl9rUlnSAacBQVVfeXFMUGdxcUh0WHNvSnRpdUk5Vk13UUE2cDk5b2pRcmN6ZW4yZjNvVmxQWkZwOHRya2RqakY5UG5oVzZaZkJ4YzlBdXVCeVNYXzBINlZLNjFnYW5GZFZsdTZNSUUtQTN4MUQwcnJqcjZxcXljTWlLeFh4d3dIcm1YczRHNXV5WWtmQTVwMVN3aW93Q2RjNVJmOHBsLVhFWEFMVE9hNE9FdHZzSGM?oc=5",
@@ -913,6 +911,23 @@
    ],
    "id": "33496579e9",
    "title_fa": "ارتش ایران می گوید پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Why oil prices face a supply-versus-war test in 2027 - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmF6VHhLT1JDa1RWdTd4UC1kcF91WGRyeEs3cTJVVHc5czgzVXV4bFpabFZxLVRSenhnWVpvckhTUkIyNGJXVkVhcjhhUU5vQkFRZldZVnFwLWpGQThqa3RITnA2TDBRUTBoaVJPM1lUamRVV09UeTlLSC1qYy1DRmljSzU0WjA2bWtTdVF0UzJ0QUJ2bnc?oc=5",
+   "time": "2026-12-25T05:31:46+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "c8bdb98eb9",
+   "title_fa": "چرا قیمت نفت در سال 2027 با آزمون عرضه در مقابل جنگ روبرو می شود؟"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1278,8 +1293,7 @@
     "+",
     "-"
    ],
-   "id": "e5cd57d800",
-   "title_fa": "نفت با افزایش ذخایر ایالات متحده کاهش می یابد، خطرات در خاورمیانه کاهش می یابد"
+   "id": "e5cd57d800"
   },
   {
    "src": "GoogleNews·oil",
@@ -1378,6 +1392,24 @@
    "id": "dfcb819f98"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.ca",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb083Vk1HNTFzSFpHLWN1SWhFQUFWeGtkd09UN1R6Z2syRDdOazc4VzJMWGZyZVBfMUZNaGdLSVBnWHZxWFBTd3hyREkwRl8wMWluOVlNZkVZZk5SV3Q5UEJUenZ5SElEVVFzbTg5OW50aEFPWmRBZ2kwRHhmYUR6Zk1n?oc=5",
+   "time": "2026-12-24T16:18:18+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "0899b26ea4"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Did US-Israel Policy and the Shift from Netanyahu to Eisenkot Move Oil Prices? - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFhrQU1qanJKa25fVGMtbE8tNmNLdUt1MDU1MnVuZXVlNE1rZ0RSbzZvaDAzNzlqZkNnQ183S3ZISEF0My00N0JtSHN0QkVnMC1PWERuODZYLTVZVmRsZV9KbXFHYmNaTG9rd21UWVphRlFBY3RmNnZmVDdULW1USks3TDJFUWlGSXo3VGZQejJvY29sajNxakE4T0NaeWZsMWFLRWRxUWJQbFVrcUNv?oc=5",
@@ -1410,40 +1442,6 @@
     "?"
    ],
    "id": "32418e07f9"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2NhZU9qNXA2cmhSeXRfX1VwNTZNZG9JNjJhdElPcklaM3B0R2R4cEpwQUNobWZmQkZFYVE0OXdud0Z0cWh4Zjc2aktmbFQtTHpIQXpMcHVyNXhvbzFCTWYzZHN6ejZVWTNOUzlrR0lCOXJxRTlGQWJmQ1pqMFVnU1VmM1UzTmliVzlIWHA1NmZ6eTJyLVhJSll6MUVsT0xBeVFBX3Fn0gGrAUFVX3lxTE1qNk5rT3A0OWRrRktCdVRhbFQ0MEJiMW05Tm5fcVFvc1p2dHhQYWZNNUNtVTBYUTdFWndYaml3YkJLY1B0clc2bmllbWRlNlBoeUxEOUc0ZFlkd2pUdFhWYXdVRnFFMmZJZVhxYy1IYUdneE41ai03OEpCMzdYU3FUdzVoOGplNWxyUEVLdWVoeFVpWVo5Rk54anNrdlB5a09BcV9kODdWdHgzQQ?oc=5",
-   "time": "2026-12-24T15:08:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "07133b2fcc"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Assassinated scientist worked on Iran’s nuclear, missile, chemical weapons programs – report - World Israel News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNnRqNzFHRUtPWG5pWHJFSXNweVpIa0tPNy05RmJrUFc1WVRBOXRoOTFoaXYwMlRUcVBXaHRTNnBiQjRjVV9Cc0JMclFvN1pINklHaEFHNFdJQjBaSURsQThOdUJyd2ViRTJUWWp3LTdVeVZIRG5aRVRQQ1FScE53dDdrY0lKanJPeHlybGFBWlhCdi1DWVM2SXdwTkVWaGpQTUVmSk4ySm42V2NkN2xQTzF2SlBmMFHSAbwBQVVfeXFMTndjSUJzcWdmRDYyd1Q1dV84bjZEMElGMF9OX0lXbXlDVWlBOW9ZWm1oeTF2RkRjeEk1NUxIWHJGQjNZVEFGSG5xdDhKamEzbnQ3VWVoRWtJV0NZZ2UtV3hRZFQzOVdiMFV3QVlfdGJhTk94SG5JVC1JZmxHY05vRnZ3MHRsNXBRSmRUUEJXNmdMWU82N3FkcjNsc044NFdMSXpxTnRhR3NjYmhpcWsxaV9wZzZOdnJCei1NTDI?oc=5",
-   "time": "2026-12-24T14:38:07+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "53736d3a2f"
   }
  ],
  "calendar": [
@@ -1506,14 +1504,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (100)",
+  "GoogleNews·Fed": "ok (82)",
   "GoogleNews·banks": "ok (55)",
   "GoogleNews·geopolitics": "ok (61)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (89)",
-  "GoogleNews·trade": "ok (92)",
+  "GoogleNews·trade": "ok (93)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (38)",
   "GoogleNews·فارسی": "ok (2)",
