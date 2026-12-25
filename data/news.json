@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-25T15:49:33.417212+00:00",
+ "updated": "2026-12-25T15:58:54.148335+00:00",
  "items": [
-  {
-   "src": "GoogleNews·oil",
-   "title": "Trump rules out immediate military action against Iran; Brent crude holds above $90 amid lingering supply disruption risks - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFo2OEk4bktjRGlCN1ZZNnJ5WmoxOGdmLVcySEI5bENTMzZpdC1Wcm1mWU9seVFwVFhuNkFhbVZmVDRHNUZmd1MzeFVRLUs5c3NJUGNpaTNVVl9rT0FQVjBTSXgxS18zLVU5VGlsbUllUTNKYUNlQVR4U2hCUEdvS0EwcWRZcHRtX0ZyWklNY1dubng4SkVHLXRxdnlYa2Y4Y29ITHUwOU1ZeEpHLUdV?oc=5",
-   "time": "2026-12-24T23:04:43+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "c043ff1468",
-   "title_fa": "ترامپ اقدام نظامی فوری علیه ایران را رد کرد. قیمت نفت برنت در بحبوحه خطرات اختلال در عرضه، بالای 90 دلار باقی مانده است"
-  },
   {
    "src": "GoogleNews·dollar",
    "title": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike - Moneycontrol.com",
@@ -409,6 +386,23 @@
    ],
    "id": "e801cb0467",
    "title_fa": "آمریکا می گوید ایران در مورد برخورد نفتکش ها به مین در هرمز «دروغ» می گوید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Wall Street Sees Oil Falling to $75-$88 as Hormuz Reopens in 2027 - Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZTc5VmVOaVBEUWF1cHB0QVQ5X0dPUEpmWTZjVkdOc1NBZVhYYlowLWtlcWIxQkM0MGNXNGt4MWNlbWRUc0lEcVdfX0hrTWhoUFVUVGNMQXdJN3ZOUHl6MkxFQ1AweExUWi1YQVpjMTdVVmtjNEc5Uk84VlJ6UFVlNHkzdW8xWkd4akhQNEtaQjkzWHRubUpnQVY3SG9XYjQ?oc=5",
+   "time": "2026-12-25T07:00:13+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "9f43c01a04",
+   "title_fa": "وال استریت با بازگشایی هرمز در سال 2027 شاهد کاهش قیمت نفت به 75 تا 88 دلار است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1482,14 +1476,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (75)",
+  "GoogleNews·Fed": "ok (76)",
   "GoogleNews·banks": "ok (59)",
-  "GoogleNews·geopolitics": "ok (52)",
+  "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (81)",
-  "GoogleNews·trade": "ok (92)",
+  "GoogleNews·trade": "ok (94)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (34)",
   "GoogleNews·فارسی": "ok (2)",
