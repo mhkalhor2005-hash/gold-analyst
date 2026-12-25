@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:19:02.907795+00:00",
+ "updated": "2026-12-25T13:28:36.456482+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -86,7 +86,7 @@
    "title_fa": "سپاه ایران مدعی شد دو نفتکش که در انتقال کشتی به کشتی دخیل بودند با مین‌های نزدیک هرمز برخورد کردند."
   },
   {
-   "src": "GoogleNews·geopolitics",
+   "src": "GoogleNews·Hormuz",
    "title": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz - The Defense Post",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWRSZGpIWjdBR3lIbkg4alpucnJPUDRiaXByb1V3bnFoMXdFNHpjYjVaMGxUNXVnQzVIRHZKUGJfQll1c0NtcWlKU2x5RzAyUUR4NU5SZGw0cFoxZHltZWx6Y1J4WW11X3I5WlFwTGtXTXR3SnJsVjkzMXRQZm1Mdkl5X1lFb2FZcFVpRVdrTVlSWU40X1ZNeEI1ZHdaeHNRZDluNEhVOV9vTXF5?oc=5",
    "time": "2026-12-25T13:07:02+00:00",
@@ -467,7 +467,7 @@
   },
   {
    "src": "GoogleNews·dollar",
-   "title": "\"US Debt Secretary\": Iran's Abbas Pazouki mocks Bessent over oil reserves, questions American \"superpower\" status - www.irishsun.com",
+   "title": "\"US Debt Secretary\": Iran's Abbas Pazouki mocks Bessent over oil reserves, questions American \"superpower\" status - https://www.irishsun.com/",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMF9IMk52MXU5NWpLeG9aeGRnZDV3aVVzRjV4S2RjOGgxTjdMSjRxeGdJc3pSbFNHVVdRVU5fSjREaXBwZzgwbGtoeXc1eXZFSlYzV18xUGg5VWFZcjdVRTJTMVA3SVdOQTJha0JERnp2dUt2cGpmcGJlM0hJdkVXS0trS0p1b1BZLUVBTm1wOXctYXFIcXN2bGhrN3VlNTVnLVhpUGtwTUZoLVh6bHNKN2t2N3B5QzVncEVsemNuTmhBN3Nic0x0SjhxYnVOcWxFUzFwRDY3R29rbUhuX0E?oc=5",
    "time": "2026-12-25T02:36:00+00:00",
    "score": 6,
@@ -597,27 +597,6 @@
    ],
    "id": "9719f7fbe1",
    "title_fa": "افزایش شاخص سهام ایالات متحده در حالی که مدیر ترامپ به دنبال جلوگیری از افزایش بیشتر تعرفه ها با چین است"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Trump warns of China trade war after unanimous House vote - Wonderwall",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOaTJ4dmw4Yy1kTjBrVjNDb2RnaXhuSjk4S0JoMkhUWDZ6VzFFZjZnU2NJbjVKZkZfNC0xTXlKWDRkWFVpNG9lSU16ZHo1SHVoUlJjS21Sek5HLW1MaFN0UUx1VVlkRldRR0c3dVh5LW1JY25DYk5jemF0Vi1OdHZQRldYbmlXcVc1ODJxVGRsbWppR0Q5STN1V2lrOHRPVXJ0NnNPTlVVMVJnOEgwRFV3Q0FSWkdPVTRoZ2N2WVlFTV85RkpuRlFnNHczbUJMOGRyZnVZQ2gweWNQYU5xSHdQWS01ZHV4bWI0VVYxWWtiem9CSS1jODVlYk5qLWs1RkY5Q1VyVHhDeDkzVUFnQjBBQW0zWGlzUkNOejlxdEl6TE9udw?oc=5",
-   "time": "2026-12-24T15:42:52+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "e41e5f1747",
-   "title_fa": "ترامپ پس از رای وحدت رویه مجلس نمایندگان درباره جنگ تجاری چین هشدار داد"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1283,7 +1262,8 @@
     "+",
     "+"
    ],
-   "id": "b1bdef8984"
+   "id": "b1bdef8984",
+   "title_fa": "عراق خسارت حمله نفتکش ها را قبل از مذاکرات ایران 700 میلیون دلار اعلام کرده است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1428,6 +1408,22 @@
     "-"
    ],
    "id": "bf0cf8a5ce"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Netanyahu: Iran trying to rebuild nuclear program since October - JFeed",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNG41aXVYM0RkMS1uQ0R2UkNnb05jVjQxRmNiSEhjbHJpTnlNVFNOMHlNU0gyV3NLSlVFUTJHOUZVVHJIU3UzenV6S3plME9oWFd4UTdYLV9KV2NIRWlpdE9zazgzam4wZXhITUhKNkNuSEtYZXRKUlA4ekZ6T0RYeVhYWDFNUVZqM1FKck5JdEhWTGVSam5QVGVWM1hCRXI4NnhEeg?oc=5",
+   "time": "2026-12-24T16:42:15+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "513f5fa112"
   }
  ],
  "calendar": [
@@ -1491,12 +1487,12 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (74)",
-  "GoogleNews·banks": "ok (58)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·banks": "ok (57)",
+  "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (90)",
+  "GoogleNews·Iran nuclear": "ok (91)",
   "GoogleNews·trade": "ok (87)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (39)",
