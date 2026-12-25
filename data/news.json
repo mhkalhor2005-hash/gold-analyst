@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:25:25.144025+00:00",
+ "updated": "2026-12-25T11:35:12.245647+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -69,27 +69,6 @@
    "title_fa": "در حالی که ترامپ اقدام نظامی علیه ایران را رد می کند، قیمت نفت بیشتر می شود"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Steady as Trump Eases Iran Fears Amid Tanker Attacks - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRXpOZDhBaEQ5aG5HQzJkMmhqNnAwSlp1REg1eERNX09zdHRDTGdfWnNtd3ZGNnRrcVFsbFRnNkprYU9jdnlYYVJwdkJTc2x6bzNqcmhCMXd0aTB1dy1vV3p3eUlvM0JXeExPMmh1R3BVcXNETmJRSnZjeEhxSlNVZ21lUmZuMS1sUnBEOFVwbkVGRUlLOUFN?oc=5",
-   "time": "2026-12-24T13:48:58+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "b8e98b4367",
-   "title_fa": "قیمت نفت ثابت است زیرا ترامپ از ترس ایران در میان حملات نفتکش ها کاسته است"
-  },
-  {
    "src": "GoogleNews·banks",
    "title": "Protestors in Paraguay demand President Santiago Pena’s impeachment after ueno bank collapse - The Straits Times",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0Zzl5N2Q5YWZpVzZTSFlyQlVydnA1clF4TXBIWkxMVlU0MDdiYWRLRE05ckhESmx5V0xINXoxOHZSMkNMVFRfMzJhazVGSDNzdHYxM3ZadFpsRi1UeHc?oc=5",
@@ -103,6 +82,23 @@
    ],
    "id": "1590c519ee",
    "title_fa": "معترضان در پاراگوئه خواهان استیضاح رئیس جمهور سانتیاگو پنا پس از سقوط بانک اونو هستند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Two oil tankers explode near Strait of Hormuz: IRGC Navy - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE94alRJZWFoTjVuSE5FcTRVSEhuMHpIT2xwWnZGWkllZVBwY2RHT1lTRjJEN01VdHFBdElZ?oc=5",
+   "time": "2026-12-25T11:09:50+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "4b718a83e5",
+   "title_fa": "انفجار دو نفتکش در نزدیکی تنگه هرمز: نیروی دریایی سپاه"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -613,6 +609,25 @@
    "title_fa": "توافق تجاری آمریکا و چین در حالی تمدید شد که ترامپ و شی جین پینگ تشدید تعرفه ها را به تعویق انداختند"
   },
   {
+   "src": "GoogleNews·central banks",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaVpXcUpBalVCdlB3WjdtMTlWR1BwRks4WjVWYW5LTEp1ME1UWEtTV0JNNVZVQmNnbGx0STVBNFhqNzRlTXR2QVk1bVNwTGdUaktTNlZqdnF2MUprcnpKc0Q3QjVuN2pRVzV4Tk9ERlVQdw?oc=5",
+   "time": "2026-12-24T23:53:27+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3",
+   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Ends Flat as Trump Dials Back Iran Threat; Brent Still Set for 48% Annual Gain - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IamhVSVJjNmVQTWJDbk1LZ0lvZXFra2NiUW00cXVmUTVNemQwQ0pzYWxHQWVjOFpPVHFURVBCUFROamdGLUhJTXRZdFpBQlQ2NUZMU01WWjZ5eWdHSXN6THM2NW9yM05hM1dicENQU3lSUXk0OVE?oc=5",
@@ -649,25 +664,6 @@
    ],
    "id": "16b92c654a",
    "title_fa": "طلا به دقایق فدرال رزرو نگاه می کند، ادعاهای بیکاری برای جهت گیری در هفته تعطیلات کوتاه شده است"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices decline as Trump cools tensions while tanker attacks keep supply risks alive - المتداول العربي",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkdPYnE1OEhQUkxwU25nNzBCNjd1TlZTS0l4SzR1NUhwclUyeEpiXy1rRlBjblMyaUY4MjYzZ2FRNmFEUm1LN1BoZHdkWTNQWkE5cTRFNFpRRlBMakhjZnhRM05qMC1lOXZnVjFNSVFsTVlZYU43aWx1ZGNiaHcxVUZtNXhKTk1YeGo1Q2hibTdxRG1GbnFpTmF5S1ZFUzBEb2RwMXBuTDNIV0l6M0hoRTYtMXVsZWFuQ0M1cXVZTm0yZld1MmdCakE3TXZNcmlNXzdfUFEzcUxxMDA?oc=5",
-   "time": "2026-12-24T19:42:27+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "6a620c78a6",
-   "title_fa": "قیمت نفت کاهش می یابد زیرا ترامپ تنش ها را کاهش می دهد در حالی که حملات نفتکش ها خطرات عرضه را زنده نگه می دارند"
   },
   {
    "src": "GoogleNews·oil",
@@ -761,23 +757,6 @@
    ],
    "id": "712585b617",
    "title_fa": "آتش سوزی دو نفتکش در شرق تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oman tanker attacks leave 2 missing - Oil & Gas Middle East",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqcVRfcXVoWnhnQUstWENDZENpRjJnRlhDUXdaT2lRNWgyWGtwUXFIc2wwd0FfVGJsTUxFcldyd2NyTkFyWFNUY2ViSmFQMzNmUUFPZnhjeUFkQ0p1ZnBkYUF2VjlFa0kwSHVPX2VpN2lOeHpqSy1fbS1B?oc=5",
-   "time": "2026-12-25T11:15:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "8de559fce5",
-   "title_fa": "حملات نفتکش عمان 2 مفقود برجای گذاشت"
   },
   {
    "src": "GoogleNews·Fed",
@@ -922,6 +901,23 @@
    "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شده است"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Why oil prices face a supply-versus-war test in 2027 - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbG5Cem9nODZacGNoY2RTVk9XbWE0Z1BxMjgyNFNTUGZSRUplaTF5NTJMc09yVnlONVBKeEdEZXUwQ3FHTEhYdURwN29OaW85RE9CNkdOVW9qVk5YZVMxNTlob0hGRENfNjR6cHhucVRQLVczamR2VEhudTRaY1NyZmdzcy1KTHhwb2RZWmpZYVRfbHg4bVE?oc=5",
+   "time": "2026-12-25T05:43:41+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "c8bdb98eb9",
+   "title_fa": "چرا قیمت نفت در سال 2027 با آزمون عرضه در مقابل جنگ روبرو می شود؟"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iranian army says it shot down US drone near Strait of Hormuz - The Express Tribune",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RGTnlMMnM1cE9PZm1wNnVJNEgySVhPdUZ6ZVJBc1Vta0M2a1dlcUdFc0w0cEt3cDdJQV9hQlBwMms4Z0pwUkpueU1YTndhQ1BwUWViWGw5clh3TUF5V3g1ZUplaVo1NlhBX2VEeFlvbFRLTndHOWZCamNkOU1rS294QTBsajZhYlRRQklYVVA4SkhSRVVqY1c1Rl9rUlnSAacBQVVfeXFMUGdxcUh0WHNvSnRpdUk5Vk13UUE2cDk5b2pRcmN6ZW4yZjNvVmxQWkZwOHRya2RqakY5UG5oVzZaZkJ4YzlBdXVCeVNYXzBINlZLNjFnYW5GZFZsdTZNSUUtQTN4MUQwcnJqcjZxcXljTWlLeFh4d3dIcm1YczRHNXV5WWtmQTVwMVN3aW93Q2RjNVJmOHBsLVhFWEFMVE9hNE9FdHZzSGM?oc=5",
@@ -937,23 +933,6 @@
    ],
    "id": "33496579e9",
    "title_fa": "ارتش ایران می گوید پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Why oil prices face a supply-versus-war test in 2027 - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmF6VHhLT1JDa1RWdTd4UC1kcF91WGRyeEs3cTJVVHc5czgzVXV4bFpabFZxLVRSenhnWVpvckhTUkIyNGJXVkVhcjhhUU5vQkFRZldZVnFwLWpGQThqa3RITnA2TDBRUTBoaVJPM1lUamRVV09UeTlLSC1qYy1DRmljSzU0WjA2bWtTdVF0UzJ0QUJ2bnc?oc=5",
-   "time": "2026-12-25T05:31:46+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "c8bdb98eb9",
-   "title_fa": "چرا قیمت نفت در سال 2027 با آزمون عرضه در مقابل جنگ روبرو می شود؟"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1273,6 +1252,23 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Oil Wavers as Hormuz Flows Hold Steady - Rigzone",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakVhQmY5aExVSGhEc19DaFVwVzc3bVpaSTU0d3lWa3dLejdUN19lYUpOcnM1bmVSZFNoTmhSeFNJMXdxNzJ3VmNhanF5OTgxcGdnWmVzWnV2VjEyaUQ2dUVtNnl5VkxlbzZvRW9NXzZEWVQwRHZVNWJmemwzSTRXcEF3dTNWN1JmeVgzdmItcks4QlFIRUtMX044Qjlob3RFaGc?oc=5",
+   "time": "2026-12-24T19:38:00+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "58c092197a",
+   "title_fa": "نوسانات نفت در حالی که جریان هرمز ثابت است"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Crude Oil Dips Amid Easing Supply Concerns, U.S. Inventory Increase - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTBmYnJZWm1lXzhzSmZxSUhyR2FzZU91MktmdFJKSk85NnV1TFpmeXBTOWJRNTZQVVVqUmhkeUlSZ1Y3YWZiYjJaMWtRVTJIbE9VZWJTa2NjamdtRUxVS2ZJVmQ0Y0V5S2RsSG45alVweDk4QWFCWV81S1N4OTdyNXNvbmM3Q1ZKWF9Ra1Nzb2tzUnl1Mng3bnZOLTE?oc=5",
    "time": "2026-12-24T19:36:00+00:00",
@@ -1318,22 +1314,6 @@
     "+"
    ],
    "id": "9df3032145"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Claims More Tankers Ablaze in Strait of Hormuz - SupplyChainBrain",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdXBWd2FMclhiSGZBQWxRMTA2QUFvM1AwWktjT01ZTml2c3pCX2hzazZGSVRNVjd6c3JBaTJCZFVwVUQ5Rnh6a1pPWkdaRGxvQzBNeFJneTNOOFp0LUlzektjVGlMa3dTRzBCLW1xYV9KaW42R2FSRnhxSURJMnA2MUh0NVAyMURiWmF4U0JSaUdTNm5wMklpN0FrVXhKa1ZTVk5UbkZ4N1JBTktBRXRNZndJbzRfN290bjlFMk1NaGdHUDRkTUlELXhhYmw?oc=5",
-   "time": "2026-12-24T18:50:31+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d461f72346"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1430,6 +1410,22 @@
     "+"
    ],
    "id": "a7a68bd83f"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Macron urges diplomacy to end Iran war in call with Pezeshkian - Region - World - Ahram Online",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnBGbDExRTh3YmkyajJQcnh0azItV2kxZXc4eDVKVThuQVFSMWNULW1Xb0cydXlqdXZ5WGZYaUFKc0lDYmIta2t6RnlNdlhxcmp5b3huSXdzOTdhWGVKRFpUdmdSVTk1OWJjN0lmVHZwTnFJWmhsTnFIaFVaczVSSzNWeTFuc1MzX2FJcEtJRDN5a2JWOUVkLVdrb0htZ1ZhVzFRYVZ2MGF4U28zNDEteE9jX1lTWlZ1azV6bQ?oc=5",
+   "time": "2026-12-24T16:23:44+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b06fa077ef"
   }
  ],
  "calendar": [
@@ -1492,16 +1488,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (78)",
+  "GoogleNews·Fed": "ok (79)",
   "GoogleNews·banks": "ok (58)",
-  "GoogleNews·geopolitics": "ok (52)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (90)",
-  "GoogleNews·trade": "ok (82)",
-  "GoogleNews·central banks": "ok (98)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·trade": "ok (83)",
+  "GoogleNews·central banks": "ok (100)",
+  "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (2)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
