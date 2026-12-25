@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:03:59.606034+00:00",
+ "updated": "2026-12-25T20:13:23.507591+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -23,6 +23,23 @@
    ],
    "id": "e506525168",
    "title_fa": "نفت به حملات نفتکش‌های خلیج فارس می‌پرد، سپس سقوط می‌کند زیرا ترامپ می‌گوید «برنامه فوری» برای ایران نیست - immigration-analytics.com"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Two Oil Tankers Catch Fire After Hitting Naval Mines in Eastern Strait of Hormuz - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWTRzRGZxR3l0VUFjc3lUVW56YU94VElnVWd6Sld1WnkzdktnOE4wNEVOVXVLcEZsYW91OTE3dm9pZzhvb1p6U0c3eUF4WmhHR3pHdW9yd2VYbXRjVEVaMzg1NHI5dnlwRnR0ZmFIdXV5djZFTDdiWjdVanJlYlljTVNBUEtKaGhnTms1U2tIeDlXWlNvVG53eWwzZU81ZW1XZkE?oc=5",
+   "time": "2026-12-25T20:11:25+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0eace80eb4",
+   "title_fa": "دو نفتکش پس از برخورد با مین های دریایی در تنگه شرقی هرمز آتش گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -606,10 +623,10 @@
    "title_fa": "با پاسخ ترامپ به تهدید ایران، نفت به پایان رسید. قیمت برنت همچنان برای 48 درصد سود سالانه تنظیم شده است"
   },
   {
-   "src": "GoogleNews·gold",
-   "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5",
-   "time": "2026-12-24T20:09:25+00:00",
+   "src": "GoogleNews·Fed",
+   "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Gold Eagle",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTjVYeDJQNDlIM0NHMHRDdkQtamR4TWdMLWVGOHgxc1laU0JjRVNRNjBPZ1ZxWnJ3ZUUyT2dzTzBDS1N4Y3BuZkhxS09lb3dqNmVRcHFTc3J6VEhJelB1S2h6QTM1cmFITXd6a01YbkpvV1hEX1M2RHhzWF90UGRqVnJSVElocHM5VlRGeUdaUkxmQi1vZWR1bkdta3VXM3g3a2dv?oc=5",
+   "time": "2026-12-24T21:24:44+00:00",
    "score": 5,
    "tags": [
     "فدرال رزرو",
@@ -1174,23 +1191,6 @@
    "title_fa": "ارتش ایران می گوید پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
   },
   {
-   "src": "Investing·commodities",
-   "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-   "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "time": "2026-12-24T20:06:18+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "1ee8af4ce0",
-   "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شده است"
-  },
-  {
    "src": "GoogleNews·central banks",
    "title": "Gold and silver prices crash in 2026: Why bullion is heading for its worst year in more than a decade - Business Upturn",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0VINFo4U0RzNTQ4NWRlNWFJbk8xQUdWcVl4SGVJbEZJQTJ5OHg3N3VYMFlfLXhac25HYTY1cjZHaVRvZjRsN2RvOFZxZXc1Zk9GN0cxN2hLUGpxTGlfMmI0d1YzLVBGYW90NGxYT24taUpKZFl2R2wyNDAtTlkxT1NzNlRPcHg1Vm5WVTdSdG9CWmVkS3R0elpwZVlBaGRrMVNIYlVrY2djYnNLSHhwNjgyUlB0aXptV09hNzFlM0pXRVZ2OUJHaHBnSVZBWkU0aDk1cElWOA?oc=5",
@@ -1470,16 +1470,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (70)",
+  "GoogleNews·Fed": "ok (69)",
   "GoogleNews·banks": "ok (58)",
   "GoogleNews·geopolitics": "ok (40)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (71)",
+  "GoogleNews·Iran nuclear": "ok (79)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
