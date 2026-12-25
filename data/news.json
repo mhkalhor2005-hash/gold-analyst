@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-25T00:33:36.531118+00:00",
+ "updated": "2026-12-25T00:42:47.604450+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "Trump rules out immediate military action against Iran; Brent crude holds above $90 amid lingering supply disruption risks - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFo2OEk4bktjRGlCN1ZZNnJ5WmoxOGdmLVcySEI5bENTMzZpdC1Wcm1mWU9seVFwVFhuNkFhbVZmVDRHNUZmd1MzeFVRLUs5c3NJUGNpaTNVVl9rT0FQVjBTSXgxS18zLVU5VGlsbUllUTNKYUNlQVR4U2hCUEdvS0EwcWRZcHRtX0ZyWklNY1dubng4SkVHLXRxdnlYa2Y4Y29ITHUwOU1ZeEpHLUdV?oc=5",
+   "time": "2026-12-24T23:04:43+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "c043ff1468",
+   "title_fa": "ترامپ اقدام نظامی فوری علیه ایران را رد کرد. قیمت نفت برنت در بحبوحه خطرات اختلال در عرضه، بالای 90 دلار باقی مانده است"
+  },
   {
    "src": "GoogleNews·trade",
    "title": "Trump Administration Extends U.S.-China Trade Truce Six Months to July 2027, Easing Rare-Earth Pinch for EVs While 2027 Car Price Warnings Grow - AutoSpies",
@@ -168,21 +191,6 @@
    "title_fa": "رویترز با کاهش نگرانی های ترامپ از ایران در بحبوحه حملات نفتکش ها، نفت ثابت می ماند"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "FDIC \"Framework For Cybersecurity\" Highlights How Financial Institution Information Security Programs Can Better Respond To Evolving Cyber Threats - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQbHF6akEwa0dJQjc2czkwWjI0eHhaU3BEaWJhdWhhWlljRjZ6bm9sa3hTVXBpUlhiM3N6NFBkaS1aOXZaSXNmTVd3STVOeTJQMmFCa3RocGZYak9jemtsemprQkw1XzYzaTdVdWhlUGctcGo0SFd6bkJqWVdPenRSMlhUcDhJeUxFTXlOZncybGthajNJWlRjazIzR3RDRHFURmZCWTlCUXJMVldsd1R1Nk9Mb1dFS2kydncyWFNFNDdmLVVKemF4WjhnZzlpS2xkempwYjVwRlZmb2tSdmRJeWlFeWltTk12RUhQOTMycUVmN01CVnI2WGZqRzFrSFJycEN1Qmx0WXg3djNIOUg4cDJOSmV0NzhOVWozVmtRNXBwUkw0MVVsWnB6MS0tOEotbGVURGdjZHBLNGtR?oc=5",
-   "time": "2026-12-24T04:44:01+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "c0dad2fdbd",
-   "title_fa": "FDIC \"چارچوب امنیت سایبری\" نشان می دهد که چگونه برنامه های امنیت اطلاعات موسسات مالی می توانند بهتر به تهدیدات سایبری در حال تحول واکنش نشان دهند."
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Idaho Statesman",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQjBsUTlhVFJFcTlydW9Idjg0dFBYSnNpMzk4SEdZMlFfWVZHYXZFZkNFcFlTaWE2VXI2NE0tS3UzSE5DckhBTmVmeTkzZWt1Y3oxdlIzajMxczJxMTE4dnJJQlpNcnQyQ0F1bHkzdllNWEhrRU03Z0YtYUFzM2htWk5seTc1UQ?oc=5",
@@ -202,6 +210,21 @@
    ],
    "id": "c323d4717e",
    "title_fa": "در حالی که ترامپ نگرانی های ایران را در بحبوحه حملات نفتکش ها کاهش می دهد، نفت ثابت می ماند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Proposes Rescinding Four \"Outdated\" Policy Statements - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTldxYlVsaC1oQ2RYRHFrSlRUS3pMR1RDQTJrSGNCS3k0NHVCZ3hyQTYxblluOVgzZ1UxZVh6clNOb0NYUG1XdWlyd0ZVOE52NjllZ01YbDFOSzZtV1Z2MjQyM2xSZkNPNDhYVkpZMUdqbzhsM0hPRjROQ1RLUUxXUUhmd0JWdm1nSURqbHZfY1NtZDZLRnlzTENiTjVRNDFmMlF5YjFJN2dYSjlNQ3lMVTNWOV9wa1ViNHJIb3JvR3hWbWgyVzZr?oc=5",
+   "time": "2026-12-24T01:10:09+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "f6fccfcb70",
+   "title_fa": "FDIC لغو چهار بیانیه خط مشی \"منسوخ شده\" را پیشنهاد می کند"
   },
   {
    "src": "GoogleNews·trade",
@@ -1302,8 +1325,7 @@
     "+",
     "?"
    ],
-   "id": "fafb0bf1d2",
-   "title_fa": "نفت با تمرکز حملات به کشتیرانی خاورمیانه ثابت می ماند"
+   "id": "fafb0bf1d2"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1368,22 +1390,6 @@
     "+"
    ],
    "id": "9df3032145"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran’s Revolutionary Guards Say They Destroyed US Unmanned Vessel in Strait of Hormuz - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORV9HbkJqMXVLMWtQTEsyNWFJQjdHVlR5dUVjd25iWkYweTVnejZyMlpqZU1BT3BVVmE3Sk1WRl9QcWdGS3lxbHJyQTQ3dlUtOTNNdzFCR3dOeFhEVHVfYkY1MXZBNjdabTNHQ0RoNy1pdHBsMTVZbXRzSF81ampIcUNkb2RiM2p1OUtyWDFzTGlUR1RMckxhUWtDZGtUWkd1SnQwQVZOU1VWSzIyU1FOaVZoeFp6bnJhVUZsd25lNXZwMS05RVFF?oc=5",
-   "time": "2026-12-24T19:24:59+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "0d1133f5c5"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1526,14 +1532,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (98)",
-  "GoogleNews·banks": "ok (57)",
-  "GoogleNews·geopolitics": "ok (53)",
+  "GoogleNews·Fed": "ok (96)",
+  "GoogleNews·banks": "ok (60)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (83)",
+  "GoogleNews·trade": "ok (76)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (0)",
@@ -1546,7 +1552,7 @@
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "ok (20)",
+  "FederalReserve": "HTTP 404 (0)",
   "calendar": "ok (7)"
  }
 }
