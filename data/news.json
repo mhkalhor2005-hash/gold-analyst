@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:41:15.438123+00:00",
+ "updated": "2026-12-25T21:50:41.084246+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -57,6 +57,23 @@
    ],
    "id": "c9979a994d",
    "title_fa": "ایران می گوید 2 نفتکش در غرب تنگه هرمز به مین برخورد کردند و آتش گرفتند"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80XzNzcFNGOW94alpkUkprNVFlMEhZSjdDeUVNdGdUUUlpN1pMLXlDdkNRM2lXSjM4YWRjemp2cTN4LXhFVnIzS3JrbmMxTGxDdlJnWg?oc=5",
+   "time": "2026-12-25T20:23:20+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "بانک‌های مرکزی دیگر"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "8d2054b333",
+   "title_fa": "CPI هسته توکیو 3.1% افزایش یافت، بالاترین میزان در 18 ماه اخیر، احتمال افزایش مجدد نرخ BOJ را افزایش داد."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -486,6 +503,25 @@
    "title_fa": "سه نفتکش پس از اصابت مین های دریایی در تنگه شرقی هرمز آتش گرفتند"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "UAE rejects Iran’s Hormuz authority claims as “pipe dreams” amid stalled nuclear talks - DD News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQekQyMHAxcExmU0JrSmdHakNjdmNXRElFYXdsUXdQREliM0xFQXZva1dRWUpMMjhERXJJMzNIZW5acU0yV1o2TGRNbDdnalQ0aEo1SndwZnJVeFVmSnd4V3JtRjN3RnhNbFZWcjNMMXRlWnpNb2llWjVBdEhFTmRzTEFET2RtWFl0Y0kyU2duSVg0RjhMNkZFWEdyVVpVNXlxTDBwY291S3hRM2tiOHc?oc=5",
+   "time": "2026-12-25T04:58:19+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "309c858834",
+   "title_fa": "امارات ادعاهای مقامات ایران در هرمز را به عنوان \"رویای لوله\" در بحبوحه توقف مذاکرات هسته ای رد کرد."
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Hormuz tanker reports attack off Oman in third alert of the day - DNE Africa",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Pb0pSSlNkaVpNRmd1RXRXLVM5dHJLOVFSTzJENFJrSGN1Y3pVUUtRLTdGd1doV2Nyb1g0Uzh2by1MZktkdTA4MjgtLXFrRlQtTTJzRUl5Tk9jQl9DRnh1cUpuT2pVSG1La0dCQ2t5bw?oc=5",
@@ -556,6 +592,27 @@
    ],
    "id": "0a7dec1f45",
    "title_fa": "«وزیر بدهی آمریکا»: عباس پازوکی ایران، بسنت را در مورد ذخایر نفتی مسخره می‌کند و وضعیت «ابرقدرت» آمریکا را زیر سوال می‌برد."
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnp3MFZ6eGgyamFuYlpjWHlrM3RzME03WkNYcHFiQzFoNkMxYkRYSGw1VU9PbzhJSmxvaDgxdlU4Vm9rRWFNNmFhYnhkdnZqcUlHejdnOEhZN0lNVl9Bcnk2LXMtcEhRbnNhb2QwazQwdmhYZTJHRkdjNkxfRkt4VHYxUnZSZmlPS0FvS21BUEctakpteTRGU0pWNllJUHNzNkhyMDFSck5saGktbU9HNUQ0amZzNE9ZMklMWg?oc=5",
+   "time": "2026-12-24T22:48:19+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "933292d39b",
+   "title_fa": "ترامپ به کنگره رفت و قول داد با وجود ترس از جنگ تجاری، سرکوب تراشه چین را امضا کند"
   },
   {
    "src": "GoogleNews·trade",
@@ -1037,23 +1094,6 @@
    "title_fa": "ترامپ می‌گوید جنگ ایران پس از انتخابات میان‌دوره‌ای آمریکا پایان خواهد یافت و تهدید می‌کند که به کوه کلنگ حمله خواهد کرد."
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - bdnews24.com",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZVG5MTzVlR1NTYjA0UHVhQmhGcjl4TTBRWWw5Y1Y4YnRsTGJzdnpyUHBVUVI4akItODctR29OamlYMlVOLVc4UEtLN25tek11TXc?oc=5",
-   "time": "2026-12-25T04:51:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "4329cb158d",
-   "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شده است"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "US Stocks to Watch FOMC Minutes Before Year-End; A Turbulent Year Driven by AI Concerns, Focus on December Rate Hike Debate - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kdHdyTlFvaU4wN1hFQXZaOXpNVnNfamFWX19sZHdmbDhEaXVtdzRTaTVuM0Ewcmc5WUJRQnNpUm83QmhrRWtRSThVM01iUk5aY3E4cDN6akIwbmVjWllZTmd6VjhRU2RFU0xMaEJCeXh2VUJncEE?oc=5",
@@ -1202,6 +1242,22 @@
    "title_fa": "عناوین اخبار | از دروغ بزرگ ترامپ درباره برنامه هسته ای ایران تا هشدار مسکو در مورد توطئه تسلیح کیف"
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "Republic of China Army Deploys New U.S.-Supplied Abrams Tanks For First High Complexity Combined Arms Operations - Military Watch Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dJaXBNUlplTXA2OVFXanA1dWlTX3lKRnNUeV9RNWppM250Nkl1OFRtZ1BrSGVPVXZJTm8zN1BuejBlazZtWm02X0FLbzIyUklNbkh3MVNfcjBpX1poVFVXb29iMjB4bmxkWm5ZYlVrT0k0UUtnQ3RaRkhTbjlNeTZ2eW1fWG1LTHBzUFdMYTNEQQ?oc=5",
+   "time": "2026-12-25T21:17:09+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "d6e524ec0a"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran and Ukraine conflicts face uncertain prospects for peace in 2027 - Chosunbiz",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3JSZExWanZfVy1MMWF2OUo0RHJTNXdXOUhZWS1QVm1KeWJOY0pxWnZQYUF0NFU1T3REamdkTDk3QzRyVkpidnN2TU5RZ2haUVNyVS1UZ3ptYnZxN01RdThzVTdIMHNMdE44TFhneVd3LU51NW55dVRQUDFoNnkwZUtqZlpjMEFB0gGcAUFVX3lxTE4tX2tlbVoxLVV4SFZTejhyeHVtZzVSZVJGUXB5ZjBwekd3eVlGN2N6ajA1RkFXdkFKc0FXVXFMRXo4d2xLWmF4azJmSXp6ZFY2aDB0N3Z1SlFvS19Ld3RSWFJLOXhYX0Zqa3hKREtBbVN2Z3IxNGJiSWZPZG15SXdaZ1dsZGpDUEs0bjJfXzFWM2U3MVBMV3cxajFoVQ?oc=5",
@@ -1215,8 +1271,7 @@
     "+",
     "+"
    ],
-   "id": "0897069fb9",
-   "title_fa": "درگیری‌های ایران و اوکراین با چشم‌انداز نامعلومی برای صلح در سال 2027 روبرو هستند"
+   "id": "0897069fb9"
   },
   {
    "src": "GoogleNews·trade",
@@ -1232,8 +1287,7 @@
     "+",
     "?"
    ],
-   "id": "068ca92b55",
-   "title_fa": "ترامپ می تواند به زودی تعرفه خودروی کانادا را دو برابر کند"
+   "id": "068ca92b55"
   },
   {
    "src": "GoogleNews·central banks",
@@ -1249,24 +1303,7 @@
     "?",
     "+"
    ],
-   "id": "2adb4322b1",
-   "title_fa": "سقوط قیمت طلا و نقره در سال 2026: چرا شمش به بدترین سال خود در بیش از یک دهه گذشته می رسد"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Gold Bears May Be Running Out of Road Ahead of US PCE - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
-   "time": "2026-12-25T18:40:54+00:00",
-   "score": 3,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "4f88556cf5"
+   "id": "2adb4322b1"
   },
   {
    "src": "Investing·commodities",
@@ -1371,70 +1408,6 @@
     "?"
    ],
    "id": "ae309958a3"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump Slaps 100% Tariff on Anthracite Coal Imports, Allies Get 15% Cap - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80dG1vdUh4Y2w4RnlHWW5xWmFtaTFuMHRBbW5ZNElJSVdlX3NrRHBXQUN6cXEwWGNLYmgySlgtME9ZTThDUmNUTFVPZG1ZanVWRUNGeUlKQ1gzWkxYTmZjVmd3d2pvbnQ0aXA4dXM3QlZjNG9hOVE?oc=5",
-   "time": "2026-12-25T15:25:00+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "7024556b61"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "US President Donald Trump announces 100% tariff on anthracite coal imports - News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkNIYUxJOTk5dmdaS1BpNEZFNHl3NTJoUzBrSlgyV3RmS3l2dlJBakVsTFdDZzRsLS1KWUJQMnVxd0NxaUdKbWpFbG5oZE1xanFSXzlIM2ZqVWZQc1JiNDhicWlzak9pQkcyMk80MXJCVFhJbHVDQ2pvX0JmYm1za1VNbmJ2dFozRTJxS3JXaTFZR1R4RGR4aDl2Rm1QXzhJ?oc=5",
-   "time": "2026-12-25T15:21:32+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1f2de45dba"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump announces 100% tariff on high grade coal - One America News Network",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmVPcEFobU9zOEVBOXFlaTJ4SnZYQlc5VGFYdkpBV1Q1V3p2dmZYN1VYd29zeG5tQ0VRT1B6QXJaTXRfWGlMTDlhOHR0NjFaeEtNdWJoTHVHUzh1UUFSNG9seFVKUG4xWGxsSC11NkVPanV4WEg4ck8wQ0RwWlZrZzd3?oc=5",
-   "time": "2026-12-25T14:48:22+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "05e84a878a"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Christmas coal: Trump signs 100% tariff on anthracite imports, citing national security - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejhBWDhnNkc0Y3FaQ3UwTVFoMXl6TGJjRHZ0MTVJMDB5MjBESHFndER5aW43TjY0cXZ1Y29HeDQ0Q2thbllFR0szb05ZTklFUy0tLUk1YkJIZVFFejI1WmZOS3NCckZ0RnFKQUw3SExldTY4ZzNPLV96ZEtySTNzaldqaEwwbUJDU3FSMFFYRDY0a2pCN3NvYjloNFFQWWQ3Skx6WFpWbmFDS3hPZFJmZ1JPTHJTTnZESU05aXZmSUvSAcYBQVVfeXFMTUtqT1VNcFQzbk94RWNWRC1fTEJCbEJZUmI2UE9MRHlneEcxb0lmUFZ0Zi1lWldha19INmEtQnNuRk5lVFRLM0k5WU5BUzFBZ0h3ZlpyaXVkUDNnNW53OUhkeGY4NTA2RVg0YXFjQ0NjUkJ4bkpBT2hUSWw3WFFZLWo0eUpSX3F2RVB5c1pTTW05THY2bVpVYlVaV2lhb0RTTlVfZW9EZTlwNVdjU2djb1o1S0hMU0hfWE5IVWhZMnlVSHRpOGl3?oc=5",
-   "time": "2026-12-25T14:38:00+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "cf32dd70a0"
   }
  ],
  "calendar": [
@@ -1498,12 +1471,12 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (68)",
-  "GoogleNews·banks": "HTTP 429 (0)",
-  "GoogleNews·geopolitics": "HTTP 429 (0)",
-  "GoogleNews·US data": "HTTP 429 (0)",
+  "GoogleNews·banks": "ok (58)",
+  "GoogleNews·geopolitics": "ok (39)",
+  "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (84)",
+  "GoogleNews·Iran nuclear": "ok (89)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (41)",
