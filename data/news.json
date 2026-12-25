@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:05:08.679867+00:00",
+ "updated": "2026-12-25T03:14:22.121168+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -346,6 +346,25 @@
    "title_fa": "قیمت نفت بالای 90 دلار است زیرا ترامپ اقدام فوری ایران را رد می کند و بازده خزانه داری کمی تغییر می کند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "What is behind Iran’s destruction of US drones in the Strait of Hormuz? - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeklMb0l3LVBsSjVpWlNCbGhhRkxranI2UjhDcktocTU5ZWdTbTdKOW9QTlk5N3FieWtGSVhnTlFBMkh1Yk5JckNnNWNHUEp1ckR0TzJkQWloLWYyczFtXy1IWllaTHp4dXBIQjlxV014S3poTDRxMjI0dWZwajVfTWUzeE40MDgzR0JnSjdENjNfSEUt?oc=5",
+   "time": "2026-12-24T15:07:14+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "343c7498e5",
+   "title_fa": "پشت سرگذاشتن پهپادهای آمریکایی توسط ایران در تنگه هرمز چیست؟"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "US-China trade deal extended as Trump and Xi delay tariff escalation - The Business Standard",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWFByLWoxYzFWdnFBamNxdi04T2xDVmpNZC02eWxOeDFjVmdOdFRFS1NjdFg5cS10LWR3eWthSEdIcVFKTzFMYkp4UkRvUFBwRjdiQUR2ME5DUFdkLXpsRXNteVBud0VZX0RtUFhWUVgyUmdpQWlEN2xQS1NjOS1FejJSSEJ5ekZVUll4VUhiY1RJVDJud1lPdGpiMGJxeldOU2Joem40MA?oc=5",
@@ -435,25 +454,6 @@
    ],
    "id": "1e78d44f9a",
    "title_fa": "ویدئو. چهار نفتکش در تنگه هرمز به مین برخورد کردند و آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Four oil tankers hit mines and catch fire in Strait of Hormuz: Iran - Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbm9vb3pjeGZtYTlCdlMwSlZ6aHVWcldRTHZSbEVoZ29UZXppQ2NJbHJvbHpXMW5HbEhmTUxDaXpfNWRhekxCWVhiNzROWFAwMWxGTm92b09XN0ttcl9ENUxIb01sQzlmcGhtVGh3NzNiNkhWMEZpR3RnN1AtRXBBTVdyV1lZekt2dlI3cEs5SEpiSE9jV3MzZldjR0M4YllHMGttNTFGbERzaTQ3MXAxMFBB?oc=5",
-   "time": "2026-12-24T09:28:07+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "141635e4f4",
-   "title_fa": "چهار نفتکش در تنگه هرمز به مین برخورد کردند و آتش گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1407,8 +1407,8 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.ca",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb083Vk1HNTFzSFpHLWN1SWhFQUFWeGtkd09UN1R6Z2syRDdOazc4VzJMWGZyZVBfMUZNaGdLSVBnWHZxWFBTd3hyREkwRl8wMWluOVlNZkVZZk5SV3Q5UEJUenZ5SElEVVFzbTg5OW50aEFPWmRBZ2kwRHhmYUR6Zk1n?oc=5",
+   "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamp5VzV1MTJHREd6RGpaVnFPYnRfU2FMSW9fS2pJZWRqNTRHcHB4MV9Jemw0SFhfRzRnX0ZOY0QyeXJMcmx6WVB2dHhHM1NuQWdtOUJRcWlpeWtncmxVc2RpdThDc1RuZWlvamNmRWNUUEhlOVV5cWI1V3ljZnA3OGNPZnB2UQ?oc=5",
    "time": "2026-12-24T16:18:18+00:00",
    "score": 4,
    "tags": [
@@ -1500,17 +1500,17 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (91)",
-  "GoogleNews·banks": "ok (58)",
-  "GoogleNews·geopolitics": "ok (55)",
+  "GoogleNews·Fed": "ok (92)",
+  "GoogleNews·banks": "ok (57)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (75)",
+  "GoogleNews·trade": "ok (79)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (43)",
-  "GoogleNews·فارسی": "ok (2)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
