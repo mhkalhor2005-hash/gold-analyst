@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:42:47.604450+00:00",
+ "updated": "2026-12-25T00:52:33.799601+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -189,6 +189,21 @@
    ],
    "id": "39eaec6144",
    "title_fa": "رویترز با کاهش نگرانی های ترامپ از ایران در بحبوحه حملات نفتکش ها، نفت ثابت می ماند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC \"Framework For Cybersecurity\" Highlights How Financial Institution Information Security Programs Can Better Respond To Evolving Cyber Threats - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQbHF6akEwa0dJQjc2czkwWjI0eHhaU3BEaWJhdWhhWlljRjZ6bm9sa3hTVXBpUlhiM3N6NFBkaS1aOXZaSXNmTVd3STVOeTJQMmFCa3RocGZYak9jemtsemprQkw1XzYzaTdVdWhlUGctcGo0SFd6bkJqWVdPenRSMlhUcDhJeUxFTXlOZncybGthajNJWlRjazIzR3RDRHFURmZCWTlCUXJMVldsd1R1Nk9Mb1dFS2kydncyWFNFNDdmLVVKemF4WjhnZzlpS2xkempwYjVwRlZmb2tSdmRJeWlFeWltTk12RUhQOTMycUVmN01CVnI2WGZqRzFrSFJycEN1Qmx0WXg3djNIOUg4cDJOSmV0NzhOVWozVmtRNXBwUkw0MVVsWnB6MS0tOEotbGVURGdjZHBLNGtR?oc=5",
+   "time": "2026-12-24T04:44:01+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "c0dad2fdbd",
+   "title_fa": "FDIC \"چارچوب امنیت سایبری\" نشان می دهد که چگونه برنامه های امنیت اطلاعات موسسات مالی می توانند بهتر به تهدیدات سایبری در حال تحول واکنش نشان دهند."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1176,6 +1191,23 @@
    "title_fa": "فراتر از هرمز، نقاط خفه کننده هنوز انرژی جهانی را گروگان نگه می دارند"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Fed’s Inflation Problem Runs Deeper Than the Iran War - Investing.com South Africa",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0JvSzgxN0VpNk5qWl9EcHU1UWk2ZjBvQnlCX2s4eGMtZFBVcDY1ZXUzSmxlUy1aVUprRG92U1JIYTFvTmZyU2Qwb0hlemRhUDNvWXN5TlY4UVp3dXNXWS1wQ2FkM1E3VFRUek42V0ZISEVaeVBLYWZRaUtPNGdHN1JjZmtSd2RYRzVsX0pqWVYyY2lmY0FzdTYtdjc?oc=5",
+   "time": "2026-12-24T21:35:21+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "cfc2c61179",
+   "title_fa": "مشکل تورم فدرال رزرو از جنگ ایران عمیق تر است"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iraq says tanker attacks have caused more than $700 million in damage - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaE1vQVhWc3RvdUlnUGdtY3lhR01TRURxbm9oZUpCT2hMb01KVUNhYnRiYWEtRjdMTmo2Qm1PSVFmVVdncVpCMjRUSU9KOURRRjU1YnloRVhTREJLZnZVUzgtazlGYjBDRWJqNkM3UDk0WlBLNEVNNWZGRWhxdmpkdE1yb3RjUFJlSUpOS0doclZtQUxqTVc1ZTJiOHk1WUR3cHlmQy1mWTVYRzVZZTNhQWRaMjE?oc=5",
@@ -1291,8 +1323,7 @@
     "-",
     "?"
    ],
-   "id": "c5077358f5",
-   "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شده است"
+   "id": "c5077358f5"
   },
   {
    "src": "GoogleNews·oil",
@@ -1308,8 +1339,7 @@
     "+",
     "?"
    ],
-   "id": "f62252833a",
-   "title_fa": "زمان بازگشت هسته ای ژاپن به پایان رسیده است"
+   "id": "f62252833a"
   },
   {
    "src": "GoogleNews·oil",
@@ -1438,38 +1468,6 @@
     "-"
    ],
    "id": "9417cac6d9"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
-   "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "time": "2026-12-24T17:34:56+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "bf0cf8a5ce"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Bessent mocks Iran’s new oil minister over crude sales, blackouts - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45VFdONllRSWxzVF9nT1I1QUV0UW04dFdteFpucnhfNWxfZlFwZVR2Q2xHQ05sRUxUQ2VvV3d4MEtqLV9pam01M0hkdllsdkRtS3c?oc=5",
-   "time": "2026-12-24T17:13:06+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "593e03f6cc"
   }
  ],
  "calendar": [
@@ -1532,16 +1530,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (96)",
-  "GoogleNews·banks": "ok (60)",
+  "GoogleNews·Fed": "ok (97)",
+  "GoogleNews·banks": "ok (61)",
   "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (76)",
+  "GoogleNews·trade": "ok (75)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
@@ -1552,7 +1550,7 @@
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "HTTP 404 (0)",
+  "FederalReserve": "ok (20)",
   "calendar": "ok (7)"
  }
 }
