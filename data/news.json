@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:27:22.695592+00:00",
+ "updated": "2026-12-25T02:36:47.500916+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -198,27 +198,6 @@
    ],
    "id": "cbf29a3edb",
    "title_fa": "نیروی دریایی سپاه مدعی شد 3 نفتکش در پی \"اصابت مین های دریایی\" در هرمز آسیب دیده اند."
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnp3MFZ6eGgyamFuYlpjWHlrM3RzME03WkNYcHFiQzFoNkMxYkRYSGw1VU9PbzhJSmxvaDgxdlU4Vm9rRWFNNmFhYnhkdnZqcUlHejdnOEhZN0lNVl9Bcnk2LXMtcEhRbnNhb2QwazQwdmhYZTJHRkdjNkxfRkt4VHYxUnZSZmlPS0FvS21BUEctakpteTRGU0pWNllJUHNzNkhyMDFSck5saGktbU9HNUQ0amZzNE9ZMklMWg?oc=5",
-   "time": "2026-12-24T22:48:19+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "933292d39b",
-   "title_fa": "ترامپ به کنگره رفت و قول داد با وجود ترس از جنگ تجاری، سرکوب تراشه چین را امضا کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1303,7 +1282,8 @@
     "+",
     "+"
    ],
-   "id": "0d1133f5c5"
+   "id": "0d1133f5c5",
+   "title_fa": "سپاه پاسداران ایران می‌گوید شناور بدون سرنشین آمریکا را در تنگه هرمز منهدم کرده است - شرق الاوسط انگلیسی"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1448,6 +1428,24 @@
     "?"
    ],
    "id": "dfcb819f98"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamp5VzV1MTJHREd6RGpaVnFPYnRfU2FMSW9fS2pJZWRqNTRHcHB4MV9Jemw0SFhfRzRnX0ZOY0QyeXJMcmx6WVB2dHhHM1NuQWdtOUJRcWlpeWtncmxVc2RpdThDc1RuZWlvamNmRWNUUEhlOVV5cWI1V3ljZnA3OGNPZnB2UQ?oc=5",
+   "time": "2026-12-24T16:18:18+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "?"
+   ],
+   "id": "0899b26ea4"
   }
  ],
  "calendar": [
@@ -1510,14 +1508,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (93)",
+  "GoogleNews·Fed": "ok (92)",
   "GoogleNews·banks": "ok (58)",
   "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (80)",
+  "GoogleNews·trade": "ok (81)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
