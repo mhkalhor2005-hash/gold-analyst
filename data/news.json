@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:30:41.634285+00:00",
+ "updated": "2026-12-26T15:40:11.750654+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -21,29 +21,6 @@
    ],
    "id": "6f58f2eef5",
    "title_fa": "ویدیو | پایان سال 2026: جنگ ایران، بحران هرمز و راه نامشخص به سوی صلح در غرب آسیا"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Jumps on Gulf Tanker Attacks, Then Falls as Trump Says No ‘Immediate Plan’ on Iran - immigration-analytics.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUN3VkVGU0dtbGlmamNsUkQ1bUI4emdvSlRSeV80VFNGODBpY2pqa0gzN2NWRmZxZ3VlaHgyT0wxZWdmMnJiV0xoRGphZzZ5UnU3c3M2MVEwM3dnU3RUenJ0SUtZeFBCYS1YLUFXUS1pYk85WTAydjROSllHa29KeDhTQjczU3ZTZGk5TWNyMHJFN3hM?oc=5",
-   "time": "2026-12-25T15:35:28+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "e506525168",
-   "title_fa": "نفت به حملات نفتکش‌های خلیج فارس می‌پرد، سپس سقوط می‌کند زیرا ترامپ می‌گوید «برنامه فوری» برای ایران نیست - immigration-analytics.com"
   },
   {
    "src": "GoogleNews·banks",
@@ -1231,7 +1208,8 @@
     "+",
     "+"
    ],
-   "id": "4035688800"
+   "id": "4035688800",
+   "title_fa": "ایران از آتش‌سوزی سه نفتکش در هرمز خبر می‌دهد در حالی که قطر در پی افزایش زیان‌ها به سمت گاز ایالات متحده روی می‌آورد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1333,22 +1311,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump Canada Auto Tariffs Deadline: What Happens on January 1, and Is It Legal? - Diplomacy and Law",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JU3NlTUtueXBCdE1idko5a1hoZFVMVWlrU3FWUl9JU0tGa3Y2RExnVjV1ck0tZ2dRX19MaUg5NlpubFIxR0F2MTN6UjJOMVV1Rl9HUnlNOUkyc2tOS3l4aG50c2hWajZ2MVgwZm55U0RTTEthb1F6SlNrbw?oc=5",
-   "time": "2026-12-26T13:35:37+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "ed31094e96"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "Trump’s Canadian Auto Tariff Threat Puts U.S. Manufacturers at Risk - Ag Bull Trading",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW9nUkkzUzZFWHdrNm9SSTlWb2dzZFloV1I5R05KdlVFN3JYWWhXMENSdk9UdFpTTTNBYkYxbFl6cHFNc2pweEI2OW4taExWSjFoT1hTamVmSExlU1B0MkpBYnlqNHpTNnQ2bUowb05BREtRVW53dmNHZFdrNkp2cnNRX242RjJwOW9TeTRCNnVhRjg?oc=5",
    "time": "2026-12-26T13:27:06+00:00",
@@ -1380,6 +1342,38 @@
     "?"
    ],
    "id": "93afe24ee0"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump Canada Auto Tariffs Deadline: What Happens on January 1, and Is It Legal? - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JU3NlTUtueXBCdE1idko5a1hoZFVMVWlrU3FWUl9JU0tGa3Y2RExnVjV1ck0tZ2dRX19MaUg5NlpubFIxR0F2MTN6UjJOMVV1Rl9HUnlNOUkyc2tOS3l4aG50c2hWajZ2MVgwZm55U0RTTEthb1F6SlNrbw?oc=5",
+   "time": "2026-12-26T12:58:04+00:00",
+   "score": 3,
+   "tags": [
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ed31094e96"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Gold, Silver Prices Down On Weekly Basis Amid Fed Rate Hike Fears - Ommcom News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc19zQnFHX3VaeXBXRFFRT2FDMjh2RTd4U0pSNUVxTFJqNWJBcU5td3BINW5yamc1UFp3LWRBR0pyUVMzaGdhcTNPSjhBSldtYUdPZk5ydkVNYVhxZjA3WGoyWnp6YWRyTkVnMFJKaHZOek9iamNIR2dmZVpiUDNPUEZ1b3Y0eW9sTjNIZFZndEFGVHF2bElZalB5M2NMTWF0UFBYMg?oc=5",
+   "time": "2026-12-26T12:02:57+00:00",
+   "score": 3,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "d5ae1ddd0a"
   }
  ],
  "calendar": [
@@ -1450,7 +1444,7 @@
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (70)",
   "GoogleNews·trade": "ok (43)",
-  "GoogleNews·central banks": "ok (84)",
+  "GoogleNews·central banks": "ok (78)",
   "GoogleNews·dollar": "ok (37)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
