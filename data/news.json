@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:54:10.351636+00:00",
+ "updated": "2026-12-26T03:03:35.359615+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -483,6 +483,25 @@
    ],
    "id": "7ba83d7cf2",
    "title_fa": "نفت خام: قیمت ها ثابت می ماند. حملات ایران تأثیر محدودی بر محموله‌ها از طریق تنگه هرمز دارد"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "\"US Debt Secretary\": Iran's Abbas Pazouki mocks Bessent over oil reserves, questions American \"superpower\" status - Big News Network.com",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUTk3MHdZeHBvT24zdlFyMzFmaEZWaUlOcFF5UG11QjNmR2Q1QXJyeEphMlJXaE1qdkZlVUdPR2N6dW5kNnFTSmp2Z3VFbXZvVFVrMjBERWlfLVA0cEVUcTNlUjZOSlQtbVBWSUR5WDdCTkt3R01rTy1BRzV2ZjltVFRWVHVPTWwwUFdfbnV5amZvNjhZaWZBby0yRFhlV1JvQXowQ0I2WC1xelJIMmN2bHVuTUxWSVhFcEtJNVZ0aEhIOUxzVE1NZjVZRjJHWFA1NHJfX2FsS09iXzcxMFM1M1NQWkptZw?oc=5",
+   "time": "2026-12-25T07:06:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "خرید بانک‌های مرکزی"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "0a7dec1f45",
+   "title_fa": "«وزیر بدهی آمریکا»: عباس پازوکی ایران، بسنت را در مورد ذخایر نفتی مسخره می‌کند و وضعیت «ابرقدرت» آمریکا را زیر سوال می‌برد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1240,8 +1259,7 @@
     "+",
     "?"
    ],
-   "id": "e3e5a0c190",
-   "title_fa": "ترامپ هشدار جدیدی به تهران داد، ایران پیشنهادهای صلح آمریکا را «غیرواقعی» خواند"
+   "id": "e3e5a0c190"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1386,22 +1404,6 @@
     "?"
    ],
    "id": "a2cb4f3cd3"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Republic of China Army Deploys New U.S.-Supplied Abrams Tanks For First High Complexity Combined Arms Operations - Military Watch Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dJaXBNUlplTXA2OVFXanA1dWlTX3lKRnNUeV9RNWppM250Nkl1OFRtZ1BrSGVPVXZJTm8zN1BuejBlazZtWm02X0FLbzIyUklNbkh3MVNfcjBpX1poVFVXb29iMjB4bmxkWm5ZYlVrT0k0UUtnQ3RaRkhTbjlNeTZ2eW1fWG1LTHBzUFdMYTNEQQ?oc=5",
-   "time": "2026-12-25T21:21:00+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "d6e524ec0a"
   }
  ],
  "calendar": [
@@ -1471,9 +1473,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (91)",
-  "GoogleNews·trade": "ok (92)",
-  "GoogleNews·central banks": "ok (99)",
-  "GoogleNews·dollar": "ok (38)",
+  "GoogleNews·trade": "ok (91)",
+  "GoogleNews·central banks": "ok (100)",
+  "GoogleNews·dollar": "ok (37)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
