@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:13:30.536991+00:00",
+ "updated": "2026-12-26T20:23:02.095389+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -703,6 +703,21 @@
    "title_fa": "وزیر امور خارجه ایران می‌گوید فتوای هسته‌ای چند هفته پس از اعلام لغو آن بدون تغییر است"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Libya reaps economic gains from Strait of Hormuz disruptions - The Libya Observer",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUZvVzB1SFlUT2pIOWZjY1lRUmJrdGZ0V080WG95MG81RlZaUmZrOVl0Nk14dkNadDN6NGNxaE9FQVJ2ek53ZFhUNjdHQ2J4Z0lWZUxPZkZ4a3ViMk13Ymk5STFUNDVxbTBlM2l2LTZEQjgwdldTX3JzZ0RORjNubTJxbGw0NTFTaS1KS21n?oc=5",
+   "time": "2026-12-26T17:14:24+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "8a7e7da486",
+   "title_fa": "لیبی از اختلالات تنگه هرمز دستاوردهای اقتصادی درو می کند"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Araghchi: Iran Nuclear Policy Unchanged - خبرگزاری برنا",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40VDJocjdGR1duTW9uQ0c3Y0p0Z1M2TjZwRnRqVHZUMXlxTHc1a21kN3dzSkNGWV90WjF5YU10RDhWcHh1ekI3bUNLQk0xVy1DV3VQcjBvTzhOZW9ZcnVROHJISkYzUUZkQ2kyQzFRZDlYbjAtMk9XQ1VB?oc=5",
@@ -1204,8 +1219,7 @@
     "+",
     "?"
    ],
-   "id": "c9297b5101",
-   "title_fa": "در حالی که ترامپ دوباره ایران را تهدید می کند، چشم انداز جنگ در سال 2027 چیست؟"
+   "id": "c9297b5101"
   },
   {
    "src": "GoogleNews·banks",
@@ -1344,24 +1358,6 @@
     "?"
    ],
    "id": "0f96ba8c33"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUk43MzYxNUE1c1JTbnRJUERZcVJXc2xQV2lzYXVwWXNQX1NqRkNYXzhFNXdnV2gtUjloMGdZT3JiRmw3b18zcnJkSFZWaTJOeFFSSUJYb0gzM0xQNXQzXzBORHBsMXVGUWNISWJUSzZEVEFDcE05blI4RExGby1rbTRqNVNJNWVIaTBXYVJQMlB4RDRGMUVNX3p6MGQyOFJudjhIMko4MW1KeFJ6YWZ5VW10T29NTmpqcEswazM3NlNqb2trblpuNnJaSFJRaG0yelBLVlpIcklDRFRLcnl3WFBB0gHnAUFVX3lxTE1sS2lxUnNuUDB3SjR3Um1nSldsWk9ZVzR0cUVCQ1pFZnFQc1NBSW5UNmVIN2VYWVljODZBQjZVRG5tTk5OdDU5RXluWF95NjFmd2RiYU1GOXB1dE9zZjcyRjljMUU3c2taOFlVLUZseUFFNW4tSS1XQ3BLaUtjWWl2XzQ4NXVlV2RrZlk1dUZ3Mm1NbWVQYmJfelRaOXNUeFhHOWcyTE9qUTlhZVFxa2dHLV9CVERqdjg5ZTk4WjZnVjNYS2pHMG00aC1COTBPTk84dTlMQVVTYXBXMmVvQlFJMFBWUWRKVQ?oc=5",
-   "time": "2026-12-26T13:18:17+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "93afe24ee0"
   }
  ],
  "calendar": [
@@ -1424,15 +1420,15 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (48)",
+  "GoogleNews·Fed": "ok (47)",
   "GoogleNews·banks": "ok (50)",
   "GoogleNews·geopolitics": "ok (59)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (66)",
+  "GoogleNews·Iran nuclear": "ok (67)",
   "GoogleNews·trade": "ok (45)",
-  "GoogleNews·central banks": "ok (78)",
+  "GoogleNews·central banks": "ok (79)",
   "GoogleNews·dollar": "ok (34)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
