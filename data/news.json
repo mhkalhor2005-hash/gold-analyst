@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:28:18.197431+00:00",
+ "updated": "2026-12-26T10:38:17.088002+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -46,6 +46,23 @@
    "title_fa": "نفت به حملات نفتکش‌های خلیج فارس می‌پرد، سپس سقوط می‌کند زیرا ترامپ می‌گوید «برنامه فوری» برای ایران نیست - immigration-analytics.com"
   },
   {
+   "src": "Investing·economy",
+   "title": "Iran says third tanker on fire after mine strike east of Hormuz",
+   "link": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
+   "time": "2026-12-26T10:27:25+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "799f43b8b8",
+   "title_fa": "ایران می گوید سومین نفتکش پس از اصابت مین در شرق هرمز آتش گرفته است"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran Navy warns of ‘irreparable consequences’ after third tanker catches fire in Strait of Hormuz - PressTV",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaWs3REZvYVQxdXBwdWpFYlFVZEJ2d3ltQU9ReWNzdzg1QnppWXp4NTJsaVRQZlM5MHloZXVBWU5pRS1PZ0NSYnJXei16UjQwdG9iZkMwYVZ3VnhWYjZCaXpnSEVSbFlJd0xyMDl3Vk55UjhtVzRacDZqRktuMjZvdWJhTlRGYUdHNkZUeEZyUWpIT0gwWVlKZjI3aFFva1lSamNHV3lXR1RDdF8wUTlTOXhEcUJuLTZram9DVXBtY0h0RXhtdFN5U1ZNN25IU2ZVclltU3RHOTQzdHZ4YUMwR2hOLWxDQQ?oc=5",
@@ -78,6 +95,23 @@
    ],
    "id": "17b7dbbb44",
    "title_fa": "سومین نفتکش متخلف در هرمز بر اثر برخورد مین آتش گرفت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Shafaq News..Third oil tanker hit by mine east of Hormuz - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSFN1ek4yZENHWURlUzJwVXd1TEV4Rzl6TzVteXdrRzZQSFJxSkZBS0JXRXdrNFl1NC1Yek9sZnI2TFo2LXJjOGtNVTBoN0JqeFhmMGJqcXo2b2dYX0tnVm5WMktmdjBZX1FtcVd4eU9TaWFxQzNPM0J4RQ?oc=5",
+   "time": "2026-12-26T10:20:41+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "e402c484dc",
+   "title_fa": "شفق نیوز..سومین نفتکش در شرق هرمز مورد اصابت مین قرار گرفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -187,25 +221,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "High-level Iraqi delegation arrives in Tehran amid oil tanker attacks - Rudaw",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFpc01LaGRMM1NKRTBtdVhuSDc1dUx3QWdiSXNUSnBIMEJCc2ZyY0dQX3U3WWNBYkpRSngtV3NIWmVaSFNUelRFckdZZVJsb255ell2UjlOb3NCLVZ2M0RKOWxEODJ5X2sxTmdrd29ucl9yM3o2UkFsUFJ3enVSMUstS0s3ajk3clFzQVpqdFlJYlZmRFdhbmVNbVY1blNMdmRIX2FSRkVMdmd4QVhydzduSUhRZE1ZY3FBWW1oMXQ5dzhlZ2p4MQ?oc=5",
-   "time": "2026-12-26T09:03:35+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "7ce8863949",
-   "title_fa": "هیأت بلندپایه عراقی در بحبوحه حملات نفتکش ها وارد تهران می شود"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iraq sends pro-Iran politician to Tehran over oil tanker drone attacks that caused $700 million in damage - The National",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYzlLYmtGUlZidmVjd1RSLWprQWN4dFZ5bGMwWUlsSjlVN2Flc0ZlQk9lb1ZJNHZXa2l3LWVkMXFfYU9kTGtvWmZsMkxnd1RWZ3pXWmdhLW82U0k0R3d2aUxTU3hLckJDOEc3amtIQVRXYXdfV01sV2RtWTljbkN4dThyZUhmZjdWb1JVanNGZFVjbUM5Um80ZmowTVNZX2Q3c2l3WU1ZX21IbFZDMlVhRFFQV3N5TWpFWkJfNDdqS25CSDBqUFNfOGgxZ0o0aDBrTnVLdzJEblF0Rkt1NmhWN01FZjBFYnJmbTMtUVAtQQ?oc=5",
    "time": "2026-12-26T08:39:15+00:00",
@@ -312,6 +327,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "4 non-compliant oil tankers explode in Hormuz after mines hit - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkdoWUFQNkhhUno3V0pTbjhxMUk0TDFUZl9BODdLV0pNLXZONmpYbDk2THJSSW8zdGpUYmlsdTE5VzdzX3E4eUhMT25rVWJqTW95WTVFbGVwb0RCb0NjRWhhUnRSUDhWZ2tUWXI1RmR2Vm05Z1VHZGlSS3ZnMGUtUkNfbTJySG1TTkYwREhGUk9wcFhRVUpUT09VWWU?oc=5",
+   "time": "2026-12-26T05:59:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "f956d5dd40",
+   "title_fa": "انفجار 4 نفتکش غیرمنطبق در هرمز پس از اصابت مین"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "IRGC said four oil tankers struck naval mines near Strait of Hormuz - ABNA English",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHU2ZnVuYlRBNTdpcVBtd29kSUU0aWRqWHltS3BCZXl4NDZobHE3eXVUcll0akhuRGpmUGJ6WWtHWHp6cnJEd3J0UTVJSk1aX2ZmTGRfalZZV0NFb3V0UWR2OVBaejhwcUUxRTVoZGZ4U2Y2WGtaSXM4c3pEYk9GS1lJeDJIYU5OYUNhSEdRZ19xT3E1TS1fcWJCTQ?oc=5",
    "time": "2026-12-26T05:56:00+00:00",
@@ -343,6 +375,21 @@
    ],
    "id": "36f4532509",
    "title_fa": "انفجار 4 نفتکش غیرمنطبق در هرمز پس از اصابت مین"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Yet two violating tankers explode in w Hormuz after mines hit - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbEFMaHRzZVVMUkFDQjMtUENuU0xFWkpLcEpjbm9oUzk3c0ZaZlR4Zkl0UzU0WUl2bWhkR1c2MVR3VEs5Q1lWdDBIMl9hRDlXMVNvaDdTcHFONGR2NHg5NWhWd3NsMHJramxjUTVsdDVPOEk1LV92bWdGNjhfM0Qyb0dTUGVyZEN5aktxdEpHVWRSdlRQNVZzenI3dEk?oc=5",
+   "time": "2026-12-26T05:19:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "52cd470b64",
+   "title_fa": "با این حال دو تانکر متخلف در هرمز پس از اصابت مین منفجر می شوند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -627,23 +674,6 @@
    "title_fa": "عراقی ها خواستار اعتراض به سفارت ایران در بغداد به دلیل حمله به نفتکش ها شدند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two tankers strike mines in Strait of Hormuz, Iran says - A News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUhJSno0elAxNWtmcGRFejVmcS1Ob3lwY0NTVGdPS2ozd0ZGM2V1YVlWWVhtck92M21SQVV6bmV2cEJkZkZnNkdhLWEwRXdwaTBNOFdFTHRwLWxBdWxnZzdJSEdyLS1MRFBGWWg0b1U4RUZSNUd0UkIxYmFSSGFMQ0w3aDg0RGExUnZiWnBvUHVEWEJYelFKalJNTWJVYUNEUndnV9IBqgFBVV95cUxOYi1qTFZvM193ZEt0S0Nua1o5QmREeHMxUVNKcWJyc2JKTFhiaHFLN05fcDJ2ei16Zkp3NGRtVzRhbUZHdi0wU1pxR0JmQnhUYjY3TXVJa1BVcWtGZ1JvdmhuX0xvSGYyZHdJWE81UHRsbUhVNkN0QURHNXdRX01jY01EeUtOYVpYbnlSVnQxRkpSRlRhSnA0b0Jkd2RrV2xwWmMtclhHV1pTZw?oc=5",
-   "time": "2026-12-25T10:37:33+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1464731940",
-   "title_fa": "ایران می گوید دو نفتکش به مین های تنگه هرمز حمله کردند"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "As Saudi Arabia, Iraq gain in China's oil market, can they outlast Iran? - Al-Monitor",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1pLbmFfaXdpOVJuQlJ6TWd3ZndqckV4TXZZeklKZlFqa2t3RThZX2RBV05Kd044Q3I3V3MxMTlzWkYwZjMxQWVDZ0JFeVF3LXA4RG9xakNYSEJ2QkVVTEc4c3V6SzBzRDEtODhwaWQya21PSTdNZ0x0OUtqRUhick5scGxJNWY2bkQzR0MxQ3J5cDRwclQyd2Znc2ktTlJfcUw1Y3UzUE1wQU0?oc=5",
@@ -661,25 +691,6 @@
    ],
    "id": "9c283345aa",
    "title_fa": "با پیشرفت عربستان سعودی و عراق در بازار نفت چین، آیا آنها می توانند از ایران پیشی بگیرند؟ - المانیتور"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Trump’s crazy trade war - New Age BD",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sanJPQ3B3enljSENremJoLUZFUUNSekxndDRFOWwteVFNWFo3N2hLa1FzQUpQbjBjdFdYbDlDeFdKaHBWSDJGS3VTWGFOanNoYUx6NWRqMVhiV0Z2TXVPVnowZHd3UjVjY3cwUnJYV3NRS2Ri?oc=5",
-   "time": "2026-12-26T01:14:16+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "70e46a73d1",
-   "title_fa": "جنگ تجاری دیوانه وار ترامپ"
   },
   {
    "src": "GoogleNews·Fed",
@@ -847,7 +858,7 @@
   {
    "src": "GoogleNews·Iran nuclear",
    "title": "Did Israel pull the US into war with Iran? Huckabee says Trump made the call himself - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTnl3WW5CZVNoQ2lneU9UdTA3V2RLSUtIYkRveXNvNTQ5SmxXb203S1Z0OS1HTlUyQ21wOU1sQnEyVFZGcDQyOEt6UWhoekQxUG5mQ2w4WTQ2Q0hzRDg5WG9KX3BIMW1BaklwZWtXNUNGal9lMy1sYlJGd0RFcEV1b1VqVENQMmNicS1taENiYzJVRi11ZG5Ha20xaUxSdEVBc1VHOGFpeWNJOVRjem8tTEoxTWVxa1dfRjZ2RQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQUt0QlRlQV9yNGhucG5weDhPOTJhWmhGSFotSjQ2MFI0dGhmR0N0YmxvM1V6ZnBCdTloTnpvZy1KRkhjU2I4T2s1eDVGMTRReFJCQ1FrVGhRbnJEb0tHRGRjT1N3Rm1rZjV5Sm9Xb0NUYXN6aURkbnFqVlNmakkxMlQwTGZQZzlCQzdFWVNva2FZZ3d0WWVWd19zMXlWQ3FvRkxad1psdlZGQTBEWmh4V1NWbktBUkQyYVozc0RnV1lQZw?oc=5",
    "time": "2026-12-26T08:33:00+00:00",
    "score": 4,
    "tags": [
@@ -1214,6 +1225,23 @@
    "title_fa": "شورش ادبی که به پایان آزمایش هسته ای شوروی کمک کرد"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Horror as Iran launches strikes on tanker off coast of Dubai - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTlSeHlYVjFfc3ozRUdmN0MwVjlZRUp2NGIzdUtfVUhYenRJSXhMR2ZZLU9OZmUyRWZiYVRSdDhWMC1VVTdjR2NoSFNvYWZlbVBrVmhxaV9lX2RaNXVORy0xQUJOaU0yLTBFanZER1JOOFVQWjVLRlQ5dUF0QllLLUhYeGVjUQ?oc=5",
+   "time": "2026-12-25T16:34:39+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "67e931f969",
+   "title_fa": "وحشت از حمله ایران به نفتکش در سواحل دبی"
+  },
+  {
    "src": "GoogleNews·geopolitics",
    "title": "Netanyahu Says He Would Have Attacked Iran Alone, Disputing Trump - ClashReport",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3lfdHBSVjFSTVo4ZEVWOEM0dVhnejhxUURBcC1ETW9CckRVMzFhX3cxVkdGTm5FZDBPMkpBdl9iemRyRmRxOFRiMFg3M0NuTG5TYWI3TDVwejVJcE42cWlUU0xwMlppckJ0LUduNjVPRUhsU3daMGlubkV1MUVON1VHWW5GN2EwYjRCZkQzVDZnaVI5QkxNUmoyQ1pnVWpuRF9jR0pEeDFETzJSaGNfMk9FRkdMZlhk?oc=5",
@@ -1229,8 +1257,7 @@
     "+",
     "?"
    ],
-   "id": "8bb55d7039",
-   "title_fa": "نتانیاهو می گوید به تنهایی به ایران حمله می کرد و ترامپ را به چالش می کشید"
+   "id": "8bb55d7039"
   },
   {
    "src": "GoogleNews·trade",
@@ -1248,8 +1275,7 @@
     "+",
     "?"
    ],
-   "id": "8b1423227e",
-   "title_fa": "ترامپ بر واردات زغال سنگ آنتراسیت تعرفه 100 درصدی اعمال کرد که بیشترین ضربه را به پرو و ​​چین وارد کرد"
+   "id": "8b1423227e"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1268,22 +1294,6 @@
     "?"
    ],
    "id": "31359d0966"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iranian army says it shot down US drone near Strait of Hormuz - Muslim Network TV",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1ZVUE1OTlF2NzBjdTUtRTh2NV80YUIwV0dEcjF4RnZrR2JWRk5RSmhxaVNWQ0hUQWoyX25laTZwc2d3UFdzMDU4dVAyZXY0eEhqZEwwcUYzTm44RnRkOWEtWlphZWhhbEVRNjRpdDZHWXZLbEowY2owRC1rUldhV0w2RjdRekFzMDVBa1ZoVlhacFlXU1E?oc=5",
-   "time": "2026-12-25T12:34:44+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "cc26e62eb4"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1396,22 +1406,6 @@
     "+"
    ],
    "id": "1571e1a3dc"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnJpd3RJTElDVFZoRm1VSTlPZWJ4TDV5MVpBNkpuRXdmMUU1NE9OTUdTQWowdkRZMTZ2U2g4SW1RYUNSSDFESDgxTl9JRWxRTkEyRWRPalo2YV83YUR4QnFYblcyVVV3aHNfaUxzVG13VTNGUTdFXzE4R2diZWZmVkVJdDJUenNOeGZPT1MzYjlsOWxzeTZpc1hhSXpRWi1mY0VNVUpB?oc=5",
-   "time": "2026-12-26T06:38:20+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "سیاست پولی انقباضی"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "c34514e775"
   }
  ],
  "calendar": [
@@ -1474,16 +1468,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (58)",
-  "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (53)",
+  "GoogleNews·Fed": "ok (57)",
+  "GoogleNews·banks": "ok (53)",
+  "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (88)",
-  "GoogleNews·trade": "ok (55)",
-  "GoogleNews·central banks": "ok (85)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·Iran nuclear": "ok (86)",
+  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·central banks": "ok (87)",
+  "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
