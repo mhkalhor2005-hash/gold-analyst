@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:16:19.896757+00:00",
+ "updated": "2026-12-26T02:25:55.868964+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -464,23 +464,6 @@
    "title_fa": "افزایش قیمت نفت پس از حملات کشتی ها، مذاکرات ایران و آمریکا به بن بست رسید"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Says Strait of Hormuz Will Not Reopen Until Conditions are Met - EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV19NQ2l3cGRONUk0NGRFak8yb0Jhblo5a0FoMWZFY2poNV9faFo4ZDZoQXVIZVJ5cDR2UFlhVXpJTlNiczV3WFVnNXZWWGNGdldsN2hBYlpKRFFqblJvOTdoVndOQzNhUUxxS3FWeTdtMFd2WmM0N1JVX3VqX3lSSU1TeG56ZUVMb0VtLXJ0Q01qSlVRWVU0Y1BVLTI2dw?oc=5",
-   "time": "2026-12-25T08:33:22+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "-",
-    "-"
-   ],
-   "id": "2a1fe5030b",
-   "title_fa": "ایران می گوید تا زمانی که شرایط فراهم نشود، تنگه هرمز باز نخواهد شد"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Crude Oil: Prices Remain Stable; Iranian Attacks Have Limited Impact on Shipments Through the Strait of Hormuz - Sunsirs",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRVlNxc0RWSFJtU0YwVzItMVVqeFE2S2U4NmtBbWh3WVBBakdHU0sxMW01SmpweG91WGZzTWlhTXdSWFBIZ3lITmtBVXRoWWlTSUV4NjRQTEFtR2Rod3c?oc=5",
@@ -657,6 +640,25 @@
    "title_fa": "با توجه به دقایق FOMC فدرال رزرو و نظرات BOJ برای شکل دادن به زمان بندی افزایش نرخ در سال آینده، معاملات پایان سال با تمرکز پایین"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GR000M0R5U3hoSEVBOW81Q0MxNEZWcW5SZXF0NGRzYkJVVDQzOWp2bnpxc0VFbGRzaERLNGdObkg5bDJEWWY5bDhvZ1J3NS1kLU52d1NFd1ZQSVRvM3VpNjlCb1ZtOWQ0dWhkOWFOUnJUUQ?oc=5",
+   "time": "2026-12-25T14:56:45+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3",
+   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "China Accuses US Of Trade Bullying, WTO Violations Despite Extended Tariff Truce - Arise News",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaWFScjU3QXpkZkJZc05YeWhGZVgtRExPcGdmNzNJNFVXSGdGUXlJSGh3RXh6UXVYRmxucVhCaDhxYkZEa2dTdV9LYks3SzVHN1ZKTW9nZXJFdWFueW4xUDJfS2ZQY25OYmptV3hjcGdEdlJBUHktaF9EbGlnbDhwblJyVVU3ZGZOMHFkenNtTDNxemlqNDZBWnpoQjc5UGlHTUNr?oc=5",
@@ -693,6 +695,23 @@
    ],
    "id": "a394a4d358",
    "title_fa": "برخی از قانونگذاران جمهوری خواه واردات گوشت گاو ترامپ را به سیخ می کشند و به جنگ تجاری کانادا انتقاد می کنند - ای بی سی نیوز"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Federal Reserve to Reshuffle 2027 FOMC Voting Roster as Four Hawkish Members Lose Voting Rights - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSGxvd09qV0dqTW1Ed3dVcnROTWYxQ29CSWtDY0JtakYtOHYtaUE2OEY0Yi13YXBRT3Rkb3NXRlA3Zl9RNjh2bUNIVTFpNnBnVmFaeFhOUF9lNDY1dFNwTTRZMlV1OU9mY0tFMXk5M19ESmlWV0tra3hNLVhWckdCdTFUUk5hdzNjaGM0b1FEQzFqR1NydXU4LXFkUmx4UkxnU2ZQeEM2bnVIQXlvbHhrUlBPakhfdjFZZGVHWWFfRFppV2RKV0p5Q3BiamE4TjRTRTNTTTlvVDJpQUhNQzlOb19wQXJiY19tbWhRVk9Haw?oc=5",
+   "time": "2026-12-26T01:02:16+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "c5b7b8b98b",
+   "title_fa": "فدرال رزرو لیست رای گیری FOMC 2027 را تغییر می دهد زیرا چهار عضو Hawkish حق رای را از دست می دهند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1189,8 +1208,8 @@
   {
    "src": "GoogleNews·oil",
    "title": "Why oil prices face a supply-versus-war test in 2027 - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmF6VHhLT1JDa1RWdTd4UC1kcF91WGRyeEs3cTJVVHc5czgzVXV4bFpabFZxLVRSenhnWVpvckhTUkIyNGJXVkVhcjhhUU5vQkFRZldZVnFwLWpGQThqa3RITnA2TDBRUTBoaVJPM1lUamRVV09UeTlLSC1qYy1DRmljSzU0WjA2bWtTdVF0UzJ0QUJ2bnc?oc=5",
-   "time": "2026-12-25T05:31:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbG5Cem9nODZacGNoY2RTVk9XbWE0Z1BxMjgyNFNTUGZSRUplaTF5NTJMc09yVnlONVBKeEdEZXUwQ3FHTEhYdURwN29OaW85RE9CNkdOVW9qVk5YZVMxNTlob0hGRENfNjR6cHhucVRQLVczamR2VEhudTRaY1NyZmdzcy1KTHhwb2RZWmpZYVRfbHg4bVE?oc=5",
+   "time": "2026-12-25T05:43:41+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1221,25 +1240,6 @@
    ],
    "id": "0e69d54558",
    "title_fa": "ترامپ می‌گوید جنگ ایران پس از انتخابات میان‌دوره‌ای آمریکا پایان خواهد یافت و تهدید می‌کند که به کوه کلنگ حمله خواهد کرد."
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump issues new warning to Tehran, Iran calls US peace proposals ‘unrealistic’ - DD News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOazNCTHVId0s3S1BDU0NnSF96elpCUXV2dDR3Y2lEc1RyaVdialFYWGpGdVh0cW1NSVlQUmd0Q3JLcTd5aUs2cFNfdmI0NklmVW1samVrdzJ5X2pxTTU5MG1ORlRYVUxzY0R2WTNLVUs4UktFYmRNNFBxcTBTbkZ0M2VzdGJacFN3ZUNvZjg0ME03YkJTUVJSc21qV1k3TzVueG10aA?oc=5",
-   "time": "2026-12-25T04:49:47+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "e3e5a0c190",
-   "title_fa": "ترامپ هشدار جدیدی به تهران داد، ایران پیشنهادهای صلح آمریکا را «غیرواقعی» خواند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1329,9 +1329,9 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump Faces New Year Deadline On Canada Tariffs - Ommcom News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX1RKU0RlN3F1X0d2QVctSUt4bUhzTE5GdUlwclB4TFdLM1FFZjNBRmttc2pxOTRlRU55djNOSmQ2Q0c1Z2EyZkxWRzFLWHlIdmdIdnNsZUczRUM5VnVTOGhINVAwRU5FaEhBc3Jsa0VhTlhrMmFRLUpiNlVFeTd6aUtwMHloQWZNQnc?oc=5",
-   "time": "2026-12-26T01:57:34+00:00",
+   "title": "Trump faces New Year deadline on Canada tariffs - Social News XYZ",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUURVbm1DT0lZcVpVTWtvMGVmZW5wamNaWHhNemZrUnk3bVR0eFdzREdRYWtqS3hYLVB5aTZPRzJlcGd0TUtPSFpKRE52d2RHVUpod2NXNXlPNHAxOVVuc3k2dHJKWXUtdjVDbmlFX3pnWnVNZDY1VndlSU02a2NyanVteW5NN0stSHFyd0VMVdIBjwFBVV95cUxNUURVbm1DT0lZcVpVTWtvMGVmZW5wamNaWHhNemZrUnk3bVR0eFdzREdRYWtqS3hYLVB5aTZPRzJlcGd0TUtPSFpKRE52d2RHVUpod2NXNXlPNHAxOVVuc3k2dHJKWXUtdjVDbmlFX3pnWnVNZDY1VndlSU02a2NyanVteW5NN0stSHFyd0VMVQ?oc=5",
+   "time": "2026-12-26T01:46:08+00:00",
    "score": 3,
    "tags": [
     "جنگ تجاری",
@@ -1341,7 +1341,7 @@
     "+",
     "?"
    ],
-   "id": "c27164be47"
+   "id": "1885350f5e"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1468,15 +1468,15 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (58)",
+  "GoogleNews·Fed": "ok (62)",
   "GoogleNews·banks": "ok (56)",
-  "GoogleNews·geopolitics": "ok (49)",
+  "GoogleNews·geopolitics": "ok (51)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (89)",
-  "GoogleNews·trade": "ok (95)",
-  "GoogleNews·central banks": "ok (100)",
+  "GoogleNews·Iran nuclear": "ok (86)",
+  "GoogleNews·trade": "ok (93)",
+  "GoogleNews·central banks": "ok (99)",
   "GoogleNews·dollar": "ok (38)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
