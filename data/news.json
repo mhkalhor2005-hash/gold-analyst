@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:00:44.353197+00:00",
+ "updated": "2026-12-26T01:10:14.897492+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -23,6 +23,25 @@
    ],
    "id": "e506525168",
    "title_fa": "نفت به حملات نفتکش‌های خلیج فارس می‌پرد، سپس سقوط می‌کند زیرا ترامپ می‌گوید «برنامه فوری» برای ایران نیست - immigration-analytics.com"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZU00c0RQNFp1UlQxV0h2ZTB4Y2RaTTd0ZzdNdHFrcmxlQWg3cXRVN3VQOUtpYXpqSjBtZFo4WlhlX0VQYTdoWG14NG1fT3BURXZBb2NobEMtM0dBTThoMVRWemhSVW9fYy1CVVJiS09HWll3ZTh4VF9iem96S0U2c014R1RhcFhtclU0Ui1uRFJxcnBlWXVjZ3FJd01faHV6SUFUTTFaNjQtdE5JMUNWTUZmS3BseXJrMUxNaXhGOXc2TWZybUFfZV85N1NLR2k4UF9ROGRUdG1FLWlfR0UtUdIB5gFBVV95cUxQTlMxWmUwbWI5MTJaVFV4RV9Gal8yMTh3WlFSakMtTm96bXNvbzVLOGhLc3VZR2tDOFhzTHI4Ni1EMFRWSFJRSXpyeDU5VkMya2dhMWRxdDdNNDRpd29kcUVucHVCZGgzTkpMYmI4bWZiRXJaOEwtYmVncVg3VjVKQ0NUbGNjLXJoU2xuaXA1OGtITm1wTEdTWHVhMGZmSDljdENiTWJKTlZFOXJwOHV0bGY2TFRGd0ZQWERBRnFPRzJIZGxzZ1J1ZVBIUXg4dzNTcHNWQzJhRm1hUWhyZ29JQmlhT1Q1Zw?oc=5",
+   "time": "2026-12-26T00:59:12+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b013257dda",
+   "title_fa": "ایران مدعی است که چهار نفتکش در یک روز به مین های دریایی در تنگه هرمز برخورد کرده اند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -458,23 +477,6 @@
    "title_fa": "افزایش قیمت نفت پس از حملات کشتی ها، مذاکرات ایران و آمریکا به بن بست رسید"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Says Strait of Hormuz Will Not Reopen Until Conditions are Met - EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV19NQ2l3cGRONUk0NGRFak8yb0Jhblo5a0FoMWZFY2poNV9faFo4ZDZoQXVIZVJ5cDR2UFlhVXpJTlNiczV3WFVnNXZWWGNGdldsN2hBYlpKRFFqblJvOTdoVndOQzNhUUxxS3FWeTdtMFd2WmM0N1JVX3VqX3lSSU1TeG56ZUVMb0VtLXJ0Q01qSlVRWVU0Y1BVLTI2dw?oc=5",
-   "time": "2026-12-25T08:33:22+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "-",
-    "-"
-   ],
-   "id": "2a1fe5030b",
-   "title_fa": "ایران می گوید تا زمانی که شرایط فراهم نشود، تنگه هرمز باز نخواهد شد"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Crude Oil: Prices Remain Stable; Iranian Attacks Have Limited Impact on Shipments Through the Strait of Hormuz - Sunsirs",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRVlNxc0RWSFJtU0YwVzItMVVqeFE2S2U4NmtBbWh3WVBBakdHU0sxMW01SmpweG91WGZzTWlhTXdSWFBIZ3lITmtBVXRoWWlTSUV4NjRQTEFtR2Rod3c?oc=5",
@@ -559,22 +561,22 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "UAE rejects Iran’s Hormuz authority claims as “pipe dreams” amid stalled nuclear talks - DD News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQekQyMHAxcExmU0JrSmdHakNjdmNXRElFYXdsUXdQREliM0xFQXZva1dRWUpMMjhERXJJMzNIZW5acU0yV1o2TGRNbDdnalQ0aEo1SndwZnJVeFVmSnd4V3JtRjN3RnhNbFZWcjNMMXRlWnpNb2llWjVBdEhFTmRzTEFET2RtWFl0Y0kyU2duSVg0RjhMNkZFWEdyVVpVNXlxTDBwY291S3hRM2tiOHc?oc=5",
-   "time": "2026-12-25T04:58:19+00:00",
+   "title": "Netanyahu wants oil, gas to flow through Israel post-Iran war - DD News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlo2ZWd5ZmZDVW1CVDFQSXYxa05IVVRvVTIxbGhIdHhEdVpNMGpYSF9oMG5QTUwtRHNwLWdYeGtENzNHb3ZyWm15cHg5ekNBR3IwUGlXS0VzSWdqUjVuWGtscFFVcUdGM2x0U1J0YjVRWWZRQ1pHZTZZZzdyRXV5Z2ZhR2gwNGFTbWpmMkthdw?oc=5",
+   "time": "2026-12-25T04:31:04+00:00",
    "score": 6,
    "tags": [
+    "ژئوپلیتیک",
     "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "پروندهٔ هسته‌ای"
+    "نفت"
    ],
    "dirs": [
     "+",
     "+",
-    "+"
+    "?"
    ],
-   "id": "309c858834",
-   "title_fa": "امارات ادعاهای مقامات ایران در هرمز را به عنوان \"رویای لوله\" در بحبوحه توقف مذاکرات هسته ای رد کرد."
+   "id": "c5940d8e77",
+   "title_fa": "نتانیاهو می خواهد نفت و گاز از اسرائیل پس از جنگ ایران عبور کند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -649,6 +651,25 @@
    ],
    "id": "5ee200b358",
    "title_fa": "با توجه به دقایق FOMC فدرال رزرو و نظرات BOJ برای شکل دادن به زمان بندی افزایش نرخ در سال آینده، معاملات پایان سال با تمرکز پایین"
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GR000M0R5U3hoSEVBOW81Q0MxNEZWcW5SZXF0NGRzYkJVVDQzOWp2bnpxc0VFbGRzaERLNGdObkg5bDJEWWY5bDhvZ1J3NS1kLU52d1NFd1ZQSVRvM3VpNjlCb1ZtOWQ0dWhkOWFOUnJUUQ?oc=5",
+   "time": "2026-12-25T14:56:45+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "9c094644d3",
+   "title_fa": "قیمت طلا بالاتر می رود زیرا داده های شغلی ضعیف ایالات متحده نگرانی های افزایش نرخ فدرال رزرو را کاهش می دهد"
   },
   {
    "src": "GoogleNews·trade",
@@ -912,6 +933,23 @@
    ],
    "id": "cc26e62eb4",
    "title_fa": "ارتش ایران می گوید پهپاد آمریکایی را در نزدیکی تنگه هرمز سرنگون کرده است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Hegseth battles with Democrats -- and some Republicans -- over the Iran war and top officials' firings - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1Nud1VNWVRKdGdVLUJ2MDdqZVVZb01lbUI1dXFRMmJkRnJjRlZXVV85VGlEUldnODdpbU9wb2dtUnd0YkRPdW40M1h3aFJ0ZkZfUmp3akx2NkY0ZUZad2pOeVJ1eWlUTko3VjFmTXVyUWJrNHo5TWdaZU9DRWtESjN1NVU4S3IwRFJrX0tySUhjWnRka1o40gGcAUFVX3lxTE1CUHlwVHJxV3BrVmRaMVhKcVBXUGpYcmJKaFZGdS1kb1hzN25hTGhvWVdnQVljMkx6RXBWR0xQTDlSVm9Sa3NHRW1YWmphMFZHeVhwYXMyUFdZTDRtVkZCX3luRE9HMHdULUdUT3BpUnVnUzlOQWZWaGt6QUljMlFBUDNIMldqdy1pdlAtbGJHVFFNZHVxMHdpUDloVQ?oc=5",
+   "time": "2026-12-25T12:24:06+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "76b0ae7862",
+   "title_fa": "نبرد هگزت با دموکرات ها - و برخی جمهوری خواهان - بر سر جنگ ایران و اخراج مقامات ارشد - ای بی سی نیوز"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1196,23 +1234,6 @@
    "title_fa": "ترامپ می‌گوید جنگ ایران پس از انتخابات میان‌دوره‌ای آمریکا پایان خواهد یافت و تهدید می‌کند که به کوه کلنگ حمله خواهد کرد."
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - bdnews24.com",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZVG5MTzVlR1NTYjA0UHVhQmhGcjl4TTBRWWw5Y1Y4YnRsTGJzdnpyUHBVUVI4akItODctR29OamlYMlVOLVc4UEtLN25tek11TXc?oc=5",
-   "time": "2026-12-25T04:51:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "4329cb158d",
-   "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شده است"
-  },
-  {
    "src": "GoogleNews·Fed",
    "title": "What awaits Kevin Warsh and the Federal Reserve in 2027 - Invezz",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zT3pDVjEwNnd3SGV5ajU5OXkwbXp5Rlo3bFMtYUJINE1JQndGRHhDejd6bHhvUGFlLW9QSHhBdFN0bG03ZmoycFpvbldLM1VobWNaRUxiZUNWV2E0bExCLW1LYzUyRWlqRldwbEhR?oc=5",
@@ -1226,8 +1247,7 @@
     "?",
     "+"
    ],
-   "id": "4ebd4494e8",
-   "title_fa": "آنچه در انتظار کوین وارش و فدرال رزرو در سال 2027 است"
+   "id": "4ebd4494e8"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1316,6 +1336,22 @@
    "id": "aa7746378f"
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "Russia Strikes Kyiv Minutes After Christmas Ceasefire Ends - ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0FIZ1dvdXRoR1dEa2VrMzVfaHRqam42WW9FdzUtMVlER2VrM3VuT3VzNklEaWxIX0s5MVRKNmZyc21Ca0tvTi1xUzFQTkcxS0IzdU5OSE9BQ2FJMnBXY2hpYUo3WlZPQnE5T0dyMXNQTzRkOUJDZUVtYThaV05WYkN0amgyQ3lORWloLVNTbkZxTE1wM3NKMEZqWUhDTDUtQXptRWJ2Smxsc0E5Z3c?oc=5",
+   "time": "2026-12-26T01:05:00+00:00",
+   "score": 3,
+   "tags": [
+    "کاهش تنش",
+    "روسیه/اوکراین"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "460639f3e4"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "Trump says he has signed order imposing 100% tariff on anthracite coal, with caps for some trading partners - 联合早报",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHFSVnlmSHFZbUNEdC03SXdSZG5BQlhwcDVWbWM3bmR4MXZpUnZqYWFGanNuazd2cUtRWW0tRExrVkVvTTh6endidlUxZnQ2Rk9CX3lnenFpT25BRUF6X2I3U3V2Z2R0dHdJNkVGdTlERWRjS1kwRExLVVpzZjhDUVBsbDBLbEs5YjY5YkJMQmJCWEdPV2VMOHA5MUpvbEs5UWFMUFhvOWxmYTluVGNad1A2SzNxM1BMTFkyY3l0Q2kzUkZRMHhtbC1mRllwZw?oc=5",
@@ -1362,38 +1398,6 @@
     "?"
    ],
    "id": "a2cb4f3cd3"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Republic of China Army Deploys New U.S.-Supplied Abrams Tanks For First High Complexity Combined Arms Operations - Military Watch Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dJaXBNUlplTXA2OVFXanA1dWlTX3lKRnNUeV9RNWppM250Nkl1OFRtZ1BrSGVPVXZJTm8zN1BuejBlazZtWm02X0FLbzIyUklNbkh3MVNfcjBpX1poVFVXb29iMjB4bmxkWm5ZYlVrT0k0UUtnQ3RaRkhTbjlNeTZ2eW1fWG1LTHBzUFdMYTNEQQ?oc=5",
-   "time": "2026-12-25T21:21:00+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "d6e524ec0a"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran and Ukraine conflicts face uncertain prospects for peace in 2027 - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3JSZExWanZfVy1MMWF2OUo0RHJTNXdXOUhZWS1QVm1KeWJOY0pxWnZQYUF0NFU1T3REamdkTDk3QzRyVkpidnN2TU5RZ2haUVNyVS1UZ3ptYnZxN01RdThzVTdIMHNMdE44TFhneVd3LU51NW55dVRQUDFoNnkwZUtqZlpjMEFB0gGcAUFVX3lxTE4tX2tlbVoxLVV4SFZTejhyeHVtZzVSZVJGUXB5ZjBwekd3eVlGN2N6ajA1RkFXdkFKc0FXVXFMRXo4d2xLWmF4azJmSXp6ZFY2aDB0N3Z1SlFvS19Ld3RSWFJLOXhYX0Zqa3hKREtBbVN2Z3IxNGJiSWZPZG15SXdaZ1dsZGpDUEs0bjJfXzFWM2U3MVBMV3cxajFoVQ?oc=5",
-   "time": "2026-12-25T21:00:00+00:00",
-   "score": 3,
-   "tags": [
-    "ایران/خاورمیانه",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "0897069fb9"
   }
  ],
  "calendar": [
@@ -1456,14 +1460,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (55)",
-  "GoogleNews·banks": "ok (56)",
-  "GoogleNews·geopolitics": "ok (40)",
+  "GoogleNews·Fed": "ok (59)",
+  "GoogleNews·banks": "ok (57)",
+  "GoogleNews·geopolitics": "ok (42)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (88)",
-  "GoogleNews·trade": "ok (99)",
+  "GoogleNews·Iran nuclear": "ok (89)",
+  "GoogleNews·trade": "ok (98)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (1)",
