@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:50:26.707319+00:00",
+ "updated": "2026-12-26T12:59:45.436268+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -61,19 +61,21 @@
    "title_fa": "چگونه حساب‌های Sweep بیمه FDIC را برای استارت‌آپ‌ها گسترش می‌دهند و کجا متوقف می‌شوند"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "The OCC’s And FDIC’s Proposed Amendments To The Community Reinvestment Act Regulations: Five Things Banks Should Know Now - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaU5VMTlQZGF4bFlNaEg0OGwzWi1nOW5IQ0F2dGdSNWVmSDVCNlFOM2JDRE9yZUtmQmY5STA4VXNaNmRGMFdrbE80U25zSUdjeF9lbXdhaXMweVZKTW9mbGJqbUp4N19VZ1owTldSZWRYVExfNFJUeE1VMHhMUXZiZ19CS0FTeEo0UDhVd29TUk9DQlY3N0VsWG4xUUNBOWY2bVY1YUZ0b2ZPamg1TlNYMVpRVFhvRDdNTks0cG9jVEI4Zmk1VHhkOWU1UURYOTg4Y3ZuV2I5aE9OOVIxMW1LZFd2TXFiOHZqSHZhd2FwaG1GWnFUdWsxc19leTZWUHdPLS1oSmEtME5NNS1xQ2U1bk84MEU2WlhOUGc?oc=5",
-   "time": "2026-12-26T02:24:42+00:00",
-   "score": 7,
+   "src": "GoogleNews·Hormuz",
+   "title": "Iranian Revolutionary Guard: Two Oil Tankers Explode West of Strait of Hormuz - وكالة سبأ",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iZ1ZCcnFjVDlBWDJmUFVJeHg3UjVaWjVqd1hIY3ZDU28wUERRc183NE1FeURjMFZ3R2d0NXhxRFB5Wjh5Z3RWZGhRMFl1Mkk?oc=5",
+   "time": "2026-12-26T12:20:40+00:00",
+   "score": 6,
    "tags": [
-    "بحران بانکی"
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
    ],
    "dirs": [
-    "+"
+    "+",
+    "?"
    ],
-   "id": "7f65e82cdb",
-   "title_fa": "اصلاحات پیشنهادی OCC و FDIC برای مقررات قانون سرمایه گذاری مجدد جامعه: پنج چیزی که بانک ها اکنون باید بدانند"
+   "id": "74ecd9cf0f",
+   "title_fa": "سپاه پاسداران ایران: دو نفتکش در غرب تنگه هرمز منفجر شد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -237,23 +239,6 @@
     "+"
    ],
    "id": "5775453022",
-   "title_fa": "ایران می گوید سومین نفتکش پس از اصابت مین در شرق هرمز آتش گرفته است"
-  },
-  {
-   "src": "Investing·economy",
-   "title": "Iran says third tanker on fire after mine strike east of Hormuz",
-   "link": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
-   "time": "2026-12-26T10:27:25+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "799f43b8b8",
    "title_fa": "ایران می گوید سومین نفتکش پس از اصابت مین در شرق هرمز آتش گرفته است"
   },
   {
@@ -765,25 +750,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cb2lITUk5c2gxRFQ0dlM2WElaSTlxa3BKY0tZMW9nTFNrTDJRWGNKQlRXU0VjTldISDdRQi1WWXZmSzdNMEZmTm9Kc1kwSFVtWlE?oc=5",
-   "time": "2026-12-25T13:03:36+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "525cf7be4d",
-   "title_fa": "عراقی ها خواستار اعتراض به سفارت ایران در بغداد به دلیل حمله به نفتکش ها شدند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2FrZWtKb2tKbjRmaUxxV1k1dVF5a2VWazdPVktKMWNBX2R1MlQyZFF5VlV3VWtmWDZyLWZrOWFScFJGTVhXamJIMFU2ekNDdV9ad2JGMFBUNnVTejRFTmtQbzJnVUdZRjdtN1p3S3ZWNV95MDZQclNzbkJLdUJfNm1RSW1vYzI5QXlvclBqWXFfeHZYWFlMMGRlczdYbEQwaWptM2RyVmhyUXdwRWtRbXBkNXdQTlZjNlFQdTh0RjVWUVlBekI2eVM0OA?oc=5",
    "time": "2026-12-25T13:00:07+00:00",
@@ -803,7 +769,7 @@
    "src": "GoogleNews·oil",
    "title": "As Saudi Arabia, Iraq gain in China's oil market, can they outlast Iran? - Al-Monitor",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1pLbmFfaXdpOVJuQlJ6TWd3ZndqckV4TXZZeklKZlFqa2t3RThZX2RBV05Kd044Q3I3V3MxMTlzWkYwZjMxQWVDZ0JFeVF3LXA4RG9xakNYSEJ2QkVVTEc4c3V6SzBzRDEtODhwaWQya21PSTdNZ0x0OUtqRUhick5scGxJNWY2bkQzR0MxQ3J5cDRwclQyd2Znc2ktTlJfcUw1Y3UzUE1wQU0?oc=5",
-   "time": "2026-12-26T07:27:32+00:00",
+   "time": "2026-12-26T07:29:52+00:00",
    "score": 5,
    "tags": [
     "ایران/خاورمیانه",
@@ -817,25 +783,6 @@
    ],
    "id": "9c283345aa",
    "title_fa": "با پیشرفت عربستان سعودی و عراق در بازار نفت چین، آیا آنها می توانند از ایران پیشی بگیرند؟ - المانیتور"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Trump’s crazy trade war - New Age BD",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sanJPQ3B3enljSENremJoLUZFUUNSekxndDRFOWwteVFNWFo3N2hLa1FzQUpQbjBjdFdYbDlDeFdKaHBWSDJGS3VTWGFOanNoYUx6NWRqMVhiV0Z2TXVPVnowZHd3UjVjY3cwUnJYV3NRS2Ri?oc=5",
-   "time": "2026-12-26T01:14:16+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "70e46a73d1",
-   "title_fa": "جنگ تجاری دیوانه وار ترامپ"
   },
   {
    "src": "GoogleNews·Fed",
@@ -927,6 +874,23 @@
    ],
    "id": "2c4f109116",
    "title_fa": "نیروی دریایی ایران: سومین نفتکش متخلف شرق تنگه هرمز آتش گرفت."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU25OM09sWHVKdW5scEdPUWZVSzI2YkVjLXFEWkpDbGp2Z1Zfd3VEZVBIYWg1bmk3UW1rQ0FuUG5uRVNnU09nbjR4X1RYcGN0VUh2MEh0S3luekVFTXJwbHdqbnpMMVMwOTdya2FaTFI4d0E2WU9QakF1VnZMVm9xcFN3dDVxakgxSG9YVXM4aFlkTUZqajlvbncwTUxCZTYzWnNSQkNYaTU3NFNHd1pfUFkxVEJxSDR0c1FEdXJXNVF5RGhhZ1pqcWZQWEw5aEp1WVUwa0VxLWTSAd8BQVVfeXFMTlFtb0RZUmV0MllQZ0s3aTVVTWNscTdRQUNDZmpPMk5IZ1RqcUJZVy1uMWpVM0F3cnhfSV9naVhpTjd4VTdXbWwzUWtEUWh1Mkl2ZVVjeGwzeEtjS2VrODNSTHJNeENiZk8zQmNyelVqcUItTDI1M2xRc3Zoa0RPLUhrM3BwZ29kR1RwblhYUkNEbWVtTkRYRllodVl6cFc4ME9BbHM4WHoxcUdFVjV3VVZSejRwRGRLdDNSM0dWaVVEWVoyeE1SNnR1ZTFwRElPd25jQWFhUFRteEhtYmxDRQ?oc=5",
+   "time": "2026-12-26T11:25:33+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "754917f450",
+   "title_fa": "هیئت عراقی در ایران برای گفتگو در مورد حملات نفتکش ها، جناح ها: منبع امنیتی"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1241,7 +1205,8 @@
     "+",
     "+"
    ],
-   "id": "5decb249a6"
+   "id": "5decb249a6",
+   "title_fa": "روسیه: غرب نباید انتظار داشته باشد که بازرسان آژانس بین المللی انرژی اتمی قبل از تضمین حملات بیشتر به ایران بازگردند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1257,7 +1222,8 @@
     "-",
     "+"
    ],
-   "id": "f4ff3a8c33"
+   "id": "f4ff3a8c33",
+   "title_fa": "تهران می گوید هیچ مذاکره جدی برای آتش بس با آمریکا در جریان نیست"
   },
   {
    "src": "GoogleNews·oil",
@@ -1390,6 +1356,38 @@
     "?"
    ],
    "id": "c9297b5101"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Reports Three Tanker Fires in Hormuz as Qatar Turns to US Gas amid Mounting Losses - Palestine Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXFfTUFvdmhuMEt4aDNzM1YtQmVBRXZNVFRVTndnSWhRZmlXb0VYb3FUNXRfYWs1eTB2TnprZlpUZXI4Z1dQemFzZFZsS05KVnBMSTQ2eDlGdHdZMDFvWmItdEVUeEljLWY5QWZnZEFaUk42dWx6QjhYN3RZZ2k4OGVmUVh1UkhUYmI4N2VOOHJzdUk3LUNNR1FIMHh5V0ZTeUZRa2lWZ3ZXZzV0Wms4YnFCQ2YtcXQybUtSRmlvSEY?oc=5",
+   "time": "2026-12-25T19:09:26+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "4035688800"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Iran Pursues Oil Routes Beyond Naval Blockade - Oz Arab Media",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16UmlVVVRtVGFyNDd3SnI1cUlOSHRfNnZzcWlWSzlOeVdPUU4zS01zSVhPWURfOUJ6WHhvLVJFQlU1aHFOSjlpSjRGczhYaW93T0wwMi11dzJpRTVrbWdhcFFGQ0wwTW9ZYldjUEN5SkE4eW1rUEE?oc=5",
+   "time": "2026-12-25T19:00:31+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ab94a550c8"
   }
  ],
  "calendar": [
@@ -1453,14 +1451,14 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (52)",
-  "GoogleNews·banks": "ok (51)",
+  "GoogleNews·banks": "ok (50)",
   "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (76)",
-  "GoogleNews·trade": "ok (50)",
-  "GoogleNews·central banks": "ok (87)",
+  "GoogleNews·trade": "ok (48)",
+  "GoogleNews·central banks": "ok (81)",
   "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
