@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:06:55.388447+00:00",
+ "updated": "2026-12-26T02:16:19.896757+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -203,23 +203,6 @@
    ],
    "id": "0eace80eb4",
    "title_fa": "دو نفتکش پس از برخورد با مین های دریایی در تنگه شرقی هرمز آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Mines or a Bluff? Iran Claims 14 Ships Have Exploded in Two Days Near Hormuz. Washington Says It’s Lying - USA Herald",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTl9hUnlrQzBTX0VzUF80VHJBUkhqWXY1ZUtucFpPMFVudlRRMjZ3R2ROZzcyTTZRNkdFYTFDSzI0MkNLamdsZkl0bWVkWnlRc3hOV0hLNS1BMjRFY3BZSFk2Z3BJUXAzV1UwTVlwLS1iYmptdERkelFVU3JDTzhtODg0WTVQaXA3bzZvaA?oc=5",
-   "time": "2026-12-25T19:28:55+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "e73c791dd4",
-   "title_fa": "ماین یا بلوف؟ ایران مدعی شد 14 کشتی در دو روز در نزدیکی هرمز منفجر شده اند. واشنگتن می گوید دروغ می گوید"
   },
   {
    "src": "GoogleNews·oil",
@@ -598,6 +581,25 @@
    ],
    "id": "309c858834",
    "title_fa": "امارات ادعاهای مقامات ایران در هرمز را به عنوان \"رویای لوله\" در بحبوحه توقف مذاکرات هسته ای رد کرد."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Netanyahu wants oil, gas to flow through Israel post-Iran war - DD News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlo2ZWd5ZmZDVW1CVDFQSXYxa05IVVRvVTIxbGhIdHhEdVpNMGpYSF9oMG5QTUwtRHNwLWdYeGtENzNHb3ZyWm15cHg5ekNBR3IwUGlXS0VzSWdqUjVuWGtscFFVcUdGM2x0U1J0YjVRWWZRQ1pHZTZZZzdyRXV5Z2ZhR2gwNGFTbWpmMkthdw?oc=5",
+   "time": "2026-12-25T04:31:04+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c5940d8e77",
+   "title_fa": "نتانیاهو می خواهد نفت و گاز از اسرائیل پس از جنگ ایران عبور کند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1327,9 +1329,9 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump faces New Year deadline on Canada tariffs - Social News XYZ",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUURVbm1DT0lZcVpVTWtvMGVmZW5wamNaWHhNemZrUnk3bVR0eFdzREdRYWtqS3hYLVB5aTZPRzJlcGd0TUtPSFpKRE52d2RHVUpod2NXNXlPNHAxOVVuc3k2dHJKWXUtdjVDbmlFX3pnWnVNZDY1VndlSU02a2NyanVteW5NN0stSHFyd0VMVdIBjwFBVV95cUxNUURVbm1DT0lZcVpVTWtvMGVmZW5wamNaWHhNemZrUnk3bVR0eFdzREdRYWtqS3hYLVB5aTZPRzJlcGd0TUtPSFpKRE52d2RHVUpod2NXNXlPNHAxOVVuc3k2dHJKWXUtdjVDbmlFX3pnWnVNZDY1VndlSU02a2NyanVteW5NN0stSHFyd0VMVQ?oc=5",
-   "time": "2026-12-26T01:46:08+00:00",
+   "title": "Trump Faces New Year Deadline On Canada Tariffs - Ommcom News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX1RKU0RlN3F1X0d2QVctSUt4bUhzTE5GdUlwclB4TFdLM1FFZjNBRmttc2pxOTRlRU55djNOSmQ2Q0c1Z2EyZkxWRzFLWHlIdmdIdnNsZUczRUM5VnVTOGhINVAwRU5FaEhBc3Jsa0VhTlhrMmFRLUpiNlVFeTd6aUtwMHloQWZNQnc?oc=5",
+   "time": "2026-12-26T01:57:34+00:00",
    "score": 3,
    "tags": [
     "جنگ تجاری",
@@ -1339,7 +1341,7 @@
     "+",
     "?"
    ],
-   "id": "1885350f5e"
+   "id": "c27164be47"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1466,16 +1468,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (59)",
-  "GoogleNews·banks": "ok (58)",
+  "GoogleNews·Fed": "ok (58)",
+  "GoogleNews·banks": "ok (56)",
   "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (88)",
-  "GoogleNews·trade": "ok (96)",
+  "GoogleNews·Iran nuclear": "ok (89)",
+  "GoogleNews·trade": "ok (95)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (39)",
+  "GoogleNews·dollar": "ok (38)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
