@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:41:49.016923+00:00",
+ "updated": "2026-12-26T20:51:11.549852+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -442,23 +442,6 @@
    "title_fa": "دو نفتکش دیگر در غرب تنگه هرمز منفجر شدند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz - A News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3FfaUZjUFA3YVhsaWIxay1XSFh4TjBlc0otVHFoWWtFVGVYVGdZX0JuMEJWNWN0aWRWM0kteGp0cWNFSGRqR0d3VTRkaUh5RnhCZExiNUNlNkx6U3ptMkM4UGJ2S1NvOXZzbXFSTG9ldXBlaTNDcldZRWw5bkZ1R1ZKbnIyY2JFVmxxWE14ZDJVMkFtTWg2R3JkcjV3XzVjVHc5NVkzSThJZEHSAbABQVVfeXFMTlZlTGFwNHgxdnV5dHFjekZKRTM0M3dvT2xVRm5NVjlfbjZwZER1VVhjRnU5WFRyUVBaZTIzUndfNEtPVDlkSzJJUlMwejU3cVJRRTBjcUpGZW5ZMm11enpkWFZpc0p4alpiRjR6VE1Ob1hVZ1NSRlQwQURaeHVUbm5zc1RwQWJZd2hFai11NDdvMzVYSmRUbndIVjJwYWprNWdMeFB1REo5SVZTUXlOeDE?oc=5",
-   "time": "2026-12-26T03:00:14+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "fea32775fd",
-   "title_fa": "ایران می گوید 2 نفتکش در غرب تنگه هرمز به مین برخورد کردند و آتش گرفتند"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "As Saudi Arabia, Iraq gain in China's oil market, can they outlast Iran? - Al-Monitor",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1pLbmFfaXdpOVJuQlJ6TWd3ZndqckV4TXZZeklKZlFqa2t3RThZX2RBV05Kd044Q3I3V3MxMTlzWkYwZjMxQWVDZ0JFeVF3LXA4RG9xakNYSEJ2QkVVTEc4c3V6SzBzRDEtODhwaWQya21PSTdNZ0x0OUtqRUhick5scGxJNWY2bkQzR0MxQ3J5cDRwclQyd2Znc2ktTlJfcUw1Y3UzUE1wQU0?oc=5",
@@ -478,7 +461,26 @@
    "title_fa": "با پیشرفت عربستان سعودی و عراق در بازار نفت چین، آیا آنها می توانند از ایران پیشی بگیرند؟ - المانیتور"
   },
   {
-   "src": "GoogleNews·geopolitics",
+   "src": "GoogleNews·trade",
+   "title": "Trump’s new tariffs shift focus to balance of payments; economists see no crisis - DD News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkdqbWtnb3VkSWpPNWFYMkFYa09RM203MTNjLUQ4XzNJNjBGWEtQOUNVT0V5ZEVyMEp5bXdmQ2tieUY0UVNBajk1dmFlVHJDNVpNeVJpRmJGb3o3WlUyRUQ1RVV5SHJPSDFTYzVwTkF3Tms2Y0xJZ08wWnZUc2VueXJvdGV4emx3bVNkZm4tLWpsR1NNSkZKdmlJSmRDODVISkFhRlpMTQ?oc=5",
+   "time": "2026-12-26T05:13:15+00:00",
+   "score": 5,
+   "tags": [
+    "جنگ تجاری",
+    "ترامپ",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "eb50f47700",
+   "title_fa": "تعرفه های جدید ترامپ تمرکز را به تراز پرداخت ها تغییر می دهد. اقتصاددانان هیچ بحرانی نمی بینند"
+  },
+  {
+   "src": "GoogleNews·trade",
    "title": "Trump’s crazy trade war - New Age BD",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sanJPQ3B3enljSENremJoLUZFUUNSekxndDRFOWwteVFNWFo3N2hLa1FzQUpQbjBjdFdYbDlDeFdKaHBWSDJGS3VTWGFOanNoYUx6NWRqMVhiV0Z2TXVPVnowZHd3UjVjY3cwUnJYV3NRS2Ri?oc=5",
    "time": "2026-12-26T01:14:16+00:00",
@@ -1167,7 +1169,7 @@
     "?"
    ],
    "id": "6944cb0ea8",
-   "title_fa": "Big Banks Made $130 Billion in 9 Months. Elizabeth Warren Says Trump's Regulators Are Their 'Errand Boys and Girls'"
+   "title_fa": "بانک های بزرگ در 9 ماه 130 میلیارد دلار به دست آوردند. الیزابت وارن می گوید قانونگذاران ترامپ «پسران و دختران وظیفه» آنها هستند"
   },
   {
    "src": "GoogleNews·US data",
@@ -1182,9 +1184,9 @@
   },
   {
    "src": "GoogleNews·gold",
-   "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0hKVlNFSmZPV2Z1SlVfU2VVU3Zmb0xHeWh1eEdVR3lUeXVydDRyR25YZkNXUHd0OG5Ebi1kbmVRNktyTmFmX1kzQTNkbV9MNEl1Q0dDR0ZrZm1CeWFGbFFNOUxJTHRCekJHeVdRb2VpaVd1VGxKMnByTGlPSm1LVEtjX1pPdG85QkFWdEdwajNCQm1sTGxzT0JZckdic0QtTTRKTlBXRjRoX1RXTDFsc3lJSmFmbnV2?oc=5",
-   "time": "2026-12-26T17:21:28+00:00",
+   "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2syNHFzTjdLN0Z1SE0zOFhvUVBPQVdqVDRZX09zZFI1c1VVZEtmblVtZ0tERjFtSHVUUER3T2swU043dDQzWExtam5MVFRMY2hCcjBKZFNlUjViRlpmU3RkUGFBY3RxcW9tSkplakNnX3ZXMXZzUVQ1b3JwLXQzNTFuWjBKU1RfSVp5YTAtTHZaZGVZaTRUZm5mUUVsbnhfOGl1dWxjX3BIZU0?oc=5",
+   "time": "2026-12-26T16:54:05+00:00",
    "score": 3,
    "tags": [
     "طلا",
@@ -1278,6 +1280,22 @@
    "id": "e14b00ebb8"
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "Taiwan's M1A2T Abrams Tanks Take Part in Joint Drill for the First Time - Military.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnhHeUdPNnF3Z0ExN3VDb0Q2azN5LXVJY2dmMGMtanZlaUgxRGVobjhfMXBrclZzRjctM1Uwa1NGQS1wZWhxXy01d2VrZWhFZFpfVkJORklpd0dNc21BMDhPSkdaRWlzTnl4WTZiQ1NXTWhKZFhLSVZuTGw2TmlEdkdFSnhIYk5Ya25oZ25NeGZnNXlVblRVbF9QNGJCaVlpaU13TQ?oc=5",
+   "time": "2026-12-26T14:43:21+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "b1e6ad0fec"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "Trump’s Canadian Auto Tariff Threat Puts U.S. Manufacturers at Risk - Ag Bull Trading",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW9nUkkzUzZFWHdrNm9SSTlWb2dzZFloV1I5R05KdlVFN3JYWWhXMENSdk9UdFpTTTNBYkYxbFl6cHFNc2pweEI2OW4taExWSjFoT1hTamVmSExlU1B0MkpBYnlqNHpTNnQ2bUowb05BREtRVW53dmNHZFdrNkp2cnNRX242RjJwOW9TeTRCNnVhRjg?oc=5",
@@ -1310,24 +1328,6 @@
     "?"
    ],
    "id": "93afe24ee0"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Gulf war lifts Russia-China trade 33.4% to $271.8bn in 11M26, as Moscow's reliance on Beijing deepens - IntelliNews",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFZ4eHBJYzNkWUlrdGtOTDA4MUpjMnU1YUdlVTVjQm5aM3BYajd1Rmg5Ujh2WURhNDZWMkhlNlVLOGlJVWxuY3RxZXNhTkJHaWs4SHRXZDZvdGFWU09scFFfaUVwZHQ1Qko1N0N3aUxmUXB6TndxcVRlSmpvZTRXa0ktUDVTZ0JoT1lTUGhSZV84MGxZb3pqZ1RJNTEtVUI1bzlfN1oyRnRtaHd2OURCYXk3YW5rQmNlVFZoWlY2N1JRTTd4?oc=5",
-   "time": "2026-12-26T13:14:56+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "روسیه/اوکراین",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "57079fdb4d"
   },
   {
    "src": "GoogleNews·US data",
@@ -1422,16 +1422,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (47)",
+  "GoogleNews·Fed": "ok (48)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (60)",
+  "GoogleNews·geopolitics": "ok (59)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (69)",
-  "GoogleNews·trade": "ok (45)",
-  "GoogleNews·central banks": "ok (80)",
-  "GoogleNews·dollar": "ok (33)",
+  "GoogleNews·Iran nuclear": "ok (68)",
+  "GoogleNews·trade": "ok (44)",
+  "GoogleNews·central banks": "ok (73)",
+  "GoogleNews·dollar": "ok (35)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
