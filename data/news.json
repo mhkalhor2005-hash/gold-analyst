@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:47:38.969511+00:00",
+ "updated": "2026-12-26T10:57:13.520977+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -46,19 +46,40 @@
    "title_fa": "نفت به حملات نفتکش‌های خلیج فارس می‌پرد، سپس سقوط می‌کند زیرا ترامپ می‌گوید «برنامه فوری» برای ایران نیست - immigration-analytics.com"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "The OCC’s And FDIC’s Proposed Amendments To The Community Reinvestment Act Regulations: Five Things Banks Should Know Now - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaU5VMTlQZGF4bFlNaEg0OGwzWi1nOW5IQ0F2dGdSNWVmSDVCNlFOM2JDRE9yZUtmQmY5STA4VXNaNmRGMFdrbE80U25zSUdjeF9lbXdhaXMweVZKTW9mbGJqbUp4N19VZ1owTldSZWRYVExfNFJUeE1VMHhMUXZiZ19CS0FTeEo0UDhVd29TUk9DQlY3N0VsWG4xUUNBOWY2bVY1YUZ0b2ZPamg1TlNYMVpRVFhvRDdNTks0cG9jVEI4Zmk1VHhkOWU1UURYOTg4Y3ZuV2I5aE9OOVIxMW1LZFd2TXFiOHZqSHZhd2FwaG1GWnFUdWsxc19leTZWUHdPLS1oSmEtME5NNS1xQ2U1bk84MEU2WlhOUGc?oc=5",
-   "time": "2026-12-26T02:24:42+00:00",
+   "src": "GoogleNews·oil",
+   "title": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWZMaWpsUTZWSmZsY1lja0VrMXNQVExaWXRDNGtsckt5MG1aeE9lUUM1X2FoOWdzX3ltSkhFbVRkUDVfZkhydXpubS12dmtJNHlNRndnakpQQno0VmdWUHJkWHlHWGUtYkxOdktjTWF5LXBoZC1mSG5fcjVZZVVPM0s0cGNXdC04UEZDaU81MDJLb1EwelU3bGY2MHh3UQ?oc=5",
+   "time": "2026-12-25T18:59:53+00:00",
    "score": 7,
    "tags": [
-    "بحران بانکی"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "روسیه/اوکراین"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "e22cb836bf",
+   "title_fa": "چشم انداز: جنگ ایران خطر شکست پیمان نفتی عربستان و روسیه را دارد: بوسو"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Another Tanker Strikes Sea Mine in Strait of Hormuz - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWRJSmNDWC1fU3RrV2szUGpWUEItV1VXNjhBTGl4WDV3N2JpMkczeDd4TUZiWnpIYkpVNnNHdzhBRHpsUUlzcGZNUDR0dVZFY2ktRlRNODQwUnR2cVM3M0Mxdm1jR2dENkxVWTVBZkQ1OGdvMVBsZmIzeEFwazRfbTVTMXZrOW1OVEZUMFpxUU9EU1F1cGlLTDR1bjAtcVFBUlFlbDI0MNIBrAFBVV95cUxNSVJQYVRQRm9rQ3hHVGdRNk4yc043SnBlZEd3bGQ5OGMzTzhhbzlaWFd0UjFCYmo3T2RaRS1FNktuNkhjTy1IVG1ialdEeFJRUVJfTEgtQXJZemllNzgwLWtOM1FTTGk1SHEyTFNNMll1Rkw0SDhYSE9KVHktV3ZmU0VtSzhOTFRvYUFIM0swd2pGbVpsZXppTy12cHc2WHVTVzhRN19mRXk2Vmdz?oc=5",
+   "time": "2026-12-26T10:54:41+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
     "+"
    ],
-   "id": "7f65e82cdb",
-   "title_fa": "اصلاحات پیشنهادی OCC و FDIC برای مقررات قانون سرمایه گذاری مجدد جامعه: پنج چیزی که بانک ها اکنون باید بدانند"
+   "id": "94318f0150",
+   "title_fa": "یک نفتکش دیگر به مین دریایی در تنگه هرمز برخورد کرد"
   },
   {
    "src": "Investing·economy",
@@ -392,6 +413,27 @@
    ],
    "id": "36f4532509",
    "title_fa": "انفجار 4 نفتکش غیرمنطبق در هرمز پس از اصابت مین"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdVWDl3X3BJOW04U0YwWlZjQnZkRGRBRFo1VzcwLTdlRjVwNXB5M2N6OENrbXFGWkVGTF83ZUd3Qmtlal9vSUJKSHVtWXFKOTJ0NHEwa0d5ajZzTk1PZk5SWGQySEJnMGNvdlBIOVhsSGxJZnA3OU41bDZnb3E2UkFrSjE3bGhKSnFDMGU3MWkyNUJFeWtBQ01hVzBXSXJMam13SkhVb2ZPMDQ?oc=5",
+   "time": "2026-12-26T05:14:18+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "نفت",
+    "جهش نفت/تورم",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "ef61b2cb2b",
+   "title_fa": "گزارش روزانه آتی آینده | ترامپ قانون چیپس را زیر سوال می برد و احساسات را در معاملات آتی شاخص سهام ایالات متحده تقویت می کند. قیمت نفت خام پس از آن عقب نشینی می کند و قیمت نفت خام برنت به زیر 90 دلار می رسد. برای انتشار U.S. PCE امشب ساعت 21:30 تماشا کنید."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -809,6 +851,23 @@
    "title_fa": "نفت بر اظهارات ترامپ که اقدام فوری ایران را رد می کند - الشرق الاوسط انگلیسی"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRjNBQnlBang5ZGlLMWdEVWdiX3NwWFp4VW5Panp4SFRUMWhJY3VmUlM2UmZRc0thNExJSk1YWWoxckdQdHZ6MGdyM1UxUDBsNGZ0VXFleEFiYkN3MGdpZC1RRExvNldTbjZ4bmZ4YWdUWVhnNTFPdGlUTFoxcUpNT3p6N2dDQVFqQ2ZMdGhSTEZKYkNjRkc5OWNiNmY0NmRhdURMR3ZIT1dRaHVxSm5rcmxjNGZOdU9ERDBJaFpWZw?oc=5",
+   "time": "2026-12-26T10:52:41+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "754917f450",
+   "title_fa": "هیئت عراقی در ایران برای گفتگو در مورد حملات نفتکش ها، جناح ها: منبع امنیتی"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Wars drive up oil and gas prices, adding S$883 billion to global energy bill this year - 联合早报",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHpZMHF2UTlwbDJEbG9XWm4tTmlnNjVrU2pCYzgtTk1ab1c2bm5SSVJ4Rm1YYzRUcUMwMWN2b29JdC01dmJ0QmZkWUZiZmVHNzd5Zi1wTXRsT2stYkhtN3VEZzZodFg4anJQYmYtNTh6eTRKTE5pbzU1a0FWUlhlTWp0bHhQWTZCSjc5X0NiZjlwX1ZENzFBejQtd3ExUUtYWkN2RE9MbmoxaFNvZm9kdQ?oc=5",
@@ -824,6 +883,23 @@
    ],
    "id": "c3f2183712",
    "title_fa": "جنگ‌ها قیمت‌های نفت و گاز را افزایش می‌دهند و 883 میلیارد دلار سنگاپور به قبض انرژی جهانی در سال جاری اضافه می‌کنند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil Tanker Attacks Off Basra: Iraq Puts Losses at $700 Million - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHh0RjdDeDN1N3hxcWNzUlNSdkU5SmlmaXpHM3lFcGd6VjQzOS1FRVZnMXR1bEFzd1loMlpwQTI0NVo4NlZqQTgxdVZiM1hqVnN6U2hENmZ5aEhEdldIZVcyekNuLVktUUFzS09fNVU0QlN3Y0NvN2dNdERtQjAyb1lEVklKMDNCU1F2TFNWbDN5QlozTDZTRExMZENTUTg?oc=5",
+   "time": "2026-12-26T10:22:12+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "be9b8d9b98",
+   "title_fa": "حمله نفتکش به بصره: خسارات عراق به 700 میلیون دلار رسید"
   },
   {
    "src": "GoogleNews·oil",
@@ -1195,8 +1271,7 @@
     "+",
     "?"
    ],
-   "id": "c9297b5101",
-   "title_fa": "در حالی که ترامپ دوباره ایران را تهدید می کند، چشم انداز جنگ در سال 2027 چیست؟"
+   "id": "c9297b5101"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1212,25 +1287,7 @@
     "+",
     "+"
    ],
-   "id": "4035688800",
-   "title_fa": "ایران از آتش‌سوزی سه نفتکش در هرمز خبر می‌دهد در حالی که قطر در پی افزایش زیان‌ها به سمت گاز ایالات متحده روی می‌آورد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Iran Pursues Oil Routes Beyond Naval Blockade - Oz Arab Media",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16UmlVVVRtVGFyNDd3SnI1cUlOSHRfNnZzcWlWSzlOeVdPUU4zS01zSVhPWURfOUJ6WHhvLVJFQlU1aHFOSjlpSjRGczhYaW93T0wwMi11dzJpRTVrbWdhcFFGQ0wwTW9ZYldjUEN5SkE4eW1rUEE?oc=5",
-   "time": "2026-12-25T19:00:31+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "ab94a550c8",
-   "title_fa": "ایران مسیرهای نفتی را فراتر از محاصره دریایی دنبال می کند"
+   "id": "4035688800"
   },
   {
    "src": "GoogleNews·oil",
@@ -1246,8 +1303,7 @@
     "+",
     "+"
    ],
-   "id": "0a91f59652",
-   "title_fa": "بحران تنگه هرمز به نفع آذربایجان است: آیا قیمت بنزین افزایش خواهد یافت؟ - تحلیل"
+   "id": "0a91f59652"
   },
   {
    "src": "GoogleNews·oil",
@@ -1366,54 +1422,6 @@
     "+"
    ],
    "id": "cc26e62eb4"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Ulyanov: IAEA Inspectors Can Return to Iran Only After US, Israel Provide Guarantees - WANA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT09SWEZkX0N5Y2J0Vkl2S2tOVXBIbzA4alp2UHNaQzBRR3hSVGFaeVJ0TDdQNTQtTWROVG5zZWRINnVYNU4yQ2RqQnVVdk12RDRQMUJqZGhSUXFpWDdfM25mdzUyYTY1VkN4ZnRHSUNKZEZfOXVVOGJ3WWZjMWYzUVI1MUVXbWgzbV8zZ0NTaGlrS2FuV0hDVnJldHdMOHZocmhSZw?oc=5",
-   "time": "2026-12-25T11:50:42+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "bf78c61a74"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Return of IAEA to Iran Can Be Discussed After US, Israel Provide Guarantees- Russian Envoy - www.nampa.org",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtNXV3RUFGY29KTE1fVTBaQWt2VmFvVnFQQXBaWU50bEpmN05CQjc4X19FR200ZkJpdEJHREk1RG1zVDNya2sxVEFaVQ?oc=5",
-   "time": "2026-12-25T11:33:11+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "41567731f8"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit - SWI swissinfo.ch",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0QzbzhxZldQUjIwRVVKOGVUcmpHaGs3QzJacjI1bWNiTkhwMjg4V0E0T2dYZGJSUVRta3J2X1UxTk1QWHNJMmZpTlUzaUtIU3A5TWRSdVRhVVhSR0swR0dsRmMtMkQweU9DWE9XRjFZcml6aU9uX1ZELUIzeVZnVW1KWC1wTWpZUlpjb3kzRFZwTFhEcEhTOHp2ZkJGai1oSlJuMVZBVF9TRlB5WlM4OVdUYXB0aU9mNUtha0FJSU5JNWtLaGZKbmhB?oc=5",
-   "time": "2026-12-26T10:25:45+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "bb924feeb5"
   }
  ],
  "calendar": [
@@ -1476,15 +1484,15 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (61)",
+  "GoogleNews·Fed": "ok (50)",
   "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (88)",
+  "GoogleNews·Iran nuclear": "ok (85)",
   "GoogleNews·trade": "ok (54)",
-  "GoogleNews·central banks": "ok (86)",
+  "GoogleNews·central banks": "ok (84)",
   "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
