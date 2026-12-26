@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:38:33.197691+00:00",
+ "updated": "2026-12-26T07:47:59.402052+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -734,7 +734,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Live - Tehran says no serious ceasefire talks underway with US - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
-   "time": "2026-12-26T04:26:54+00:00",
+   "time": "2026-12-26T05:29:44+00:00",
    "score": 4,
    "tags": [
     "کاهش تنش",
@@ -1255,6 +1255,22 @@
   },
   {
    "src": "GoogleNews·gold",
+   "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
+   "time": "2026-12-26T06:29:45+00:00",
+   "score": 3,
+   "tags": [
+    "طلا",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "1571e1a3dc"
+  },
+  {
+   "src": "GoogleNews·gold",
    "title": "Gold prices may rebound over 20 pc in 2027 after sharp sell-off: Experts - MorungExpress",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEdvN3VVMVdvYUV5NXU4Z3U1T0U0eklHQmtkZ0FVS3VIdWNOTUZpbTZ1SmMxVFh4Wmkyd2FnTHlkbWZROVVhUVI4MHlueW9HNzVhWjI2aTU3VFBLZk95QW54Yk44bUYzVWtSYUZ4aUd1S08zbGJreEYyd1g0Q1hfd29DOHRoakhWQTlrbWlWVnZiaThUaVFidm5LblpLU2dodHhR?oc=5",
    "time": "2026-12-26T06:07:01+00:00",
@@ -1384,22 +1400,6 @@
     "?"
    ],
    "id": "15c46228c9"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUNrMWRlVWEwT0ZpNkdOb2NFalZIWW5oamFfQ2NhdlpDSUx1amlUU2V0ZGl0VUdfZFd2ZlBXeF9JbmxucG4wS09SV1VFSEtjOVJlWFVKTmctcEVTOHZMWUlhTWNqOWlYclo4QnhkUV9SNkRhVFhmLU1YVUFNRUFMY1RRNTBoQkFTSms2czcyUlNNSHBnaU1jWm5salZlMnJNS2xiczZVV2UxaHVkTFE?oc=5",
-   "time": "2026-12-26T03:01:32+00:00",
-   "score": 3,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "4c38606715"
   }
  ],
  "calendar": [
@@ -1462,18 +1462,18 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (53)",
+  "GoogleNews·Fed": "ok (52)",
   "GoogleNews·banks": "ok (55)",
-  "GoogleNews·geopolitics": "ok (50)",
+  "GoogleNews·geopolitics": "ok (48)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (95)",
+  "GoogleNews·Iran nuclear": "ok (94)",
   "GoogleNews·trade": "ok (64)",
   "GoogleNews·central banks": "ok (95)",
-  "GoogleNews·dollar": "ok (45)",
+  "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
+  "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
