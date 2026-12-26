@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:37:42.221487+00:00",
+ "updated": "2026-12-26T13:47:07.594672+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -342,23 +342,6 @@
    ],
    "id": "917e80d2fd",
    "title_fa": "ایران می گوید یک نفتکش دیگر پس از اصابت به معدن در نزدیکی تنگه هرمز آتش گرفت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Three oil tankers hit mines and catch fire in Strait of Hormuz - Apa.az",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZU1sYl94LWNob05rbjRCWWtEQUtMSlRUaUtFUUl6bTU4N1cya0dGRVBiX2hFbG9OWVdUazFlaEpvME1LR21FYUZQQ3poaTlXbmEzS0EzaFpTdTY4XzdEcVFRWTZuRDJLSzkwT3dhNENIWWNoZ1VxMWh1d2lXaHppT0c5WjNjcWwzdXZvMi1ya2pUTGVPZThn?oc=5",
-   "time": "2026-12-26T09:11:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "d9591c1bd3",
-   "title_fa": "سه نفتکش در تنگه هرمز به مین برخورد کردند و آتش گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1235,7 +1218,8 @@
     "+",
     "+"
    ],
-   "id": "22e45c56d4"
+   "id": "22e45c56d4",
+   "title_fa": "شبه‌نظامیان عراقی مورد حمایت ایران می‌گویند که به پایگاه آمریکایی در کویت حمله کرده‌اند"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1384,6 +1368,22 @@
     "?"
    ],
    "id": "d8a7c92544"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "The Literary Rebellion That Helped End Soviet Nuclear Testing - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEpVVmFQQk5qNkoyZWhPVUt6bGY4Y1c2TTFSUTM1SG83cDJVdEhuZHRxRkZ4aFgwcE90dVFwTXVBWE9fUGdPTzRTTlhNb0xKT0dqMXBYX3hBVVd1eW9qa2RRemF4c2V3Y3JSNzJJNlJ2OHRMMU10aGVEQWdMRnVWT0xfakNDc1MxMXg1dTZkZk9kaWNDUEQtcG5JX1JmVWZYUVNud2RZbkgyeThFUmfSAbMBQVVfeXFMTWExTU5CRWRBZmVrRHE3RGtMTGxFc1o0c2NOVkNwbFFCN1JUSXFpdDh3Yk9zT0NUblg1elFxQ25zLUdMWTZuemVjaXpkLWZLMzEzcHNYMDdWenExQnFJQlFfZU5IM181WmFTOHdJUkVhbWVWclQ5bGxpZ3p5V0NKZ2VDbk9BVERrSlR2V2tHQmVNNGtuWkkzLXh6X094T0Z0ZWVCdkM0WWRVY3dIYTZHUS1TUkE?oc=5",
+   "time": "2026-12-25T18:00:00+00:00",
+   "score": 4,
+   "tags": [
+    "پروندهٔ هسته‌ای",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0ca4f99deb"
   }
  ],
  "calendar": [
@@ -1445,21 +1445,21 @@
   }
  ],
  "status": {
-  "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (45)",
+  "GoogleNews·gold": "HTTP 429 (0)",
+  "GoogleNews·Fed": "ok (44)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (75)",
-  "GoogleNews·trade": "ok (44)",
+  "GoogleNews·Iran nuclear": "ok (73)",
+  "GoogleNews·trade": "ok (42)",
   "GoogleNews·central banks": "ok (77)",
-  "GoogleNews·dollar": "ok (40)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
-  "GoogleNews·بانک مرکزی و سکه": "ok (0)",
+  "GoogleNews·بانک مرکزی و سکه": "HTTP 429 (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
