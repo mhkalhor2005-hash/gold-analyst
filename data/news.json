@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:40:11.750654+00:00",
+ "updated": "2026-12-26T15:49:37.465564+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -68,6 +68,25 @@
    ],
    "id": "7186a22117",
    "title_fa": "ایران می گوید نفتکش ها در 25 دسامبر 2026 به مین های نزدیک هرمز برخورد کردند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Four tankers catch fire near Strait of Hormuz, Iran’s military says - NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1Ynk2WEhPLVptTjVBX3lrUV9fR2tsM2JSUVZfOF84RzVIb05XUWVNQUItT0FpdkV3a3RvYTRBeXNvcnN5Z2JHRFN0SW5ueEpLOUNiT241M3JmLVZCUUJEVFRjWlBsNl9VNHh1eG1sRDBqTjNPZm1HR3VQdw?oc=5",
+   "time": "2026-12-26T13:56:19+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "cf882afa77",
+   "title_fa": "ارتش ایران می گوید چهار نفتکش در نزدیکی تنگه هرمز آتش گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -319,25 +338,6 @@
    ],
    "id": "917e80d2fd",
    "title_fa": "ایران می گوید یک نفتکش دیگر پس از اصابت به معدن در نزدیکی تنگه هرمز آتش گرفت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Announces Explosions on Two More Oil Tankers After They Hit Mines West of the Strait of Hormuz - شبكة يافا الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAySHNhVGxuSlJ1S3hCNE45V0o2M19UdkRvblN3VVI0T003TW9HX0ZLWHNSOEd1S25FSlVORmFBd0hyZlZtX28zWUNYeDVkY0lD?oc=5",
-   "time": "2026-12-26T07:17:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "88a09b3b30",
-   "title_fa": "ایران از انفجار دو نفتکش دیگر پس از برخورد با مین های غرب تنگه هرمز خبر داد."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -876,9 +876,9 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Strait of Hormuz Tensions Keep Crude Oil on Edge as Holiday Markets Cool Below $91 - FXLeaders",
+   "title": "Strait of Hormuz Tensions Keep Crude Oil on Edge as Holiday Markets Cool Below $91 - News by FX Leaders - FXLeaders",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWlF5SGd1WFNxZl8wTlJGMHVfbi1TYzlzMHdNYlJJM2ZWaDBjaWloOGZidmt1UkUwUWp1NzdVQ3dPUGpjcld2aE44SHh6NzhGcTkyRnJfMFI1VU03b0pWbzJQbE9DcnFuaFE3cDJRNDl0RUZKUW1rbFJPdnFkZmE5bHpnRkZGZDM3a3d3MVRhSWpkVXFUQ18xRTM1clRRQmozV1ZVcVh6VHRCcFpmRmxUVk1kcUNWUkZnemk5NUtaVUYxZw?oc=5",
-   "time": "2026-12-26T09:44:45+00:00",
+   "time": "2026-12-26T09:44:26+00:00",
    "score": 4,
    "tags": [
     "تنگهٔ هرمز/کشتیرانی",
@@ -889,7 +889,7 @@
     "?"
    ],
    "id": "8b7223f696",
-   "title_fa": "تنش‌ها در تنگه هرمز نفت خام را در آستانه نگه داشتن بازارهای تعطیلات به زیر 91 دلار نگه می‌دارد"
+   "title_fa": "تنش‌ها در تنگه هرمز نفت خام را در آستانه نگه داشتن بازارهای تعطیلات زیر 91 دلار نگه می‌دارد - اخبار رهبران FX"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1436,16 +1436,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (40)",
+  "GoogleNews·Fed": "ok (43)",
   "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (70)",
+  "GoogleNews·Iran nuclear": "ok (69)",
   "GoogleNews·trade": "ok (43)",
-  "GoogleNews·central banks": "ok (78)",
-  "GoogleNews·dollar": "ok (37)",
+  "GoogleNews·central banks": "ok (81)",
+  "GoogleNews·dollar": "ok (38)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
