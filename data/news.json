@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:00:44.749869+00:00",
+ "updated": "2026-12-26T07:10:15.916509+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -615,25 +615,6 @@
    ],
    "id": "7ba83d7cf2",
    "title_fa": "نفت خام: قیمت ها ثابت می ماند. حملات ایران تأثیر محدودی بر محموله‌ها از طریق تنگه هرمز دارد"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "\"US Debt Secretary\": Iran's Abbas Pazouki mocks Bessent over oil reserves, questions American \"superpower\" status - Big News Network.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUTk3MHdZeHBvT24zdlFyMzFmaEZWaUlOcFF5UG11QjNmR2Q1QXJyeEphMlJXaE1qdkZlVUdPR2N6dW5kNnFTSmp2Z3VFbXZvVFVrMjBERWlfLVA0cEVUcTNlUjZOSlQtbVBWSUR5WDdCTkt3R01rTy1BRzV2ZjltVFRWVHVPTWwwUFdfbnV5amZvNjhZaWZBby0yRFhlV1JvQXowQ0I2WC1xelJIMmN2bHVuTUxWSVhFcEtJNVZ0aEhIOUxzVE1NZjVZRjJHWFA1NHJfX2FsS09iXzcxMFM1M1NQWkptZw?oc=5",
-   "time": "2026-12-25T07:06:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "خرید بانک‌های مرکزی"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "0a7dec1f45",
-   "title_fa": "«وزیر بدهی آمریکا»: عباس پازوکی ایران، بسنت را در مورد ذخایر نفتی مسخره می‌کند و وضعیت «ابرقدرت» آمریکا را زیر سوال می‌برد."
   },
   {
    "src": "GoogleNews·Fed",
@@ -1253,7 +1234,8 @@
     "+",
     "+"
    ],
-   "id": "a6a3e7f8a3"
+   "id": "a6a3e7f8a3",
+   "title_fa": "ایران مظنون به استفاده از حملات نفتکش ها برای توقف فشار عراق علیه شبه نظامیان است"
   },
   {
    "src": "GoogleNews·central banks",
@@ -1402,6 +1384,22 @@
     "?"
    ],
    "id": "2054249374"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Serbia Election Frontrunner Warns Against Blaming Russia for Deadly Blast - ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWd1NHF5YUYzQk44V1ZfU0M0SXZ5d19WM3Y5M3lLOEtvbGlPMFRqOWdCT2gxUkx6NUtiRUVCcUk3SS1BTW5uWnlXLWJ3UHltR0lsVWctd3phVmJfMEQ2VGV4UmRIa3ZHTGJpSFN3VTB5UG0wYWZBYTJEV1JLS0NMN3Q2X1ZZZ2JKTWZFSlN6SGRKMFJrVkdoZjNZZ0w0Qm1hM0VCVnFoRjVtSkczdXFHNElGSFZxeXRyamMwMzcxbnI?oc=5",
+   "time": "2026-12-26T01:38:00+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "روسیه/اوکراین"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "7781ba9a0e"
   }
  ],
  "calendar": [
@@ -1464,16 +1462,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (52)",
+  "GoogleNews·Fed": "ok (53)",
   "GoogleNews·banks": "ok (55)",
   "GoogleNews·geopolitics": "ok (50)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (91)",
-  "GoogleNews·trade": "ok (73)",
+  "GoogleNews·Iran nuclear": "ok (92)",
+  "GoogleNews·trade": "ok (71)",
   "GoogleNews·central banks": "ok (96)",
-  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
