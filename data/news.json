@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:16:48.359774+00:00",
+ "updated": "2026-12-26T19:26:14.552857+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -51,6 +51,21 @@
    ],
    "id": "7e9d2b244f",
    "title_fa": "چگونه حساب‌های Sweep بیمه FDIC را برای استارت‌آپ‌ها گسترش می‌دهند و کجا متوقف می‌شوند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "The OCC’s And FDIC’s Proposed Amendments To The Community Reinvestment Act Regulations: Five Things Banks Should Know Now - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaU5VMTlQZGF4bFlNaEg0OGwzWi1nOW5IQ0F2dGdSNWVmSDVCNlFOM2JDRE9yZUtmQmY5STA4VXNaNmRGMFdrbE80U25zSUdjeF9lbXdhaXMweVZKTW9mbGJqbUp4N19VZ1owTldSZWRYVExfNFJUeE1VMHhMUXZiZ19CS0FTeEo0UDhVd29TUk9DQlY3N0VsWG4xUUNBOWY2bVY1YUZ0b2ZPamg1TlNYMVpRVFhvRDdNTks0cG9jVEI4Zmk1VHhkOWU1UURYOTg4Y3ZuV2I5aE9OOVIxMW1LZFd2TXFiOHZqSHZhd2FwaG1GWnFUdWsxc19leTZWUHdPLS1oSmEtME5NNS1xQ2U1bk84MEU2WlhOUGc?oc=5",
+   "time": "2026-12-26T02:24:42+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "7f65e82cdb",
+   "title_fa": "اصلاحات پیشنهادی OCC و FDIC برای مقررات قانون سرمایه گذاری مجدد جامعه: پنج چیزی که بانک ها اکنون باید بدانند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1210,8 +1225,7 @@
     "-",
     "?"
    ],
-   "id": "e3184d5a2c",
-   "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شد | گلف تایمز"
+   "id": "e3184d5a2c"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1352,22 +1366,6 @@
     "?"
    ],
    "id": "b1e6ad0fec"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump’s Canadian Auto Tariff Threat Puts U.S. Manufacturers at Risk - Ag Bull Trading",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW9nUkkzUzZFWHdrNm9SSTlWb2dzZFloV1I5R05KdlVFN3JYWWhXMENSdk9UdFpTTTNBYkYxbFl6cHFNc2pweEI2OW4taExWSjFoT1hTamVmSExlU1B0MkpBYnlqNHpTNnQ2bUowb05BREtRVW53dmNHZFdrNkp2cnNRX242RjJwOW9TeTRCNnVhRjg?oc=5",
-   "time": "2026-12-26T13:27:06+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "0f96ba8c33"
   }
  ],
  "calendar": [
@@ -1430,16 +1428,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (49)",
+  "GoogleNews·Fed": "ok (48)",
   "GoogleNews·banks": "ok (49)",
   "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (67)",
+  "GoogleNews·Iran nuclear": "ok (66)",
   "GoogleNews·trade": "ok (44)",
-  "GoogleNews·central banks": "ok (80)",
-  "GoogleNews·dollar": "ok (35)",
+  "GoogleNews·central banks": "ok (79)",
+  "GoogleNews·dollar": "ok (34)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
