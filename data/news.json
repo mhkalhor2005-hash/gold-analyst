@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:34:57.081625+00:00",
+ "updated": "2026-12-26T22:44:23.402509+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -153,23 +153,6 @@
    ],
    "id": "cf882afa77",
    "title_fa": "ارتش ایران می گوید چهار نفتکش در نزدیکی تنگه هرمز آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Iran Says Tankers Hit Mines Near Hormuz on 25 December 2026 - Admirals",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2wzMzVVT0ZMYjJucW9PQUp5WEwyMnhVWUVTZ1N2clAzblhlWWo3WDM4bjV1aE9PZmVJWmxDY29ITXRkb0pWNG9OcVEweE1uZW9LeEdpNnBmSWxiRUlvZlQweVk3MTdNQkdOZlNhR21KMk40V2dwUlo2QzhXcWJ0MmFwZXpLTEk1ZGhuWkZPQ3BUd055NVE?oc=5",
-   "time": "2026-12-26T15:08:29+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7186a22117",
-   "title_fa": "ایران می گوید نفتکش ها در 25 دسامبر 2026 به مین های نزدیک هرمز برخورد کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -690,8 +673,8 @@
   {
    "src": "GoogleNews·Iran nuclear",
    "title": "Araghchi says Iran's nuclear policy remains unchanged - Roya News English",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VdE9nNUtVdndFWXJDaHI1ejlHV3hqdTd3Wi1Cb1Roa1U5WkU3UVRNQ1Nsa21XTGl5Q3BWSjRYUzE4M29pRnVQaA?oc=5",
-   "time": "2026-12-26T18:13:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFplZElFcGlTX3N1OHVGeXlHU2NHR0I5S1hxWFlTLS1qQjVJaEt3SmtTbGt1dUhkTDFDMEhiQk16cTdlNlJ6S1NVVkVCU04yX21kNU9zRXRNbVExazBiZEl2NFV1ZHlhWnkyTlZKcHNyQWs2T2xfei1hcG4ySU5GMVRDQThQcy03c3ExMjhtYUc?oc=5",
+   "time": "2026-12-26T18:13:27+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -954,6 +937,23 @@
    ],
    "id": "1a03c4f6bd",
    "title_fa": "کاهش سود نفت در حالی که معامله‌گران مذاکرات عمان-ایران را مورد بررسی قرار می‌دهند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil Tanker Attacks Off Basra: Iraq Puts Losses at $700 Million - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHh0RjdDeDN1N3hxcWNzUlNSdkU5SmlmaXpHM3lFcGd6VjQzOS1FRVZnMXR1bEFzd1loMlpwQTI0NVo4NlZqQTgxdVZiM1hqVnN6U2hENmZ5aEhEdldIZVcyekNuLVktUUFzS09fNVU0QlN3Y0NvN2dNdERtQjAyb1lEVklKMDNCU1F2TFNWbDN5QlozTDZTRExMZENTUTg?oc=5",
+   "time": "2026-12-26T10:22:12+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "-"
+   ],
+   "id": "be9b8d9b98",
+   "title_fa": "حمله نفتکش به بصره: خسارات عراق به 700 میلیون دلار رسید"
   },
   {
    "src": "GoogleNews·oil",
@@ -1429,7 +1429,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (71)",
-  "GoogleNews·trade": "ok (45)",
+  "GoogleNews·trade": "ok (44)",
   "GoogleNews·central banks": "ok (82)",
   "GoogleNews·dollar": "ok (33)",
   "GoogleNews·فارسی": "ok (1)",
