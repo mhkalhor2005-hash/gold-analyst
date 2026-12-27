@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:03:00.854313+00:00",
+ "updated": "2026-12-27T19:12:24.178836+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -212,7 +212,7 @@
    "title_fa": "معادن هرمز: ایران ادعا می کند که نفتکش های بیشتری مورد اصابت قرار گرفته اند، بدون تایید مستقل"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
+   "src": "GoogleNews·Hormuz",
    "title": "Iran says two oil tankers catch fire after striking sea mine near Strait of Hormuz - The Express Tribune",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVGdSdUxPZm1hLXk1SExXYWJDT3FOVlJPVnF3R1JYdExUVUR1Z3MzZlZmYWUwNWJNbV9pLUplcDNudHplSV93M0xZenMtdGFNSWVYa1prWTA4QzAzUWo4TldpWmdCNlAzeDJfNDlhOGdUSXBoUkFkMUpOSy1Bbi1Fdi1ydTRyMm5EN29VeA?oc=5",
    "time": "2026-12-27T09:00:00+00:00",
@@ -1069,23 +1069,6 @@
    "title_fa": "سه سوال بزرگ برای هفته متقابل: دقایق فدرال رزرو، PMI چین و مهلت امضای لایحه چیپ ترامپ"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQejRlV1E4bF91bVBvRW1DVk4tMlpGQWlDUkp4Nl9xUVpVOFY0a0Qyb09BQmV6U0tTS1oxUUZFeFVpd1lSSXFtWEdWaXlLNEc5UE1zR2Q4M04wblV1MmVMdTlCZDVsc0llVEtLY3NGbkRWZ191OVRPYlMyU2N2MjVHVXBuTWEtT3V4cEpJMV9kM3VQV0o1c1hiYkdfNG5ERFM2RExrQm4tdDU5M21Qbl9sbXpLSm1lQW1YUElQa1VLTjh2ZERIdnFaZThUcEJ5bVFzaUJfYQ?oc=5",
-   "time": "2026-12-27T13:21:27+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "cef355f0e7",
-   "title_fa": "عراق فرماندهان نظامی جدیدی را در بحبوحه افزایش تنش ها با شبه نظامیان مورد حمایت ایران منصوب می کند"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran will pursue its nuclear activities 'with greater vigor than before,' official says - L'Orient Today",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT1d0RWFVaUNXSzZ0SWJROENNU1daWHdQeGsxMUNsWjJHN2h2UG9sbjdzRXB5bThhVGRtQkRGcU9ITEx3NnRsbGl5LUJGQURJTGhWclhZY3FmajBVYmdpQ3Z6cUNidVdabFUwdDd4ek5yOWdveG9uMm8zREtIdkE4N3dHUEtVU1dHTVR0OHNpVmU4cV93cWItUzVRbFh6OXlLeWtET09QT1h2d253S2RMS3FMdmFGV192SFZKZkFxcUZFR1RFWGdjMmgyVWMteVZjbWRz?oc=5",
@@ -1237,7 +1220,8 @@
     "+",
     "+"
    ],
-   "id": "c20ced694b"
+   "id": "c20ced694b",
+   "title_fa": "ایران قبل از بازرسی سایت های هسته ای بمباران شده آژانس بین المللی انرژی اتمی به پروتکل توافق شده نیاز دارد: مقایسه 9 رسانه"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1382,6 +1366,22 @@
     "+"
    ],
    "id": "35efd9e824"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran's Nuclear Chief: Work Continues 'Stronger Than Before' - Kurdistan24",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ENFpTM3VtRWZYYzBJYjR6RHgzNkQyZ0NDUXBOaHpOcVRYcU1qVHRKWkl5VHd6NGhoMVM4dG1CTHI2TmN5QmVuLXZwaVhkejVVM09qeW5R?oc=5",
+   "time": "2026-12-27T10:44:07+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c82f4496bc"
   }
  ],
  "calendar": [
@@ -1404,7 +1404,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (67)",
+  "GoogleNews·Fed": "ok (70)",
   "GoogleNews·banks": "ok (54)",
   "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
@@ -1413,7 +1413,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (59)",
   "GoogleNews·central banks": "ok (83)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
