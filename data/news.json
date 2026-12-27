@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:46:54.441575+00:00",
+ "updated": "2026-12-27T00:56:12.155630+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -153,23 +153,6 @@
    ],
    "id": "cf882afa77",
    "title_fa": "ارتش ایران می گوید چهار نفتکش در نزدیکی تنگه هرمز آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Iran Says Tankers Hit Mines Near Hormuz on 25 December 2026 - Admirals",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2wzMzVVT0ZMYjJucW9PQUp5WEwyMnhVWUVTZ1N2clAzblhlWWo3WDM4bjV1aE9PZmVJWmxDY29ITXRkb0pWNG9OcVEweE1uZW9LeEdpNnBmSWxiRUlvZlQweVk3MTdNQkdOZlNhR21KMk40V2dwUlo2QzhXcWJ0MmFwZXpLTEk1ZGhuWkZPQ3BUd055NVE?oc=5",
-   "time": "2026-12-26T15:08:29+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7186a22117",
-   "title_fa": "ایران می گوید نفتکش ها در 25 دسامبر 2026 به مین های نزدیک هرمز برخورد کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1219,7 +1202,8 @@
     "+",
     "?"
    ],
-   "id": "b668994c64"
+   "id": "b668994c64",
+   "title_fa": "چین برای پیروزی در جنگ نیازی به جنگیدن ندارد"
   },
   {
    "src": "GoogleNews·US data",
@@ -1360,6 +1344,22 @@
     "+"
    ],
    "id": "c80d3abd9d"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Air Force tankers land in Florida as Trump weighs military action against Cuba - Miami Herald",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkp3eWl4bC1nYXA3Q2NFcGo4b3hQMjNYOUg0MnlidDZZZFlQOFZwckNzV2hkenhjU05obkVjZUNMVjBVWUR6NmVVaG1ydWVYemRla1NnRDFabk9xeVg2RFBPdklucWIyQV9KRm51WWFwZmtiNGtCLTgyZ3c3V2s5ODdnVkZ2bHM4Q0owMVN6LTfSAZABQVVfeXFMUDRsQnZQTFNvS2oyM0dmWmFGdUhDUEoya1FXdC1ybXhmZFB4ZFZwd25SaDRMQ0VzZmRVN2NNUDRXd1NHbGxnVHdvbnVua3IxcWVXSEVTV1hvTFF2cUl5SzBwbjdRMTNIVmpoTWpRUG1tVklhVDJlb0s4YjA1OUp0OWlYN3BsajV6bGtUNHRUcVlR?oc=5",
+   "time": "2026-12-26T15:46:07+00:00",
+   "score": 3,
+   "tags": [
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "723d520de3"
   }
  ],
  "calendar": [
@@ -1422,16 +1422,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (46)",
-  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·Fed": "ok (47)",
+  "GoogleNews·banks": "ok (48)",
   "GoogleNews·geopolitics": "ok (60)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (74)",
   "GoogleNews·trade": "ok (47)",
-  "GoogleNews·central banks": "ok (80)",
-  "GoogleNews·dollar": "ok (31)",
+  "GoogleNews·central banks": "ok (79)",
+  "GoogleNews·dollar": "ok (30)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
