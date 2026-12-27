@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:23:02.699877+00:00",
+ "updated": "2026-12-27T13:32:26.807719+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -204,23 +204,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iranian Navy reported two more oil tankers hit sea mines in Strait of Hormuz - ABNA English",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYXBkd3l6MWxJbEM4UU5OYk5ydDU1Wno1WVpoNkpCQ3pqZC1Vdkp1dE5jcDBVeUM0RktTNzN2ZDQzdkVvWGpEM1kxS3dtYW9KNnRWbGxQeDF0ZXl2cl96MkNDVnM3Z0RQdGZmRE1ib1pOZGxLOXYzZUc5bmhybjhBOUFvVFppbDdMeklmVmpXUDIwb0hOY1hVV2VPQWRNVU1fM0xR?oc=5",
-   "time": "2026-12-27T09:58:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "db91e25064",
-   "title_fa": "نیروی دریایی ارتش جمهوری اسلامی ایران از برخورد دو نفتکش دیگر با مین های دریایی در تنگه هرمز خبر داد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Hormuz mines: Iran claims more tankers hit, with no independent confirmation - Oil & Gas Middle East",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FVmdoOENsazROQ2hKbVBvdkJjX3lkam5jVmNOM1BOMFRuX3NVV09jUlNZVlgxWUhnYnphalFSMlVkbW9tN0FneUxsODhDVGRkTWhTYnBlMnhHT0JoVi03S09JR1ZKOUhRMEk0ajlGSjJJV1FZOTQ3MzZNWQ?oc=5",
    "time": "2026-12-27T09:15:00+00:00",
@@ -415,7 +398,7 @@
    "title_fa": "ایران و آمریکا تفاهم نامه 14 ماده ای برای پایان دادن به عملیات نظامی و بازگشایی هرمز امضا کردند"
   },
   {
-   "src": "GoogleNews·US data",
+   "src": "GoogleNews·Fed",
    "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - DD News",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeldpZlE3dldrN3VxTHNuUDJQbE43dm12emtfem4zUmdjcnJheS1ybmxFbG45UGtEQjA4MEk2RzFGSTBkZm5NbHZtOXFBbTM4bkZnNFpPTi1yMEhmRExKRW9jb2RKYV9yTVNSbnpLN2dDX2NremxabjY3VGlmSUNMQUdoakFwR0lLeTNtbkdNaEFNV0tTeDY1a2pyX2Z3UVU?oc=5",
    "time": "2026-12-26T18:35:49+00:00",
@@ -1237,7 +1220,8 @@
     "+",
     "+"
    ],
-   "id": "1edd0076b2"
+   "id": "1edd0076b2",
+   "title_fa": "گزارش: گزارش: پنتاگون در بحبوحه افزایش استخدام، با فشارهای بودجه مواجه است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1386,6 +1370,22 @@
     "+"
    ],
    "id": "90b826ac33"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s nuclear policy remains unchanged: FM Araghchi - A News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPekpadmFkaTIzZGM1TFlnOS0wWDBsQzlwd2Q0QWlya0VQbkZEbkpuZzFsMlpsZWNWeTFxd3diUlRiTnRVWjUxZC1VUk9mTlNXbkVLSDVob0hHNjNiUzc1YUJ5UDBPZnBXMGV5RHZ0YXo5blA1emFWRzkzai15OFV4aWZCZWVPMXlJSGJaQXV3WWJVUFZTWGQ40gGcAUFVX3lxTE9Ra3JueVVENXZvZ1dnU0xiNXVHWWJ2ZmliQmZGUzdKUllBWlM2T1FlUkczc2w2R3UzaE41WC04ZnFGSjBqdTNlSTJNaHZNY014T1ZYNjRtQzh2R011NGpQQ01yNWFRTVpmZFJLbWxOM2xKZkJOY0dGVUVEZWJkc1pIUk5SbXJfX2dVLW9OZ2FWeUNVNUV6QXF5Y2ZNaA?oc=5",
+   "time": "2026-12-26T23:15:12+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "771cd0248b"
   }
  ],
  "calendar": [
@@ -1408,16 +1408,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (67)",
-  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·Fed": "ok (65)",
+  "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (59)",
-  "GoogleNews·central banks": "ok (79)",
-  "GoogleNews·dollar": "ok (40)",
+  "GoogleNews·trade": "ok (58)",
+  "GoogleNews·central banks": "ok (78)",
+  "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
