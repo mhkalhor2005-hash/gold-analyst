@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:04:31.060666+00:00",
+ "updated": "2026-12-27T10:13:49.725632+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -30,6 +30,25 @@
    ],
    "id": "7e9d2b244f",
    "title_fa": "چگونه حساب‌های Sweep بیمه FDIC را برای استارت‌آپ‌ها گسترش می‌دهند و کجا متوقف می‌شوند"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "War, sanctions and inflation are squeezing Iran... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVNsOGhwdVdHNGZsQ2hISTFBb3E5ck0zUklTTlBoaWtqT0tSSFRidmpWb0Z1NDhLcEQzUTF5eU1xMEg1LUpSOWdxR1pGeXlRd09fY0dlc2otd1ZaaTc3dlU3YTZiYlBUcUJ1OFdxbGlEOWVXUFBES1BjLVBqUVF1T2ZsMFA?oc=5",
+   "time": "2026-12-27T10:09:30+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "b7693895c7",
+   "title_fa": "جنگ، تحریم و تورم ایران را می فشارد..."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -242,25 +261,6 @@
    "title_fa": "اگر ایران تنگه هرمز را ببندد چه اتفاقی می افتد؟"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US-Iran sign 14-point MoU ending military operations, reopening Hormuz - DD News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmtrQVczR21vUWVSUk1wMTJWSjE2M1dMb0lLNW1KcUdVaDNOanFiUzBPNXFfTlVlUzI2aDh0U0o0aXBHYkZMVUdCOTVETC1SalNlakxCOURRQ2lPelFENWxFcWNhSk5PQU5WZk9FYkNfSmRTcThHbXFkU2FGNU15SFVwU1Y3TnNzMmFGOTh5Y2w1SmNyR2FMd1hKdw?oc=5",
-   "time": "2026-12-26T19:31:01+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "-"
-   ],
-   "id": "a246f32513",
-   "title_fa": "ایران و آمریکا تفاهم نامه 14 ماده ای برای پایان دادن به عملیات نظامی و بازگشایی هرمز امضا کردند"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz - Tehran Times",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
@@ -310,6 +310,36 @@
    ],
    "id": "a5dc165576",
    "title_fa": "نرخ تورم هسته مرکزی PCE در نوامبر به 3.4 درصد افزایش یافت که بالاترین سطح سه ساله است - immigration-analytics.com"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Four Tankers Hit Mines near Strait of Hormuz - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3JmWW9NVXZyeXY5RWtxbjhvQkZBNC1FRkxIVWdPbk4tNjNFVmtxeWN1eld2MFRfNmlIZ0dWb3hHR0N1ekdERzBTRDhtUk9zT01SUDIyV21xYWZWZ2ZfalFvZlpaNUs2RVQ1WTNDUm9sV3NQdktIbUR5QVBpbXJHVFBuLTFIeHRybGc?oc=5",
+   "time": "2026-12-26T12:27:03+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "bb7b8555dd",
+   "title_fa": "برخورد چهار نفتکش با مین در نزدیکی تنگه هرمز - شرق الاوسط English"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Another Tanker Strikes Sea Mine in Strait of Hormuz - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWRJSmNDWC1fU3RrV2szUGpWUEItV1VXNjhBTGl4WDV3N2JpMkczeDd4TUZiWnpIYkpVNnNHdzhBRHpsUUlzcGZNUDR0dVZFY2ktRlRNODQwUnR2cVM3M0Mxdm1jR2dENkxVWTVBZkQ1OGdvMVBsZmIzeEFwazRfbTVTMXZrOW1OVEZUMFpxUU9EU1F1cGlLTDR1bjAtcVFBUlFlbDI0MNIBrAFBVV95cUxNSVJQYVRQRm9rQ3hHVGdRNk4yc043SnBlZEd3bGQ5OGMzTzhhbzlaWFd0UjFCYmo3T2RaRS1FNktuNkhjTy1IVG1ialdEeFJRUVJfTEgtQXJZemllNzgwLWtOM1FTTGk1SHEyTFNNMll1Rkw0SDhYSE9KVHktV3ZmU0VtSzhOTFRvYUFIM0swd2pGbVpsZXppTy12cHc2WHVTVzhRN19mRXk2Vmdz?oc=5",
+   "time": "2026-12-26T10:54:41+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "94318f0150",
+   "title_fa": "یک نفتکش دیگر به مین دریایی در تنگه هرمز برخورد کرد"
   },
   {
    "src": "GoogleNews·trade",
@@ -408,6 +438,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA inspections of bombed nuclear sites require agreed protocols: Iran nuclear chief - PressTV",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTGxnUzNRcEFaVnZ2TWxSOEpKVE5mOVRyYzhHSDZnWGF4MkRLS293S2IxWE1xalExcmxsTmZDRmFyd193VVNvLUpBZ01CYkQwclNTbXJlVFJsU094Rkl1ZlVmZzVVTUx5T1R1aF9mVnFES3Z5amhvbHFLZEdSbEVXbDhfSHVTTlVZQ05XdXM0X0FvQkYyM084cG1ZaXQtYnV5NlA5c0RCMld5bXNvQTFLUG9fV185dUNLcEVvd1VxaXY4VnhaSGpwT1FtMk15MUtq?oc=5",
+   "time": "2026-12-27T10:02:53+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "a40ccae7e6",
+   "title_fa": "رئیس هسته ای ایران: بازرسی آژانس از سایت های هسته ای بمباران شده نیازمند پروتکل های مورد توافق است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran to continue nuclear activities ‘stronger than before,’ says nuclear chief - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQzFTZ3JicnUzRXMwdXFUZUsxSndqbzBEU2ROQjRGM2xqRWs0S3U0dXJEYVNzSWhWUFBGWHo4aVRhZUpESDY4eGtLVVl5cnowc1g2c0t0WW9sWWtQZW9RenI5RUtqcWRqQlpreU9uMkk3UXFwRXh2NTRUd3hISHFBWXM4c1hwVVhMT3pRdENuUlZ2a1dxNWx6dXFfR21JQmpiVUZHUzhHRURDTmRITThEbHdHanhxRUxBNGRFNGRR?oc=5",
    "time": "2026-12-27T09:55:03+00:00",
@@ -490,6 +537,23 @@
    ],
    "id": "566589eff8",
    "title_fa": "رئیس‌کل هسته‌ای ایران گفت: ایران «قوی‌تر از گذشته» به فعالیت‌های هسته‌ای خود ادامه می‌دهد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran denies uranium transfer talks, says nuclear activities continue unabated - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42eFFKR0hQcFN1Q2t0RzVwVzdkMDM5aG92UWxPWWYza3hxX2ZqZm54ZzFjQl9QbjFHRktLekw3TDBhWXV4ZnJpUGE2ZU4?oc=5",
+   "time": "2026-12-27T09:19:07+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "3ab1b0adfb",
+   "title_fa": "ایران مذاکرات انتقال اورانیوم را رد می کند و می گوید فعالیت های هسته ای بی وقفه ادامه دارد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -818,6 +882,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Iran: Controlling the nuclear program – possible, but with challenges - World Today News - Bota Sot",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkRURnV3R1FzTDBUUWVMLXNOVEJtR2Ric0g5dTdrbVdyV29uT09yNFpSYmUtaE1Yb0lSMkNValJzTDBuUVBUR25pS3FMSkx2czVOc0FEa0VFbUJobWFFY1VWaFVRcGxIZGZjTFJnbkRoYkNIQ0dlNWVhbWgyaEZnUjR1NVBJcVZfa3gtOFQwQWtQTmFiaW1DQUZtYXVXS3ZDSWprTXBoNnVwd0I3?oc=5",
+   "time": "2026-12-27T03:25:53+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "a32ff552ac",
+   "title_fa": "ایران: کنترل برنامه هسته‌ای - ممکن، اما با چالش - اخبار جهانی امروز"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iraqi delegation returns from Iran talks on tanker attacks, factions - 24 News HD",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV3d0cHV1LXdjM3A2LTFMOXpfQnJlQ3h2RXc0WlR4MjlZVjZtbTNkYnAzWnN4bmxZZFp4QTgxTGxnS0JZRi1xWjd3bWU5blBzS0NYeG1QZ2RCTXFQS2hla1psdWI5TUIwbkdOekxrMThJUnFLOTlrMVlXejdMTjVDUVBCcm1vVnZvYmRyU2JfOURyalFSQUtIVjlwTQ?oc=5",
    "time": "2026-12-27T03:08:23+00:00",
@@ -1021,23 +1102,6 @@
    "title_fa": "«عادت افزایش قیمت» شرکت‌های آمریکایی تورم 3 درصدی را در معرض خطر قرار می‌دهد... معضل فدرال رزرو"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Middle East Oil Export Resilient Despite Hormuz Disruptions- Goldman - LEADERSHIP Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2lqUXNJUzNNMzV5TGdDZHo1YmZGbWt1c05ITHJRUG5WSDZLTF9JemNiMy02RHlaMTVITXV2UndpeWpVeS0teTlobVJiQlBia0hRbHJPcnVkWU1ZVVhSTTJDSGFEblo4cHh2MXp3X0lJb3pFXzZkMmYyanNacEJZSUtxSDlud2hiUDhoYVVYMWhqN1ky?oc=5",
-   "time": "2026-12-26T19:38:43+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6d374155a1",
-   "title_fa": "صادرات نفت خاورمیانه با وجود اختلالات هرمز انعطاف پذیر است - گلدمن"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "FM: Iran's new leader maintains nuclear weapon ban - Breakingthenews.net",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWl9YaGQwc1p6WXFyYTBNMG9KT2lHWVFFQlNzdkp1UWxXWWpaN2NRMmwxd2wyRkpRTE5ncU80WTVuWTdFNmN2U1kwajBkU1NCVllKOVEtNlp2X3dWY2lvbm5qYVRqODFkRm95R3MyUXJBR2FYTHRjRUtTcUxVdlRLMk90SXBXTEhsampyT2thaWR3cXZUN0tZSWprVQ?oc=5",
@@ -1124,9 +1188,9 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Araghchi: Iran Nuclear Policy Unchanged - ISNA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXE5ckZPTDRNTnhkd1RlSmgxaUk3OFhuZ0R0ZEdCRDJ0WFRnYXZWam1VQ3U4WV9GQUsxWHpzRTlBRnJ1WHU4M0RCdUF2R3A4Z2ZseDg5MTRqaGRlSHJfUEhsb01CaGJUellFcDllYTI2RHhfamIxUl9XRkthUkdHdURn0gFOQVVfeXFMT3N2ckh3bDNYa2dVUWJydDhQWEhHN1l1YnMtOFlWQU9FbFRDak1uREJfRkNFUGJETjU4Z1dWeG1KUFdIWTM5a095bEZuNnJB?oc=5",
-   "time": "2026-12-26T17:24:04+00:00",
+   "title": "Araghchi: Iran Nuclear Policy Unchanged - خبرگزاری برنا",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40VDJocjdGR1duTW9uQ0c3Y0p0Z1M2TjZwRnRqVHZUMXlxTHc1a21kN3dzSkNGWV90WjF5YU10RDhWcHh1ekI3bUNLQk0xVy1DV3VQcjBvTzhOZW9ZcnVROHJISkYzUUZkQ2kyQzFRZDlYbjAtMk9XQ1VB?oc=5",
+   "time": "2026-12-26T16:54:25+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1136,7 +1200,7 @@
     "+",
     "+"
    ],
-   "id": "c375f4c97f",
+   "id": "6c2d8d2c1a",
    "title_fa": "عراقچی: سیاست هسته ای ایران تغییری نکرده است"
   },
   {
@@ -1153,25 +1217,7 @@
     "-",
     "+"
    ],
-   "id": "7ac3b04d8c",
-   "title_fa": "پیشتاز همه‌جانبه ETF: خریداران قبل از آتش‌بس تعرفه‌ای وارد شدند و جنگ چیپ‌ها هرگز به‌آوا نرسید"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Video: Egyptian sailors return home following drone attack on oil tanker - Egypt Independent",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFBmQnFmTEFSVm1aOEdkaXVWcXRBMTMxRmdDbk1DN2Q5TTZHM0VOVmJHZWNiZHVlbTZJZnVpVlBmMlB5YUJfNnlkTngyMkN6ZnNZVERmN0MtQ0xsQ0ZKZlBzY2NsSjRKVmpxd0hRNVVHdnpLZGdKZnNiZHlUdHBEREVxX3FVbGpQQjVPXzdQbTRfXzVObmlobUtING0zVF9xc0wxWV9pVVg?oc=5",
-   "time": "2026-12-26T15:25:56+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "312f0c0954",
-   "title_fa": "ویدئو: ملوانان مصری پس از حمله پهپاد به نفتکش به خانه بازگشتند"
+   "id": "7ac3b04d8c"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1187,8 +1233,7 @@
     "+",
     "?"
    ],
-   "id": "77b05e0035",
-   "title_fa": "نشت نفت تنگه هرمز: همه خلیج را مسموم می کنند"
+   "id": "77b05e0035"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1204,8 +1249,7 @@
     "+",
     "+"
    ],
-   "id": "f5d91c5a89",
-   "title_fa": "وزیر امور خارجه: سیاست هسته ای ایران بدون تغییر باقی می ماند"
+   "id": "f5d91c5a89"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1318,54 +1362,6 @@
     "+"
    ],
    "id": "1571e1a3dc"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US tanker count near Cuba rises to 22 as Trump weighs possible military action | Hindustan Times - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSHdRMm9Mc1RRY2hYa3loX0JNZU8xcVVJN2lNb0JfUE1pcEdkRjhiaWhXMGN5c08wOHpVVFpjaGx4TkdINjF5X2g3UWpYM3AwZUMzelVRWE53QnluaTJHN1k0VEt1WndWUWdwdFhlU0xNak9HVlE2YUxnazFKNnFkRUJCdkphYW5STFlEWFFKaXJMNmtWbHVXT1JlbVFpdlJfbUJRY01RSFhScEY0RmNXVTM3bWxmcE9tZ1ZTU2Q0ZENlcTBYSVp2TFIxV0d2ZHc0eGZkT0duc0I3U3MzWC1sTTVYNNIB6AFBVV95cUxNUnd4UzBIOVE0T0NqWnR3OHUtVGV2UlRWbllvSmZHa0hxYlZ2SUIxMXprTVNTakQzUkFRN0tNN2txMDc5dHJQOE4wMENHQnZKSVcwMXl5X3VuWkYtQlhVcUMtZXdIUjVuaUlDOXdkcFVNTC1Gak5oYTVnZVFpSkRhZkk2a3FkR1pRakx4VWRUQUdPN3BJUEdwU3ZwMTVwT0dycHUyZEp5cmtaemFYSDhHYWh0MWowU0ZKM285YWRodzJPTDBKUUt4eG94akFZbXJQcTZsTlBwYmFNaUFQY3Nnem5SMzc0T1BT?oc=5",
-   "time": "2026-12-27T05:32:03+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "c20d5c5803"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Fears that cold weather could bring spike in heating oil crisis payments across Lincolnshire - LincsOnline",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSjQtOWctQkZkbF9XZy0zQV8xZDVNNDJLZTFvUWJZU2YxLWFZM240bC1kekVQaFA1ZWlBYW9GRGtHZGhWUVBlbGtfWENzSWs1R0pJRTRzTkhwejU5SFpZYW9nZW93MzJVN2lwaEVhUk5JYjA5MnBHV3Z1ZzhzT1dVYmlOOS14RGJ3YUFXWU96ZWduRlAwd2h3UkZ4cFBYY3RXamhvNmVoZGxXMms?oc=5",
-   "time": "2026-12-27T05:00:00+00:00",
-   "score": 3,
-   "tags": [
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "fbdd27a0a9"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Taiwan sets 2027 peak for military hardware deliveries - IntelliNews",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ29HVkRYNE0zSFlVcVRCVWZWMTAtUlJmVFgtSHp3MmxnN2s0MTBrdGtjQ0s0Yzc4SUc5ZUllVE5LNzFSYTB2TjB4TDlZSmRSWldjUnNEbWJmbThIdUJSYk96Q0daYWYyc0tKMV96blAyU3ZqbWkxSURPWE9HYkFWLWxLTVVndjljM3dB?oc=5",
-   "time": "2026-12-27T03:56:51+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1dc304d658"
   }
  ],
  "calendar": [
@@ -1388,16 +1384,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (43)",
+  "GoogleNews·Fed": "ok (44)",
   "GoogleNews·banks": "ok (49)",
   "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (87)",
-  "GoogleNews·trade": "ok (59)",
+  "GoogleNews·trade": "ok (58)",
   "GoogleNews·central banks": "ok (76)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
