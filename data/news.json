@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:59:50.585124+00:00",
+ "updated": "2026-12-27T17:09:13.843799+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -337,6 +337,21 @@
    "title_fa": "ایران می گوید دو نفتکش پس از برخورد به معدن دریایی در نزدیکی تنگه هرمز آتش گرفتند"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "Core PCE Inflation Rises to 3.4% in November, a Three-Year High - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXJYWU1WNEd4c29kYlFBUnRlNXFyZDhINHVoWDFvbDlUYTYwbTJpZzhsbS1ycDN4ZmVKN1RwaTlQdGpHRWRfUW5FNGl5TTRxWjJSdmU5TVdoNTBIZmFRZzh0bHpCMDdidzNSbHNQbjNmZ2JJaTFWakpSekkwcklwNFlmSHNMVjU1a0RydU50ZnhiZkJpWGI0?oc=5",
+   "time": "2026-12-27T07:24:13+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "a5dc165576",
+   "title_fa": "نرخ تورم هسته مرکزی PCE در نوامبر به 3.4 درصد افزایش یافت که بالاترین سطح سه ساله است - immigration-analytics.com"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Two more oil tankers catch fire after hitting sea mines east of Hormuz: Iran Navy - نورنیوز",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenRncVdvaTlySjVxZVpCeUxyaWVRNVEwUmhGTEFZaTlFZndIRk9wY09ham9NTU41OTlEUndSbmUtSjNTTHNOUUprblJyc0hBV3l1eFhQSTZRSzFMYnlCYjBLX0tJcUp6V2lKVDNFRENEQjNuaVJ5cnlLRzBKME5JeHA2dWlHdGkzQm5Vd1VSQ2NMY2RmMmtUWWp2SW9lQUdWWE9pcHR2MkFNamJCSDFRZkg5TWdZdw?oc=5",
@@ -407,21 +422,6 @@
    ],
    "id": "868bfe29d6",
    "title_fa": "ایران می گوید نفتکش پس از برخورد مین دریایی در هرمز آتش گرفته است"
-  },
-  {
-   "src": "GoogleNews·US data",
-   "title": "Core PCE Inflation Rises to 3.4% in November, a Three-Year High - immigration-analytics.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXJYWU1WNEd4c29kYlFBUnRlNXFyZDhINHVoWDFvbDlUYTYwbTJpZzhsbS1ycDN4ZmVKN1RwaTlQdGpHRWRfUW5FNGl5TTRxWjJSdmU5TVdoNTBIZmFRZzh0bHpCMDdidzNSbHNQbjNmZ2JJaTFWakpSekkwcklwNFlmSHNMVjU1a0RydU50ZnhiZkJpWGI0?oc=5",
-   "time": "2026-12-26T17:06:55+00:00",
-   "score": 6,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "a5dc165576",
-   "title_fa": "نرخ تورم هسته مرکزی PCE در نوامبر به 3.4 درصد افزایش یافت که بالاترین سطح سه ساله است - immigration-analytics.com"
   },
   {
    "src": "GoogleNews·US data",
@@ -1408,14 +1408,14 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (70)",
+  "GoogleNews·Fed": "ok (69)",
   "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (58)",
+  "GoogleNews·trade": "ok (57)",
   "GoogleNews·central banks": "ok (83)",
   "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
