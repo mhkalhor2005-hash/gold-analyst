@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:23:50.482223+00:00",
+ "updated": "2026-12-27T01:33:51.973806+00:00",
  "items": [
   {
    "src": "GoogleNews·geopolitics",
@@ -351,6 +351,27 @@
    ],
    "id": "68dcf19b58",
    "title_fa": "چهار نفتکش در پی برخورد مین های دریایی در تنگه هرمز آتش گرفتند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdVWDl3X3BJOW04U0YwWlZjQnZkRGRBRFo1VzcwLTdlRjVwNXB5M2N6OENrbXFGWkVGTF83ZUd3Qmtlal9vSUJKSHVtWXFKOTJ0NHEwa0d5ajZzTk1PZk5SWGQySEJnMGNvdlBIOVhsSGxJZnA3OU41bDZnb3E2UkFrSjE3bGhKSnFDMGU3MWkyNUJFeWtBQ01hVzBXSXJMam13SkhVb2ZPMDQ?oc=5",
+   "time": "2026-12-26T05:14:18+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "نفت",
+    "جهش نفت/تورم",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "ef61b2cb2b",
+   "title_fa": "گزارش روزانه آتی آینده | ترامپ قانون چیپس را زیر سوال می برد و احساسات را در معاملات آتی شاخص سهام ایالات متحده تقویت می کند. قیمت نفت خام پس از آن عقب نشینی می کند و قیمت نفت خام برنت به زیر 90 دلار می رسد. برای انتشار U.S. PCE امشب ساعت 21:30 تماشا کنید."
   },
   {
    "src": "GoogleNews·oil",
@@ -1118,23 +1139,6 @@
   },
   {
    "src": "GoogleNews·geopolitics",
-   "title": "China defends the regime and goes to the chip war with the USA, now Taiwan is more at risk - The Taiwan Times",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzlqbXlqS1pMS2Q0Nl9yT19DRFMxU1h0Uzc4eHpIVVNkeFpRcGl2eHB1U0laYlBMT0wzZWcwOG4zM0dfbTAzcm1qU2ZfZTBweVdSQlZsSzI3RTE5cnR6b19LVnotLVJZSU1Mb1N0ak1XS0JtVzBvNmZnajE4M0VVMU9sSUhPZC02ODFmOC1BS2VheEQ4MEhNbkwzTERVT2s?oc=5",
-   "time": "2026-12-27T00:10:24+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "f1a80a547d",
-   "title_fa": "چین از رژیم دفاع می کند و به جنگ چیپ با ایالات متحده می رود، اکنون تایوان بیشتر در معرض خطر است"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
    "title": "Zelensky Says Russia Used North Korean Missiles to Strike Kyiv - ClashReport",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXlCUk5pbGlHTTVkZ0gxRkpuc3FLYVZVY0pfV3N2YlVwLURvS0xCTmh6VXQ2STIyVkhpRHFtQmZrZ1JvRXNlZmFNZGpIaW9NanQxZzZlX0lKM3VnOTlNTUI1d0VPblIwczVDSFRJVWNYRHo1SVZSTUV3ZWdNZ3JwblpXTWVtelhvS0plU05NbXFYU3Bib1AxcFpVMEx6cmd4RDRPTFBFazZid3E1NVl6cXowWQ?oc=5",
    "time": "2026-12-27T00:10:00+00:00",
@@ -1419,14 +1423,14 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (44)",
-  "GoogleNews·banks": "ok (47)",
-  "GoogleNews·geopolitics": "ok (60)",
+  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·geopolitics": "ok (59)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (72)",
-  "GoogleNews·trade": "ok (47)",
-  "GoogleNews·central banks": "ok (77)",
+  "GoogleNews·Iran nuclear": "ok (73)",
+  "GoogleNews·trade": "ok (48)",
+  "GoogleNews·central banks": "ok (79)",
   "GoogleNews·dollar": "ok (33)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
