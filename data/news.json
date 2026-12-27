@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-27T11:48:19.816202+00:00",
+ "updated": "2026-12-27T11:57:37.818757+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+   "time": "2026-12-27T08:49:43+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "d73b0f0eb6",
+   "title_fa": "پس از اینکه ترامپ اقدام نظامی فوری علیه ایران را رد کرد، نفت سقوط کرد"
+  },
   {
    "src": "GoogleNews·banks",
    "title": "FDIC’s 0.39% savings rate leaves a $902 gap - JournalArta",
@@ -388,23 +409,6 @@
    "title_fa": "نرخ تورم هسته مرکزی PCE در نوامبر به 3.4 درصد افزایش یافت که بالاترین سطح سه ساله است - immigration-analytics.com"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Iran Says Tankers Hit Mines Near Hormuz on 25 December 2026 - Admirals",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2wzMzVVT0ZMYjJucW9PQUp5WEwyMnhVWUVTZ1N2clAzblhlWWo3WDM4bjV1aE9PZmVJWmxDY29ITXRkb0pWNG9OcVEweE1uZW9LeEdpNnBmSWxiRUlvZlQweVk3MTdNQkdOZlNhR21KMk40V2dwUlo2QzhXcWJ0MmFwZXpLTEk1ZGhuWkZPQ3BUd055NVE?oc=5",
-   "time": "2026-12-26T15:08:29+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7186a22117",
-   "title_fa": "ایران می گوید نفتکش ها در 25 دسامبر 2026 به مین های نزدیک هرمز برخورد کردند"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "TRUMP THREATENS TO DOUBLE CANADIAN AUTO TARIFFS AS US INDUSTRY LEADERS WARN OF CATASTROPHIC CONSEQUENCES - OGM News NG - Digging Deep for Verifiable Truth",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvWHR0RmJ5SnFlMVRJd1QxcEF4bkdTU1pzWG55X3RBX2lkUF9Wd2lNd05EUjFvR05xeHRBNmNPUWZkdWdRengxNVJWR054M3lkaTVwS245UlJsaUtKU1lHOFVtLWU3YkxYOGdzOXBEUlNFdU8zRm84SGR3?oc=5",
@@ -498,6 +502,23 @@
    ],
    "id": "88c50b87d3",
    "title_fa": "آتش بس آمریکا و چین تا ژوئیه تمدید شد، اما تعرفه 100 درصدی چین برای خودروهای برقی باقی می ماند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran vows to accelerate nuclear development despite US-’Israeli’ strikes - Roya News English",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uZm5icWRuMGdzZy0zcWhOSzZEVHowVTV1VDhlWlhzM3k5UHVKcGxSOFFLdjV3c2wydlNIU3NCcHNKZ1FYdFVBTw?oc=5",
+   "time": "2026-12-27T11:29:40+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "0bbb27e3bd",
+   "title_fa": "ایران متعهد شده است با وجود حملات آمریکا و اسرائیل، توسعه هسته‌ای را تسریع کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -856,9 +877,9 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Unveils New Nuclear Achievements|تسنیم - خبرپو",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVC04XzhwMlF0VHE0V19FczRVdkdiWkIxeGZKSTMyLVRYc1U3TUp6LVhNMFFlTDhsbnFSdzh3X2F4Vnd0dFNBRm8xNlBQTGpYamFhS0JUZ09XdWlBclFycVJIMHhZd1ZBZnpCRFAzV3czcTM1TTAxeHFtZVdIUmR0ZXMzczFNTE1GU2x1TFhtSnE5ZFRndFhpalQ4cV9wWExKcGducUpyUlJVdC04bXQyQVAxOGFod0JGaUlndGZpd3A4a1dkRmdXUXNMSzY1UklQUjJyVXlXcDRqOTlJbmlQY0F5SkJXSFJXTkJPaVU5YS1wX2U0ZmJFLVVqV0ZPSWFDR3RuZnpEcElFYnJ1MGU5dkk1ZE5QZlE?oc=5",
-   "time": "2026-12-27T09:08:00+00:00",
+   "title": "Iran Unveils New Nuclear Achievements - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXRxNjl6ZjE2LXZ6RW4zTXdudTdtR3Ytc3lZb252U2xNVVZBNzJ4NlE2SHZNc0JYbkx1SmRoYV8tMjZQRG40VXZBNlJhUTlZN3UycDJGV2lIR0JFYVE1Ykh3aXVWR29mYWFDeVh1Wk5QU3N1ajlITTV4a0JZdFFGODlaVlVHazlSTXNwMDZuQnpuZjRu0gGaAUFVX3lxTFBHcEs1SnpEMmRrZzFJMXgtVmpMSV83RFNDd3RJclVWT1puXzNiSFRlZFRYMm5DaXVMZGJXYnBKQlRBeTNYc3A2Y2FBR0hRRHYzSmdyTDRsUzMyUWM1by1hTnNFWXRINGFxUXlEbWY1TDhZSFVZQmxRRVJKd05xS0FyM1RXa0x6Ti1uanEzVnhHRDMtSUJia2Y3d0E?oc=5",
+   "time": "2026-12-27T09:11:35+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -868,8 +889,8 @@
     "+",
     "+"
    ],
-   "id": "edda7d3c18",
-   "title_fa": "Iran Unveils New Nuclear Achievements|تسنیم"
+   "id": "4b3a92dcce",
+   "title_fa": "ایران از دستاوردهای جدید هسته ای خود رونمایی کرد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1212,8 +1233,7 @@
     "+",
     "+"
    ],
-   "id": "771cd0248b",
-   "title_fa": "عراقچی: سیاست هسته ای ایران بدون تغییر باقی می ماند"
+   "id": "771cd0248b"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1358,22 +1378,6 @@
     "+"
    ],
    "id": "3a1976a811"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Alleged Houthi attacks kill 2 in Riyadh, 7 in Yemeni city held by Iran-backed group’s rivals - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9UY0doaHl3NnB4OGhBUE5tUGJJb3AwUUp4YXVmU01weVpZRjJsQm9NQmlZWTdiLWx0NlVGOVJ5QVFMQ3d4STdYWnYxNFp2cGtyN0FqakF0ZGtyZ194Y3hGSGZmUnRhWWJRcWoxU1BrQUdwOGNrVWFOTm9qdWpXWndXbjRBYlNHU05EZXBPMi13VDNWMzE1ektZd3RxbDIxUUlHZHFTWE45VkJvNmxPaGRRdVZlbDZRWEh3ekp30gHDAUFVX3lxTFBsOVJXRzFxU3RBUHlMcDI5N1FNZFdBQU9oRlVXNTVKM2R1SmlreldYMW4yQlRpeERpYk1GZHJORFRsaHRBd0NlTXZFdVFXZUluNWstMHVkaXl2S3RqT25LTUpsVnhzZUswaGkxODhtNk9xMzJVSGtydHZZUzc2ZVNvUkljWXgxSk5lR3lOREVkQXZtZm52aUNzb3V6WGt4c1NycGNpQzVaT1Y4TjVyYjNLRXZHbVJQam5YY2x1TzliOUQ5aw?oc=5",
-   "time": "2026-12-26T18:42:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "a6eb039883"
   }
  ],
  "calendar": [
@@ -1396,16 +1400,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (52)",
+  "GoogleNews·Fed": "ok (55)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (58)",
-  "GoogleNews·central banks": "ok (75)",
-  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·trade": "ok (59)",
+  "GoogleNews·central banks": "ok (80)",
+  "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
