@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:15:33.592316+00:00",
+ "updated": "2026-12-27T04:24:41.408793+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -484,23 +484,6 @@
    "title_fa": "APTOPIX فدرال رزرو وارش"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Qatar Tribune",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRVdsODcyQ3BPMWlVR3hOMmdrTlItNV9hb2dvaE80dVJuY21Od0U1Mmg5Q1hIT0F0Ri1oVDZXVXlSelZEWlVFS2EzeW44Z21wdzQxcjUxZUROb2hhcF9zMUJ5RktUbHFCVThvRmdnQkZDcW9wWkRwNjVYMXNTZkV4dDV0dS1UZGJzVm9kSnpqMnE4dmltM1ZVaGNTcVNoQk9tYUdseW1WWE9GREZuLVhQRkxn?oc=5",
-   "time": "2026-12-27T00:24:44+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "51a251b903",
-   "title_fa": "قیمت نفت با نگرانی ایران از کاهش قیمت ثابت است. قیمت نفت خام برای 40 درصد افزایش سالانه تعیین شده است"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Qatar, UAE, Kuwait, Jordan and Bahrain condemn Iran-backed Houthi attack on Saudi Arabia - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OVl6N3J6MWYyWWg2RFBqcS1wQ0ZTQ1Z0UnVhektFb1p1cmFqeVhRaU9tMUNLUVhWbm56REp1OVByYUhTVTRodGFwbUhldDIzVWc?oc=5",
@@ -740,9 +723,9 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Araghchi: Iran Nuclear Policy Unchanged - ISNA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXE5ckZPTDRNTnhkd1RlSmgxaUk3OFhuZ0R0ZEdCRDJ0WFRnYXZWam1VQ3U4WV9GQUsxWHpzRTlBRnJ1WHU4M0RCdUF2R3A4Z2ZseDg5MTRqaGRlSHJfUEhsb01CaGJUellFcDllYTI2RHhfamIxUl9XRkthUkdHdURn0gFOQVVfeXFMT3N2ckh3bDNYa2dVUWJydDhQWEhHN1l1YnMtOFlWQU9FbFRDak1uREJfRkNFUGJETjU4Z1dWeG1KUFdIWTM5a095bEZuNnJB?oc=5",
-   "time": "2026-12-26T17:24:04+00:00",
+   "title": "Araghchi: Iran Nuclear Policy Unchanged - خبرگزاری برنا",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40VDJocjdGR1duTW9uQ0c3Y0p0Z1M2TjZwRnRqVHZUMXlxTHc1a21kN3dzSkNGWV90WjF5YU10RDhWcHh1ekI3bUNLQk0xVy1DV3VQcjBvTzhOZW9ZcnVROHJISkYzUUZkQ2kyQzFRZDlYbjAtMk9XQ1VB?oc=5",
+   "time": "2026-12-26T16:54:25+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -752,7 +735,7 @@
     "+",
     "+"
    ],
-   "id": "c375f4c97f",
+   "id": "6c2d8d2c1a",
    "title_fa": "عراقچی: سیاست هسته ای ایران تغییری نکرده است"
   },
   {
@@ -822,6 +805,21 @@
    ],
    "id": "5aa4f45feb",
    "title_fa": "دیدگاه های دیگر: جنگ با ایران در آستانه ورود به سال جدید - اتحادیه-بولتن"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "QatarEnergy Buys 33 US LNG Cargoes to Offset Hormuz Disruption - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZHMwRFdQa0ZINzNVUjF5YmpaV1gyTllsZmlRYWZXSEF6NXgySWVaUVF0cnE5YkZvRzJjbVRLRmEtdnd4aUJmWGc1aHZ0b3IwdDk5U2tIdzBwTEpNQlRzei0tR2lIeFdvWG5RNVBuWlZmWGs5VlZCVlEwaXVfVnpnelhuY2xObzN1ZkVWeUxHdUJxVy15NnpXMQ?oc=5",
+   "time": "2026-12-26T11:09:33+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "658e19aeb5",
+   "title_fa": "قطر انرژی 33 محموله LNG آمریکا را برای جبران اختلالات هرمز خریداری کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1091,7 +1089,7 @@
    "title_fa": "آیا ترامپ در حال آماده سازی اقدام علیه کوبا است؟ 22 هواپیمای تانکر ایالات متحده به سمت گمانه زنی های افزایش دهنده حمله فلوریدا قرار گرفتند"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·dollar",
    "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears - The Shillong Times",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
    "time": "2026-12-27T01:05:25+00:00",
@@ -1215,7 +1213,7 @@
    "src": "GoogleNews·geopolitics",
    "title": "China does not need to fight wars to win them - Dailyhunt",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSjk0cTV5MVRqUjNWQVlJZFRfVmg3MUVmSW1CR3BwSFRlSkRIcmpJNTNIQTNudnlRMDRNUHVUS1BPS1ZNM2Q1b3lfQmRoMGFIYzdCMU1QNDNJWmg1c2F0dkpXT1lJdGd4dHBPczdOVzk3RDZ2Qk9hVXVJalNyWEt5enVPMWNOVjZQX28wS1FFZmVNWkw1LW5UY2NpQURHMWZrSS1FdEQyV2JpcVBvUkZKdVk5WDY4aDl3TVJxSUlBbzgwbTk2ejJ4NEt6TEU4WldOQU10RlNCaE8?oc=5",
-   "time": "2026-12-26T22:15:03+00:00",
+   "time": "2026-12-26T22:17:03+00:00",
    "score": 3,
    "tags": [
     "ژئوپلیتیک",
@@ -1327,6 +1325,22 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "“We have won this”: Trump declares Victory over Iran - DD News",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd2VTUXY4bGdIb2loWnBPcmJsOHoyVmFueVFCR2VhQWFMMHVFOUh5U0N1ajhMRjNBYWpSOHRJTHZpUkZwUVlEeU5MSmR5Tkp6MUw1TWZPaUZiNThuRGVBdlJVckRyU0R3Q3BReTNPZURNQVVLMmgyZ3dzMmJWeWlCZQ?oc=5",
+   "time": "2026-12-26T18:47:06+00:00",
+   "score": 3,
+   "tags": [
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "f6cc68fd42"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Russia blames US and Israeli strikes for loss of data on Iran's enriched uranium - وكالة فيديو الإخبارية",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbk1UZG4wZFhPaWpxLVBSakRZUFRPckJ6cVJXSlhaVDR5Z29yNE0xY256bzY3d3VPNFR3SjZxWmlndHVOSVI4TUZmejRVbzM5Zi03cU5ILW1lTjN3dlZEYXZ6NjVLY2diZEpfRFMwdHA1M0x6dXZ4N1hfZmRweU0wN05MSUtOaVR2emxESmdQOW1oZXdzNHZCRnpJdWZ6QzA?oc=5",
    "time": "2026-12-26T18:15:54+00:00",
@@ -1350,22 +1364,6 @@
    "tags": [],
    "dirs": [],
    "id": "a908a19b3d"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "US-China Trade Truce Extended; Chip Export Bill Still Unsigned - TalkMarkets - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zbl9Lak16a0JPelhlb09IcndhVm55VTlobVlYeHNDcy1qY2dEN2xBeWNUYkpTZFZrWWNn?oc=5",
-   "time": "2026-12-26T17:22:00+00:00",
-   "score": 3,
-   "tags": [
-    "کاهش تنش",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "22b152ac59"
   }
  ],
  "calendar": [
@@ -1428,16 +1426,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (46)",
+  "GoogleNews·Fed": "ok (47)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (57)",
+  "GoogleNews·geopolitics": "ok (59)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (73)",
-  "GoogleNews·trade": "ok (56)",
+  "GoogleNews·trade": "ok (57)",
   "GoogleNews·central banks": "ok (80)",
-  "GoogleNews·dollar": "ok (31)",
+  "GoogleNews·dollar": "ok (30)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
