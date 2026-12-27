@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:50:26.235880+00:00",
+ "updated": "2026-12-27T16:59:50.585124+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -269,7 +269,7 @@
    "title_fa": "هیئت عراقی از مذاکرات تهران درباره حملات نفتکش بصره بازگشت"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran Says Four Oil Tankers Catch Fire After Hitting Mines in Hormuz: 53 outlets compared - NewsCord",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUXZLVl9lYzkwQVJBdkFaeDVaQXRiajFUQUhvRmY5ck9sWjVra3hxV0tldVlTazhid0d4Y3N0SzBBdlpSelBBWnJiekNuOVJfQXlza1ZkR2Z5ZmxZd3Z3alZCT3p6WTUzRnpDR29zZFU3bXNmQnlfTHFXR0RaOHoyT1Q0Yl9kV01KNTZUYmxMQUppREpZRk1VY0Q5eHI2NVZTTTRMTUtPTTY3WGlyTjAxZ0k5MkxzdUdZQ1VGZTJ4dWI0VHY4NE5VWHgtQ1A0cVROMmc?oc=5",
    "time": "2026-12-27T08:31:50+00:00",
@@ -536,6 +536,23 @@
    ],
    "id": "88c50b87d3",
    "title_fa": "آتش بس آمریکا و چین تا ژوئیه تمدید شد، اما تعرفه 100 درصدی چین برای خودروهای برقی باقی می ماند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s Nuclear Energy Chief Said The Country’s Nuclear Activities Would Continue - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkh4UVZYMHBTNTRfemV3Ni1aS1FVUnMybjM0VzlKRnh0bGpRY0QzcEpIazljQlZhSFJTRmR1ZVhPZG43dTVPak5GZVhDVHJjSDZDMFp0ajgxbWhJNVYxVERvM0tTd0RpYUI2eFhSSUpjTDExbG1MeWZnRXk3OE5kNGZOQlcxOUdWMm45b3ZucXg?oc=5",
+   "time": "2026-12-27T16:50:54+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d86ed47095",
+   "title_fa": "رئیس انرژی هسته ای ایران گفت: فعالیت های هسته ای کشور ادامه خواهد داشت"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1224,8 +1241,7 @@
     "+",
     "+"
    ],
-   "id": "da685e2a30",
-   "title_fa": "اسلامی، رئیس هسته‌ای ایران می‌گوید کار «قوی‌تر از قبل» ادامه دارد، بدون کاهش سرعت یا مقیاس"
+   "id": "da685e2a30"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1370,22 +1386,6 @@
     "+"
    ],
    "id": "2f1637b0ba"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran to continue nuclear activities ‘stronger than before’, says chief - Deccan Herald",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3B4NUVyVkRSc21OcVFDQTZKS0xsWnZVYldhRHRfdmhPM1dBWFdCanFkZG1ZRVB5X3ZNbDY0OG92ZjRhc3FtUTJSR1pJWDZpbXhjdDdab0gzVFBQQWNaMDJ3OHVvMHY3TXJHSHhNcmQzM2NUODJIamtpZDdscHZGTUxjWGxrc3BHWS1zTTk0dWJYeDQ1WDREbTVZa0tTeWJ6cUJCSEdOWmRsMEh6Z3FXSmNYYjhsUQ?oc=5",
-   "time": "2026-12-27T09:39:47+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b5664be6f7"
   }
  ],
  "calendar": [
@@ -1408,16 +1408,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (72)",
+  "GoogleNews·Fed": "ok (70)",
   "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (57)",
+  "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (58)",
   "GoogleNews·central banks": "ok (83)",
-  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
