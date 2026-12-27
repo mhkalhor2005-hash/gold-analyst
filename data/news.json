@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:18:35.502971+00:00",
+ "updated": "2026-12-27T17:27:59.683727+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -549,6 +549,23 @@
    ],
    "id": "92e5fc7806",
    "title_fa": "ایران می‌گوید فعالیت‌های هسته‌ای با وجود حملات آمریکا تسریع شده است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran to continue nuclear program 'stronger than before' - The Examiner",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWl9YTmdpS28zTWF4SGd4ZDNTU3lPZEFtektzWi1OT2JRbHZVc2NfelllT1pEdEwzSnM0QUtrRFdQWnV5T3dZNjlkMnd0MmtmTGtDOXNzS3RGczFraHpIZzgzT2c5V1VYNmhnVFNYV1JKd05HT1F4SGVodTZlMEV6ZnQwU0JISkRDRWM2aFRfYXAtV280UDV0dU1MU1E?oc=5",
+   "time": "2026-12-27T16:24:57+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c048a2eeb7",
+   "title_fa": "ایران برنامه هسته‌ای خود را قوی‌تر از گذشته ادامه می‌دهد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1220,8 +1237,7 @@
     "+",
     "+"
    ],
-   "id": "da685e2a30",
-   "title_fa": "اسلامی، رئیس هسته‌ای ایران می‌گوید کار «قوی‌تر از قبل» ادامه دارد، بدون کاهش سرعت یا مقیاس"
+   "id": "da685e2a30"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1366,22 +1382,6 @@
     "+"
    ],
    "id": "2f1637b0ba"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran to continue nuclear activities ‘stronger than before’, says chief - Deccan Herald",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3B4NUVyVkRSc21OcVFDQTZKS0xsWnZVYldhRHRfdmhPM1dBWFdCanFkZG1ZRVB5X3ZNbDY0OG92ZjRhc3FtUTJSR1pJWDZpbXhjdDdab0gzVFBQQWNaMDJ3OHVvMHY3TXJHSHhNcmQzM2NUODJIamtpZDdscHZGTUxjWGxrc3BHWS1zTTk0dWJYeDQ1WDREbTVZa0tTeWJ6cUJCSEdOWmRsMEh6Z3FXSmNYYjhsUQ?oc=5",
-   "time": "2026-12-27T09:39:47+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b5664be6f7"
   }
  ],
  "calendar": [
@@ -1404,7 +1404,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (70)",
+  "GoogleNews·Fed": "ok (69)",
   "GoogleNews·banks": "ok (54)",
   "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
