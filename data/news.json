@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:05:26.837545+00:00",
+ "updated": "2026-12-27T22:14:40.574097+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -166,23 +166,6 @@
    ],
    "id": "92d75bb2d8",
    "title_fa": "اصابت مین های دریایی به چهار نفتکش در نزدیکی تنگه هرمز: ایران"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two Oil Tankers Explode East of the Strait of Hormuz - شبكة يافا الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaVYtNnBmV1ZBSmpmalNJS2QxQU9fanBpMTU0SGJxbWNXR0NabHpnRjFoSVhYSVZYYUhrd2s2dHQyVmw3cGs2RzQtdVBlVnQ1?oc=5",
-   "time": "2026-12-27T14:34:45+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "446c54d25c",
-   "title_fa": "انفجار دو نفتکش در شرق تنگه هرمز"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -367,6 +350,25 @@
    "title_fa": "هیئت عراقی از مذاکرات تهران درباره حملات نفتکش بصره بازگشت"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran Says Four Oil Tankers Catch Fire After Hitting Mines in Hormuz: 53 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUXZLVl9lYzkwQVJBdkFaeDVaQXRiajFUQUhvRmY5ck9sWjVra3hxV0tldVlTazhid0d4Y3N0SzBBdlpSelBBWnJiekNuOVJfQXlza1ZkR2Z5ZmxZd3Z3alZCT3p6WTUzRnpDR29zZFU3bXNmQnlfTHFXR0RaOHoyT1Q0Yl9kV01KNTZUYmxMQUppREpZRk1VY0Q5eHI2NVZTTTRMTUtPTTY3WGlyTjAxZ0k5MkxzdUdZQ1VGZTJ4dWI0VHY4NE5VWHgtQ1A0cVROMmc?oc=5",
+   "time": "2026-12-27T08:31:50+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "9b892c5b30",
+   "title_fa": "ایران می گوید چهار تانکر نفت پس از برخورد با مین در هرمز آتش گرفتند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker Hit by Unknown Projectile in Persian Gulf - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44elNOeTZ4Z2dZczJzc1hQLXBjdVYzMWlETHB6bERNNGQtWFdpMzZpM3labWRwakZXa3Y4bmNkZi1wSFE5VHJqT0ZUYWpBMTFNclZLZnA1YUhBRl94Qk4zb3I5bENGbGRRcDYtaVFCQWNYNmc3LVNz?oc=5",
@@ -444,6 +446,25 @@
    ],
    "id": "74b496b76a",
    "title_fa": "قیمت PCE نوامبر ایالات متحده 3.8٪ افزایش یافت. هسته در بالاترین سطح 3 ساله، فدرال رزرو به افزایش نرخ ها ادامه می دهد"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "US-China trade truce buys time, but Taiwan and chips keep tensions high - Crisis Monitor",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rcWkxNDJ0QjZDSXFEZTQzVGM2eGliNmNqUFpPUVh4YzJ6OS1XaVBvOUFjbGg1VlhpZ2FkRWFxY2g2TDh5QnJRejZmLVJrNFJoN2VDcE9JSVJHYlZDX0NTUUdpbnA2OV9FaFlzamdUazNBYk14UXhxbEVZRGp3QQ?oc=5",
+   "time": "2026-12-27T21:26:45+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+"
+   ],
+   "id": "bdcbf52bfc",
+   "title_fa": "آتش بس تجاری آمریکا و چین زمان می برد، اما تایوان و چیپ ها تنش ها را بالا نگه می دارند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1102,7 +1123,7 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Vows to Accelerate Nuclear Program, Demands Special Protocol for Inspectors’ Return - صحيفة سبق الإلكترونية",
+   "title": "Iran Vows to Accelerate Nuclear Program, Demands Special Protocol for Inspectors’ Return - سبق",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS055VTFDOGh0UUtCdlQtRjdWZkQyd1pOLTJ6UzI2R3lvbFNJc1FuTUdNQW9Zb01SNW96cUtLNERzdGhFWjlWeDRhNVU0WlJnbzNPTmZ0SDV0eDA0WGpfbUg5LUdHYTZ2a3laV1VIQzljQkdZX1B0SHR5eWxsNFgyMXdXengtX3JhQm1ieXpLZW9selN3clVKelQzQ2I5ZUJPMTRjdnFrMVVYN1k?oc=5",
    "time": "2026-12-27T15:06:28+00:00",
    "score": 4,
@@ -1218,8 +1239,7 @@
     "+",
     "+"
    ],
-   "id": "a6f2f6ff85",
-   "title_fa": "رئیس انرژی اتمی ایران می گوید برنامه هسته ای علیرغم حملات قوی تر از قبل است"
+   "id": "a6f2f6ff85"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1364,22 +1384,6 @@
     "+"
    ],
    "id": "ff9fae3e68"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Would a US Attack on Cuba Raise Oil Prices? Everything To Know - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFZ6c3VLbmhlTVNHN29yZWlCNHpLUGgyMVRkS2s5MHJGRWxUWEV3bk8tOHNTbTdnNkd3T3dmMlFFOWc2YTdvSHZxSy12akdPYTBPSHowZWE2OVNBWDNTT2JCOFRQSU1NTGVKTnJ2Vl9fNVNmQy1NNDVScFhjcXZyUjlFLUJQdXdO?oc=5",
-   "time": "2026-12-27T13:01:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "24f80eef87"
   }
  ],
  "calendar": [
@@ -1402,16 +1406,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (75)",
+  "GoogleNews·Fed": "ok (76)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (59)",
-  "GoogleNews·central banks": "ok (72)",
-  "GoogleNews·dollar": "ok (42)",
+  "GoogleNews·central banks": "ok (79)",
+  "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
