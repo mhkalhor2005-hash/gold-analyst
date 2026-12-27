@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:58:37.670236+00:00",
+ "updated": "2026-12-27T03:08:14.875776+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -198,23 +198,6 @@
    ],
    "id": "d14a47a8fd",
    "title_fa": "نیروی دریایی ایران: نفتکش در نزدیکی تنگه هرمز با مین برخورد کرد | اخبار خاورمیانه"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says third tanker on fire after mine strike east of Strait of Hormuz - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjVHV0tzY1FGNjFyblNKcC1qQ1VlSXlucm5JR1NjNEtZRjl1LS1NSTRFZmMzQU9aNGtjN1ZCTC11eTRPak9KeEViNnFQZEdhdTd5YW02emdqZ1ZCS2tpYzBJNUdXVFphYjRTZTBOdGg1TENDRnBMT3U2Y2N5RTRvSWJLSFlyc2pCNVQ1SWZCV1JNNHNBSl9jU1dfMWdRZlJYakE?oc=5",
-   "time": "2026-12-26T11:02:10+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "c8d5fb3caa",
-   "title_fa": "ایران می گوید سومین نفتکش پس از اصابت مین در شرق تنگه هرمز آتش گرفته است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1172,6 +1155,25 @@
    "title_fa": "زلنسکی می گوید روسیه از موشک های کره شمالی برای حمله به کیف استفاده کرده است"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "The US naval blockade is strangling Iran's economy, and Tehran's budget assumes zero oil revenue - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYm5scm1RRGhKNGRnRERlZWV5Z3BnVGtzUEZKZkc1blZaQVRnSFo0UE5kUFJhZ1RBQU5Fd0ZWWkdwTTl3LVhHak9BbEE2akhOSk1kT0F2ZWhlaE9LMTFBV2Z5MEVTem8zdXQzMWFhZ0RQWTdmYUlFb1VWT0E1ZTQtcHZCVDlZRWl4SGh0T0phMGgtV3BPSmc?oc=5",
+   "time": "2026-12-27T00:04:00+00:00",
+   "score": 3,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "اقتصاد داخلی ایران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "5f45d090a8",
+   "title_fa": "محاصره دریایی آمریکا اقتصاد ایران را خفه می کند و بودجه تهران درآمد نفتی را صفر فرض می کند"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "Trump Canada Auto Tariffs Deadline: What Happens on January 1, and Is It Legal? - Diplomacy and Law",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JU3NlTUtueXBCdE1idko5a1hoZFVMVWlrU3FWUl9JU0tGa3Y2RExnVjV1ck0tZ2dRX19MaUg5NlpubFIxR0F2MTN6UjJOMVV1Rl9HUnlNOUkyc2tOS3l4aG50c2hWajZ2MVgwZm55U0RTTEthb1F6SlNrbw?oc=5",
@@ -1220,22 +1222,6 @@
     "?"
    ],
    "id": "b668994c64"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "January a Crossroads for U.S. Tariffs as Trump Again Pressures South Korea Over Its Trade Surplus - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IMzBCZGRBell4a2FvVkFzU2NyUjNhY1hNTGtWeFAzWXNXUmFsQWJqOGFZUWdrSERMYmRRWjF1RkZqSzVsT3F2ck12Zm5TNHBiRDZRVQ?oc=5",
-   "time": "2026-12-26T22:05:47+00:00",
-   "score": 3,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "3c8fae3aef"
   },
   {
    "src": "GoogleNews·trade",
@@ -1360,6 +1346,22 @@
     "+"
    ],
    "id": "2a5e071e4c"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Russia Says US-Israeli Strikes Disrupted Tracking Of Iran’s Enriched Uranium: 7 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYkE0THNBWFZnQ2lTZHRJeGZiY1NMY1JFNmZUM3I2MWxuSzJlQ3czdVI4OEtRS1N3SXd4RkhSZVdubktXbGRPWEp3Q2Y5MG1MOVV3ZUt0VGhZeWxrTEwtRW1FcXhQRXZzQW5SSnFoYVVTWHBRZjFvdDRRdXdEWUNvck16VFAxMWFDOFU3Y0pkSW1feUttd1d3Y0s4OFVFS0ROUTJXNHV0ZWtTbTZuYW1xbHM1MzNIZncxX3BwVEhmTFk0UzdtNEM5MWFZVUFnNWVSVGJQRWwwdnQtQmRxZnBzV2xacw?oc=5",
+   "time": "2026-12-26T16:26:41+00:00",
+   "score": 3,
+   "tags": [
+    "ایران/خاورمیانه",
+    "روسیه/اوکراین"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "68cf4e3b02"
   }
  ],
  "calendar": [
@@ -1422,15 +1424,15 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (46)",
+  "GoogleNews·Fed": "ok (45)",
   "GoogleNews·banks": "ok (48)",
   "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (71)",
-  "GoogleNews·trade": "ok (54)",
-  "GoogleNews·central banks": "ok (71)",
+  "GoogleNews·Iran nuclear": "ok (72)",
+  "GoogleNews·trade": "ok (53)",
+  "GoogleNews·central banks": "ok (78)",
   "GoogleNews·dollar": "ok (30)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
