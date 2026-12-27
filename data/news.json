@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:27:59.683727+00:00",
+ "updated": "2026-12-27T17:37:20.959127+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -156,23 +156,6 @@
     "?"
    ],
    "id": "b0b3a60718",
-   "title_fa": "انفجار دو نفتکش متخلف در هرمز پس از برخورد با مین"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two violating oil tankers blast in Hormuz after hitting mines - Mehr News Agency",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY09HT0JLSUtTZk9pNktkMTZGdDhwQ0JoeDJDNkZwMFgzMjZCME5vaDJPRTUtRUxxUkhxVjJjU0k5UWwwTUJMMG9kZmRjSExScGNTc1d5SEQ4XzhabDg1NW1pU180NWdYTXhpRnJORDNKaUhfa0ZlLU9qWTlrWHhzNTBMdGpLNUphaEE2dFc5bXg5UEF5QWQwMndxVHFKZw?oc=5",
-   "time": "2026-12-27T10:33:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "c3ea56c4ef",
    "title_fa": "انفجار دو نفتکش متخلف در هرمز پس از برخورد با مین"
   },
   {
@@ -549,6 +532,23 @@
    ],
    "id": "92e5fc7806",
    "title_fa": "ایران می‌گوید فعالیت‌های هسته‌ای با وجود حملات آمریکا تسریع شده است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran to continue nuclear program 'stronger than before' - The Singleton Argus",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkd5M3Y3ZTFMUlBRQ0gtS2hIRjBUSEQ4eENLaUVtUW5ZM2VlUTJ2TXJUN0l4bURNSUdlWG5ma3BfQmtnS2FIMmRtdUx3dGdUY3RUTUNobFd6Njd4aWdkaXBSd2JDbHhkSEtjRWJCeS00RWFPa0Jia1EtbS0xZEJSbjFlck1JUWJCa1gxc0Rzd1NPUTE1YWtVNjNIUjR3SGFhb2xNeg?oc=5",
+   "time": "2026-12-27T16:27:37+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "45dfcd2e5b",
+   "title_fa": "ایران برنامه هسته‌ای خود را قوی‌تر از گذشته ادامه می‌دهد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1191,7 +1191,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran vows to accelerate nuclear development despite US-’Israeli’ strikes - Roya News English",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uZm5icWRuMGdzZy0zcWhOSzZEVHowVTV1VDhlWlhzM3k5UHVKcGxSOFFLdjV3c2wydlNIU3NCcHNKZ1FYdFVBTw?oc=5",
-   "time": "2026-12-27T11:29:03+00:00",
+   "time": "2026-12-27T11:31:21+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1412,7 +1412,7 @@
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (58)",
-  "GoogleNews·central banks": "ok (84)",
+  "GoogleNews·central banks": "ok (83)",
   "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
