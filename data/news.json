@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:13:46.084639+00:00",
+ "updated": "2026-12-27T13:23:02.699877+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -78,23 +78,6 @@
    "title_fa": "آتش سوزی نفتکش هرمز: ایران از اصابت مین دریایی به دلیل آلودگی نفتی حیات دریایی را گزارش می دهد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Iraq Adopts New Oil Marketing Policy to Maintain Exports Amid Strait of Hormuz Closure - PUKmedia",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14aGZUSHZJak1aaVVJckRBZHZ0eE5xaTQ5V0JJR3puSm92R3JFRVN4S1BXdkVwMlhWWVhQZ1JrdXhwLVJUd0RoX1NqMFcwQ1JoY213?oc=5",
-   "time": "2026-12-27T12:04:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "63a33a9611",
-   "title_fa": "Iraq Adopts New Oil Marketing Policy to Maintain Exports Amid Strait of Hormuz Closure"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran War 2027: Who Controls Hormuz and the Red Sea? - Howl.link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tbUVRSm9vLVZJTG12SW9GVkU0ZFlVZkVmWm04R0pOMEFkeGZJUXBjcjVtMHU2NUlid29r?oc=5",
@@ -129,6 +112,25 @@
    ],
    "id": "b489c05b0d",
    "title_fa": "عراق سیاست جدید بازاریابی نفت را در بحبوحه بسته شدن هرمز اتخاذ کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Report: Tanker Attacks in Strait of Hormuz Threaten Gulf With ‘Catastrophic’ Oil Spills - صحيفة سبق الإلكترونية",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRiUWZsSm5BSUtPQXJleVNIbHpSYmwzcm54WUxNVVRSZjNNNERSdDZJWURKcUdHWkw4anF3TDc0NnhKOWNqUldEdEJ6ajBnS3JtbTNyNUNwLW53YVNUTzVNcVdycnFtSGtqUWZQZHlEMzVhOU16SllGaW5xQWFlWndIQU05c3RQV1FBeTZOMGRQMzJFRE9aZUFFSm5NcWpnaGFHendSVmg?oc=5",
+   "time": "2026-12-27T11:05:17+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "da616f5644",
+   "title_fa": "گزارش: حملات نفتکش به تنگه هرمز خلیج فارس را با نشت نفت «فاجعه بار» تهدید می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -394,6 +396,42 @@
    "title_fa": "اگر ایران تنگه هرمز را ببندد چه اتفاقی می افتد؟"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US-Iran sign 14-point MoU ending military operations, reopening Hormuz - DD News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmtrQVczR21vUWVSUk1wMTJWSjE2M1dMb0lLNW1KcUdVaDNOanFiUzBPNXFfTlVlUzI2aDh0U0o0aXBHYkZMVUdCOTVETC1SalNlakxCOURRQ2lPelFENWxFcWNhSk5PQU5WZk9FYkNfSmRTcThHbXFkU2FGNU15SFVwU1Y3TnNzMmFGOTh5Y2w1SmNyR2FMd1hKdw?oc=5",
+   "time": "2026-12-26T19:31:01+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "-"
+   ],
+   "id": "a246f32513",
+   "title_fa": "ایران و آمریکا تفاهم نامه 14 ماده ای برای پایان دادن به عملیات نظامی و بازگشایی هرمز امضا کردند"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - DD News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeldpZlE3dldrN3VxTHNuUDJQbE43dm12emtfem4zUmdjcnJheS1ybmxFbG45UGtEQjA4MEk2RzFGSTBkZm5NbHZtOXFBbTM4bkZnNFpPTi1yMEhmRExKRW9jb2RKYV9yTVNSbnpLN2dDX2NremxabjY3VGlmSUNMQUdoakFwR0lLeTNtbkdNaEFNV0tTeDY1a2pyX2Z3UVU?oc=5",
+   "time": "2026-12-26T18:35:49+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "874bc1092a",
+   "title_fa": "فدرال رزرو نرخ بهره را افزایش می دهد و شاهد افزایش بیشتر در آینده است. وارش می گوید تورم خیلی بالاست"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz - Tehran Times",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
@@ -558,6 +596,40 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Iran nuclear activities have not stopped under any conditions - Mehr News Agency",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVDY3LTBNdXpudTRjMmpVRlF6ckZGczVhalFNR0hYMmFuZHBjSm8wcl9QTmQwMTR6RkVJR3M0Z0YwWG1hU3hhRUpEWlpqSS1UM1ZNVXl0RUV6NDFFOGJpZnQwNXJmRG9XNFkzZlNwZ3RuNElWV0NVSE5Sc1RXa2VZS3kydnVNRlNZN1MzSHpVQllEV2phVE9vcGpKZU1RQQ?oc=5",
+   "time": "2026-12-27T13:16:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "0e20260159",
+   "title_fa": "فعالیت های هسته ای ایران تحت هیچ شرایطی متوقف نشده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
+   "time": "2026-12-27T13:11:22+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "0a6a504f6d",
+   "title_fa": "بیشتر بازارهای خلیج فارس با سنگین شدن حملات نفتکش ها، خصومت های عربستان و حوثی ها و خطرات ایران سقوط می کنند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Nuclear talks btw Iran, US have reached an impasse: Ulyanov - Mehr News Agency",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTVIVzE1dmFOenYtQng1MXRzZ0hsbTdrSmt6bnJkWHN0QTFMQUhBZkQxUWMzMWo5Q1FEZzZCZmtxUzZBMjBfWV9oc0Y1NHNYVkxHSU1rMzlQSC1aaDBQZ2xLS2gzQUQyUUd6WGRwdG9JUHl4QW5IdlJ5Zm9HR25yVXg0bFhTQ3BzY3lZTWd2eF9jNTdvTU9rUg?oc=5",
    "time": "2026-12-27T13:03:00+00:00",
@@ -571,7 +643,7 @@
     "+"
    ],
    "id": "ff9fae3e68",
-   "title_fa": "Nuclear talks btw Iran, US have reached an impasse: Ulyanov"
+   "title_fa": "اولیانوف: مذاکرات هسته ای بین ایران و آمریکا به بن بست رسیده است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -622,7 +694,7 @@
     "+"
    ],
    "id": "073e4de0ee",
-   "title_fa": "Tehran draws a “red line” for the IAEA: “Prepare a protocol first”"
+   "title_fa": "تهران برای آژانس «خط قرمز» می‌کشد: «ابتدا یک پروتکل آماده کنید»"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -728,6 +800,25 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "HOW ABOUT NOW INSTEAD? Trump Says Iran War to End after US Midterm Elections, Threatens to Attack Pickaxe Mountain - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb2tDZWxRRkpxMWFfY1hhRDZKVS1WclRycUpKOFNyNmtBei05OUszWDRQM2lTWWJaemVHV1o0c2QtNjNrRUFPc1RXdHJlcDdHd0owWXZJbmE1Qi1YclVDdnRFa0szcTFmaGlnUUhBcnRQZTBBSXotOTE1b2Y0MWZiZExLZ2pCcy11QWlkQTlVeTF3dHBoY3l1dUt6SnFEem56Y3pJRlpjOG5DYXIyUHpsV0paVEhYa1RsYmNZdkxWSlZ2RF93VldCbmZBeUl5RjQzSFFSaGs3QUVHZw?oc=5",
+   "time": "2026-12-27T11:21:33+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "15f0fddb01",
+   "title_fa": "در عوض در حال حاضر چطور؟ ترامپ می گوید جنگ ایران پس از انتخابات میان دوره ای آمریکا به پایان می رسد و تهدید به حمله به کوه کلنگ می کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran nuclear chief Eslami says work continues ‘stronger than before’, no cut in pace or scale - The Pioneer",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2hfd3dNV2tja0xHZVBjOHRJTkZmdnpQS0FucHh5NmY5eTRUSmhwcWNGSXlMV2cyMUxNR1dCcGZvYlhhTkMtMUlTZkxiYi1sbFBTTmQ1QXRpN1hUT3JCVWJZb0RoeUZ6Y0x0emt5SzIteXdMa0FGX1hoUjZDMFBHa3V6WUxIRmdac3hFNnFGREVoS3hKSVFfQmxUNFdNeTRzNlpsYkdxR0dFQ3ctMU1Ca1JwM1Z3YkJXVDNSbWVn0gHLAUFVX3lxTE1ZY28yMHVvSjBiY1ZGR0ZOak1zYWdqNWE1ZGM4TmtrUldUOTJmQVZ2eWRycXBvVkpQbE1OZktwWkNXcktwTkpzYkxDVG5DbldhOEZiQWVDRGI2N0tVaURuYV9DOUVGa3NSN3g5czAxdWgtUXc3akg2Z2FmSl9sSGdUWWpkMjBSVlNad1Q3eDA5YW9XcS1NNVNoQzl5UzhKcThmR25pMDJTZl8zNFI0bGIxOWladWtKelNXMElZWURLWEk3bW11VEhVT3RJ?oc=5",
    "time": "2026-12-27T11:16:04+00:00",
@@ -745,40 +836,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "‘Stronger than before’ — Defiant Iran on nuclear development - World Israel News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUNPRWdNY2NHeUQ0b3NuNnA1eThnNkdlT1YweC1uV3B4UjdUYU1kYXJTS0hEU2xnV1R5enFBLXR6S01LVWRjNEtNRG5ScHU4cmMyTzNpQy1pZm1tNm5TRGNWZmw0V3FQMFNLU1JHM19QQnVEWnhfdG1IcWRhS3dTdlpvb0FUMkt2SFBtdU930gGTAUFVX3lxTE51SHRpb1RDOG54OGZEX2hFTjhFZjV1R2J1cHNyREotbnlVcE01NnF5c3dRWVpnMURfdjR0MUVCLVRkdVZEZmI0Q0hJa2hGYnNQZ05QWjVnODl2MkRRb3BRRS1LMnhJbUlqeWZBX0pHSzBwbGcyazJEX1MyRHdLQTBMV3pYeEstVHhJdGY1VGxCUU9CNA?oc=5",
-   "time": "2026-12-27T11:05:18+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "f1f5797d63",
-   "title_fa": "\"قوی تر از قبل\" - ایران سرکش در مورد توسعه هسته ای"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran nuclear work to go on at full pace, says Eslami - Minute Mirror",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uOE1Cb2FELVRYeXJLb0RPZ20ybkJsZG5aX1JxaDhtVzlfSjJGaThOQ3M2NHBCeVlaZHJyVmx5NjFiMGl2dS1PMmZkWWlwbHg0OXRzd0N4Y0FOVFVhUC1iX3N0QUEtUUVua2l5b2xn?oc=5",
-   "time": "2026-12-27T11:04:01+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "3a3100681e",
-   "title_fa": "اسلامی می گوید: کار هسته ای ایران با سرعت تمام پیش می رود"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iran plans nonstop missile and drone production under 2027 budget, president says - Türkiye Today",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmRITVVUbkhQd05iaEJVS3ZSemtLazRTeUkxeUdMdkVCRjlRaHVRT3RIMUVoa1l1QmE2TzVNeXQwYmZOd2EyOUZDYl9fbHBwYjl2X0oteW1QbTB4LVNld2N0elp3eEhna0xGeWo3c0hDWFB5eUhyTDJBcGo3RTJXTVNBX3B2Z291ek5VcGRtelBWR3BqalJ1S0h5d3A5MTBKdXJqdXAwRkJMN1lUWUNIWjJmOFlnSmw1MmotUw?oc=5",
    "time": "2026-12-27T10:55:21+00:00",
@@ -793,23 +850,6 @@
    ],
    "id": "35efd9e824",
    "title_fa": "رئیس‌جمهور می‌گوید ایران در بودجه سال 2027 تولید موشک‌های بدون توقف و پهپادها را برنامه‌ریزی می‌کند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "‘Stronger Than Before’: Iran Vows To Push Ahead With Nuclear Programme Amid US-Israel Tensions - ABP Live English",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLXJtRWtheE9XNVBtakRUZ2lxVGVSMkFTQVJBUDlyS0NIMTlCMXpHNDlwYTJIZFNvVW5VVHRKV1Q4a2xhVTRlbHNMQ0JxUWdNTmdWOG51N2ZKTFFleVh3YWpRemlKYzkzQmZFa0E3MU83dGRDT1FHT1lOcDBKSC1aWEVFNDV3RDctVHM4RGR0UG55Mi15WGNPQlQ1OTBidGdqeXlyUTFRajQxZjdsYTExQUM2RTVqdEtheVlGS0w0NlFIbmQ5OGNFQlRDdXJLSUpv0gHWAUFVX3lxTFBSODFqMjNhSFo5UjU0RjhPbk1RQnl1YVhXUTJrRU83LUVHZGM3RUFFLTNLTnM5MUZ2TjZxMVBiOExaT2U3V2w4SUd2ZDdSVU5xbUwzaFB3bGdBNzRBYURRUFJzLXc3ZXJ4U1NfbWl5X1pvS0dzakRtWW13YzNwcklLQ3hWTE9QNi1PN2l4azJxSlNDVm92REpWeUpaZ0ltTlpFaXVUdHZsVG1zb3JvUGpuN0REVVdBZlowOEFsMnZjZHlnU1NObERhRERpeHlRLWZweHFYSVE?oc=5",
-   "time": "2026-12-27T10:47:12+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "05070524fe",
-   "title_fa": "\"قوی تر از قبل\": ایران متعهد شد که برنامه هسته ای خود را در بحبوحه تنش های آمریکا و اسرائیل ادامه دهد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -966,23 +1006,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Iran's nuclear chief vows program will continue \"stronger than before\" - JFeed",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmJhMWY2LWRfdWdMLXR5Tllsb2d2NW5xZGtKQXNUWVlfckNwYkJ0TXYtQmE2dU5XcnVwcUJzcnhiWjY5Rkl4dDktenN5ZFc2eVRjTlhCSy1fZ05ZajV1N0R4MjlOUUFGY3BBRTBaMW1HSnktM1A0WGJZS1o0dWFKZFc5TnMxYjdiNm5VNWpuV3NMOHI0NWtHRlNiZDBaNDZfTmhGR0EtZmhkbFFn?oc=5",
-   "time": "2026-12-27T09:48:09+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "3a4e5805b7",
-   "title_fa": "رئیس هسته ای ایران قول داد برنامه \"قوی تر از گذشته\" ادامه یابد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iran to continue nuclear activities ‘stronger than before’, says chief - Deccan Herald",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3B4NUVyVkRSc21OcVFDQTZKS0xsWnZVYldhRHRfdmhPM1dBWFdCanFkZG1ZRVB5X3ZNbDY0OG92ZjRhc3FtUTJSR1pJWDZpbXhjdDdab0gzVFBQQWNaMDJ3OHVvMHY3TXJHSHhNcmQzM2NUODJIamtpZDdscHZGTUxjWGxrc3BHWS1zTTk0dWJYeDQ1WDREbTVZa0tTeWJ6cUJCSEdOWmRsMEh6Z3FXSmNYYjhsUQ?oc=5",
    "time": "2026-12-27T09:39:47+00:00",
@@ -1049,6 +1072,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Iran: the head of the nuclear agency says Tehran is not reducing the pace or scale of its nuclear activities and continues on its path stronger than before - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdUJLdkdhd2MwMVFFbFRVdlZqVVRweERtT3BHblU3ZUlKQTA1bjhlbWs0eUN6NUZRZ0NiUlpSc3hEQWp1WnV3VUMzRk1aZjdibWEyeG9xVnIzeFdNaWdDNzhLdENyOFBxVGpCdzI2VDlGa3B4UWFXcXJPMExVX25JbFM4cTVXQ19tRkRhOGplTmsyMDN3UXNiLS13UXRoNGtCWUwyNVBPeFB5dXdxY3VaVElrLUNDQy1MN3I3U0J0dGtCRXRaRmpPeXhwbzFkRE5uRFdTZlgtOU1VZzR2bjA0YUlwUFZEM3M?oc=5",
+   "time": "2026-12-27T09:13:04+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "72c4f3766b",
+   "title_fa": "ایران: رئیس سازمان هسته‌ای می‌گوید تهران سرعت و مقیاس فعالیت‌های هسته‌ای خود را کاهش نمی‌دهد و قوی‌تر از گذشته به مسیر خود ادامه می‌دهد."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran Unveils New Nuclear Achievements - Tasnim",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXRxNjl6ZjE2LXZ6RW4zTXdudTdtR3Ytc3lZb252U2xNVVZBNzJ4NlE2SHZNc0JYbkx1SmRoYV8tMjZQRG40VXZBNlJhUTlZN3UycDJGV2lIR0JFYVE1Ykh3aXVWR29mYWFDeVh1Wk5QU3N1ajlITTV4a0JZdFFGODlaVlVHazlSTXNwMDZuQnpuZjRu0gGaAUFVX3lxTFBHcEs1SnpEMmRrZzFJMXgtVmpMSV83RFNDd3RJclVWT1puXzNiSFRlZFRYMm5DaXVMZGJXYnBKQlRBeTNYc3A2Y2FBR0hRRHYzSmdyTDRsUzMyUWM1by1hTnNFWXRINGFxUXlEbWY1TDhZSFVZQmxRRVJKd05xS0FyM1RXa0x6Ti1uanEzVnhHRDMtSUJia2Y3d0E?oc=5",
    "time": "2026-12-27T09:11:35+00:00",
@@ -1079,7 +1119,7 @@
     "+"
    ],
    "id": "e4d2d8a605",
-   "title_fa": "Iran to unveil up to 25 nuclear achievements by 2028"
+   "title_fa": "ایران تا سال 2028 از 25 دستاورد هسته ای رونمایی خواهد کرد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1197,8 +1237,7 @@
     "+",
     "+"
    ],
-   "id": "1edd0076b2",
-   "title_fa": "گزارش: گزارش: پنتاگون در بحبوحه افزایش استخدام، با فشارهای بودجه مواجه است"
+   "id": "1edd0076b2"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1214,8 +1253,7 @@
     "+",
     "+"
    ],
-   "id": "ea3b05d90e",
-   "title_fa": "ارتش ایران از انفجارهای بیشتر نفتکش در تنگه هرمز خبر داد"
+   "id": "ea3b05d90e"
   },
   {
    "src": "GoogleNews·oil",
@@ -1348,38 +1386,6 @@
     "+"
    ],
    "id": "90b826ac33"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s nuclear policy remains unchanged: FM Araghchi - A News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPekpadmFkaTIzZGM1TFlnOS0wWDBsQzlwd2Q0QWlya0VQbkZEbkpuZzFsMlpsZWNWeTFxd3diUlRiTnRVWjUxZC1VUk9mTlNXbkVLSDVob0hHNjNiUzc1YUJ5UDBPZnBXMGV5RHZ0YXo5blA1emFWRzkzai15OFV4aWZCZWVPMXlJSGJaQXV3WWJVUFZTWGQ40gGcAUFVX3lxTE9Ra3JueVVENXZvZ1dnU0xiNXVHWWJ2ZmliQmZGUzdKUllBWlM2T1FlUkczc2w2R3UzaE41WC04ZnFGSjBqdTNlSTJNaHZNY014T1ZYNjRtQzh2R011NGpQQ01yNWFRTVpmZFJLbWxOM2xKZkJOY0dGVUVEZWJkc1pIUk5SbXJfX2dVLW9OZ2FWeUNVNUV6QXF5Y2ZNaA?oc=5",
-   "time": "2026-12-26T23:15:12+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "771cd0248b"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s nuclear policy remains unchanged: Foreign minister - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONy1GYi1DdDhjLThKN01nd2lqWDhMcGZhdk9rd2gxVHd6eUtrcHZTbURjX1RrdEZUMG9TWG9BZTc1Vm5DMnZFc205ZURzVENsU1FHZjVKV1NZSHJaMUdHQWJNb0p5WEhHOU1aRnN2aGVzT3hLM25Wcm9iYnhONGFlSUwxeHlEUzFWaUJ0bFRRYTZMWGpLUmNHWjVGYnAzUDNrX0RV?oc=5",
-   "time": "2026-12-26T22:02:18+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7e91864dc7"
   }
  ],
  "calendar": [
@@ -1402,16 +1408,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (61)",
-  "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (58)",
+  "GoogleNews·Fed": "ok (67)",
+  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (59)",
   "GoogleNews·central banks": "ok (79)",
-  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
