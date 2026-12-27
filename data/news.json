@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-27T11:39:00.132320+00:00",
+ "updated": "2026-12-27T11:48:19.816202+00:00",
  "items": [
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
-   "time": "2026-12-27T08:49:43+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "d73b0f0eb6",
-   "title_fa": "پس از اینکه ترامپ اقدام نظامی فوری علیه ایران را رد کرد، نفت سقوط کرد"
-  },
   {
    "src": "GoogleNews·banks",
    "title": "FDIC’s 0.39% savings rate leaves a $902 gap - JournalArta",
@@ -38,9 +17,28 @@
    "title_fa": "نرخ پس انداز 0.39٪ FDIC یک شکاف 902 دلاری را ایجاد می کند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran War 2027: Who Controls Hormuz and the Red Sea? - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tbUVRSm9vLVZJTG12SW9GVkU0ZFlVZkVmWm04R0pOMEFkeGZJUXBjcjVtMHU2NUlid29r?oc=5",
+   "time": "2026-12-27T11:36:19+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "c4bfd636a3",
+   "title_fa": "جنگ ایران 2027: چه کسی هرمز و دریای سرخ را کنترل می کند؟"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure - Kurdistan24",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTJvNlZuZE1obFNnWVoyUElBaVFtWS15ajEwQ2dQb29ZQVNsczZXSkQ5Q0Vld3ZDdXg1WlQtMHdqeTNkalNNaWladGlsV2xkZXV4V0tnbE13MlFaZWtvOG5mWXNXd215YzNUUlVzX1lyZVhyc0VuTmdHSEktc0k4alJSZlBuWDBPdHlOYzdtZmVVNnA0MFVnWDdaR2VUVFNqQ1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KbHk1MlZkMUhESVBocGZfQnNwdnY3WHdfOTJkWTFITnVjajJIMnRzdG9tY3FUSnpSSkxOZV9kWFZheHV2SmdZOEJtOGZpSVU2OUw3aWx3?oc=5",
    "time": "2026-12-27T11:06:46+00:00",
    "score": 6,
    "tags": [
@@ -320,6 +318,25 @@
    "title_fa": "اگر ایران تنگه هرمز را ببندد چه اتفاقی می افتد؟"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US-Iran sign 14-point MoU ending military operations, reopening Hormuz - DD News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmtrQVczR21vUWVSUk1wMTJWSjE2M1dMb0lLNW1KcUdVaDNOanFiUzBPNXFfTlVlUzI2aDh0U0o0aXBHYkZMVUdCOTVETC1SalNlakxCOURRQ2lPelFENWxFcWNhSk5PQU5WZk9FYkNfSmRTcThHbXFkU2FGNU15SFVwU1Y3TnNzMmFGOTh5Y2w1SmNyR2FMd1hKdw?oc=5",
+   "time": "2026-12-26T19:31:01+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "-"
+   ],
+   "id": "a246f32513",
+   "title_fa": "ایران و آمریکا تفاهم نامه 14 ماده ای برای پایان دادن به عملیات نظامی و بازگشایی هرمز امضا کردند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz - Tehran Times",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
@@ -501,6 +518,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "‘Stronger than before’ — Defiant Iran on nuclear development - World Israel News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUNPRWdNY2NHeUQ0b3NuNnA1eThnNkdlT1YweC1uV3B4UjdUYU1kYXJTS0hEU2xnV1R5enFBLXR6S01LVWRjNEtNRG5ScHU4cmMyTzNpQy1pZm1tNm5TRGNWZmw0V3FQMFNLU1JHM19QQnVEWnhfdG1IcWRhS3dTdlpvb0FUMkt2SFBtdU930gGTAUFVX3lxTE51SHRpb1RDOG54OGZEX2hFTjhFZjV1R2J1cHNyREotbnlVcE01NnF5c3dRWVpnMURfdjR0MUVCLVRkdVZEZmI0Q0hJa2hGYnNQZ05QWjVnODl2MkRRb3BRRS1LMnhJbUlqeWZBX0pHSzBwbGcyazJEX1MyRHdLQTBMV3pYeEstVHhJdGY1VGxCUU9CNA?oc=5",
+   "time": "2026-12-27T11:05:18+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f1f5797d63",
+   "title_fa": "\"قوی تر از قبل\" - ایران سرکش در مورد توسعه هسته ای"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran nuclear work to go on at full pace, says Eslami - Minute Mirror",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uOE1Cb2FELVRYeXJLb0RPZ20ybkJsZG5aX1JxaDhtVzlfSjJGaThOQ3M2NHBCeVlaZHJyVmx5NjFiMGl2dS1PMmZkWWlwbHg0OXRzd0N4Y0FOVFVhUC1iX3N0QUEtUUVua2l5b2xn?oc=5",
    "time": "2026-12-27T11:04:01+00:00",
@@ -634,6 +668,23 @@
    ],
    "id": "1109895668",
    "title_fa": "رئیس آژانس هسته ای جروزالم پست می گوید ایران فعالیت های هسته ای خود را تشدید خواهد کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eslami to Nournews: Iran’s Nuclear Response to US-Israeli Plans - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUzBqQ2stVWF1OTdPUXhWbWFkamlRdzRJejhMNjdORzlFc21Bak1aN0VoaWtXQ2duY1B3akNfNnpQY2NaSHM5blRQNGFITnZoN0xTZzNBc09mODFXRm9RWHdPdFJOeWl2b3RzbDJjZlRnT2x5T05yT1NhTWRLZy0zcDlOM1ZjZW96clNTWVZFLVpaUGRWUGtlS1lhQTI2dw?oc=5",
+   "time": "2026-12-27T10:13:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ffe028a76a",
+   "title_fa": "اسلامی به نورنیوز: واکنش هسته‌ای ایران به برنامه‌های آمریکا و اسرائیل"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1064,23 +1115,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Iran: Controlling the nuclear program – possible, but with challenges - World Today News - Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkRURnV3R1FzTDBUUWVMLXNOVEJtR2Ric0g5dTdrbVdyV29uT09yNFpSYmUtaE1Yb0lSMkNValJzTDBuUVBUR25pS3FMSkx2czVOc0FEa0VFbUJobWFFY1VWaFVRcGxIZGZjTFJnbkRoYkNIQ0dlNWVhbWgyaEZnUjR1NVBJcVZfa3gtOFQwQWtQTmFiaW1DQUZtYXVXS3ZDSWprTXBoNnVwd0I3?oc=5",
-   "time": "2026-12-27T03:25:53+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "a32ff552ac",
-   "title_fa": "ایران: کنترل برنامه هسته‌ای - ممکن، اما با چالش - اخبار جهانی امروز"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iraqi delegation returns from Iran talks on tanker attacks, factions - 24 News HD",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV3d0cHV1LXdjM3A2LTFMOXpfQnJlQ3h2RXc0WlR4MjlZVjZtbTNkYnAzWnN4bmxZZFp4QTgxTGxnS0JZRi1xWjd3bWU5blBzS0NYeG1QZ2RCTXFQS2hla1psdWI5TUIwbkdOekxrMThJUnFLOTlrMVlXejdMTjVDUVBCcm1vVnZvYmRyU2JfOURyalFSQUtIVjlwTQ?oc=5",
    "time": "2026-12-27T03:08:23+00:00",
@@ -1195,8 +1229,7 @@
     "+",
     "+"
    ],
-   "id": "7e91864dc7",
-   "title_fa": "وزیر امور خارجه: سیاست هسته ای ایران بدون تغییر باقی می ماند"
+   "id": "7e91864dc7"
   },
   {
    "src": "GoogleNews·oil",
@@ -1212,8 +1245,7 @@
     "+",
     "-"
    ],
-   "id": "32292f026e",
-   "title_fa": "کاهش نگرانی های عرضه باعث کاهش قیمت نفت خام می شود"
+   "id": "32292f026e"
   },
   {
    "src": "GoogleNews·oil",
@@ -1297,24 +1329,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Peace deal hopes fade after Trump rejects ‘garbage’ Iran proposal - DD News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYXppMG9EVlZEbF9lbEo1bFlXY3oyTkdWRkRPcm1SV19CaWhjNGZaOUY3VXc3emREN2k4ay1KSFV5UFpueVg0c3ItX0c4Si1xQ0E2cUJVQTRqUkhnNUhPUmZjMHZpSW9lSDNSbEUtcUdtYXlWcFhBbm5MQWgzWXBqODVUcDEzQVpCTnl3M2hwZE1fTU0?oc=5",
-   "time": "2026-12-26T19:30:47+00:00",
-   "score": 4,
-   "tags": [
-    "کاهش تنش",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "?"
-   ],
-   "id": "d460238a57"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Araghchi says Iran's nuclear policy remains unchanged - Roya News English",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFplZElFcGlTX3N1OHVGeXlHU2NHR0I5S1hxWFlTLS1qQjVJaEt3SmtTbGt1dUhkTDFDMEhiQk16cTdlNlJ6S1NVVkVCU04yX21kNU9zRXRNbVExazBiZEl2NFV1ZHlhWnkyTlZKcHNyQWs2T2xfei1hcG4ySU5GMVRDQThQcy03c3ExMjhtYUc?oc=5",
    "time": "2026-12-26T19:02:29+00:00",
@@ -1360,22 +1374,6 @@
     "+"
    ],
    "id": "a6eb039883"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran's FM says nuclear fatwa is unchanged weeks after declaring it gone - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FMWNzREdNTUhNQlh0UXZrNDdBaWR3SXNoTzMwX0FLZVJ0RUQ5Q3ZJYU9QMjlvRUI4ZlY3QXhheE41ZVdzY19DdnZTc2ptM0k3V1E?oc=5",
-   "time": "2026-12-26T17:25:17+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "613a1770c4"
   }
  ],
  "calendar": [
@@ -1398,27 +1396,27 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (56)",
-  "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (55)",
+  "GoogleNews·Fed": "ok (52)",
+  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (58)",
-  "GoogleNews·central banks": "ok (79)",
-  "GoogleNews·dollar": "ok (40)",
+  "GoogleNews·central banks": "ok (75)",
+  "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
-  "GoogleNews·بانک مرکزی و سکه": "HTTP 429 (0)",
-  "GoogleNews·gold desks": "HTTP 429 (0)",
+  "GoogleNews·بانک مرکزی و سکه": "ok (0)",
+  "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "HTTP 404 (0)",
+  "FederalReserve": "ok (20)",
   "calendar": "ok (2)"
  }
 }
