@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:05:31.825730+00:00",
+ "updated": "2026-12-27T07:15:10.772488+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -135,21 +135,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Four Tankers Hit Mines near Strait of Hormuz - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3JmWW9NVXZyeXY5RWtxbjhvQkZBNC1FRkxIVWdPbk4tNjNFVmtxeWN1eld2MFRfNmlIZ0dWb3hHR0N1ekdERzBTRDhtUk9zT01SUDIyV21xYWZWZ2ZfalFvZlpaNUs2RVQ1WTNDUm9sV3NQdktIbUR5QVBpbXJHVFBuLTFIeHRybGc?oc=5",
-   "time": "2026-12-26T12:27:03+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "bb7b8555dd",
-   "title_fa": "برخورد چهار نفتکش با مین در نزدیکی تنگه هرمز - شرق الاوسط English"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Two Oil Tankers Explode in Western Strait of Hormuz - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rR0tNcHo3V3loOWYzMGEwa0Q0UlFTaUhVczdQVWE3U1pmLXFCRHA4a1d0QnpHVWFFZVVvY21HTGxzX3ktX2c4UkczTlo3cWdMQXp0cFJqeGc3eWF0Q2EzV0xBQjd5RVo0UlRXbkRSbFBUSExUblZJWXUwYw?oc=5",
    "time": "2026-12-26T12:15:21+00:00",
@@ -164,6 +149,44 @@
    ],
    "id": "feef00d461",
    "title_fa": "انفجار دو نفتکش در تنگه غربی هرمز"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "TRUMP THREATENS TO DOUBLE CANADIAN AUTO TARIFFS AS US INDUSTRY LEADERS WARN OF CATASTROPHIC CONSEQUENCES - OGM News NG - Digging Deep for Verifiable Truth",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvWHR0RmJ5SnFlMVRJd1QxcEF4bkdTU1pzWG55X3RBX2lkUF9Wd2lNd05EUjFvR05xeHRBNmNPUWZkdWdRengxNVJWR054M3lkaTVwS245UlJsaUtKU1lHOFVtLWU3YkxYOGdzOXBEUlNFdU8zRm84SGR3?oc=5",
+   "time": "2026-12-27T07:00:00+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "a3b5675909",
+   "title_fa": "TRUMP THREATENS TO DOUBLE CANADIAN AUTO TARIFFS AS US INDUSTRY LEADERS WARN OF CATASTROPHIC CONSEQUENCES - OGM News NG"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Slips As Trump Eases Iran Fears, But Set For Big Annual Gain - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZzA4aF9GYTR6TlJJSFhWM3M0ZEMybndnejd6c3FuMmloWWNVc05xRVVFdWdITXF4aGxnSWR2d0xfWTdaSU5hQkhhRWhlVjU3SGN4V0N6T1BzX0x0QWNKVmV6Z0lUN1NhcjlzRWdHVWNrUnJoR0JRbjJSdTNmenVhSVRxWnJ2T0R1RzE1a2FmODhNOHVnU1YtdA?oc=5",
+   "time": "2026-12-27T06:00:15+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "21955bf20e",
+   "title_fa": "Oil Slips As Trump Eases Iran Fears, But Set For Big Annual Gain"
   },
   {
    "src": "GoogleNews·trade",
@@ -1204,8 +1227,7 @@
     "+",
     "?"
    ],
-   "id": "b9c9a3f61f",
-   "title_fa": "هشدار استیو بنن به ترامپ درباره اقدام نظامی در کوبا"
+   "id": "b9c9a3f61f"
   },
   {
    "src": "GoogleNews·US data",
@@ -1346,22 +1368,6 @@
     "?"
    ],
    "id": "22b152ac59"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0hKVlNFSmZPV2Z1SlVfU2VVU3Zmb0xHeWh1eEdVR3lUeXVydDRyR25YZkNXUHd0OG5Ebi1kbmVRNktyTmFmX1kzQTNkbV9MNEl1Q0dDR0ZrZm1CeWFGbFFNOUxJTHRCekJHeVdRb2VpaVd1VGxKMnByTGlPSm1LVEtjX1pPdG85QkFWdEdwajNCQm1sTGxzT0JZckdic0QtTTRKTlBXRjRoX1RXTDFsc3lJSmFmbnV2?oc=5",
-   "time": "2026-12-26T17:21:28+00:00",
-   "score": 3,
-   "tags": [
-    "طلا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "?",
-    "+"
-   ],
-   "id": "2a5e071e4c"
   }
  ],
  "calendar": [
@@ -1384,7 +1390,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (46)",
+  "GoogleNews·Fed": "ok (48)",
   "GoogleNews·banks": "ok (50)",
   "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
@@ -1392,7 +1398,7 @@
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (65)",
   "GoogleNews·trade": "ok (58)",
-  "GoogleNews·central banks": "ok (74)",
+  "GoogleNews·central banks": "ok (82)",
   "GoogleNews·dollar": "ok (31)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
