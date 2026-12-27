@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:43:29.431813+00:00",
+ "updated": "2026-12-27T07:52:50.549337+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -83,25 +83,6 @@
    ],
    "id": "ee9eebdd4c",
    "title_fa": "اگر ایران تنگه هرمز را ببندد چه اتفاقی می افتد؟"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US-Iran sign 14-point MoU ending military operations, reopening Hormuz - DD News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmtrQVczR21vUWVSUk1wMTJWSjE2M1dMb0lLNW1KcUdVaDNOanFiUzBPNXFfTlVlUzI2aDh0U0o0aXBHYkZMVUdCOTVETC1SalNlakxCOURRQ2lPelFENWxFcWNhSk5PQU5WZk9FYkNfSmRTcThHbXFkU2FGNU15SFVwU1Y3TnNzMmFGOTh5Y2w1SmNyR2FMd1hKdw?oc=5",
-   "time": "2026-12-26T19:31:01+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "-"
-   ],
-   "id": "a246f32513",
-   "title_fa": "ایران و آمریکا تفاهم نامه 14 ماده ای برای پایان دادن به عملیات نظامی و بازگشایی هرمز امضا کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -369,23 +350,6 @@
    ],
    "id": "d22ea3c3d5",
    "title_fa": "سیاست ایران در توسعه سلاح های هسته ای بدون تغییر باقی می ماند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Abbas Araghchi: Iran is committed to the peaceful use of nuclear energy and compliance with the NPT - 1News.az",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ29lU09pUnVfRTg2MW5HNG1kZ19saDI4SVUwalNodkEtc2VjY3ViWGZEYUk1YkFiSC1iemF6d01HRFNGY05qV3dJa3pqOWt6OC1qN1pxeFVlN3JLUzlEN0d6dE1zajRZeFl3WWNyX0VudnJkdng1M241Z21NNC1kS0ZzSmJBYVRaOW5sRzRsbWYyQU0xdzRPS1JVNGwxcWs3dE90UGRkUlNQUXZzZ3N6MDNRRE9zNllaTDBjbTE1RmRLb2ZYZUpoTjdRUzB5Mko2N3lQRS16c20?oc=5",
-   "time": "2026-12-27T05:15:17+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "e16eb45b7c",
-   "title_fa": "عباس عراقچی: ایران به استفاده صلح آمیز از انرژی هسته ای و پایبندی به NPT متعهد است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -662,6 +626,25 @@
    ],
    "id": "a950b2ff82",
    "title_fa": "وزیر خارجه: رهبر جدید ایران ممنوعیت تسلیحات هسته ای را حفظ می کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Peace deal hopes fade after Trump rejects ‘garbage’ Iran proposal - DD News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYXppMG9EVlZEbF9lbEo1bFlXY3oyTkdWRkRPcm1SV19CaWhjNGZaOUY3VXc3emREN2k4ay1KSFV5UFpueVg0c3ItX0c4Si1xQ0E2cUJVQTRqUkhnNUhPUmZjMHZpSW9lSDNSbEUtcUdtYXlWcFhBbm5MQWgzWXBqODVUcDEzQVpCTnl3M2hwZE1fTU0?oc=5",
+   "time": "2026-12-26T19:30:47+00:00",
+   "score": 4,
+   "tags": [
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "?"
+   ],
+   "id": "d460238a57",
+   "title_fa": "پس از رد پیشنهاد ترامپ از ایران به توافق صلح، امیدها کمرنگ شد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1231,7 +1214,8 @@
     "+",
     "?"
    ],
-   "id": "3c8fae3aef"
+   "id": "3c8fae3aef",
+   "title_fa": "ژانویه چهارراهی برای تعرفه های ایالات متحده در حالی که ترامپ دوباره کره جنوبی را به دلیل مازاد تجاری تحت فشار قرار می دهد"
   },
   {
    "src": "GoogleNews·trade",
@@ -1372,6 +1356,22 @@
    "tags": [],
    "dirs": [],
    "id": "a908a19b3d"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "US-China Trade Truce Extended; Chip Export Bill Still Unsigned - TalkMarkets - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zbl9Lak16a0JPelhlb09IcndhVm55VTlobVlYeHNDcy1qY2dEN2xBeWNUYkpTZFZrWWNn?oc=5",
+   "time": "2026-12-26T17:22:00+00:00",
+   "score": 3,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "22b152ac59"
   }
  ],
  "calendar": [
@@ -1394,16 +1394,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (46)",
+  "GoogleNews·Fed": "ok (47)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (53)",
+  "GoogleNews·geopolitics": "ok (52)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (70)",
-  "GoogleNews·trade": "ok (56)",
-  "GoogleNews·central banks": "ok (72)",
-  "GoogleNews·dollar": "ok (32)",
+  "GoogleNews·Iran nuclear": "ok (67)",
+  "GoogleNews·trade": "ok (58)",
+  "GoogleNews·central banks": "ok (77)",
+  "GoogleNews·dollar": "ok (34)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
