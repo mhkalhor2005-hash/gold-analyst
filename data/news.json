@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:35:43.715070+00:00",
+ "updated": "2026-12-27T12:45:05.328901+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -36,6 +36,23 @@
    ],
    "id": "a9d8ebf5d3",
    "title_fa": "نرخ پس انداز 0.39٪ FDIC یک شکاف 902 دلاری را ایجاد می کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says four tankers hit mines near Strait of Hormuz — Anadolu - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVhXeXlySFk2ckZ6LVgtMjI5X0w1dTlZMk9OZmw0aFVQenNMRV9ERkc4QWdlR2MxQW1QSEVqU2JSU2FTamhEbDRyQzk2Y2ZkckZleWY2N25MQ3hjUGV4M3pvMmF4TUlhdDN5V184UHVVSVB1LXBCeXYzRnRSWHZ0aVJ5NjdQM2VDanM3TmhnV05EemtNbk02Njl0RW42SXVPM3pMQXV1YlQtWkhUSlo1QmppM2psWC1L?oc=5",
+   "time": "2026-12-27T12:39:59+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "867f02dc02",
+   "title_fa": "ایران می گوید چهار نفتکش با مین های نزدیک تنگه هرمز - آنادولو برخورد کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -199,23 +216,6 @@
    ],
    "id": "dd893af494",
    "title_fa": "انفجار دو نفتکش در نزدیکی تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iranian Navy reported two more oil tankers hit sea mines in Strait of Hormuz - ABNA English",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYXBkd3l6MWxJbEM4UU5OYk5ydDU1Wno1WVpoNkpCQ3pqZC1Vdkp1dE5jcDBVeUM0RktTNzN2ZDQzdkVvWGpEM1kxS3dtYW9KNnRWbGxQeDF0ZXl2cl96MkNDVnM3Z0RQdGZmRE1ib1pOZGxLOXYzZUc5bmhybjhBOUFvVFppbDdMeklmVmpXUDIwb0hOY1hVV2VPQWRNVU1fM0xR?oc=5",
-   "time": "2026-12-27T09:58:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "db91e25064",
-   "title_fa": "نیروی دریایی ارتش جمهوری اسلامی ایران از برخورد دو نفتکش دیگر با مین های دریایی در تنگه هرمز خبر داد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -392,6 +392,25 @@
    ],
    "id": "ee9eebdd4c",
    "title_fa": "اگر ایران تنگه هرمز را ببندد چه اتفاقی می افتد؟"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US-Iran sign 14-point MoU ending military operations, reopening Hormuz - DD News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmtrQVczR21vUWVSUk1wMTJWSjE2M1dMb0lLNW1KcUdVaDNOanFiUzBPNXFfTlVlUzI2aDh0U0o0aXBHYkZMVUdCOTVETC1SalNlakxCOURRQ2lPelFENWxFcWNhSk5PQU5WZk9FYkNfSmRTcThHbXFkU2FGNU15SFVwU1Y3TnNzMmFGOTh5Y2w1SmNyR2FMd1hKdw?oc=5",
+   "time": "2026-12-26T19:31:01+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "-"
+   ],
+   "id": "a246f32513",
+   "title_fa": "ایران و آمریکا تفاهم نامه 14 ماده ای برای پایان دادن به عملیات نظامی و بازگشایی هرمز امضا کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -674,40 +693,6 @@
    ],
    "id": "da685e2a30",
    "title_fa": "اسلامی، رئیس هسته‌ای ایران می‌گوید کار «قوی‌تر از قبل» ادامه دارد، بدون کاهش سرعت یا مقیاس"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "‘Stronger than before’ — Defiant Iran on nuclear development - World Israel News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUNPRWdNY2NHeUQ0b3NuNnA1eThnNkdlT1YweC1uV3B4UjdUYU1kYXJTS0hEU2xnV1R5enFBLXR6S01LVWRjNEtNRG5ScHU4cmMyTzNpQy1pZm1tNm5TRGNWZmw0V3FQMFNLU1JHM19QQnVEWnhfdG1IcWRhS3dTdlpvb0FUMkt2SFBtdU930gGTAUFVX3lxTE51SHRpb1RDOG54OGZEX2hFTjhFZjV1R2J1cHNyREotbnlVcE01NnF5c3dRWVpnMURfdjR0MUVCLVRkdVZEZmI0Q0hJa2hGYnNQZ05QWjVnODl2MkRRb3BRRS1LMnhJbUlqeWZBX0pHSzBwbGcyazJEX1MyRHdLQTBMV3pYeEstVHhJdGY1VGxCUU9CNA?oc=5",
-   "time": "2026-12-27T11:05:18+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "f1f5797d63",
-   "title_fa": "\"قوی تر از قبل\" - ایران سرکش در مورد توسعه هسته ای"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran nuclear work to go on at full pace, says Eslami - Minute Mirror",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uOE1Cb2FELVRYeXJLb0RPZ20ybkJsZG5aX1JxaDhtVzlfSjJGaThOQ3M2NHBCeVlaZHJyVmx5NjFiMGl2dS1PMmZkWWlwbHg0OXRzd0N4Y0FOVFVhUC1iX3N0QUEtUUVua2l5b2xn?oc=5",
-   "time": "2026-12-27T11:04:01+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "3a3100681e",
-   "title_fa": "اسلامی می گوید: کار هسته ای ایران با سرعت تمام پیش می رود"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1231,7 +1216,8 @@
     "+",
     "+"
    ],
-   "id": "d22ea3c3d5"
+   "id": "d22ea3c3d5",
+   "title_fa": "سیاست ایران در توسعه سلاح های هسته ای بدون تغییر باقی می ماند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1380,6 +1366,22 @@
     "-"
    ],
    "id": "32292f026e"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices steady as Iran fears ease - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqUlJJalFwNGM3TFpZc3lTZTVNem9GSEFrNGt4RUtOR1cwZnc2dTJVZGYzSEp5UTZaQmF0S3BjNXJBWnFBd0ZxX3hfSWo3TmpL0gFWQVVfeXFMT2FMeXllSVd1OHd4Ri1CZXRRRUJ2VDhXRVBYdmw4SmF1dkhVb3l3bFo4M2dtdDlFNXpuNDc5UHdmQW1RQTNxMXVWM29lQjNiZVdJaVVmVmc?oc=5",
+   "time": "2026-12-26T21:08:36+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "6809061f1c"
   }
  ],
  "calendar": [
@@ -1403,14 +1405,14 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (61)",
-  "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (55)",
+  "GoogleNews·banks": "ok (51)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (58)",
-  "GoogleNews·central banks": "ok (80)",
+  "GoogleNews·trade": "ok (57)",
+  "GoogleNews·central banks": "ok (77)",
   "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
