@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:37:10.743561+00:00",
+ "updated": "2026-12-27T21:46:40.117987+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -139,6 +139,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Two Oil Tankers Explode East of the Strait of Hormuz - شبكة يافا الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaVYtNnBmV1ZBSmpmalNJS2QxQU9fanBpMTU0SGJxbWNXR0NabHpnRjFoSVhYSVZYYUhrd2s2dHQyVmw3cGs2RzQtdVBlVnQ1?oc=5",
+   "time": "2026-12-27T14:34:45+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "446c54d25c",
+   "title_fa": "انفجار دو نفتکش در شرق تنگه هرمز"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Two Oil Tankers Catch Fire After Hitting Sea Mine East of Strait of Hormuz - 8AM Media",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0JqWFdRbUxNV2NraTRNUFpwVGhoSTBLWUZuY09VNE9wbXE2NURaOUNJQnhaaGdicW9WTDdVZHpqSkRySU9oTUZ2Zzk0S29DWVNwaHdaUXdPaWl2eHR4OWZ5cjh6Zl9SZDFfVWdPUzJ4YkJ4bEI5TnZyZ1ROMktXR0dYdUMzRGR4S2JXTHFuZ2xPSzJ4SGp0TlFKd3o4dw?oc=5",
    "time": "2026-12-27T12:51:14+00:00",
@@ -225,23 +242,6 @@
    ],
    "id": "b489c05b0d",
    "title_fa": "عراق سیاست جدید بازاریابی نفت را در بحبوحه بسته شدن هرمز اتخاذ کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Qatar to buy millions of tons of US LNG as Hormuz blockade, war cuts exports - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdnpsSW1ia29jcllnbUxhel9EOVdNNnY1U3BkS0hRNlRUTWNsX3BtUE5ZV2FnaXBqbThuS0ZpazBVdjhlY0hPeTJGUnJNQ1k2VzRwaHNGbS1POVhtZWU3dzVGS2RpZG9wX0ZzRGwxVGpPa09sandTcVBGb0ZmVzh1MVhZTEt1Z0w4Tl9nLVRqUQ?oc=5",
-   "time": "2026-12-27T10:55:48+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "fd13017e46",
-   "title_fa": "قطر میلیون ها تن LNG آمریکا را به دلیل محاصره هرمز خریداری می کند، جنگ صادرات را کاهش می دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -337,25 +337,6 @@
    "title_fa": "هیئت عراقی از مذاکرات تهران درباره حملات نفتکش بصره بازگشت"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Says Four Oil Tankers Catch Fire After Hitting Mines in Hormuz: 53 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUXZLVl9lYzkwQVJBdkFaeDVaQXRiajFUQUhvRmY5ck9sWjVra3hxV0tldVlTazhid0d4Y3N0SzBBdlpSelBBWnJiekNuOVJfQXlza1ZkR2Z5ZmxZd3Z3alZCT3p6WTUzRnpDR29zZFU3bXNmQnlfTHFXR0RaOHoyT1Q0Yl9kV01KNTZUYmxMQUppREpZRk1VY0Q5eHI2NVZTTTRMTUtPTTY3WGlyTjAxZ0k5MkxzdUdZQ1VGZTJ4dWI0VHY4NE5VWHgtQ1A0cVROMmc?oc=5",
-   "time": "2026-12-27T08:31:50+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "9b892c5b30",
-   "title_fa": "ایران می گوید چهار تانکر نفت پس از برخورد با مین در هرمز آتش گرفتند"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Tanker Hit by Unknown Projectile in Persian Gulf - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44elNOeTZ4Z2dZczJzc1hQLXBjdVYzMWlETHB6bERNNGQtWFdpMzZpM3labWRwakZXa3Y4bmNkZi1wSFE5VHJqT0ZUYWpBMTFNclZLZnA1YUhBRl94Qk4zb3I5bENGbGRRcDYtaVFCQWNYNmc3LVNz?oc=5",
@@ -433,6 +414,27 @@
    ],
    "id": "74b496b76a",
    "title_fa": "قیمت PCE نوامبر ایالات متحده 3.8٪ افزایش یافت. هسته در بالاترین سطح 3 ساله، فدرال رزرو به افزایش نرخ ها ادامه می دهد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Trump: The Federal Reserve, not China, Russia, or anyone else, is our country's biggest and most dangerous enemy - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakNaRlA3cUJfUC1jRjlUdDd3WkJsVnhBWGVWN1Q1MXF4SHpHUEhvclNLSC1TZ29BZXFheTliZXJSbzItS3hnb1EyenFZV2FOZU1MV0hRaW8yaVZLZWV0ZFNhUzBoU195dXlLSHBiMDRXdlpqQlZNbnY2Y3l5MnNvSFRPZElWWVVaV0cwcGhHV2bSAZYBQVVfeXFMTVByLWw0TXNQbDRmRnh3R3hRWGtFSUFlWGJ4WnZqYTdmMlBrb2ZWbWlhY1JWZjJlSllHaGFvbXhEc2paQ1JIT0hsX1JEcHZjaTBoclZROGRya0w4NWQzTTU0WmJjQkJUTHdVUkdiSV8xYXBRbHNybTVZV21WZm9IdWlfZ1RsQ0UwZzBablRPaHF5bFI4Qy1B?oc=5",
+   "time": "2026-12-27T20:27:00+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "روسیه/اوکراین",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "3194caebab",
+   "title_fa": "ترامپ: فدرال رزرو، نه چین، روسیه یا هیچ کشور دیگری، بزرگترین و خطرناک‌ترین دشمن کشور ماست"
   },
   {
    "src": "GoogleNews·trade",
@@ -689,23 +691,6 @@
    "title_fa": "حملات مرگبار کریسمس به کشتیرانی، بحران دریایی خلیج فارس را در 250 حادثه گذشته"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "US popularity among Japanese falls to record low amid Iran war - Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0doMGVQWkVPSTNxTTBWVTdjQUJqbW5rUkZNc0pvUExTeUtYZEpxYnd0UGZKMTFVZlhzVEFmMTNfWVdRZG9VQWUzcC1rbl9Zc3NzbXVCTVZOTVdybEFMelNEd05YZGlDTHEzc3ZFTmQ0UUJ5M1N4T2NCRjlWYl9ZQzVDVVFfQjktNXZVME42M0RvY2hUZlBITWYtOTRhUkVyQ1V1RHJKOWlWS0FtMXVYWmRnWlpNMVZRMHhN?oc=5",
-   "time": "2026-12-27T18:12:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "054fa0b84c",
-   "title_fa": "محبوبیت ایالات متحده در میان ژاپنی ها در بحبوحه جنگ ایران به پایین ترین حد خود رسیده است"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran plans to build 20 small nuclear power plants with Russia - AzerNews",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vWXVudTdLVmMySWhoeHhNNnptSGx3ZXRDSjhWb2Y4VU13YXdqV0tlQlE1Qk1lR2lpVmVScEs0eXZ5MS1Bb05HWERpQTdKakhXX19KRw?oc=5",
@@ -740,23 +725,6 @@
    ],
    "id": "6c478d25aa",
    "title_fa": "ایران از پیشرفت‌های هسته‌ای در درمان سرطان و کشاورزی رونمایی کرد و برنامه‌های بازرسی آژانس را به چالش کشید."
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Secret US Air Force study exposes Iran war preparedness failures, raises concerns over future conflicts: Report | Hindustan Times - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSWMwSlJvME51MFNYYXhtUENqWkpDYUdXUlRfcU9lNUtETnY0LWdqRzhEanhOTXR2SFN5eTJvS3phNmk5UF9KRUlLcVRDc0I0eHIxNTdwZ3g5SmpMNDdXWFY1enR0YnhXeXdWa253T2lnS0FfRDVHUjJEVTZtWEFSamRaSEpSZUhxcEE4Vk8wMEMwcXJybEpLTTZzOUZBWmxiOGtGcElZNHhXMnZzaWdoSHYtSTNOWFZuRnVvQWhqQXNDVzBmaThMQjhwd1h3ZVpidDVqVnRNTGJHcTc4YlBGZnFtbHFZcjJDN05rYVpYWURDS1NPR3lGSTZ5VWhsZE9rUlk5c2Fsa2lFOTFR0gGSAkFVX3lxTE1feUx1ZEhCVEtPU0dWb1VhX2RlUmhFMzR5cWg5SEVxLWs5czdDTlFsc1Fzc0tUZk1jS21jQWJTR21mQUtxeWJBVjdvQVJGeHoyQ1VRX21xZVJ6aUZVZ2pEenJYT1N0a0JnVUpnbDlyWXhPMlNfQmVUTEozQk0xVGU5Ym1hSkNCOWoyNlF1S3RySTk1N0MteVZtTDBsUzF1bE0ydU9aUnlOaml2RU8yMjhnTExaemZoSTRVeUJfS3ZBbHRHX2Zvd01mZ1FMUXpreXgtMHdWYU1JVDBRVFNlblhNTGxEaHdJY2dEZU05Zmc3MU5qWmFVRnN2NWZLVmZ4aDZYYU5SdEVpRGN1V05GcHBLR0E?oc=5",
-   "time": "2026-12-27T17:34:38+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "6c888867fe",
-   "title_fa": "گزارش محرمانه نیروی هوایی ایالات متحده شکست های آمادگی جنگی ایران را فاش می کند و نگرانی ها را در مورد درگیری های آینده افزایش می دهد | هندوستان تایمز"
   },
   {
    "src": "GoogleNews·trade",
@@ -1237,7 +1205,8 @@
     "+",
     "+"
    ],
-   "id": "0de3848b77"
+   "id": "0de3848b77",
+   "title_fa": "این مقام می گوید که ایران فعالیت های هسته ای خود را \"با قدرت بیشتری نسبت به قبل\" دنبال خواهد کرد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1253,7 +1222,8 @@
     "+",
     "+"
    ],
-   "id": "0e20260159"
+   "id": "0e20260159",
+   "title_fa": "فعالیت های هسته ای ایران تحت هیچ شرایطی متوقف نشده است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1384,6 +1354,38 @@
     "+"
    ],
    "id": "d1566f775f"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s Foreign Minister Says Nuclear Weapons Ban Remains in Force - The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVZWeFdoU1FjNVpJRGVpalVxSm1Rd2xIdE4xODg4VGJrQnRLNDBNTHl0Vm5hZDlwRHNQOU0tRVVoaThCZzktZjZrdF9vd1RIU2dvZ1RwY2ludXRMUy00ZXVLWFRkTzR5dXhtRWhualc0OHdUZjRvTWI5RHpFV3poWGhOdUliWDBRT3FudEpWZ2JSUVJ5bnNhaDlVaXFtSThwWk9xR1Nn?oc=5",
+   "time": "2026-12-27T12:09:02+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c2f1f90efc"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran reports fresh tanker incidents in Strait of Hormuz - anews - A News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEdpamFqMi1tcDBrcUhuWkEyTFRhNTA0ZzQ3UHBXQU5GQ1VzVDBNUVJ2azdNSGVFcllzdTFYX0Z1Z2RHX2RkMC1IdTRBRmpuQzRYTlFtcFRfeFdaMFhoNWVJekpnSmJIaGRrT1M2VmNQdUIyNXR3ODF6cHdOem5FeG5KOGZxN29taEhsWkRJaTQwTmtiYXBSY3JNNFlTRG1qNUl0My1XLWliSEZPMGfSAbMBQVVfeXFMTk1lTC1IaDNWYUJMYXdfcmdGay1Cekx0QmE2VURMVjM3dEhDYXRSNXBnYWJJUmVEdXk3bmR5MlJidDQ3YXFES091TWFhdHlwd0FlVlhRNm1vdG9Pam5aazJVMUxtVFcwcm40TWQ3RWd0TUdQQ1FyaHlLVG1ISFdTRmJibGIxa2lGd1dUai0wd3ZpQkV2UTE2R0Z0Y1VTVXp5SEd2MHpuQmtUOVhxVzM1S1EzM2c?oc=5",
+   "time": "2026-12-27T11:59:07+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "8b8eff4923"
   }
  ],
  "calendar": [
@@ -1407,18 +1409,18 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (76)",
-  "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·geopolitics": "HTTP 429 (0)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (59)",
   "GoogleNews·central banks": "ok (79)",
-  "GoogleNews·dollar": "ok (42)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
-  "GoogleNews·مذاکره و تحریم": "ok (0)",
+  "GoogleNews·مذاکره و تحریم": "HTTP 429 (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
