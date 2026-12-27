@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:49:10.857539+00:00",
+ "updated": "2026-12-27T02:58:37.670236+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -233,25 +233,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran Navy warns of ‘irreparable consequences’ after third tanker catches fire in Strait of Hormuz - PressTV",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaWs3REZvYVQxdXBwdWpFYlFVZEJ2d3ltQU9ReWNzdzg1QnppWXp4NTJsaVRQZlM5MHloZXVBWU5pRS1PZ0NSYnJXei16UjQwdG9iZkMwYVZ3VnhWYjZCaXpnSEVSbFlJd0xyMDl3Vk55UjhtVzRacDZqRktuMjZvdWJhTlRGYUdHNkZUeEZyUWpIT0gwWVlKZjI3aFFva1lSamNHV3lXR1RDdF8wUTlTOXhEcUJuLTZram9DVXBtY0h0RXhtdFN5U1ZNN25IU2ZVclltU3RHOTQzdHZ4YUMwR2hOLWxDQQ?oc=5",
-   "time": "2026-12-26T10:23:55+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "3473cedde1",
-   "title_fa": "هشدار نیروی دریایی ایران درباره عواقب جبران ناپذیر آتش گرفتن سومین نفتکش در تنگه هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "3rd violating tanker catches fire in Hormuz after mine hit - Mehr News Agency",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX0dZMGJ3dUN4WE9vekZrOGlnS1RCcHB5emhhbmp5OHA4RHY0Q0N1UmNKVHVnaGlKR1pmWkJDSEdQQnlPSnE4OHlNX0hTVnRQOFY2a1pmb1BVWmhPUVNKRWpQaldWd1puYWotTUxXcXpTNWZPNkZ3MDFTczRvQjR4WFljUGJCem9FR1h1QkltazFHaDJ0a3NXem13?oc=5",
    "time": "2026-12-26T10:23:00+00:00",
@@ -389,6 +370,25 @@
    ],
    "id": "b39e030917",
    "title_fa": "چگونه قمار الکترواستات چین یک بحران نفتی را به اهرم تبدیل کرد؟"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "US-China Truce Extended to July, but the 100% Chinese EV Tariff Stays - EVXL.co",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdF92Q3JVTHVubmxWSmJuTVVCT0tvTWc0M3BOa0JtUnNtSGFxa1k2T1RuYjBRLTJMbmtFdHdmTll1WnlLUHVkY2FZOHNWajkxSlQxc2xqNHZ1Z0VlMlBjY3MxQ0Z2RUZMMXJjTldQQm9aaWxPck8wYW1xR211X1RfWWlFTndqVjlub0JWWnlB?oc=5",
+   "time": "2026-12-26T20:02:00+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+"
+   ],
+   "id": "88c50b87d3",
+   "title_fa": "آتش بس آمریکا و چین تا ژوئیه تمدید شد، اما تعرفه 100 درصدی چین برای خودروهای برقی باقی می ماند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1104,7 +1104,7 @@
    "title_fa": "آیا ترامپ در حال آماده سازی اقدام علیه کوبا است؟ 22 هواپیمای تانکر ایالات متحده به سمت گمانه زنی های افزایش دهنده حمله فلوریدا قرار گرفتند"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·dollar",
    "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears - The Shillong Times",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
    "time": "2026-12-27T01:05:25+00:00",
@@ -1172,6 +1172,23 @@
    "title_fa": "زلنسکی می گوید روسیه از موشک های کره شمالی برای حمله به کیف استفاده کرده است"
   },
   {
+   "src": "GoogleNews·trade",
+   "title": "Trump Canada Auto Tariffs Deadline: What Happens on January 1, and Is It Legal? - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JU3NlTUtueXBCdE1idko5a1hoZFVMVWlrU3FWUl9JU0tGa3Y2RExnVjV1ck0tZ2dRX19MaUg5NlpubFIxR0F2MTN6UjJOMVV1Rl9HUnlNOUkyc2tOS3l4aG50c2hWajZ2MVgwZm55U0RTTEthb1F6SlNrbw?oc=5",
+   "time": "2026-12-26T23:54:38+00:00",
+   "score": 3,
+   "tags": [
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ed31094e96",
+   "title_fa": "آخرین مهلت تعرفه های خودروی ترامپ در کانادا: در اول ژانویه چه اتفاقی می افتد و آیا قانونی است؟"
+  },
+  {
    "src": "GoogleNews·geopolitics",
    "title": "China’s Top Stealth Fighter Makes First Appearance in Air Force Service with Next Generation WS-15 Engines - Military Watch Magazine",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5jSGlRM295aXNaRi1MX2M0VmxqT1VuaHZ0alpyU19HcE5ZbFFUcGJ0X0ljMG9OemlkVHhzeERHYk5HRVhDUkxQRTRzbExhYWRvcUFBbEtGeFkydUJ5M0VmRVk0ckJLZVZFTFpHNXRkcjBITS0xRnBYS3NxWnpENHU4YVRtY1lucDgwVWt3UVgxQW5UekZFdkIxU3plcjBh?oc=5",
@@ -1202,8 +1219,7 @@
     "+",
     "?"
    ],
-   "id": "b668994c64",
-   "title_fa": "چین برای پیروزی در جنگ نیازی به جنگیدن ندارد"
+   "id": "b668994c64"
   },
   {
    "src": "GoogleNews·trade",
@@ -1344,22 +1360,6 @@
     "+"
    ],
    "id": "2a5e071e4c"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Russia Says US-Israeli Strikes Disrupted Tracking Of Iran’s Enriched Uranium: 7 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYkE0THNBWFZnQ2lTZHRJeGZiY1NMY1JFNmZUM3I2MWxuSzJlQ3czdVI4OEtRS1N3SXd4RkhSZVdubktXbGRPWEp3Q2Y5MG1MOVV3ZUt0VGhZeWxrTEwtRW1FcXhQRXZzQW5SSnFoYVVTWHBRZjFvdDRRdXdEWUNvck16VFAxMWFDOFU3Y0pkSW1feUttd1d3Y0s4OFVFS0ROUTJXNHV0ZWtTbTZuYW1xbHM1MzNIZncxX3BwVEhmTFk0UzdtNEM5MWFZVUFnNWVSVGJQRWwwdnQtQmRxZnBzV2xacw?oc=5",
-   "time": "2026-12-26T16:26:41+00:00",
-   "score": 3,
-   "tags": [
-    "ایران/خاورمیانه",
-    "روسیه/اوکراین"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "68cf4e3b02"
   }
  ],
  "calendar": [
@@ -1422,16 +1422,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (47)",
+  "GoogleNews·Fed": "ok (46)",
   "GoogleNews·banks": "ok (48)",
   "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (73)",
-  "GoogleNews·trade": "ok (55)",
-  "GoogleNews·central banks": "ok (79)",
-  "GoogleNews·dollar": "ok (31)",
+  "GoogleNews·Iran nuclear": "ok (71)",
+  "GoogleNews·trade": "ok (54)",
+  "GoogleNews·central banks": "ok (71)",
+  "GoogleNews·dollar": "ok (30)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
