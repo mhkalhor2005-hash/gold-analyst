@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:48:02.426502+00:00",
+ "updated": "2026-12-27T20:57:22.128934+00:00",
  "items": [
   {
    "src": "GoogleNews·Fed",
@@ -17,27 +17,6 @@
    ],
    "id": "4d3ab717fe",
    "title_fa": "توصیه می‌شود بازارهای اوراق قرضه در شب سال نو ساعت 2 بعد از ظهر تعطیل شوند و بورس نیویورک و فدرال رزرو روز اول ژانویه را تعطیل اعلام کنند: آنچه باید قبل از هجوم به بانک‌ها در روز جمعه بدانید"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says 4 'violating' oil tankers explode after hitting mines in the Strait of Hormuz - China Daily",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGN2xmNVZ3ajJtbzFCUW9yblYyOGhGalVuTUQ3U2ZYekItZ1JscV9QeG5zUXhvU1FPcUJsOEFkMmNfTEpUcVRYa1dPNllHa1QyRUlTTDZ0anFwalQ2a2lINDBCUzV6NUhuX0wyQWd3ZTAyMlF1ZEhpbklfQ2pwQQ?oc=5",
-   "time": "2026-12-27T11:41:46+00:00",
-   "score": 7,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "e698214f17",
-   "title_fa": "ایران می گوید 4 نفتکش متخلف پس از برخورد با مین در تنگه هرمز منفجر می شوند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -407,6 +386,21 @@
    "title_fa": "نرخ تورم هسته مرکزی PCE در نوامبر به 3.4 درصد افزایش یافت که بالاترین سطح سه ساله است - immigration-analytics.com"
   },
   {
+   "src": "GoogleNews·US data",
+   "title": "U.S. November PCE Prices Rise 3.8%; Core at 3-Year High, Fed to Keep Raising Rates - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UT1o0OG5xQnlvaHQ1V0FtMjZuaW9JRXA1RXBJUjVNN3VzaVY1ZHVOSU9TeXZBakZZUjZzV09lTkMxZ0ZuYktlU3ZFcWtsNXl2Qi1BVVRkalFfQ1dleEtneVlFQmlvSzJBeEliOFlvSkRxNXRVZ0E?oc=5",
+   "time": "2026-12-27T04:31:50+00:00",
+   "score": 6,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "74b496b76a",
+   "title_fa": "قیمت PCE نوامبر ایالات متحده 3.8٪ افزایش یافت. هسته در بالاترین سطح 3 ساله، فدرال رزرو به افزایش نرخ ها ادامه می دهد"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "TRUMP THREATENS TO DOUBLE CANADIAN AUTO TARIFFS AS US INDUSTRY LEADERS WARN OF CATASTROPHIC CONSEQUENCES - OGM News NG - Digging Deep for Verifiable Truth",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvWHR0RmJ5SnFlMVRJd1QxcEF4bkdTU1pzWG55X3RBX2lkUF9Wd2lNd05EUjFvR05xeHRBNmNPUWZkdWdRengxNVJWR054M3lkaTVwS245UlJsaUtKU1lHOFVtLWU3YkxYOGdzOXBEUlNFdU8zRm84SGR3?oc=5",
@@ -555,6 +549,23 @@
    "title_fa": "ایران می‌گوید فعالیت هسته‌ای‌اش پس از حملات ایالات متحده و اسرائیل تقویت شده است"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Brent falls 3.5% as Iran fears ease - The Morning",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mMERUakg0eGFDaG0zOThHQlZjX0F3Q0VBcjA4bEUtMUVTZFlia3M2aGk5a0t4M1NlZVNVX1MtemNzNWFUZFBIZG1RSVpvOTNzVzRjNV9JX2lVV2V3ejBUS1dmZHlKUQ?oc=5",
+   "time": "2026-12-27T19:11:55+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "fda49cbb84",
+   "title_fa": "با کاهش نگرانی‌ها درباره ایران، نفت برنت 3.5 درصد کاهش یافت"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump: Iran claims its nuclear activities are stronger than before - Apa.az",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlVEX2tJVEktdDlEczhqX0FtSGNua3ViaGE5eVYwQ1ZfeVBCWUY5X1FPSUxpY0U1TmtweHpWRC1wbjRfNlRYNVVSUmFLdEZPbDdNWGJPUlZrZDJyTjRkcUV1NmZXZHYxWjl6Tkk0OUZaYXFYMENFcnVrWkI0RzN0WmltR2JhSnlmVFppRzhuM1ZGNkxSXzktcHhFamVhLW8?oc=5",
@@ -572,6 +583,23 @@
    ],
    "id": "43a518568b",
    "title_fa": "ترامپ: ایران مدعی است که فعالیت های هسته ای اش قوی تر از گذشته است"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran Says to Continue Nuclear Activities 'Stronger Than Before' - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTi1NaWxMWHcxbFVPbHhaN0ZXMHBHZEdSVVJRczZSdkU2WTdPLVh2MVFJbzZ1ekRnT1JZeWVQcWRxSC12allxNFE3UGh6ZkVua1hsOFotUUxnemhWUmlLck9BaDdLcmRRTGltREN3UUFaODh2X1BMUHFleF9sRnlxcFVmWkd3MHcxT0Y4WVlBOEM?oc=5",
+   "time": "2026-12-27T18:51:34+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ab0b75dffc",
+   "title_fa": "ایران می‌گوید «قوی‌تر از گذشته» به فعالیت‌های هسته‌ای خود ادامه می‌دهد - الشرق الاوسط انگلیسی"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -989,23 +1017,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Says to Continue Nuclear Activities 'Stronger Than Before' - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTi1NaWxMWHcxbFVPbHhaN0ZXMHBHZEdSVVJRczZSdkU2WTdPLVh2MVFJbzZ1ekRnT1JZeWVQcWRxSC12allxNFE3UGh6ZkVua1hsOFotUUxnemhWUmlLck9BaDdLcmRRTGltREN3UUFaODh2X1BMUHFleF9sRnlxcFVmWkd3MHcxT0Y4WVlBOEM?oc=5",
-   "time": "2026-12-27T14:24:59+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "ab0b75dffc",
-   "title_fa": "ایران می‌گوید «قوی‌تر از گذشته» به فعالیت‌های هسته‌ای خود ادامه می‌دهد - الشرق الاوسط انگلیسی"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Ulyanov Says Iran-U.S. Nuclear Talks Have Reached Impasse: 9 outlets compared - NewsCord",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTHRtTkw3NjFDbzFaMFJ3bjY2cnJsa3lQV1BWeXlMdzhLbmVyYzRoVUptRGZuUTNoTWEzZVFqZ09TaHRPdVpOM1dFQTlVQUt2dkpYX0VfMW13RFllSThLRjE0QjlLcktwMUlhQ085T3gyckhjbTlhLWVuVjFVNHZnRldFYUtqdVdrV1ZtWGtvUy16SHJEaGFULTRZcng0eFV0bW5iMFlXeHlSelpJNWJ5N2JTVzZCZmJEWEdXV2NOZUkwc0plZnRFbA?oc=5",
    "time": "2026-12-27T14:21:37+00:00",
@@ -1224,8 +1235,7 @@
     "+",
     "+"
    ],
-   "id": "073e4de0ee",
-   "title_fa": "تهران برای آژانس «خط قرمز» می‌کشد: «ابتدا یک پروتکل آماده کنید»"
+   "id": "073e4de0ee"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1372,22 +1382,6 @@
     "+"
    ],
    "id": "8b8eff4923"
-  },
-  {
-   "src": "Investing·economy",
-   "title": "Iran prioritises military spending as war squeezes finances",
-   "link": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
-   "time": "2026-12-27T11:55:01+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "62e04b7a0a"
   }
  ],
  "calendar": [
@@ -1410,9 +1404,9 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (68)",
-  "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·Fed": "ok (69)",
+  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·geopolitics": "ok (53)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
