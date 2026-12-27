@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:22:20.579055+00:00",
+ "updated": "2026-12-27T19:31:47.390184+00:00",
  "items": [
   {
    "src": "GoogleNews·Fed",
@@ -36,6 +36,25 @@
    ],
    "id": "f12caa43f6",
    "title_fa": "گزارش ها حاکی از آن است که تانکرهای نفت در حوادث جداگانه ای در نزدیکی تنگه هرمز آتش گرفتند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman - ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFdNZEc0ZDZhREJzUl9jSjBuQ2tFY2tYcmdrNTZvY1o1Q2RVX3lXTUVYamlNbnNLUzNCdjBmTExmMm9YVDJfeExVbk5pNnQyRTlITkFNTmMydVJwRldHQWpqVXVCVzN1NHdLcEpSRjFta19uWVVwLUwwU21UWF9YajRrLTRvdWtnWDhhLWRtM3VmVXVLVGZSdE9Lei1hOEhhaEFycmM4aTZobUNiNkJ5Z1VJZ0tpX055Z3JIa2JaY1k?oc=5",
+   "time": "2026-12-27T17:39:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "2024edd478",
+   "title_fa": "تلفات بحران هرمز با انتشار نشت نفت در نزدیکی عمان به 32 دریانورد رسید"
   },
   {
    "src": "GoogleNews·Fed",
@@ -212,7 +231,7 @@
    "title_fa": "معادن هرمز: ایران ادعا می کند که نفتکش های بیشتری مورد اصابت قرار گرفته اند، بدون تایید مستقل"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran says two oil tankers catch fire after striking sea mine near Strait of Hormuz - The Express Tribune",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVGdSdUxPZm1hLXk1SExXYWJDT3FOVlJPVnF3R1JYdExUVUR1Z3MzZlZmYWUwNWJNbV9pLUplcDNudHplSV93M0xZenMtdGFNSWVYa1prWTA4QzAzUWo4TldpWmdCNlAzeDJfNDlhOGdUSXBoUkFkMUpOSy1Bbi1Fdi1ydTRyMm5EN29VeA?oc=5",
    "time": "2026-12-27T09:00:00+00:00",
@@ -1218,8 +1237,7 @@
     "+",
     "?"
    ],
-   "id": "48fd4b5dc2",
-   "title_fa": "دو نفتکش در شرق تنگه هرمز آتش گرفتند"
+   "id": "48fd4b5dc2"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1366,22 +1384,6 @@
     "+"
    ],
    "id": "0bbb27e3bd"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran nuclear chief Eslami says work continues ‘stronger than before’, no cut in pace or scale - The Pioneer",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2hfd3dNV2tja0xHZVBjOHRJTkZmdnpQS0FucHh5NmY5eTRUSmhwcWNGSXlMV2cyMUxNR1dCcGZvYlhhTkMtMUlTZkxiYi1sbFBTTmQ1QXRpN1hUT3JCVWJZb0RoeUZ6Y0x0emt5SzIteXdMa0FGX1hoUjZDMFBHa3V6WUxIRmdac3hFNnFGREVoS3hKSVFfQmxUNFdNeTRzNlpsYkdxR0dFQ3ctMU1Ca1JwM1Z3YkJXVDNSbWVn0gHLAUFVX3lxTE1ZY28yMHVvSjBiY1ZGR0ZOak1zYWdqNWE1ZGM4TmtrUldUOTJmQVZ2eWRycXBvVkpQbE1OZktwWkNXcktwTkpzYkxDVG5DbldhOEZiQWVDRGI2N0tVaURuYV9DOUVGa3NSN3g5czAxdWgtUXc3akg2Z2FmSl9sSGdUWWpkMjBSVlNad1Q3eDA5YW9XcS1NNVNoQzl5UzhKcThmR25pMDJTZl8zNFI0bGIxOWladWtKelNXMElZWURLWEk3bW11VEhVT3RJ?oc=5",
-   "time": "2026-12-27T11:16:04+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "da685e2a30"
   }
  ],
  "calendar": [
@@ -1404,8 +1406,8 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (73)",
-  "GoogleNews·banks": "ok (54)",
+  "GoogleNews·Fed": "ok (71)",
+  "GoogleNews·banks": "ok (53)",
   "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1413,10 +1415,10 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (57)",
   "GoogleNews·central banks": "ok (83)",
-  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
-  "GoogleNews·مذاکره و تحریم": "ok (0)",
+  "GoogleNews·مذاکره و تحریم": "HTTP 429 (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
