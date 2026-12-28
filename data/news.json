@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:35:26.355790+00:00",
+ "updated": "2026-12-28T17:44:52.371013+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -361,6 +361,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker targeted while departing the Strait of Hormuz; British authorities issue warnings to passing vessels - صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUphNy1ZSDdsYkhMbC04MnFCcGtoVnZmTzF0ODRkOW9KZnQ3MjNoZC1nUzJRYjlpZXEwVjMyUXo3WHFqTklBdkhycHlfN2g5R05pZWVHMFlhdjJFcnhoVWhwV2RPYWYxV01XS2wxckQ4UnMyYzl0d0NNbzl5UTFMbjFjUzBpbFBnZ2dTdFMzTzJYcW5vRTlqTEZidWc4VTRobkQ2aTFnTjItSGFpSzNWaldfTjRCS3lKa0lCS3RKR0w1RVdab0N5U3pHOUhUSDBVTmV0c0k1cXVCQVg1VmYtUUZNMV84bDYzVXFGZDBQMjJ4NzRTRll2aDFR?oc=5",
+   "time": "2026-12-28T08:27:36+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5f83e4c019",
+   "title_fa": "هدف قرار گرفتن نفتکش هنگام خروج از تنگه هرمز مقامات بریتانیا به کشتی های عبوری هشدار می دهند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "Brent Eases Near $90 as U.S.-Iran Talks Hopes Offset Fresh Tanker Attacks - Garowe Online",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVM3bG92djdmeU15TGVhWlVob2pFalo5cTJESndQeHN1eWt2RG5IdXdBZ2dkU2tQcFJUS0tib2NDQ0ZHVFFma1Z5VktVU2pkdmNySGRUVDExY18tVGwzaURRM2F3VGhHRlFEY2xsR1pEREhFVzVCTkNKZmxyX3FPeng1bHE5OTNuSW5YNkU4bHZURXQxcGNISTR1Y1RCUm1pb01Xa2IyMWtvWG1mcXNmRklkbGFibVcxdVY4?oc=5",
    "time": "2026-12-28T08:18:36+00:00",
@@ -377,6 +396,21 @@
    ],
    "id": "26b71f2d47",
    "title_fa": "قیمت نفت برنت نزدیک به 90 دلار کاهش یافت زیرا مذاکرات ایران و آمریکا امیدوار است حملات جدید نفتکش را خنثی کند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "UK: Tanker hit by projectile in Hormuz strait - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVEk2Y21GcExNQnhCOUhOdDl3bmpqeEpJUjdwdDJCUG9EZUNnUk9ZajRCSWpLWS1CZDlvSmU2NXluRkl0Qy1hWDRsVlJDUDVFc05CbTZNbTJlTFV2TFkzczRCdDZiaDlhcEFOSXR1TzJWYUpZRG1wa1NGeWNmRVBITnN2djVSZ1VEOG9uNXlWQkJHNEFM?oc=5",
+   "time": "2026-12-28T08:15:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "a33cc3ab3a",
+   "title_fa": "انگلیس: نفتکش در تنگه هرمز مورد اصابت گلوله قرار گرفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1249,8 +1283,7 @@
     "+",
     "+"
    ],
-   "id": "1097065860",
-   "title_fa": "ایران 20 راکتور هسته ای مدولار را در بحبوحه کمبود فزاینده انرژی می سازد"
+   "id": "1097065860"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1266,8 +1299,7 @@
     "+",
     "+"
    ],
-   "id": "1b68e5e81e",
-   "title_fa": "60 صدای غربی درباره شکست استراتژیک واشنگتن در جنگ علیه ایران"
+   "id": "1b68e5e81e"
   },
   {
    "src": "GoogleNews·oil",
@@ -1398,40 +1430,6 @@
     "+"
    ],
    "id": "ccf215b7c5"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold Tumbles After Trump Announces Strikes On Cuba - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUzFwWkk5R3ppTGh5LTdUdHE2ckJ1dXc0X3AxUzBEYUNaUmFwRFBvcWNhdzFGOU5lOXhqZ1p1b0xCMWcwRHYtQnRVWlNFNUdKbEswN2VFT0QtRGtuc1BPWDRyUnlQQmxWak03azVEckFOSnpqTy1UVk11TUE3YUFhdlowTUVwUQ?oc=5",
-   "time": "2026-12-28T09:49:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ترامپ",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "9800b95b95"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil Holds Steady Amid Ongoing Tanker Attacks In Middle East - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWdwZVdET3dHZ3lTajdpeGVUNUpQb2dvRl9vZHB2ZkJrTW1JV2d4VTl2ajNiNGVZWFR5N0l1NHAwVmdnVjNFWUxybVU0TGQySHhhb0lBdjNiN05UaUJlMFFxMmJSYjY5Q1NocUx5RF9EWnNpdkdTVFJFUUpkOTNjZXVsN3BDRzlxaVZTWC1vdlJtdw?oc=5",
-   "time": "2026-12-28T09:30:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "f9e65fda5a"
   }
  ],
  "calendar": [
@@ -1463,15 +1461,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (43)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·banks": "ok (45)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
@@ -1482,7 +1480,7 @@
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "ok (20)",
+  "FederalReserve": "HTTP 404 (0)",
   "calendar": "ok (3)"
  }
 }
