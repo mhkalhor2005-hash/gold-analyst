@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:28:43.641733+00:00",
+ "updated": "2026-12-28T19:38:07.123085+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -403,6 +403,25 @@
    ],
    "id": "0a8a0d47ee",
    "title_fa": "آتش گرفتن 3 نفتکش در تنگه هرمز بر اثر برخورد با مین های دریایی: نیروی دریایی ایران"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Oil tanker targeted while departing the Strait of Hormuz; British authorities issue warnings to passing vessels - صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUphNy1ZSDdsYkhMbC04MnFCcGtoVnZmTzF0ODRkOW9KZnQ3MjNoZC1nUzJRYjlpZXEwVjMyUXo3WHFqTklBdkhycHlfN2g5R05pZWVHMFlhdjJFcnhoVWhwV2RPYWYxV01XS2wxckQ4UnMyYzl0d0NNbzl5UTFMbjFjUzBpbFBnZ2dTdFMzTzJYcW5vRTlqTEZidWc4VTRobkQ2aTFnTjItSGFpSzNWaldfTjRCS3lKa0lCS3RKR0w1RVdab0N5U3pHOUhUSDBVTmV0c0k1cXVCQVg1VmYtUUZNMV84bDYzVXFGZDBQMjJ4NzRTRll2aDFR?oc=5",
+   "time": "2026-12-28T08:27:36+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5f83e4c019",
+   "title_fa": "هدف قرار گرفتن نفتکش هنگام خروج از تنگه هرمز مقامات بریتانیا به کشتی های عبوری هشدار می دهند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -900,23 +919,6 @@
    ],
    "id": "6e88514c1b",
    "title_fa": "شفق نیوز..مصدوم خدمه در حمله نفتکش هرمز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US talks pointless without sanctions relief, lifting of blockade: Iran - TRT World",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjlYR0dvM0s5UU5wT2tpdDFtaGR2WVBxUWh2V0RhM2dGVE1MbmRxempwbU5YQ0JLWkxueE5kWU84NEIxMEY4MVFwVjhvYWtZanoxWlA1cmttV004TkNaVDBicm1FcDNHbjd6QW1TTnRUVWJEQ0d3QVd1NkYtSzdqUW9YWWs1TGVjUVpneTFGYWdJQkN5aXFQVWF0Y01mMVRTejNPRkpfalZkY29ubllOc25RZ3JQblpPTncxYlJXNWZoU0d2VUdxcjVCUTVjZw?oc=5",
-   "time": "2026-12-28T19:02:29+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "cdaa3c2088",
-   "title_fa": "ایران: مذاکرات آمریکا بدون رفع تحریم ها، رفع محاصره بی معنی است"
   },
   {
    "src": "GoogleNews·oil",
@@ -1459,7 +1461,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (49)",
+  "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
