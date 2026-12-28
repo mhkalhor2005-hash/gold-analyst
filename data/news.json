@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:13:41.335153+00:00",
+ "updated": "2026-12-28T15:22:54.196592+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -852,7 +852,7 @@
    "src": "GoogleNews·Fed",
    "title": "Federal Reserve More Dangerous Than China or Russia, Says Trump - News of Bahrain",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0RqV3RQSHJoWW9wVlhORUZmNldMZ09IcWRERWJhZ3lpYklhNndVMFgtc0FXVXh1a2VVVkw2ckE4UTFnSTZrT01EYzlhR2tmNXZHNUNoY1BnTGg2TlpEMlUycG4ybjBDcU41LWZ1S2xCbEN0dXJSeTlIekVTM0hzZV9mc0ZmbV9HS1NFdVpIRGpSOThpaDV2M0RiRkxpbnFZdV8wUzVR?oc=5",
-   "time": "2026-12-28T07:18:45+00:00",
+   "time": "2026-12-28T07:19:31+00:00",
    "score": 5,
    "tags": [
     "فدرال رزرو",
@@ -1030,10 +1030,27 @@
    "title_fa": "ترامپ: فدرال رزرو، نه چین، روسیه یا هیچ کشور دیگری، بزرگترین و خطرناک‌ترین دشمن کشور ماست"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "RECORD LOW: U.S. Emergency Oil Reserves Hit Record Low as Global Supply Concerns Persist - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX2RKTkJuWHRPdXlSbGJUaEVqdkpMclM4MVJ3VUh6cXFQcUEyMTJMWDQ5XzhoY1k5SjAwN2ZDSzFXaXhfYXk0MzlSbEpqbFRlTU12TjJvdlBZNHQ0ZGs0Y0FyeG4zWW1DX1d6allmSENOdWg0ZGt2UjFzX0dmOXVXSEVQUnhJTlZINVNhS0t1THNSRHRHTFdsUkVUc2V1YUpSbFUzZ1FTb3k?oc=5",
+   "time": "2026-12-28T15:13:53+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "خرید بانک‌های مرکزی"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "b23134c1ad",
+   "title_fa": "رکورد پایین: ذخایر نفتی اضطراری ایالات متحده با ادامه نگرانی های عرضه جهانی به رکورد پایین رسید"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Live - UN expert backs protest rights as Pahlavi calls for strikes on uprising anniversary - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
-   "time": "2026-12-28T14:54:09+00:00",
+   "time": "2026-12-28T15:09:02+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1272,8 +1289,7 @@
     "+",
     "?"
    ],
-   "id": "fc741e41d5",
-   "title_fa": "قیمت نفت پس از حمله به نفتکش ها، افزایش تنش در خاورمیانه نزدیک به 91 دلار است"
+   "id": "fc741e41d5"
   },
   {
    "src": "GoogleNews·oil",
@@ -1420,22 +1436,6 @@
     "+"
    ],
    "id": "cc09c76efa"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Buyers Get a $3 Lower Entry Price Amid US-Iran Talk Hopes - Crux Investor",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDFWYTFzVTc3UURDV1JacHV2bGczRmUydk9jOFN3ZTNwd0pmNTlQTk5nRV9jcENaWFMwVmFFWkxESmhtVHA4bmtGX1dGcUxVdWF0SjJ0MEVGN3VFdDFWZ3dVTVp1Y1djWWdWdkwyR0hnYlVtb2daOGdTd0tzeGNCYmg4dGxjX1Y1Z2lyMTcyQTJ5bk5mOWF2eGdEbw?oc=5",
-   "time": "2026-12-28T09:01:19+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "db9edeacac"
   }
  ],
  "calendar": [
@@ -1467,14 +1467,14 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (43)",
+  "GoogleNews·banks": "ok (44)",
   "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (55)",
-  "GoogleNews·central banks": "ok (97)",
+  "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
