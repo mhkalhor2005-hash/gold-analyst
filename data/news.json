@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:33:43.339965+00:00",
+ "updated": "2026-12-28T23:43:18.312224+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -183,7 +183,7 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Two tankers hit by projectiles near Oman in Strait of Hormuz, UKMTO reports - The Jerusalem Post",
+   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says - The Jerusalem Post",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oaXc4M08tSTdBZ2h2cDRFYVcxd1hjVXZDZWtxSGQxLTVuS0tISm80bkI4ZFhEY2xtemlEcEcwcHd1Q2JoQ2FleXlxUGE1YVVJQTlUQ3B6TUpiYm9oM2ZQNDhhVHVlWFhaTWc?oc=5",
    "time": "2026-12-28T22:39:35+00:00",
    "score": 6,
@@ -193,8 +193,8 @@
    "dirs": [
     "+"
    ],
-   "id": "0fef1ee179",
-   "title_fa": "به گزارش UKMTO، دو نفتکش در نزدیکی عمان در تنگه هرمز مورد اصابت پرتابه قرار گرفتند"
+   "id": "a6993c6584",
+   "title_fa": "UKMTO می گوید دو نفتکش در حین عبور از هرمز در نزدیکی عمان مورد اصابت پرتابه قرار گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -707,6 +707,25 @@
    "title_fa": "حملات نفتکش هرمز حیات دریایی خلیج فارس را تهدید می کند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVVIQ052RzBFdXpoVVZYcHpwZEp1WlFha0Z6MkNCZWV5Zm55ZTdWRzBEcVJ4NGFfUFRFbHgxd0JSOVpJT0c3YXduWUc3ajNZLWxYamt4dVpvMkkwV19BbXhyaE05Nm9mWlk0ZUdRdjE3ZE9BazFKNnpidG1fX0p2RUFpVG9FZHBBdnFLYjZ2Wkc3NThla2lITDRjd1dkd256ZTRhMlRJU3BxbUJhd1ow?oc=5",
+   "time": "2026-12-28T02:45:41+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "00a80d2c61",
+   "title_fa": "WTI در بحبوحه حملات تنگه هرمز و محاصره بندر به نزدیک به 81 دلار می رسد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnZ2bGxpcURKNE54b1dhNGpmQXlFamtjM180NFdPcnRUQ3V1YXZCMUhad3lfcWlNQlZXM3FzVDdHUU81OUVQMGZzTjNkei1DNUlISi1mdHU4bGtHcHhnNGZIbVBtQnljNUxiSFpnRnlKeEFjWXlJci00SU1FeEpPVGhsSi1nYXJfN1ZIVWs5UlNwZlZ6UEVmRFZwcEY?oc=5",
@@ -824,6 +843,25 @@
   },
   {
    "src": "GoogleNews·trade",
+   "title": "US senators call for insider trading probe into Trump over tariff pause - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnLTBXZnBZVWFlMzk2TklZdXZuMFBsdFVGeHdZVDBVT2xsVkliLUt1QXVnTG1wMzlLZFhnZ0I2YUcxendRTDJhZWJOY0VrTXpKenVtbG9VYlhxY19SemE1Tk50T1pfM1ZKUHplc24xak9lSFJJNVZSc0M0Zw?oc=5",
+   "time": "2026-12-28T13:07:35+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "591c867ad6",
+   "title_fa": "سناتورهای آمریکایی خواستار تحقیقات تجاری داخلی درباره ترامپ در مورد توقف تعرفه ها شدند"
+  },
+  {
+   "src": "GoogleNews·trade",
    "title": "US, China extend tariff, critical minerals truce by 6 months to July 2027 - AL Circle",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVM3VlU5aVF3Wkh2WDlTcWdEcnVlZHpJRHdWZnFERThfNG95eHZGTnF0SEVCTGtmMEh2eDhqZlgyQVRnYm5PVHZRdU5Oei1pSXIwOGhHdTNwVG9RbzJsUU9uU2hIem92eUx5LWlyWVdNcWZRNkFWT2JCYTFzT0s4d2JXYzNQZ2gtLUNTa3BBcXdfWnJ5QzVfV1ppOTE3MWVLaDk3OGFhNnhNQ2lR?oc=5",
    "time": "2026-12-28T12:37:22+00:00",
@@ -840,25 +878,6 @@
    ],
    "id": "320e434c1d",
    "title_fa": "آمریکا و چین تعرفه‌ها و آتش‌بس مواد معدنی حیاتی را به مدت 6 ماه تا ژوئیه 2027 تمدید کردند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump’s new tariffs shift focus to balance of payments; economists see no crisis - DD News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkdqbWtnb3VkSWpPNWFYMkFYa09RM203MTNjLUQ4XzNJNjBGWEtQOUNVT0V5ZEVyMEp5bXdmQ2tieUY0UVNBajk1dmFlVHJDNVpNeVJpRmJGb3o3WlUyRUQ1RVV5SHJPSDFTYzVwTkF3Tms2Y0xJZ08wWnZUc2VueXJvdGV4emx3bVNkZm4tLWpsR1NNSkZKdmlJSmRDODVISkFhRlpMTQ?oc=5",
-   "time": "2026-12-28T12:16:21+00:00",
-   "score": 5,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "eb50f47700",
-   "title_fa": "تعرفه های جدید ترامپ تمرکز را به تراز پرداخت ها تغییر می دهد. اقتصاددانان هیچ بحرانی نمی بینند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1055,23 +1074,6 @@
    ],
    "id": "e36f283920",
    "title_fa": "قیمت طلا پس از حمله آمریکا به کوبا با افزایش ارزش دلار به زیر 3600 دلار رسید."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices settle lower, shaking off US strike on Cuba - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1pvMDcwb1RvTFJQeW45NEVCWXVSYTYwdWdUVl9mZFhFOEhHQW1IbUNyMVhkLVRiNmRUN1dUelhEbDRMRXJfcFNJSzFHV3AtNlNNcVMxTmFodExTdDJqanRzcWpUbmJ2STYwQVVndk5GaUxjTU9xLW1ZTlVISHdxd0dPbWhLWXRWb2dlTVZZX1hCbjdxUE5Hekd4d2poZw?oc=5",
-   "time": "2026-12-28T22:15:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "7fc6eaf69e",
-   "title_fa": "قیمت نفت کاهش می یابد و این امر باعث از بین رفتن حملات آمریکا علیه کوبا می شود"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1370,22 +1372,6 @@
    "id": "a60a3e2656"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil prices edge lower, shaking off US strike on Cuba - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSms0ZHpFQWRtOEFYbE1HZUwtb3g1WERtaUxQNWd1TWNneGZmMDlYLXZobTI3WjJSZ3NaU29MTkU1MGMzTzBMVzgwSkdzaDIwckhTSHRyd0ZLUllqZGFYZ2FQZUF1T3FGNkxOQWxMaUVfdXlMSXh4YmN3d3M5SlBoRk1Xb1p6RFVE?oc=5",
-   "time": "2026-12-28T17:23:32+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "920175c194"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil Buyers Get a $3 Lower Entry Price Amid US-Iran Talk Hopes - Crux Investor",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDFWYTFzVTc3UURDV1JacHV2bGczRmUydk9jOFN3ZTNwd0pmNTlQTk5nRV9jcENaWFMwVmFFWkxESmhtVHA4bmtGX1dGcUxVdWF0SjJ0MEVGN3VFdDFWZ3dVTVp1Y1djWWdWdkwyR0hnYlVtb2daOGdTd0tzeGNCYmg4dGxjX1Y1Z2lyMTcyQTJ5bk5mOWF2eGdEbw?oc=5",
@@ -1400,6 +1386,22 @@
     "-"
    ],
    "id": "db9edeacac"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Why The Federal Reserve Cannot Tame US Inflation - TalkMarkets - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41dU1mSlEyUzZxbklXNkRzNXNvRmlCOFJDZU9YbWhPWmlicEx3T3o0MGxyUGlpRVZCcE1v?oc=5",
+   "time": "2026-12-28T17:20:00+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "53df05f8c0"
   }
  ],
  "calendar": [
@@ -1432,12 +1434,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (58)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (55)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (1)",
