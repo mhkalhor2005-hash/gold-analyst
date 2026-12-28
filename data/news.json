@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:05:01.517178+00:00",
+ "updated": "2026-12-28T23:14:33.199798+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -830,25 +830,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "US senators call for insider trading probe into Trump over tariff pause - New Age BD",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnLTBXZnBZVWFlMzk2TklZdXZuMFBsdFVGeHdZVDBVT2xsVkliLUt1QXVnTG1wMzlLZFhnZ0I2YUcxendRTDJhZWJOY0VrTXpKenVtbG9VYlhxY19SemE1Tk50T1pfM1ZKUHplc24xak9lSFJJNVZSc0M0Zw?oc=5",
-   "time": "2026-12-28T13:07:35+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "591c867ad6",
-   "title_fa": "سناتورهای آمریکایی خواستار تحقیقات تجاری داخلی درباره ترامپ در مورد توقف تعرفه ها شدند"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "US, China extend tariff, critical minerals truce by 6 months to July 2027 - AL Circle",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVM3VlU5aVF3Wkh2WDlTcWdEcnVlZHpJRHdWZnFERThfNG95eHZGTnF0SEVCTGtmMEh2eDhqZlgyQVRnYm5PVHZRdU5Oei1pSXIwOGhHdTNwVG9RbzJsUU9uU2hIem92eUx5LWlyWVdNcWZRNkFWT2JCYTFzT0s4d2JXYzNQZ2gtLUNTa3BBcXdfWnJ5QzVfV1ppOTE3MWVLaDk3OGFhNnhNQ2lR?oc=5",
    "time": "2026-12-28T12:37:22+00:00",
@@ -1261,7 +1242,8 @@
     "+",
     "+"
    ],
-   "id": "cdaa3c2088"
+   "id": "cdaa3c2088",
+   "title_fa": "ایران: مذاکرات آمریکا بدون رفع تحریم ها، رفع محاصره بی معنی است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1406,6 +1388,22 @@
     "?"
    ],
    "id": "53df05f8c0"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices hold steady despite U.S. military action in Cuba - Oil & Gas 360",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZEszSWsyVXI4aUFwZjh0ZmdOMktPYUx5WFd2LXJPTmNUTWhBNjQ0SGIwRzRyQTZTLURPZTF5LWVIRVVDOXZ0WS1XTUlWZjJuakM4U2VzOXNCQUhtSjBQVllEV2dOdGk2dEZqSXpzeEhpVzJJYWJXWHJUeVpWN1BPdmQ1empkM1BBTlU0VHJpR3RVZw?oc=5",
+   "time": "2026-12-28T17:19:02+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0743638e40"
   }
  ],
  "calendar": [
@@ -1443,9 +1441,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (55)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
