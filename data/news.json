@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:03:29.090038+00:00",
+ "updated": "2026-12-28T18:12:48.030277+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -237,21 +237,6 @@
    ],
    "id": "e3971bedb6",
    "title_fa": "ترامپ درباره احتمال وقوع جنگ جهانی هشدار داد و کنگره را مقصر بحران چین دانست"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iranian Guard Reports Two Tankers Exploded Near Hormuz: how 19 outlets framed it - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVURoWUl5VExGdnoyUXlQYmVsSjcwY243RVhVUC1ETlFjdzlQU2hZM1BtSWFGTzczM1lvNjdyS2VPQWY0UHB4TXlLamdXdGVMd2QzTVZ4UjQ4T2dDUVhVTURJOHJ0WHN1TmxIS1NYR1NUYnJvX0YyUmJFR1ZGN1NQRWFuR3JobGVxVDQtbTkzTjd4cjc4enkwcFJMcW16WGZsYkpVSWRoaFNVMklHaFRNbjFKcVZaT1B2c0xOV3Zoc2VZanZRLW5J?oc=5",
-   "time": "2026-12-28T12:21:46+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "962cf5c298",
-   "title_fa": "گارد ایران از منفجر شدن دو نفتکش در نزدیکی هرمز خبر داد: چگونه 19 رسانه آن را قاب کردند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1283,7 +1268,8 @@
     "+",
     "+"
    ],
-   "id": "1097065860"
+   "id": "1097065860",
+   "title_fa": "ایران 20 راکتور هسته ای مدولار را در بحبوحه کمبود فزاینده انرژی می سازد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1430,6 +1416,24 @@
     "+"
    ],
    "id": "ccf215b7c5"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "Gold Tumbles After Trump Announces Strikes On Cuba - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUzFwWkk5R3ppTGh5LTdUdHE2ckJ1dXc0X3AxUzBEYUNaUmFwRFBvcWNhdzFGOU5lOXhqZ1p1b0xCMWcwRHYtQnRVWlNFNUdKbEswN2VFT0QtRGtuc1BPWDRyUnlQQmxWak03azVEckFOSnpqTy1UVk11TUE3YUFhdlowTUVwUQ?oc=5",
+   "time": "2026-12-28T09:49:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ترامپ",
+    "طلا"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "9800b95b95"
   }
  ],
  "calendar": [
@@ -1461,15 +1465,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (46)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·banks": "ok (43)",
+  "GoogleNews·geopolitics": "ok (57)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (50)",
-  "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·central banks": "ok (98)",
+  "GoogleNews·dollar": "ok (42)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
