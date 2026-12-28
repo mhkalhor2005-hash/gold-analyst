@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:15:50.208521+00:00",
+ "updated": "2026-12-28T06:25:13.684577+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -21,29 +21,6 @@
    ],
    "id": "dc5cb61139",
    "title_fa": "با افزایش امیدها به کاهش تنش بین آمریکا و ایران، قیمت نفت کاهش یافت..."
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Donald Trump attacks the Federal Reserve again and calls it an “enemy” of the US, more dangerous than China and Russia - Informat.ro",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1NGR1U4MThFa3BFeTlmM0ZNNEwwaHplcl8wSHpkVEVMU045dm9HdVl5VWtSZm0zeXVCaU1pUjdWSmItYzJlZWJLazNkSC1yR0FvNTZsNjNKdWtkZGVNMm9qRzZlZTh5dXdFdlBua000SHFQcWU4TExBNGFYd0tEaGJWQ1hxaUE1X0R0R19LZUJwSUpoSUFMNXVaSXRoNVJSY1Zka1BsRXFnckl5bUE?oc=5",
-   "time": "2026-12-28T05:34:56+00:00",
-   "score": 7,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک",
-    "روسیه/اوکراین",
-    "چین/شرق آسیا",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "5ef4e8b6ac",
-   "title_fa": "دونالد ترامپ بار دیگر به فدرال رزرو حمله کرد و آن را \"دشمن\" ایالات متحده، خطرناک تر از چین و روسیه خواند."
   },
   {
    "src": "GoogleNews·oil",
@@ -565,23 +542,6 @@
    "title_fa": "ایران می گوید 4 نفتکش با مین های دریایی در نزدیکی تنگه هرمز برخورد کردند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure - Kurdistan24",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KbHk1MlZkMUhESVBocGZfQnNwdnY3WHdfOTJkWTFITnVjajJIMnRzdG9tY3FUSnpSSkxOZV9kWFZheHV2SmdZOEJtOGZpSVU2OUw3aWx3?oc=5",
-   "time": "2026-12-27T11:06:46+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "b489c05b0d",
-   "title_fa": "عراق سیاست جدید بازاریابی نفت را در بحبوحه بسته شدن هرمز اتخاذ کرد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Two Oil Tankers Explode Near Strait of Hormuz - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fNG1Jc2lTaExYWjZPUWkzQmhNZTYtWkdpaUsxVnFhQkxNcUo5dVM0eGtvblZ2cE04c29kYkZRWnE2dzAzYzczQzF1UWdnbVlEY0VFYnRTOUJ0OW1HcjhjelZsMjJSc0dQanpTTDBBazFFbkE?oc=5",
@@ -886,6 +846,23 @@
    "title_fa": "تهدید ترامپ به دوبرابر شدن تعرفه های خودروی کانادا در حالی که رهبران صنعت ایالات متحده نسبت به عواقب فاجعه بار هشدار می دهند - OGM News NG"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices fall as U.S. push for Iran talks eases supply fears - سانا",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92MGtvZ2Vicl9tMGZuLWp3WmNFT3RoTk9TRXpfMFNzNTNubFBZZU01Z1oza09fNVZNN0hUc1FGdGs3d3JOd1VUNDNBMnE?oc=5",
+   "time": "2026-12-28T06:17:10+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "ab0c6a9495",
+   "title_fa": "قیمت نفت با فشار آمریکا برای مذاکره با ایران کاهش می‌یابد که ترس از عرضه را کاهش می‌دهد"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "FOMC caution and US-China chip tensions lift United States Dollar Index - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaHFGaERlSG9QRjIzQUFIbFRuME5NOTBRTzVqR2lhMENOeDNkT2tEaWFsUEVvYk05dzVnalJWb2pfd1NkZk55aHVHV0YxZWVQT1ZCSXMyNVc3a012WmlfMEc3V24wQVUxeDNFMFdnYzVPSlp2NlVmWnU0NG0tenpOdEcxNU9xR1JjdzNUdHA2MnlXNWlOYkRITTg0OG1tS0pFLW5iWDI1WXhEbEN4Tmp6MzBuUXBNWWM2N1BFS1RlWlM1Tlo2akE2R2xZQjFYUFQyVkQ0VQ?oc=5",
@@ -978,6 +955,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Iran says nuclear development will continue 'stronger than before' - WPLG Local 10",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNek1pUXpSOWZ4WlVpZnRPdV9ZanRDOGxiNW9Ka2M0VWpLbzl1VHFsa2hMRlR1elZ1cHB0aEpHVmpGZHlxSkxtTjV0MjlZcGJ5Q1hidjMzSC1ZTmtKck1LSk93RklOaEVTbmxQNGdGWWtWa2lDTXlVbEpGS2ZwQTVCeF9UbmNOX01VUEc5VlhMcDNFMmNDT0lnWF9KUEF0dm5KdjQ4NzhwYl8wLUc4RUJpWA?oc=5",
+   "time": "2026-12-28T04:21:47+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b8ab4f9c62",
+   "title_fa": "ایران می گوید توسعه هسته ای \"قوی تر از گذشته\" ادامه خواهد یافت"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Iran says nuclear work will continue ‘stronger than before’ - NewsNation",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4MWowNTFLZkRVYndqNFBhY2wyUFJkREZVa29TYVpXbFJtX0tvTW51dVNnRXQ4d2dpLV9McVhqdVR0S25sWk0wQ2dpTUo1Vk5VdTZGcDVZcXZ6U2tUR2tnWUFNMNIBaEFVX3lxTE0weEpzQWZGSUw0S1ZkWEw1bEJTWldFNG1oX1JwQnI2SjE3di1iUHN3VU1zREJaR0EtRVVuamg4eW5DUEtRZDJlLWFwd3ZRbTdHUVNxbEhHR0RUYmhLeS1YU21OQ0p6V1c0?oc=5",
    "time": "2026-12-28T04:15:47+00:00",
@@ -1062,7 +1056,7 @@
    "title_fa": "قیمت نفت در حالی کاهش می یابد که فشار آمریکا برای مذاکره مستقیم با ایران تنش های خاورمیانه را کاهش می دهد - Belleville News-Democrat"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
+   "src": "GoogleNews·oil",
    "title": "Oil Falls as US Push for Iran Talks Eases Middle East Tensions - Global Banking & Finance Review",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjdRR2ExaHdyY0tkT2p3S08xNjlES29fR2kwbHNBbUhndVN6SmZWNXJvSk0zd2E1bFdENm8zc2IyT0dWc3dlQllKU1E0bTA2WnRjQVhMcVNRZjlzQkNQZW91b2RidkliNF9QLU51b3JET3BPcEROVGVfMTIxaWRDZGZTTng0Um04dExKbGpPaEEtUzZ4S3RMQl9EVkc?oc=5",
    "time": "2026-12-28T02:26:39+00:00",
@@ -1469,9 +1463,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (58)",
+  "GoogleNews·trade": "ok (59)",
   "GoogleNews·central banks": "ok (85)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·dollar": "ok (43)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
