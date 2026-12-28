@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-28T01:04:18.345543+00:00",
+ "updated": "2026-12-28T01:13:31.694305+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+   "time": "2026-12-27T23:49:44+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "-",
+    "?"
+   ],
+   "id": "d73b0f0eb6",
+   "title_fa": "پس از اینکه ترامپ اقدام نظامی فوری علیه ایران را رد کرد، نفت سقوط کرد"
+  },
   {
    "src": "GoogleNews·banks",
    "title": "Is your money safe in the bank? FDIC insurance won't cover you if hackers empty your account. The little-k - The Economic Times",
@@ -1248,8 +1269,7 @@
     "+",
     "+"
    ],
-   "id": "d86ed47095",
-   "title_fa": "رئیس انرژی هسته ای ایران گفت: فعالیت های هسته ای کشور ادامه خواهد داشت"
+   "id": "d86ed47095"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1398,22 +1418,6 @@
     "+"
    ],
    "id": "eb25d5b26d"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Vows to Accelerate Nuclear Program, Demands Special Protocol for Inspectors’ Return - سبق",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS055VTFDOGh0UUtCdlQtRjdWZkQyd1pOLTJ6UzI2R3lvbFNJc1FuTUdNQW9Zb01SNW96cUtLNERzdGhFWjlWeDRhNVU0WlJnbzNPTmZ0SDV0eDA0WGpfbUg5LUdHYTZ2a3laV1VIQzljQkdZX1B0SHR5eWxsNFgyMXdXengtX3JhQm1ieXpLZW9selN3clVKelQzQ2I5ZUJPMTRjdnFrMVVYN1k?oc=5",
-   "time": "2026-12-27T15:06:28+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "fc4bb7550e"
   }
  ],
  "calendar": [
@@ -1436,16 +1440,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (99)",
-  "GoogleNews·banks": "ok (48)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·Fed": "ok (98)",
+  "GoogleNews·banks": "ok (45)",
+  "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (58)",
-  "GoogleNews·central banks": "ok (77)",
-  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·central banks": "ok (81)",
+  "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
