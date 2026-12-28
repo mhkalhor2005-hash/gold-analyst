@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:40:21.708952+00:00",
+ "updated": "2026-12-28T10:50:10.451999+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -44,6 +44,21 @@
    ],
    "id": "dc5cb61139",
    "title_fa": "با افزایش امیدها به کاهش تنش بین آمریکا و ایران، قیمت نفت کاهش یافت..."
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "U.S. FDIC Runs 81 Local Offices, Defying Simple Transfer to Korea - Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObERrNE1RcTBwVUxZMTFYMWpTNU1SR3ZsMC1oejQ5NEE3XzhVSTljbXZSX29wenhEZW52X09YU3ZDOE5PQWg1TjVBTWh0QUJLd1A5aUZSV2VlcmJDVXNHN042VGQwb2NfQmtTUFM0cnJCZlpWVU9UNEJfSXZ0ejRoX3dGTkNMNFdSU3ZsTmdiT21LSTl5YkJNSThnMk1leUU?oc=5",
+   "time": "2026-12-28T08:03:12+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "b6c80e726d",
+   "title_fa": "FDIC ایالات متحده دارای 81 دفتر محلی است که از انتقال ساده به کره سرپیچی می کند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -207,23 +222,6 @@
    ],
    "id": "1f136dc144",
    "title_fa": "کاهش قیمت نفت با تمرکز بر جریان‌های هرمز و حملات به نفتکش‌ها"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Explosions Hit Three Oil Tankers Near the Strait of Hormuz Amid Rising Tensions - شبكة يافا الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pOHhEUW44bVhCbm5ZUENCTlNqd21qaHNTVjQzbXpvWXlyT1M0SXYxaHVKWGFZSWwxbmxBb0ZHRHZNMDRaaURrX0dkU2Fod0lz?oc=5",
-   "time": "2026-12-28T08:23:24+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "e7f6852c6f",
-   "title_fa": "انفجارها به سه نفتکش در نزدیکی تنگه هرمز در میان افزایش تنش ها برخورد کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -768,6 +766,46 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOajBOOFY0U25laUxBa1NsbU1ORlU0WHp4ZDJmYXo3eTFhR0RmTVN3STdlc3dqenpqYVdtS3hmOFZ0M0ZyQVVhVVdwalRpZzF3NngydlhRRU54UTAtX245LVpCY0R6amJORW5uQmNMWDF1Ui1DVzhVeFowZ1ZCQzJGTVV0ZUtFdw?oc=5",
+   "time": "2026-12-28T09:23:18+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "روسیه/اوکراین",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "a7722b0c8f",
+   "title_fa": "ترامپ فدرال رزرو را «بزرگترین» دشمن آمریکا، پیش از چین و روسیه خواند، زیرا او خواستار کاهش نرخ بهره است."
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Donald Trump singles out Switzerland once again in an attack on the Fed's key interest rates - Le Temps",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMU51U3hwSnREZEs3TWotRWFXNy0xVk1yNXpOSEdUeGgwRlZ3OUIxX3ZkenpvbmhWSFROczNodzFxdnZ6Y3lPZVJrNmMyYW55emdfbGFxZkxmMVhmdHFWbGRiN3JvWXA4Z0QyelU4emsxa2hzTzdqVk1FSkxlakVwcG9zM3EtNVI3OFVIWDBuY1ppWGxqbUx5eEFuWlc5V2w0Q0VaRzJ1eUlWT0liX0toS05QakpSZWo4YTV3WEZEd3k2SXhfOEp3QlZvNHJ3MTA?oc=5",
+   "time": "2026-12-28T09:17:14+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "682b9a633f",
+   "title_fa": "دونالد ترامپ بار دیگر سوئیس را در حمله به نرخ های بهره کلیدی فدرال رزرو مورد توجه قرار داد"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "Trump calls Federal Reserve 'biggest enemy' of US, worse than China or Russia - Türkiye Today",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYkw1eEREN09oOFdyTnVtSHdvbFhlM1ktNGFQbU8zOHZodVRjS1RoeVFOUGg1RVJ4Zld3S1djTm1nOFd2WVlnd1pIZ2t6RzJlUC02VGdvTWZ2UHRtN1g2Y2M3NndkYVktN0dnNkJyOHJ1VlR3OFF2MDAzbk9FRGpFY0U1UXJBM3dYQjFFeHdOaXVseFcxSl92c3JjV1VfWVpIRE1uM2w1Z0RWeWRZMEVFVGRwYTNOYUNW?oc=5",
    "time": "2026-12-28T08:33:13+00:00",
@@ -1029,7 +1067,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Live - UN expert backs protest rights as Pahlavi calls for strikes on uprising anniversary - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
-   "time": "2026-12-28T10:33:49+00:00",
+   "time": "2026-12-28T10:41:28+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1041,6 +1079,40 @@
    ],
    "id": "1d8cf165a0",
    "title_fa": "زنده - در حالی که پهلوی خواستار اعتصاب در سالگرد قیام می شود، کارشناس سازمان ملل از حقوق اعتراضات حمایت می کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+   "time": "2026-12-28T10:39:05+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تحریم"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "0c5263e052",
+   "title_fa": "ایران می گوید تا زمانی که تحریم ها برداشته نشود و محاصره دریایی پایان نیابد، با آمریکا مذاکره نمی کنیم"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Brent gains amid escalating tensions in the Gulf region - https://www.engine.online/",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlNWR0k1V3B5YTFaZG9iZWtRQTdaTmZUZkdvNS1TOElUc1FqZkJ5Y3oyU2JpdmJSazExZlNUNkpjRkszYXhnVHRjS3pzN3d2SV9QQjF4OWYzSEEyaU4yeHdBRUFKbU5US1RlZGM5OUVkU2p3QXNKWkpKYjRwb3lRUXgtVGc1RnZieGtmank5REJRY19XSWc?oc=5",
+   "time": "2026-12-28T10:31:16+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "8dc8587586",
+   "title_fa": "در بحبوحه تشدید تنش ها در منطقه خلیج فارس، نفت برنت افزایش یافت"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1075,23 +1147,6 @@
    ],
    "id": "ccf215b7c5",
    "title_fa": "آمریکا پیشنهاد مذاکره مستقیم با ایران برای خروج از بن بست هسته ای و امنیتی را دارد"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-   "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-   "time": "2026-12-28T10:24:18+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "0c5263e052",
-   "title_fa": "ایران می گوید تا زمانی که تحریم ها برداشته نشود و محاصره دریایی پایان نیابد، با آمریکا مذاکره نمی کنیم"
   },
   {
    "src": "GoogleNews·oil",
@@ -1226,8 +1281,7 @@
     "+",
     "+"
    ],
-   "id": "cc21ff5b41",
-   "title_fa": "ایالات متحده از ایران می خواهد که ظرف چند روز مذاکرات مستقیمی را برای جلوگیری از تشدید تنش انجام دهد"
+   "id": "cc21ff5b41"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1243,8 +1297,7 @@
     "+",
     "+"
    ],
-   "id": "ab04d25a5b",
-   "title_fa": "نامه ونس بسنت به ایران: فشار واشنگتن برای گفتگوهای مستقیم یا جنگ روانی؟"
+   "id": "ab04d25a5b"
   },
   {
    "src": "GoogleNews·oil",
@@ -1260,8 +1313,7 @@
     "+",
     "-"
    ],
-   "id": "1a426beaaf",
-   "title_fa": "با نزدیک شدن به مذاکرات ایران و آمریکا، برنت به 90 دلار و 67 سنت کاهش یافت"
+   "id": "1a426beaaf"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1374,56 +1426,6 @@
     "-"
    ],
    "id": "ab0c6a9495"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "FT: Iranian environmentalists assess the consequences of oil spills in the Strait of Hormuz as \"catastrophic\" - 1News.az",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRk1zdlhNMUdnZHJwUEp0Wm9IR1ZaLUdycTVCWENLek9ONjQxSWNsNWUtTXFqSHc3V1lfM29ra3FKNlVlcUxtYV9BWmEzdGZEaXRRNldyc1RnS1lrdkVZN3VIbnZmbUcwUE5NWlNaZjhDSVloS25RdjhxWTN0V21oUDNlR2tzWFZmUkR6cU0yTnNMX2lMWHVPLUM5WjVhNmZRWFV5UlI0bGROTW51VnJxeWxiSG0zVW9QXzk3XzdwcmN3S0RUYzh0ZnMwZ2VSSUV4TWJEZmFhaEZPeFB2ZW8yd0k5cw?oc=5",
-   "time": "2026-12-28T05:57:23+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1601e6b167"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JTjdLSE1rMlNfV29rUTh0bmZ3WklMTmFsVmVaeGtoM2c0QjdmTDYwbVJNdFVkd1JlWmhOWm9KaU1CRXVxaTVmcFBGOW9OYm1kazRKdFBVNWtFdm81cFhjZ0JXQ1NhTWZRalR2UmlUNDN6S2ltZmtOb9IBfkFVX3lxTE9iUGlSbl9fLVFCeEdnSUNyY01uX3RzdV9lekEzY25WTnkxWVNxRUl3bFFaZXl3Rm1TMHNvaGpKbWxQVERPR1F6OUdpVjNGam1nUGwtbkYtQjFFT0xZTENJckx2cER6a3BWejBhV0J4Znl0WHRRWmhrYkdzbXVodw?oc=5",
-   "time": "2026-12-28T05:55:31+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "8197df1213"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "FOMC caution and US-China chip tensions lift United States Dollar Index - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaHFGaERlSG9QRjIzQUFIbFRuME5NOTBRTzVqR2lhMENOeDNkT2tEaWFsUEVvYk05dzVnalJWb2pfd1NkZk55aHVHV0YxZWVQT1ZCSXMyNVc3a012WmlfMEc3V24wQVUxeDNFMFdnYzVPSlp2NlVmWnU0NG0tenpOdEcxNU9xR1JjdzNUdHA2MnlXNWlOYkRITTg0OG1tS0pFLW5iWDI1WXhEbEN4Tmp6MzBuUXBNWWM2N1BFS1RlWlM1Tlo2akE2R2xZQjFYUFQyVkQ0VQ?oc=5",
-   "time": "2026-12-28T05:46:41+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "چین/شرق آسیا",
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "-"
-   ],
-   "id": "38a6483dd4"
   }
  ],
  "calendar": [
@@ -1453,11 +1455,11 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (53)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (92)",
-  "GoogleNews·dollar": "ok (43)",
+  "GoogleNews·dollar": "ok (44)",
   "GoogleNews·فارسی": "ok (0)",
-  "GoogleNews·دلار و ارز": "ok (0)",
+  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
