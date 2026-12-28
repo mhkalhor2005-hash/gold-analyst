@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-28T04:50:43.180301+00:00",
+ "updated": "2026-12-28T04:59:58.942606+00:00",
  "items": [
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEVOV3hZNXNVd1lvUmNKd1lHeEZtYzlBWDFFMS1rcV9lYjF5SC1sMXdqS1NWdWV5RGxBX2otMVIwd2ZxNmR4Z0tnQTdPVW1LUkJnZ0pJd1NHMDRXM2x1NHF0elA2US1SZGJHeU1BalhSOF93UVEtUDJLRXl0QXJxZUNrQ044UDJrcG5mMVpVeURtdTZDcXBHR2x1WjZlZmo2c09PTFdfSXdXRGYtU0UxSDNER01xU0lYOHZKOTBR?oc=5",
-   "time": "2026-12-28T01:13:07+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "530e239893",
-   "title_fa": "با رد مذاکرات از سوی ایران و تداوم حملات در تنگه هرمز، قیمت نفت به زیر 90 دلار کاهش یافت"
-  },
   {
    "src": "GoogleNews·trade",
    "title": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
@@ -95,6 +74,23 @@
    ],
    "id": "4d3ab717fe",
    "title_fa": "توصیه می‌شود بازارهای اوراق قرضه در شب سال نو ساعت 2 بعد از ظهر تعطیل شوند و بورس نیویورک و فدرال رزرو روز اول ژانویه را تعطیل اعلام کنند: آنچه باید قبل از هجوم به بانک‌ها در روز جمعه بدانید"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmRXT2traFpBZUV5Nkl3dURDZFN6RDBSdE5rR3ZOd083QW9IdTZhaG1vaEQ0U01MbFE2THc4UDlaOVZacTQxU0ViXzYydGIxSjNlak42MjFSRWREbG1pbVFnbThCSjZPZE5ESGpTYllFUm5haXRRUWdtZ2dmS3E3cmpuNFZiR3l0Nk1XWEhrRFdvb1dJb1h6V251bm1nanQ3RG95XzVwa1k3N2l3TGhyRVFrbmxtaHJ0NXFnMXZUY0c?oc=5",
+   "time": "2026-12-28T04:57:52+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "656e14fbd5",
+   "title_fa": "ایران می گوید 3 نفتکش دیگر در شرق تنگه هرمز با مین های دریایی برخورد کردند و آتش گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -713,6 +709,25 @@
    "title_fa": "تحقیقات نشان می دهد که صنایع نفت و طلا به ویژه در برابر سقوط آسیب پذیر هستند"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HT3hMVmx6OUhQMTJRR29VUGxhUGdta3huYTVQMFY0RFN0WTd5MEUyUTVsUlVENHZJY2NKblZSQ1BKWG1hX1ZvZ0tLQkhrcFB5XzdYT3RyU0kyeURINVdtclRyWThLSGd6UDNkVnFQM29FZDJrRkE?oc=5",
+   "time": "2026-12-27T08:35:13+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "بانک‌های مرکزی دیگر"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "5ee200b358",
+   "title_fa": "با توجه به دقایق FOMC فدرال رزرو و نظرات BOJ برای شکل دادن به زمان بندی افزایش نرخ در سال آینده، معاملات پایان سال با تمرکز پایین"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "TRUMP THREATENS TO DOUBLE CANADIAN AUTO TARIFFS AS US INDUSTRY LEADERS WARN OF CATASTROPHIC CONSEQUENCES - OGM News NG - Digging Deep for Verifiable Truth",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvWHR0RmJ5SnFlMVRJd1QxcEF4bkdTU1pzWG55X3RBX2lkUF9Wd2lNd05EUjFvR05xeHRBNmNPUWZkdWdRengxNVJWR054M3lkaTVwS245UlJsaUtKU1lHOFVtLWU3YkxYOGdzOXBEUlNFdU8zRm84SGR3?oc=5",
@@ -754,7 +769,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran Refuses to Ship Out Near-Weapons Uranium, Blocks IAEA Return to Bombed Sites - The SOFX Report",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWdkaFB3aDNCOE9vT2lKOXdHdXg4d2pQeHVTWUpwaHJhdmc3eGVldWFvLVp3dEV1N3AwMUNWREZRZnZabTE2VnBsbGc2QTh6Z1lZMG5xbV9icFAyV2xrU2hKR0dTZEFoeDRSYS1WSHVJSWszb3phY3NudDJnZVVzMzVydU9heUZwd3Z4c1p5Rm9zVnUxbTVtbUtKa0ZzR0lOamtJVA?oc=5",
-   "time": "2026-12-28T04:28:10+00:00",
+   "time": "2026-12-28T04:41:15+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1029,7 +1044,7 @@
    "title_fa": "دونالد ترامپ، رئیس‌جمهور آمریکا به ایران نسبت به فعالیت‌های هسته‌ای مجدد در این کشور هشدار داد"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·oil",
    "title": "US Fed Shifts to Rate Hikes for First Time in Two Years; Falling Oil Prices and Housing Slowdown Key to Easing in 2027 - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xenJWRmgtTnZTNmlWMWdLY1Z4ZEtRTWN5X3E4eFZZUFhEdDZrMjliQnlfZ2dTM1Fyakt1Mk9JMnJTY1FOeHFHWlJDZmhtd1dSbTNOZXRycGNiY0htQWllcU9QX29Rd1UybEV3NXlnempwX0JSNmc?oc=5",
    "time": "2026-12-27T21:55:00+00:00",
@@ -1246,25 +1261,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Trump Questions Iran's Claim That Its Nuclear Activity Is Stronger Than Before - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZMnF0bmNSR21TMXZZUHhmUGFiSHJET2FXSEdmaWdhYU04eDFTMlBubGZiVjl0U0JwVWRF?oc=5",
-   "time": "2026-12-27T18:28:41+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "46affb7f4e",
-   "title_fa": "ترامپ ادعای ایران مبنی بر اینکه فعالیت هسته‌ای آن قوی‌تر از قبل است را زیر سوال می‌برد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Iran Unveils Three Nuclear Advances in Cancer Care and Agriculture: 5 outlets compared - NewsCord",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObDBBVVR2UEtkbEpTeHZnNEJCT2RTZU16QkdRaU9iNW5Vb2ZmOTgwTE1UQ2R3cEMtZ0VqRnU5ckI1aldkWV9lUjVvazJYSHBNWGJxSDdiMldvbHlRNGswdVJYOUdiLVljNEpkU1ZRLVlpLVc4Z0ZFa1F6ZFZjOHhNV0N0NnpWUlc4QmExVFNQM1F5anJUOVljRW85QzZwOEdWNXhyb2tEZUFmdXFKWE10d3BkeHhSTXdGNWtIa2FjS2tVSUZoRktnU1lZZVBiUGk3NHFpRlNrOA?oc=5",
    "time": "2026-12-27T18:20:13+00:00",
@@ -1448,14 +1444,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (43)",
-  "GoogleNews·geopolitics": "ok (56)",
+  "GoogleNews·geopolitics": "ok (58)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (60)",
-  "GoogleNews·central banks": "ok (83)",
-  "GoogleNews·dollar": "ok (47)",
+  "GoogleNews·central banks": "ok (82)",
+  "GoogleNews·dollar": "ok (45)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
