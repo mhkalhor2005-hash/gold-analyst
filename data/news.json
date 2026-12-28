@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:36:17.521807+00:00",
+ "updated": "2026-12-28T14:45:47.749693+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -466,25 +466,6 @@
    "title_fa": "در آخرین دور حملات، نفتکش در تنگه هرمز مورد اصابت قرار گرفت"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Mixed as Markets Weigh US-Iran Diplomatic Prospects Against Renewed Attacks - PUKmedia",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12ZnJleGlSY3JxcVZHQ1N4RnRvOUNPWEgzRlhkZlM5S2pPcWI4Snl3ZDRPZzI3V0pWeW81dzVVdk5zb25yaGpZbFE3OC1HUVpBbjFR?oc=5",
-   "time": "2026-12-28T06:14:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "6a06ef0285",
-   "title_fa": "قیمت نفت درهم آمیخته است زیرا بازارها دورنمای دیپلماتیک ایران و آمریکا در برابر حملات مجدد را تحت فشار قرار می دهند"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Hormuz tanker fires: Iran navy says two more vessels hit mines - Oil & Gas Middle East",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LU1dJZVBiVXl6S2d2d1RQMDdvVDVvUVhEem5kWWlHTURvYXgwUVZNcVh5NWlGT3o2NEo1VElvWFVBd292N1lhZmQxUzgyZFZPYm1Nc0I1SThyMGJKSjhEMGJOWUpJNkVuc3F6TlNXQks2ZTd3VWw2Wjln?oc=5",
@@ -871,7 +852,7 @@
    "src": "GoogleNews·Fed",
    "title": "Federal Reserve More Dangerous Than China or Russia, Says Trump - News of Bahrain",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0RqV3RQSHJoWW9wVlhORUZmNldMZ09IcWRERWJhZ3lpYklhNndVMFgtc0FXVXh1a2VVVkw2ckE4UTFnSTZrT01EYzlhR2tmNXZHNUNoY1BnTGg2TlpEMlUycG4ybjBDcU41LWZ1S2xCbEN0dXJSeTlIekVTM0hzZV9mc0ZmbV9HS1NFdVpIRGpSOThpaDV2M0RiRkxpbnFZdV8wUzVR?oc=5",
-   "time": "2026-12-28T07:18:45+00:00",
+   "time": "2026-12-28T07:19:31+00:00",
    "score": 5,
    "tags": [
     "فدرال رزرو",
@@ -1287,7 +1268,8 @@
     "+",
     "?"
    ],
-   "id": "dc927ed450"
+   "id": "dc927ed450",
+   "title_fa": "نفت برنت هفته آخر سال 2026 را نزدیک به 91 دلار آغاز می کند زیرا مذاکرات ایران بر سر عرضه متوقف می شود."
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1338,6 +1320,22 @@
     "+"
    ],
    "id": "ccf215b7c5"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil futures stabilise after spike from US strike on Cuba By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0x3ejJjNDREZ2FTTnFJVUVONG9KR1p3UVNNS0xESS03X3dWZklobWpUVkVyZ1dmWFVzajVjRkR2b1c3WTZVdHR1UkMtUWNXdHZtMExUYmVLSnVQaXlzV0s2cmpkbEx5anhqWXY4bE9TbG1mMndfS0RqNEYxZ1NydFN3OEN3SElTMTRhME1Va2tMVE80MWRhUlR5ZUFodHRGcDFCOFF3QmhFQWJDS0NqYjJBdFRKLWZZdEZIeGRwcnVwUlpvcDBNaXZlV1g?oc=5",
+   "time": "2026-12-28T10:26:35+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "617462ed6e"
   },
   {
    "src": "GoogleNews·oil",
@@ -1473,9 +1471,9 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (55)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·dollar": "ok (47)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
