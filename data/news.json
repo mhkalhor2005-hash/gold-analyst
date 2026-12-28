@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:35:25.789948+00:00",
+ "updated": "2026-12-28T03:44:53.262260+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -915,6 +915,23 @@
    "title_fa": "قیمت نفت امروز: نفت خام برنت به زیر 90 دلار سقوط کرد، اما حملات نفتکش ها نگرانی ها از عرضه خاورمیانه را زنده نگه می دارند"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran unveils nuclear advances in cancer treatment and agriculture, challenges IAEA inspection plans - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2R0c1Z3VsVVRubWx3LUZOQjQ3ZUVNUnVXamZwSVlXY1lEbGhWdWt3T2NzN3J0MXNlQzhjTy15VUNHNTF6dE5Gd0NVR28tekZ6V3MwX3c1b3FSTkpORThjbW0zR0psZDRjLVlNNGV5d2xKR295Yjk1QkF6cFJEdWc?oc=5",
+   "time": "2026-12-28T00:05:33+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6c478d25aa",
+   "title_fa": "ایران از پیشرفت‌های هسته‌ای در درمان سرطان و کشاورزی رونمایی کرد و برنامه‌های بازرسی آژانس را به چالش کشید."
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil holds steady as war risk eases - Bangkok Post",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWlMUTVHRWlyLWFrUDIzVTNmcHo3V2RtQVA3bDRNVGZPOVB0R2lLb1ItSDhtYnIzNlQwYXFVTkNyQ2dVT290VDM3dDBTTzJDem15U0JMc1ZuaHVnWXJuRUNTaU42ZUt4V2pVU3BkWHRQOFl3T05SeS1yNkJkWUswYWNZaUdqblVkc3l6a3JHNXo?oc=5",
@@ -1059,23 +1076,6 @@
    ],
    "id": "6ac98b225e",
    "title_fa": "ترامپ در واکنش به ادعای ایران مبنی بر اینکه برنامه هسته‌ای «قوی‌تر از قبل» است، پاسخ می‌دهد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Easing Supply Concerns Knock Crude Oil Prices Lower - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0d0cGJOZnVLMFBJbTFRT2ZuZmlJbmp2NWFMbHFtb0Rac3FEMEV1cUFCV05KOXVfNWd1bEREZ05PMlB4Zl9BRzhvdWc2b1I3ZWl2dVZzX0JmdVBsQktYU242My1WRlFtX09yanVNMWJkRm54OTF1YmFxN2Z0amU0QXd4UVc1dTY0Szlj?oc=5",
-   "time": "2026-12-27T21:43:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "-"
-   ],
-   "id": "32292f026e",
-   "title_fa": "کاهش نگرانی های عرضه باعث کاهش قیمت نفت خام می شود"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1342,22 +1342,6 @@
    "id": "0a14058a3a"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran unveils nuclear advances in cancer treatment and agriculture, challenges IAEA inspection plans - Tehran Times",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVgxTTRvN19Kb0RYYWRndC1kTTRQaUE1NFRna2ljNG94UlYzSUtmY2VoVVNKSzRWNzJiaTdjUkdhSFBURngzRzJWUGlGQ09lVUxlWk1VRUdzbFFrcG1xNW4xQ3FYaGpaUGFfME0xX2FkVm9henI0U2hHajB6OUFqMHFEQ2NDVndOb0p2a1hlcVBUeHhaOWllTWZsRHppaUpJTnJEV2VqZjc?oc=5",
-   "time": "2026-12-27T17:47:12+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "6c478d25aa"
-  },
-  {
    "src": "GoogleNews·geopolitics",
    "title": "Secret US Air Force study exposes Iran war preparedness failures, raises concerns over future conflicts: Report | Hindustan Times - Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSWMwSlJvME51MFNYYXhtUENqWkpDYUdXUlRfcU9lNUtETnY0LWdqRzhEanhOTXR2SFN5eTJvS3phNmk5UF9KRUlLcVRDc0I0eHIxNTdwZ3g5SmpMNDdXWFY1enR0YnhXeXdWa253T2lnS0FfRDVHUjJEVTZtWEFSamRaSEpSZUhxcEE4Vk8wMEMwcXJybEpLTTZzOUZBWmxiOGtGcElZNHhXMnZzaWdoSHYtSTNOWFZuRnVvQWhqQXNDVzBmaThMQjhwd1h3ZVpidDVqVnRNTGJHcTc4YlBGZnFtbHFZcjJDN05rYVpYWURDS1NPR3lGSTZ5VWhsZE9rUlk5c2Fsa2lFOTFR0gGSAkFVX3lxTE1feUx1ZEhCVEtPU0dWb1VhX2RlUmhFMzR5cWg5SEVxLWs5czdDTlFsc1Fzc0tUZk1jS21jQWJTR21mQUtxeWJBVjdvQVJGeHoyQ1VRX21xZVJ6aUZVZ2pEenJYT1N0a0JnVUpnbDlyWXhPMlNfQmVUTEozQk0xVGU5Ym1hSkNCOWoyNlF1S3RySTk1N0MteVZtTDBsUzF1bE0ydU9aUnlOaml2RU8yMjhnTExaemZoSTRVeUJfS3ZBbHRHX2Zvd01mZ1FMUXpreXgtMHdWYU1JVDBRVFNlblhNTGxEaHdJY2dEZU05Zmc3MU5qWmFVRnN2NWZLVmZ4aDZYYU5SdEVpRGN1V05GcHBLR0E?oc=5",
@@ -1420,6 +1404,22 @@
     "+"
    ],
    "id": "acf44692a9"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s Nuclear Energy Chief Said The Country’s Nuclear Activities Would Continue - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkh4UVZYMHBTNTRfemV3Ni1aS1FVUnMybjM0VzlKRnh0bGpRY0QzcEpIazljQlZhSFJTRmR1ZVhPZG43dTVPak5GZVhDVHJjSDZDMFp0ajgxbWhJNVYxVERvM0tTd0RpYUI2eFhSSUpjTDExbG1MeWZnRXk3OE5kNGZOQlcxOUdWMm45b3ZucXg?oc=5",
+   "time": "2026-12-27T16:50:54+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d86ed47095"
   }
  ],
  "calendar": [
@@ -1451,7 +1451,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (59)",
   "GoogleNews·central banks": "ok (82)",
-  "GoogleNews·dollar": "ok (47)",
+  "GoogleNews·dollar": "ok (48)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
