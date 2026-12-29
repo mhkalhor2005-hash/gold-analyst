@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:41:53.506912+00:00",
+ "updated": "2026-12-29T05:51:04.048837+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -188,10 +188,25 @@
    "title_fa": "FDIC اقدامات اجرایی بانکی نوامبر را منتشر می کند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFM5eFE3ZFk3a1VPSUhvYXNIbWVCVTFFdC1DNllfM2FnbDdOd2pNU3ZKeldXOTVBeFR1SmVreVF0Q1lvV1RsWHpyMmxzdVc3U1FlMEZRVnZTTUwwbHVFWkFsNzRMQUZTODJnWS1OTGRUMnN6MUdubndCM0hJeFhQNHp0UVhkcWVuc3BjLWQtTDctQUxpSmZzb2hDa0kzbzFialUwRWpBVTBBT2JRTjY4MXlrbW5XUQ?oc=5",
-   "time": "2026-12-29T05:32:13+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Qatari Gas Transport company confirms tanker hit in Strait of Hormuz Monday - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3MyOHVvd0h2aHdkd045U19ielRZRXZ5eU9NWU50RUU5R0xjVHV3cjFEeExtTEprSmZfbGZFWTd3MC1fR3dBQ2Q3RTVLQUIyS2pNdjBtblFnWVA4YmdHTnpyWUgtNmRHdnJqd1U5akpBbC1TOEtwZGpPREc1ZldobW1rLVE0akRqdXVvcVc2ZGoya0l2LWVodUFSZTZ4cDBaYnZnX0Q1YlhjM3J0RzBmalIzSndoMEpwODBwMA?oc=5",
+   "time": "2026-12-29T05:43:22+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "d5b668ee88",
+   "title_fa": "شرکت حمل و نقل گاز قطر روز دوشنبه سقوط نفتکش در تنگه هرمز را تایید کرد"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
+   "link": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
+   "time": "2026-12-29T05:36:19+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -203,13 +218,13 @@
     "+",
     "?"
    ],
-   "id": "199fb74571",
+   "id": "d55ff5445b",
    "title_fa": "قیمت نفت در حالی افزایش می یابد که حملات نفتکش هرمز نگرانی عرضه را زنده کرده است"
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - CNA",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREloTEI4RUI3dzh2aXdtR3B1WERhR3dmd2s1UjZWaDZBcUtGTi1SMThOV3JqdXFDaHZCelVRRDVqRDRDSnFjRnRDOThpSTQ5V2F4T1I3amloMU5MbjlXUEt0dVZPRHpScng5U2V6ZXVJQVBTaW12bmhRc2dnMVN0ZE1hYy15ZHcteGRsY3VvbHZjeDQ0T1NaUkdrVzdESjQ1U3FkeG5QV1VPNnBy?oc=5",
+   "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPY081MTFCRUVYbHJ1QXQyNEJkNEhlNEV6OEpydHRUazl1NGMxZllUT2ZmQ28ydUg4RlNmTWMyb1BrOEFic2RIdUEtOXhnWUJJWm1yX3hISXpZTlNoSWt2R1Y0N1JIVEtpN3RhSDNxYkM3UVc3SkltVERiQU1BM3FnMU8wRVNZTl9wRm5faF9iaVBpR3QxQ1UzM2VvMGg2TDFrcmZzeVlTbG5GUTd3RkFNdmJCVm9VeHlMV2djVkYxYlk1TGxkTU1RRzlMMkF6MkJPX2hsWTBMMG9mQ2lmY055elJhVy1yOWpybnZUTS1tNXpqUTlU?oc=5",
    "time": "2026-12-29T05:30:41+00:00",
    "score": 6,
    "tags": [
@@ -222,7 +237,7 @@
     "+",
     "?"
    ],
-   "id": "73762f1c74",
+   "id": "141a3a66d4",
    "title_fa": "قیمت نفت در حالی افزایش می یابد که حملات نفتکش هرمز نگرانی عرضه را زنده کرده است"
   },
   {
@@ -256,23 +271,6 @@
    ],
    "id": "8679eed41c",
    "title_fa": "انفجار سه نفتکش دیگر در تنگه هرمز و نزدیک بندر خصب"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "3 violating oil tankers explode in north Khasab, west Hormuz - Mehr News Agency",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnRqaXBKOGJpdlZxQXR2UnVvWVA4aUliNjRlZ20yVWEtZVcycmk0clFIRDV4bnpScE9GME5nSkg0N1dBbmVQenFpcWxoNURib0hoTUFmbWhzWWNQTHJvOUFsTVIwdk54MHJ1OXhWcmJPdFJXWHdDT2ppeXVRT216aDZ2aFF2eFhQUXlsU0Z2Tmg4dHVqQkFDZ01nbw?oc=5",
-   "time": "2026-12-29T05:06:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "f372de6650",
-   "title_fa": "انفجار 3 نفتکش متخلف در شمال خسب، غرب هرمز"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -506,25 +504,6 @@
    ],
    "id": "a10a982a6b",
    "title_fa": "آمریکا می گوید پهپاد ایرانی مظنون به مین گذاری در تنگه هرمز را منهدم کرده است."
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil edges up as Hormuz attacks stoke supply concern",
-   "link": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
-   "time": "2026-12-29T01:48:36+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "f1c217ceac",
-   "title_fa": "با حمله هرمز به نگرانی های عرضه نفت، قیمت نفت بالا می رود"
   },
   {
    "src": "GoogleNews·oil",
@@ -923,27 +902,6 @@
    "title_fa": "سپاه پاسداران: دو نفتکش در نزدیکی عمان در تنگه هرمز منفجر شدند"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "Trump warns of possible world war, blames Congress for China crisis - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnd0pUZzlkNFRLM3RrRkcwWnJwazdTVkFGTUJDSUg4blVla1NJbTJRTG9UOGstZEp6TVpLdnpsNUxZb1Bib0dpZTVNbDcyRVFvVkZEU0VpVHFMUVdQOHk5NVJqQXVRRmZlWXRiMGduWExRdw?oc=5",
-   "time": "2026-12-28T12:53:46+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "ترامپ",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?",
-    "+"
-   ],
-   "id": "e3971bedb6",
-   "title_fa": "ترامپ درباره احتمال وقوع جنگ جهانی هشدار داد و کنگره را مقصر بحران چین دانست"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran reports two oil tankers hit mines in Strait of Hormuz - AzerNews",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uMlV4ekZXemFsSFpyQllQMFhmTXotZFZrLWdtMEdPVHFLMXFMd1B3MDdLMlk4Wjd0c2RjVWJDUUdtRHJwQi1HdW5qcHo2Zk4tdzVyZw?oc=5",
@@ -1076,25 +1034,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Cuba Airstrikes Fail to Lift Oil Prices: WTI Falls for Third Straight Session Below $80, Gold Retreats in Tandem - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HM2xVLW1rdTZ1elJVdTJCalR6X2x0MVZsMzJ1ZHZIZlgyMDdHd3d5Z0xzU1l2OXhxNk1adXF2V2UwUTFKQ2pNYVpiNlF3R3BySGM3ZlYyOS1TdnhUNjhWS0F0ek8xbGNVcGZTWDAyazM5dW5CTkE?oc=5",
-   "time": "2026-12-28T21:35:00+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "ea73327e34",
-   "title_fa": "حملات هوایی کوبا نتوانست قیمت نفت را بالا ببرد: WTI برای سومین جلسه متوالی به زیر 80 دلار سقوط کرد، طلا پشت سر هم عقب نشینی کرد"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "West of Suez: WTI prices fall despite Trump strikes on Cuba - Quantum Commodity Intelligence",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVVRZmhqNmpiM0ZaMHdnVDdLeDhneWRiUE1QSXBwSHNTVzRZYWxJN0ozVmgxZFJDUXJ1YjVXRXVpdEUzQ0RTdEtDSFlwSkI4UkJKQTVRSGZLTHJnZ3NxYVFmaFJmS3hMYVI0aVluNVZoR2JfZjZuOHRFZktxSHNRQWR5QXJjUXU0d05ETXlPaGo4UDJkSy10djFxekx2b2gxa0Jz?oc=5",
    "time": "2026-12-28T20:36:41+00:00",
@@ -1171,6 +1110,27 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "Federal Reserve More Dangerous Than China or Russia, Says Trump - News of Bahrain",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0RqV3RQSHJoWW9wVlhORUZmNldMZ09IcWRERWJhZ3lpYklhNndVMFgtc0FXVXh1a2VVVkw2ckE4UTFnSTZrT01EYzlhR2tmNXZHNUNoY1BnTGg2TlpEMlUycG4ybjBDcU41LWZ1S2xCbEN0dXJSeTlIekVTM0hzZV9mc0ZmbV9HS1NFdVpIRGpSOThpaDV2M0RiRkxpbnFZdV8wUzVR?oc=5",
+   "time": "2026-12-28T19:18:45+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "روسیه/اوکراین",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "4bf97fb84c",
+   "title_fa": "ترامپ می گوید فدرال رزرو از چین یا روسیه خطرناک تر است"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRFpVSnB4bUFZaHlMNktVbFhWaHR6S3dCZHNuU0hiZ2s1QlpnZ05oYTFrRnlOOGpPVFFDMEs5RDF4RUFON3l4VlBleW5lTmJ1NHV6N0xyTW9HSldTbk5QX0RqTEwwMHJOaWRTQVNFX0VJTGUxUjBFTkVSbG5QRWlYajl0RzVNdUE3N0xtcE4tZVhhTVE0dlQ5SV9heXE1Mno0UnlHTEd2Ujc4aWR5Z3h6NW5SY1I1ME1WMlA5dENvM0pXcE1NcWFlVzQ5dEw2M29nRlVvcWZTZk5oN0Jabm1xZDkxQ1FrTWpLWjBoVG5vbG1yQXJvQ2h0S3VnOVZET1ZleEM2ZTVaTy1LVjNuWFRYWEJSR05RT3ZuYlpScWsxTE4?oc=5",
    "time": "2026-12-28T18:11:41+00:00",
@@ -1228,6 +1188,25 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "Donald Trump singles out Switzerland once again in an attack on the Fed's key interest rates - Le Temps",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMU51U3hwSnREZEs3TWotRWFXNy0xVk1yNXpOSEdUeGgwRlZ3OUIxX3ZkenpvbmhWSFROczNodzFxdnZ6Y3lPZVJrNmMyYW55emdfbGFxZkxmMVhmdHFWbGRiN3JvWXA4Z0QyelU4emsxa2hzTzdqVk1FSkxlakVwcG9zM3EtNVI3OFVIWDBuY1ppWGxqbUx5eEFuWlc5V2w0Q0VaRzJ1eUlWT0liX0toS05QakpSZWo4YTV3WEZEd3k2SXhfOEp3QlZvNHJ3MTA?oc=5",
+   "time": "2026-12-28T09:17:14+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "682b9a633f",
+   "title_fa": "دونالد ترامپ بار دیگر سوئیس را در حمله به نرخ های بهره کلیدی فدرال رزرو مورد توجه قرار داد"
+  },
+  {
+   "src": "GoogleNews·Fed",
    "title": "Trump calls Federal Reserve 'biggest enemy' of US, worse than China or Russia - Türkiye Today",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYkw1eEREN09oOFdyTnVtSHdvbFhlM1ktNGFQbU8zOHZodVRjS1RoeVFOUGg1RVJ4Zld3S1djTm1nOFd2WVlnd1pIZ2t6RzJlUC02VGdvTWZ2UHRtN1g2Y2M3NndkYVktN0dnNkJyOHJ1VlR3OFF2MDAzbk9FRGpFY0U1UXJBM3dYQjFFeHdOaXVseFcxSl92c3JjV1VfWVpIRE1uM2w1Z0RWeWRZMEVFVGRwYTNOYUNW?oc=5",
    "time": "2026-12-28T08:33:13+00:00",
@@ -1261,7 +1240,8 @@
     "+",
     "?"
    ],
-   "id": "77f541ca63"
+   "id": "77f541ca63",
+   "title_fa": "عراق خطرات کشتیرانی تنگه هرمز را متوجه خریداران نفت می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1406,6 +1386,22 @@
     "-"
    ],
    "id": "144d9756d2"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Prices Rise as Iraq Shifts Hormuz Risk, 28 Dec 2026 - CMB News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWllSlBBc1FERzJHVVhzX0dudlJYZzQ5MFRFdnVXSEFycExDOU5iaHM1S2V2YW5zZXplSVpTVWJNdmp4X2tHNFlIcGl1YndMVWRRNjBwRW05aDZCUEF5bjVXWUJKSEFSZGJJVTlpTG5CN0R1Q0l6YncyQVlrVHB1Q2VoenlaTDd1U3R6YWFGM21sRGRqQmtVN2dJaWlXY3BDc2xaNg?oc=5",
+   "time": "2026-12-28T23:22:24+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "80f38d1d5f"
   }
  ],
  "calendar": [
@@ -1438,14 +1434,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·geopolitics": "HTTP 429 (0)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (56)",
+  "GoogleNews·trade": "ok (57)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (44)",
+  "GoogleNews·dollar": "ok (46)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
