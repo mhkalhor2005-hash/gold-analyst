@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-29T03:29:34.394221+00:00",
+ "updated": "2026-12-29T03:38:51.550960+00:00",
  "items": [
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US Drone Downed in Hormuz; Trump Reacts to Iran’s Strengthening Nuclear Capabilities - نورنیوز",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdGhaODJ6OHEwdzBYVkI3enhBQnhGa2duaDhUVzMwLXFtNWNISHhPNnV3VElXQ2NDdE5meFFrSFg2dE9DVGU5NkpXeDg3QVRSQkdHVnd2ckN2RlZScEwxWDJVZlJBaVNhLVVQempoSmhNaEkxVmJTMjAxaWRsUXhJVFh1R2FhYk5WSWl1VE1MRDk3dHc3elVaTE1OU25aZ3dvV216TTRIdm5yVS14VGlmbWJXSEVmQ0hDa1A0dW14OFJqSDZVWDZkd045VQ?oc=5",
-   "time": "2026-12-28T05:09:00+00:00",
-   "score": 9,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "e6af523e39",
-   "title_fa": "پهپاد آمریکا در هرمز سرنگون شد واکنش ترامپ به تقویت توان هسته ای ایران"
-  },
   {
    "src": "GoogleNews·Iran nuclear",
    "title": "Oil Holds Near $90 as Hormuz Attacks and Stalled Iran Talks Keep Supply Risk Alive - BigGo Finance",
@@ -1287,7 +1264,8 @@
     "-",
     "?"
    ],
-   "id": "855b309f85"
+   "id": "855b309f85",
+   "title_fa": "گلدمن ساکس یک افزایش دیگر نرخ بهره فدرال رزرو را در ژانویه و به دنبال آن کاهش در ماه نوامبر پیش بینی می کند که در تضاد با شرط بندی بازار اوراق قرضه برای سال 2027 است."
   },
   {
    "src": "GoogleNews·oil",
@@ -1432,6 +1410,22 @@
     "+"
    ],
    "id": "0c5263e052"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Prices Rise as Iraq Shifts Hormuz Risk, 28 Dec 2026 - CMB News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWllSlBBc1FERzJHVVhzX0dudlJYZzQ5MFRFdnVXSEFycExDOU5iaHM1S2V2YW5zZXplSVpTVWJNdmp4X2tHNFlIcGl1YndMVWRRNjBwRW05aDZCUEF5bjVXWUJKSEFSZGJJVTlpTG5CN0R1Q0l6YncyQVlrVHB1Q2VoenlaTDd1U3R6YWFGM21sRGRqQmtVN2dJaWlXY3BDc2xaNg?oc=5",
+   "time": "2026-12-28T23:22:24+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "80f38d1d5f"
   }
  ],
  "calendar": [
@@ -1464,12 +1458,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (50)",
+  "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (56)",
+  "GoogleNews·trade": "ok (57)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
