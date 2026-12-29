@@ -17,7 +17,7 @@
   "geram18_short": "متمایل به صعود"
  },
  "move_pct": 1.5,
- "t_periodic": 1798569311.2339306,
+ "t_periodic": 1798569877.133891,
  "chart_sent": [
   "2026-11-27:شکست سقف دیروز",
   "2026-11-29:شکست سقف دیروز",
@@ -67,6 +67,8 @@
   "2026-12-29:اشباع فروش (RSI<30)"
  ],
  "news_sent": [
+  "df0612a687",
+  "ee092caff5",
   "e8793c211c",
   "0c7c96482b",
   "969553d8a7",
@@ -100,6 +102,7 @@
   "a1f45b986a",
   "ef0a19a4a8",
   "912eeab183",
+  "8ef8628fbc",
   "e2bea65845",
   "67dbeeeaef",
   "5ab5406711",
@@ -120,8 +123,8 @@
   "c391999609",
   "316a1568dd",
   "62a26bc337",
+  "f8dbf00529",
   "fd80f6f206",
-  "0dc9de7b02",
   "7618b6eec2",
   "a8d48d6fc5",
   "fdb6edf4e5",
@@ -131,13 +134,12 @@
   "ae02feef57",
   "5f748eede2",
   "71b3380889",
+  "756ec4735e",
   "b30836f8cb",
   "8eb049d47a",
   "1728daa58b",
   "57a6264797",
   "a490bc7a53",
-  "9c509ffbdf",
-  "82b29bed94",
   "f41e5b85bc",
   "b0ec63cd4b",
   "e5a8ed6054",
@@ -150,7 +152,6 @@
   "f036f2409d",
   "3ec42818d8",
   "e1b94813b9",
-  "43c21081ad",
   "9c7212d6e8",
   "d9d15ca824",
   "2cee136418",
@@ -174,7 +175,6 @@
   "e0e33c30a9",
   "8d37812de0",
   "db68bac8e9",
-  "1e6b65dfd6",
   "e801a0c011",
   "a37f071a99",
   "179ee3f6f6",
@@ -257,8 +257,8 @@
   "48c45896e9",
   "6933f680ca",
   "b99572d547",
-  "2163ddb199",
-  "8302b80cb3",
+  "0e717840c2",
+  "fcf109ad2e",
   "25d2992ead",
   "1e621a6c6a",
   "f37b1f3fc8",
@@ -304,6 +304,7 @@
   "83c51a041d",
   "24764243c1",
   "9c0770f8b8",
+  "530521dc11",
   "6ff22dc3c0",
   "98bbe776c4",
   "5ac5c53af8",
@@ -332,8 +333,8 @@
   "76e519b715",
   "223d17f40c",
   "55a1aea58c",
-  "314da62de8",
   "07045a0bfd",
+  "314da62de8",
   "7d6f540751",
   "3e5a0dfd4a",
   "eefa2c50f2",
@@ -454,7 +455,6 @@
   "075d13d4c7",
   "829e2a80a6",
   "d62fcab439",
-  "dea910a43a",
   "184a0a26ce",
   "612320f176",
   "8466d64505",
@@ -468,29 +468,13 @@
   "cd5233f91b",
   "351a4252d0"
  ],
- "t_ai": 1798569232.5548596,
+ "t_ai": 1798569798.3960357,
  "mkt_open": true,
  "pending": {},
  "names": {
   "108115017": "Hamed Kalhor"
  },
  "sent_titles": [
-  [
-   "china",
-   "than",
-   "federal",
-   "reserve",
-   "trump",
-   "more",
-   "russia",
-   "enemy",
-   "again",
-   "dangerous",
-   "informat",
-   "calls",
-   "attacks",
-   "donald"
-  ],
   [
    "rules",
    "trump",
@@ -1253,6 +1237,21 @@
    "staving",
    "china",
    "damaging"
+  ],
+  [
+   "says",
+   "while",
+   "mine",
+   "naval",
+   "east",
+   "navy",
+   "iran",
+   "hormuz",
+   "violating",
+   "middle",
+   "struck",
+   "tanker",
+   "transiting"
   ]
  ],
  "t_digest": 1798566450.4888427,
@@ -1294,5 +1293,5 @@
  "t_sharp": 1797950859.955207,
  "close_px": 3594.07,
  "preopen_sent": "2026-12-28T02:30:00+03:30",
- "last_open_px": 3548.9
+ "last_open_px": 3547.24
 }
