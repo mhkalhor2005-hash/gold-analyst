@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:38:20.612509+00:00",
+ "updated": "2026-12-29T17:47:40.072577+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -373,23 +373,6 @@
    "title_fa": "نفت با بن بست آمریکا و ایران و حملات به کشتی ها در کانون توجه است"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Three oil tankers struck mines in the Strait of Hormuz - Naharnet",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT1FuaEw4b3pWbnNzZkJadlluNFVGVXdkOGZVMWk4a3UxTGo0cTNUY3Q1eTc3azRlU0pLQ1FrU0s0YXpVRVJhbnNQNUhsT2lyWEkzTmVOS3JIRVZrMkZZQW5kMU50V0FVSmp2UGxLdFBJbE15Z3BJZXhPMkYxRG5xVXNwbmhWRExSWXh6ck90Ql81aHJTeFk2Uk4wME5uZw?oc=5",
-   "time": "2026-12-29T12:32:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "74d9fc172a",
-   "title_fa": "سه نفتکش در تنگه هرمز با مین برخورد کردند"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount - Crude Oil Prices Today | OilPrice.com",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaV9EbW1neml4Q29fLU45T3BvRFZkMWZ3WTJkcllEZDg4X1VaQWNqOEtCRXRSeGhPTEZqZm5VN0lIRTJXV2pkVGo3YXpLQzNuektHT0Y4bDBnTUI1WjlkMEFFVE9Uc3pSLVhjMFhUX3NKUVV6NHhaRHZCNW9zUDhDSTQ0LUdkbXFxQlNLbFZJMVRGNk1sZk1Gbm5jOUR1aEFvMXg3dkpOZUU3UdIBrwFBVV95cUxQaEd3VFVrOFVOSzNTSEVKUFBzYXZEelJIaGpOSThJRXdqanJVT053SzRJYWxKN0g5NklGSVZrZ0ZFMEhNVFYzUWp3WDhuNU5ENGRZN1ZDeFhoYmI5bUVGOHhLTzNmT1h6dGpNdTBCUjBNVnBOSUNDZDlZdUNIV3l6Zi03eHRpcF9aNUFONUtCd0c0RFZvRWkzbFQ5Q2xUckllbC1uYkhRQTJhUlVoQXBN?oc=5",
@@ -439,6 +422,25 @@
    ],
    "id": "0ec507f8c4",
    "title_fa": "هواپیمای آمریکایی پهپاد ایرانی مظنون به مین گذاری در تنگه هرمز را منهدم کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Says 3 Oil Tankers Struck Mines in Strait of Hormuz - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcV9BR05paDJMRVVfeGZpWnAwMnJ1Ukw1X3Vxa1QzMW1qWWpCWEtNYktSd25uTUZMM3lpak5lc09lMDFZd0xHdWRqcDFmWWFabGx4UWJBVG5XWDN0ZDNFcTdOZWRLcnA3MXFYWWpmZGEtZGd5Ml9IOGFvQ3pXcGhfVXpFWGFnNjBoejZpcUxVTk13NGRhTHc?oc=5",
+   "time": "2026-12-29T11:36:02+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "4a092171f0",
+   "title_fa": "ایران: 3 نفتکش در تنگه هرمز با مین برخورد کردند - شرق الاوسط فارسی"
   },
   {
    "src": "GoogleNews·oil",
@@ -602,23 +604,6 @@
    ],
    "id": "1dd87367fd",
    "title_fa": "افزایش قیمت نفت در حالی که حملات هرمز نگرانی های عرضه خلیج فارس را حفظ می کند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US says it destroys suspected Iranian mine-laying sea drone in Strait of Hormuz - 巴士的報",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVld3X3JJTUh0N0xUNy00aWlKV0N1Rzl1TXlZZ2dpaGgwby1wUnVOVTZlRmEtUjRIdGlYTmxJTW02UTNLd3BlTDluX1pteEZJeE13VmpNUEF1UWlGNVQ2X2hvbmJYUktNTTZZVDhEWVVBSXdXbG42eFZLTWNzWXhzeGdXYXgzMUJkdzdkQVFid1NpM0xpa1ZTSFduanp0N1dKWUczT0YyWHV6WG9ubTdPalpOQkRYY1lRWVhBTGVKTzVtTTctdEV4NUZGMA?oc=5",
-   "time": "2026-12-29T08:53:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "69fedebe10",
-   "title_fa": "آمریکا می گوید پهپاد مشکوک دریایی مین گذاری ایران را در تنگه هرمز منهدم کرده است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -990,6 +975,25 @@
    "title_fa": "ثابت ماندن نفت با تداوم خطرات کشتیرانی هرمز، مذاکرات ایران به بن بست رسیده است Investing.com"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Oil Holds Steady as US-Iran Talks Stall, Strait of Hormuz Tensions Persist - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qSERfcFYybHRpX3YyYm9QZ29YdFdhQlpPTHRaM0dHMGlvdnd4ZnRWVVhVNEZQMjdnNlVCN09HTzZqWUFlTzJKQmNxM25fejk0aDNiOQ?oc=5",
+   "time": "2026-12-29T01:15:16+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c9d050a251",
+   "title_fa": "نفت با توقف مذاکرات ایران و آمریکا و تداوم تنش ها در تنگه هرمز ثابت می ماند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz - The Hill",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlBvMlI4cFNram5jWGZuSmtNU2xnVk1kcVc1bTl3ZUZjY0xqMHNDVGllY1dPaUFnLWtuUE1oYk9jTkpSeXRkcUF0VGMzVFhabUZSejVncjlZMm9MV1VNekVrSGVwejU3M19IaDROcmV0UVdIUEpjb05EVFB3T2hKc3B4aEt6MDFPY0HSAY8BQVVfeXFMT3RRelBJbWVmay1FOEZfbTRNMnV3S3VmNGdCaFpNbXlFNld1SWQ5UllQeTZZYXU5WEpHR19kbEJReE83cVpOWE5hQm1yMmJxakJYSEFxYW5ha3RGdk5JQmJrUzFGVjR2QUpySmlNdUdkaWczNF9lTm9na001ZE5zTUl3M2YtYUthVzlCRmluRnM?oc=5",
@@ -1218,8 +1222,8 @@
   {
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump still considering renewing strikes on Iran: Axios - Roya News English",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdF9UU0xjaG1aU1RISFIwTWlUTmlvd0szRkJHQ3hlZFJ4MWtnbnBZZFlYQVNOallWUnIzNUxiQzM5ekFIeFBlZzRtSVNrQ0ZCZkhyQ09vbkxRTkE4Ty1RVjVTNHJRajd6RzJycDRGSjB1TTExalVQZGN1RkNnR1E0Q1Z4QUlmN18zSlFaVDZTRzBnVG5Cc0E?oc=5",
-   "time": "2026-12-29T16:22:14+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sTGxQZ1NDR1dCNnJVV0M0VFhmSlBEMmxsaHZwRGFXRTNaWG5SZ2Zma0piZ0lhOUI4QWlCYzA3OE12N19tbzZPeg?oc=5",
+   "time": "2026-12-29T16:21:53+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1443,15 +1447,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (57)",
-  "GoogleNews·geopolitics": "ok (46)",
+  "GoogleNews·banks": "ok (56)",
+  "GoogleNews·geopolitics": "ok (45)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (84)",
+  "GoogleNews·dollar": "ok (82)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
