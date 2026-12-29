@@ -17,7 +17,7 @@
   "geram18_short": "متمایل به صعود"
  },
  "move_pct": 1.5,
- "t_periodic": 1798516666.6202617,
+ "t_periodic": 1798517231.4714403,
  "chart_sent": [
   "2026-11-27:شکست سقف دیروز",
   "2026-11-29:شکست سقف دیروز",
@@ -65,6 +65,8 @@
   "2026-12-28:اشباع خرید (RSI>70)"
  ],
  "news_sent": [
+  "1257138bb4",
+  "8079ab281b",
   "5d27c74517",
   "90bc27da94",
   "d7b6b9acc9",
@@ -82,11 +84,10 @@
   "afc1cede2d",
   "60d9fb6397",
   "5ad24fc210",
+  "ebbae73706",
   "9f0dc3f653",
   "89d681096c",
-  "cbb8f54f2d",
   "619929254c",
-  "3189ddbc39",
   "1a986ce9d1",
   "5ddee458e3",
   "191668dc0a",
@@ -118,7 +119,6 @@
   "3714580e92",
   "de09b9f88c",
   "ef58be5abf",
-  "360156d0cc",
   "e7419b9d45",
   "7765eb5d29",
   "22dd72c4dc",
@@ -224,10 +224,9 @@
   "f62fc310e7",
   "e426f74a05",
   "3269ae641c",
+  "bdcd3a739d",
   "5d96e89114",
-  "c591ea1db6",
-  "65226c192c",
-  "2eed9a1e99",
+  "5f28f5d4ec",
   "e02a65c178",
   "ebbde92e8e",
   "4dc678ba6c",
@@ -241,7 +240,10 @@
   "73181aec7e",
   "3f93f50a2b",
   "cc130a12aa",
+  "c677185c64",
   "ca1fa1f443",
+  "d2cfa9108e",
+  "469aca9c06",
   "a7f562d46d",
   "d20fce6236",
   "7acd7a5dd8",
@@ -275,7 +277,6 @@
   "0c5a68cc7a",
   "5a29f75375",
   "fa418e38bc",
-  "58c6e4264a",
   "728da6e54b",
   "408dcaa7ce",
   "90d8690659",
@@ -283,11 +284,9 @@
   "2a7b52884b",
   "389971ee96",
   "8114ad9bf0",
-  "b45f12886c",
   "9a28d862ae",
   "8a19b5d0f9",
   "74745d2197",
-  "bdd6b19e57",
   "7f80cd7642",
   "075d13d4c7",
   "08646fca8d",
@@ -350,6 +349,7 @@
   "015a9ace43",
   "e68d0c6e37",
   "ef10b4aa07",
+  "69873175ef",
   "8467b84b2d",
   "2b5348f4ad",
   "06a82d87b5",
@@ -466,28 +466,13 @@
   "9b709b71c1",
   "130863aab9"
  ],
- "t_ai": 1798516588.7001002,
+ "t_ai": 1798517153.3563612,
  "mkt_open": true,
  "pending": {},
  "names": {
   "108115017": "Hamed Kalhor"
  },
  "sent_titles": [
-  [
-   "attacks",
-   "residents",
-   "from",
-   "middle",
-   "hormuz",
-   "kuwait",
-   "tensions",
-   "latest",
-   "updates",
-   "news",
-   "east",
-   "gulf",
-   "drone"
-  ],
   [
    "tehran",
    "high",
@@ -1250,6 +1235,21 @@
    "forces",
    "destroy",
    "hormuz"
+  ],
+  [
+   "after",
+   "mines",
+   "strait",
+   "navy",
+   "اسلام",
+   "three",
+   "tankers",
+   "iran",
+   "fire",
+   "تايمز",
+   "caught",
+   "striking",
+   "hormuz"
   ]
  ],
  "t_digest": 1798514965.2850082,
@@ -1291,5 +1291,5 @@
  "t_sharp": 1797950859.955207,
  "close_px": 3594.07,
  "preopen_sent": "2026-12-28T02:30:00+03:30",
- "last_open_px": 3610.64
+ "last_open_px": 3614.9
 }
