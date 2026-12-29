@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:01:04.539701+00:00",
+ "updated": "2026-12-29T06:10:25.327028+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -167,10 +167,29 @@
    "title_fa": "FDIC اقدامات اجرایی بانکی نوامبر را منتشر می کند"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices surge as Hormuz attacks renew supply concerns - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQmF3VElWcVl3WWd5b25NRGxYQXY1WHVnbmxUc3N6d3hQUFY3Ykpld1ZpUE9LaGhpaEJfV3BqTFl6UGJSVU5HempXLWdsaFlxbUFJbEhjU3RMbEtHZFdIY3kwZjNiT0RiTmJSaGp5bGNSbDNQTTEtYTNZX2RsM19QZEd0MA?oc=5",
+   "time": "2026-12-29T06:00:05+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "9f6649928d",
+   "title_fa": "با افزایش نگرانی‌های عرضه هرمز، قیمت نفت افزایش یافت"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Qatari LNG tanker struck by ‘unidentified objects’ in Strait of Hormuz, crew unharmed - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEg5Undwd3dhMjdaRHdJcVFyOVZPX2FkOUlVQjBLTWtjZkNvc0NGNFBKT3pUZDBNWnQ0elRHNFJtY2twelpuQlBXYUJlT213dlNlVHY1Nk5NamFSaEJKVzE3OHY3T2pFTldfNzlCaklHUHdiRVR4RGV5RnhMWW5PRTdxRjRnWkVmLTdFRlptZ0xyTnN2UTJ2V1ZlVnkzaTZDVjUwV0FzdGlOVzAtTGs0TlVvYktHZG5kT3JET1FUU3owZ2QwUnc?oc=5",
-   "time": "2026-12-29T05:58:16+00:00",
+   "time": "2026-12-29T05:57:59+00:00",
    "score": 6,
    "tags": [
     "تنگهٔ هرمز/کشتیرانی"
@@ -212,25 +231,6 @@
    ],
    "id": "49be1547e4",
    "title_fa": "ایران برای آغاز مذاکرات و بازگشایی تنگه هرمز 7 شرط را برای آمریکا تعیین کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - Zawya",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlVjQTFHdDE5NmczQ2pxVmsxdkRTTzRVMkN4cllOd2x5cW1ROHVtYTdVSFU2V3B0a1N2YXZRa1RWcmpISUV5TTI3aXlFU3ItYTdvQnlCb2l1OFE1WTJHN2xMTThzbUlCc3ZyTHh1RFItNGY4SXZvSEVfZl9lejJlSzdFMnU2b3JjZFp6bktmREhmbXJvXzAzZ1VRTzAxQlB3UkdzMHFnSQ?oc=5",
-   "time": "2026-12-29T05:45:08+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "9329fd673d",
-   "title_fa": "قیمت نفت در حالی افزایش می یابد که حملات نفتکش هرمز نگرانی عرضه را زنده کرده است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -301,7 +301,7 @@
    "title_fa": "قیمت نفت در حالی افزایش می یابد که حملات نفتکش هرمز نگرانی عرضه را زنده کرده است"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - CNA",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREloTEI4RUI3dzh2aXdtR3B1WERhR3dmd2s1UjZWaDZBcUtGTi1SMThOV3JqdXFDaHZCelVRRDVqRDRDSnFjRnRDOThpSTQ5V2F4T1I3amloMU5MbjlXUEt0dVZPRHpScng5U2V6ZXVJQVBTaW12bmhRc2dnMVN0ZE1hYy15ZHcteGRsY3VvbHZjeDQ0T1NaUkdrVzdESjQ1U3FkeG5QV1VPNnBy?oc=5",
    "time": "2026-12-29T05:30:41+00:00",
@@ -386,6 +386,25 @@
    ],
    "id": "b0fb61fb3c",
    "title_fa": "انفجار سه نفتکش در تنگه هرمز پس از برخورد با مین های دریایی"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices edge higher as Hormuz attacks keep Gulf supply risks in focus - TradeArabia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTE0tQmhsRkZiZzdJMzZrNGs5U1U3TVJ5NVo0S0psLUQ4SlEtYjh5aGRuYTAxdGxRT21xUHlHcDE3Wm0wVVJHXzUzdG5aYjJfOXJTc0JfWGgyRU5aX09LcVVWenlBNlRVN2V0M2FYSnR3NV9jb2FZSWU4S2hwU1lud3VmQmV5SlVZSE1RVEFxNWM1Vmg5X1VuLW8wc0paSHgwUC1UazEzZHM1RS0xTERGaTRB?oc=5",
+   "time": "2026-12-29T05:02:44+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "d84d091a14",
+   "title_fa": "قیمت نفت بالاتر می رود زیرا حملات هرمز خطرات عرضه خلیج فارس را در کانون توجه قرار داده است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -528,25 +547,6 @@
    ],
    "id": "980ed29a62",
    "title_fa": "آمریکا به پهپاد ایرانی مظنون به مین گذاری در تنگه هرمز حمله کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Markets likely to open flat as Hormuz tanker attacks lift crude above $91 - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3NSVU91ZzNqUmNLUUViWXJuSWhmbTlKNUZQSU5VR0hQVEhEV1d1eG5jelAxR0tEcFljNTUtNDEyQU5OWW5VV0RSb3pxWmZUNjA2a0F5MFI3VDZYTGcwanNIc2dnSDZfMWwzaUljWmwwVnREejJNbEI0MUFrc2tBdzlQMk9EdXJLelFuWG5oQ0MtY3dxRy05aElVV1FWdGZJSFV0UHVfS0dPWFRVODRUSjBzbGoxdWRrWF9BTEVyYXRheWVodlJNLXhrbkI0TXV5U19N0gHaAUFVX3lxTE9sbXBMcF9jMWJza0VkcHYybThCSHRodmExaV9WenVCWnhaZmNXTC1BUTdfZmxJd3I3LVQ1UzNYVHNLQUIxM19EMTYybnhnX3FNeHdSTWxoMXVWWWcwWm9pdmpkMTZkT2ktVGZiaVN0RWxJc1Zad2c3VFJ3RW1pcXFmUWp4ZWh6VHhkNldjRWNjTDBmR1ZuZjZuZTlwanBKbHpjaVJTR25zUXlMRVBvNGJYYzFuOE52dXBqZW9KbmczZERWYk9NTVRhV2NiTE1adXRaZDJWa2xBTDVR?oc=5",
-   "time": "2026-12-29T02:34:14+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "06156172a2",
-   "title_fa": "با افزایش قیمت نفت خام در هرمز به بالای 91 دلار، احتمالاً بازارها ثابت خواهند شد"
   },
   {
    "src": "GoogleNews·oil",
@@ -817,6 +817,23 @@
    ],
    "id": "a6993c6584",
    "title_fa": "UKMTO می گوید دو نفتکش در حین عبور از هرمز در نزدیکی عمان مورد اصابت پرتابه قرار گرفتند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Israel claims strike killed Iran navy chief tied to Strait of Hormuz ship blockades - WPDE",
+   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPUmhyUlpKeXBXWWRWODBZY2swTVo2YVpfNFVYVUhqc3BQaWFwU2Nxd1d5bk9wajJIVk9VM1Y4TXdsVGpwR3JJZnZVc1pOdDlaZUJlTUhKZ25rUHJiZkJGeVVvb1BBR0tLb0hHNFNtRmFsUWt5V1ZZSHFfU0Y1aHdLbHJaRDZhQlJzSTdqdm5aam5idWU3bHkyMi16SDdkMjBMc0xYMUZKa2VXeFhyOHlEVFphSUhjcm15TldBbldMWTc2VTUxQzROQXVfOWI0QzJQbXlOMjBibGYwa3pNeFBCTzd5Z1lnbXRzSTVmblFWYmUtV3FqSDZaOXcyLXpsTVBNeXNHRGxESXVWLTd2TnVFSzVGaHM0RzRBTGdwYW5qdDR3R2YxTVRaU2FhZVo3Q3VrR3dtRW9JYzdyd2VNUDUxQjlqOENKd3pHSGREdndkdFFpNGFablFkbl9pckRMVXg0Z3MyTUdtelAxaU1FdzZuYVZlOXozSWdfWVVaem90OA?oc=5",
+   "time": "2026-12-28T20:15:25+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "7fa9d7ffeb",
+   "title_fa": "اسرائیل ادعا می‌کند که در این حمله فرمانده نیروی دریایی ایران که با محاصره کشتی‌ها در تنگه هرمز مرتبط بوده، کشته شده است."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1121,44 +1138,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Cuba Airstrikes Fail to Lift Oil Prices: WTI Falls for Third Straight Session Below $80, Gold Retreats in Tandem - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HM2xVLW1rdTZ1elJVdTJCalR6X2x0MVZsMzJ1ZHZIZlgyMDdHd3d5Z0xzU1l2OXhxNk1adXF2V2UwUTFKQ2pNYVpiNlF3R3BySGM3ZlYyOS1TdnhUNjhWS0F0ek8xbGNVcGZTWDAyazM5dW5CTkE?oc=5",
-   "time": "2026-12-28T21:35:00+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?"
-   ],
-   "id": "ea73327e34",
-   "title_fa": "حملات هوایی کوبا نتوانست قیمت نفت را بالا ببرد: WTI برای سومین جلسه متوالی به زیر 80 دلار سقوط کرد، طلا پشت سر هم عقب نشینی کرد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "West of Suez: WTI prices fall despite Trump strikes on Cuba - Quantum Commodity Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVVRZmhqNmpiM0ZaMHdnVDdLeDhneWRiUE1QSXBwSHNTVzRZYWxJN0ozVmgxZFJDUXJ1YjVXRXVpdEUzQ0RTdEtDSFlwSkI4UkJKQTVRSGZLTHJnZ3NxYVFmaFJmS3hMYVI0aVluNVZoR2JfZjZuOHRFZktxSHNRQWR5QXJjUXU0d05ETXlPaGo4UDJkSy10djFxekx2b2gxa0Jz?oc=5",
-   "time": "2026-12-28T20:36:41+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "4a072d53a8",
-   "title_fa": "غرب سوئز: قیمت WTI با وجود حملات ترامپ به کوبا کاهش می یابد"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength - Barchart.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0ljTU5xNDFRekFkMFdpUmNldWJjeVoyZGNydmNiSHJqSzh4Z3N3aHU4NFZtX09POTBYMFVCQVJQdWlybDFXbm1RZW1CYV83aWtFRi1TTDNMbnMyMVZ6Qk9lQzdKMC1BTlMzRnJOSmRXZnE0Ym00ajhPRFZyVGxVUndlM2dvczl5dm55NmotV2thNUg1MlpnSV9rVm1ZZlR3eXpBSnpBQjhBZnRLWTVVRg?oc=5",
    "time": "2026-12-28T20:17:57+00:00",
@@ -1251,7 +1230,8 @@
     "+",
     "?"
    ],
-   "id": "7bb88c9151"
+   "id": "7bb88c9151",
+   "title_fa": "دونالد ترامپ، رئیس جمهور آمریکا، به تازگی فدرال رزرو را به عنوان \"خطرناک ترین دشمن\" کشور معرفی کرده است. اما کوین وارش، رئیس فدرال رزرو، مشکلات بزرگتری برای مقابله با آن دارد"
   },
   {
    "src": "GoogleNews·trade",
@@ -1406,6 +1386,22 @@
     "?"
    ],
    "id": "360474d116"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Price Today (December 29): Brent above $91 as attacks rise amid no breakthrough on talks. What are exp - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOS1Brdk4zcmFTSmhZanUzYjBaT25LQng1NjBRb05pemFFVkplSE1OR0V5aGtocDF0OEs3NmZpemNmNjcxOUdqTzk5YVdYSDZZS3hrZF9yR1lUQXJBejV1U1JoLURuSlo1WlB1WV9oc3hGZ2dmVUQ4bWh4SHAzRTZ4dy1ESkRKQ2VJWk5vRjFaZ3pYX1BoR2dMUURIUU9uLTNCNmxYOWNUdXp5YUNHWHEwRGkwNF9tc015X3QzR290emJldnBQdlEwMGhEdktDTkZRcDgxMllKcmdIWkQ3SG52TzlfRjZRQ0cxRUl4NkZhdVlzRk40elFxejU2dWI3Vm5YbU9pWFI3UXF4WmhFdDNmRHhBM2M1VnlyVlFj0gGgAkFVX3lxTE9yeHRDZzdrcnMyUnZUZUhQb2pHU2d2NDQwamY5eFlWeWVQYmJudHoyQUlMc19xYnZqdXBJaU1rbk5qZ0UwUTUtekY1emw1bkZTc1NPX0tEeTExQUwwd3NyLXc5ejNKd09FUUlxUjVPU2kyYllfR0xrcXp0RmpLdXI3VTlFTGNiV2dBUmpLZzd4dDI5dnAyVjFieEFrQzNmNTZRU0ZOMGR0VHZJc09TOFdXZ0ZYbHhTNm8yOTAya1hnLThUZEhZQ0hFbG1VS3RWZkxCb1FaX1lvZmpNWGRJcW5abV9yWUVqMnR1SDFYSmhZTjhFdTczcEFTWmNucDRqOXdMVEllX3VIQ2NfbW5IYTV4SUoxdlFYZ3ZHNlh6NWdhNg?oc=5",
+   "time": "2026-12-29T02:19:01+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "54dcd172d1"
   }
  ],
  "calendar": [
@@ -1438,16 +1434,16 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (57)",
+  "GoogleNews·trade": "ok (58)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "HTTP 429 (0)",
-  "GoogleNews·فارسی": "HTTP 429 (0)",
-  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
+  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
