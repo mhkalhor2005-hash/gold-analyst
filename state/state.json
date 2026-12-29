@@ -17,7 +17,7 @@
   "geram18_short": "متمایل به صعود"
  },
  "move_pct": 1.5,
- "t_periodic": 1798507063.397594,
+ "t_periodic": 1798507630.243982,
  "chart_sent": [
   "2026-11-27:شکست سقف دیروز",
   "2026-11-29:شکست سقف دیروز",
@@ -65,6 +65,8 @@
   "2026-12-28:اشباع خرید (RSI>70)"
  ],
  "news_sent": [
+  "027a746134",
+  "c812361169",
   "882452783b",
   "0254530e99",
   "b98712f23e",
@@ -216,6 +218,7 @@
   "7eb166b260",
   "ddf9b67b15",
   "866fd2df87",
+  "98ea6db2e8",
   "18597698d0",
   "d566054b62",
   "f1f86054b5",
@@ -225,10 +228,10 @@
   "d57a5e1a57",
   "091957ad78",
   "c77875aec0",
-  "cb8f0b855d",
   "a8d4eee1c2",
   "d4ffcac42a",
   "5cf82d7845",
+  "a37786314f",
   "58185b3671",
   "43cc1b6205",
   "2d85d20de4",
@@ -291,9 +294,7 @@
   "ba56c9c0f8",
   "306983eab2",
   "f8fc63322e",
-  "0416b9da6a",
   "eccf2a89df",
-  "9145b5a94f",
   "1f7fd2f709",
   "80becd79ae",
   "ae3d347f25",
@@ -377,7 +378,6 @@
   "85639a10c4",
   "1b5ea5f137",
   "2b5c9cf134",
-  "3b0dbb9f2e",
   "a80993c025",
   "f11f0269b7",
   "f632fe8aa8",
@@ -414,6 +414,7 @@
   "3551c3e793",
   "bda18648b3",
   "29e9f6c11f",
+  "c698ab9817",
   "236c8e8f3d",
   "4fe2755632",
   "a291fdb22a",
@@ -457,37 +458,21 @@
   "149ce89a05",
   "2d3d7d99eb",
   "f3ccfc7bcd",
-  "a6010b3308",
+  "010f26063c",
   "9f61cf7b72",
   "3c617b3ba5",
-  "d67e280459",
   "cd5233f91b",
   "d1d6350c91",
   "351a4252d0",
   "130863aab9"
  ],
- "t_ai": 1798506985.3944218,
+ "t_ai": 1798507551.9124238,
  "mkt_open": true,
  "pending": {},
  "names": {
   "108115017": "Hamed Kalhor"
  },
  "sent_titles": [
-  [
-   "jumps",
-   "attacks",
-   "trump",
-   "says",
-   "then",
-   "falls",
-   "plan",
-   "iran",
-   "tanker",
-   "immediate",
-   "immigration",
-   "analytics",
-   "gulf"
-  ],
   [
    "months",
    "core",
@@ -1254,6 +1239,18 @@
    "possibly",
    "trying",
    "strait"
+  ],
+  [
+   "hormuz",
+   "tensions",
+   "persist",
+   "stall",
+   "iran",
+   "talks",
+   "steady",
+   "holds",
+   "strait",
+   "bloomingbit"
   ]
  ],
  "t_digest": 1798507063.397594,
@@ -1295,5 +1292,5 @@
  "t_sharp": 1797950859.955207,
  "close_px": 3594.07,
  "preopen_sent": "2026-12-28T02:30:00+03:30",
- "last_open_px": 3608.9
+ "last_open_px": 3609.74
 }
