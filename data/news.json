@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:58:48.335046+00:00",
+ "updated": "2026-12-29T12:08:05.113019+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -147,6 +147,21 @@
   },
   {
    "src": "GoogleNews·banks",
+   "title": "Savers who name a charity on a payable-on-death account can get FDIC coverage for that gift if the charity qualifies under IRS rules - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPTTQ1azY0aEdPazRYZUNCREFOdHVqWFI0a3dHaWRxWHZ6dm10VzExWUt6c0lPQ0ZjVlBIbmNGbTVHTkpzQWxJU2NwdTM2OXlvSzkybzFGOGd4Z0g5YWFqOEhBa0JiUE9CSVdsVjNmUTV3Q2dDTFZzdExzNnZmOXpmOExJTHN4X2h2RFRkakpTQ2M4SHJJVHFxd0h4RWFKeDN0MUNsZG44cmdUeGx0OGdjVjRuQmdKMnE1aHJmV1RXUktxRXJMeFN4ZVY2MmtWZC03VThQTERrTFg4SDduSVJFVTdMWm0tUU55MW9oWTN3WERCcmdRMDRqd0p1YlNya1RjVFlNeS1jaXN6RFE3SzFXZ1dtaGE2VEFuYVFiSFhaYzJuX0lXZHB1VA?oc=5",
+   "time": "2026-12-28T17:35:17+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "e71fc8bcd0",
+   "title_fa": "پس‌اندازهایی که خیریه‌ای را در حساب قابل پرداخت در مرگ نام می‌برند، می‌توانند در صورتی که موسسه خیریه تحت قوانین IRS واجد شرایط باشد، پوشش FDIC برای آن هدیه دریافت کنند."
+  },
+  {
+   "src": "GoogleNews·banks",
    "title": "FDIC publishes November bank enforcement actions - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODR3QlFrX2RfVElLRjRaRzFCVFo1MEpIckZQS1UwcVZfN0FJN2VVV3h5TjBRQlRBSzFhcU5xcVBmdXlXYklCWlRJdjV5TjlRYTc3ZEtVMkRFaXI1WjRyQVoxZnI0Znl3MUdtOTIxVWtHUWhSby1WNWFIcEFiVmFLN3pLWGdkdld3Q2p1OG1nNWpBalB3MGFXTw?oc=5",
    "time": "2026-12-28T16:18:40+00:00",
@@ -159,6 +174,25 @@
    ],
    "id": "3bd71bc37a",
    "title_fa": "FDIC اقدامات اجرایی بانکی نوامبر را منتشر می کند"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+   "link": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
+   "time": "2026-12-29T12:00:43+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "ad8d0b485d",
+   "title_fa": "قیمت نفت ثابت است، اگرچه حملات نفتکش هرمز برخی نگرانی ها را برای عرضه زنده می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -183,7 +217,7 @@
    "src": "GoogleNews·Hormuz",
    "title": "Seafarer Killed in Drone Attack on Vessel in the Strait of Hormuz - Ship & Bunker",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOC1lZ3I5SVpaNlFwc3FXLTRHakhIVHQxSS00NjNMaDJTWGhzdEh6a0NUZG9sUVgtTFEtbGJ4NTcyRkItSDl5djFZMUVtXzNOdmExOHRTYkZKREl6VzRVRHpBRTFUUnhPaWhaeDVueDZmcWdlUEtuWS12RWFCcllDemtyMFR6QmJJbGEyUHcxM2tIZW1JdzE3RnRBbm1vQmlWbkNNRVowcGM4ejlB?oc=5",
-   "time": "2026-12-29T11:34:41+00:00",
+   "time": "2026-12-29T11:34:25+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -341,25 +375,6 @@
    "title_fa": "چند روز پس از اینکه دوحه ایران را به حمله قبلی متهم کرد، نفتکش LNG قطر در تنگه هرمز آسیب دید."
   },
   {
-   "src": "Investing·commodities",
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-   "link": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
-   "time": "2026-12-29T09:24:22+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "e30f537e4e",
-   "title_fa": "قیمت نفت در حالی افزایش می‌یابد که حملات نفتکش هرمز نگرانی‌های عرضه را زنده کرده است"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
@@ -413,6 +428,25 @@
    ],
    "id": "69fedebe10",
    "title_fa": "آمریکا می گوید پهپاد مشکوک دریایی مین گذاری ایران را در تنگه هرمز منهدم کرده است"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Steadies With US-Iran Deadlock and Attacks on Ships in Focus - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkdNaURmRktGQVVBQnlJUTY5b3MySDY1WkhtZnBXTzItUUp1R19RRHV0bXNfVnN5alRXTDIyc0NYSV9pMk91VXUyQVZaRXRZalZHVmk4alVLR0J0U0FUMjN4NEE5bFl3MFM0MmNUZDFqRGNCVkdCZEpaMkR1Qm5EX2JXOG8yMWdxbnd2bTJoVmdrVFhiTUE5VnY2ckUxZw?oc=5",
+   "time": "2026-12-29T08:50:22+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1bc7b236b0",
+   "title_fa": "نفت با بن بست آمریکا و ایران و حملات به کشتی ها در کانون توجه است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1128,25 +1162,6 @@
    "title_fa": "UKMTO می گوید دو نفتکش در حین عبور از هرمز در نزدیکی عمان مورد اصابت پرتابه قرار گرفتند"
   },
   {
-   "src": "GoogleNews·gold desks",
-   "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5",
-   "time": "2026-12-28T20:13:32+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "1f136dc144",
-   "title_fa": "کاهش قیمت نفت با تمرکز بر جریان‌های هرمز و حملات به نفتکش‌ها"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "How 2026 reshaped US politics: Maduro's capture, a tariff showdown, war with Iran and a blue midterm wave - Scripps News",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOXBZeklmTVhiaDB6M1hSUGc3R2tUeDNKSlpBYVJBdGpCaTVHOGZBYS1CUTBhYVVYVEdPMjNXR3o5cjBNN0JXallLaDNpckp1ak13R3Q1aERKeV83QjltVXlLNUZBeXRZQWJZNkxhT3N6aGdWendWVWYzN2FGdEhjNV9DR1Jkd0JGeTFPTFNqVmE5WnF2RXV1T3dJNjdWN2tiTURmZ01KRVRyMHJzOTktRGJIX3duV05uc0wwUk5TZVc5ZVJKUTFFUlc5SnUzdG9Fd3dEZQ?oc=5",
@@ -1242,8 +1257,7 @@
     "-",
     "?"
    ],
-   "id": "07fba5c788",
-   "title_fa": "قیمت نفت خام برنت و دبلیو تی آی به دلیل مشکلات هرمز افزایش یافت و قیمت طلا و نقره همچنان کاهش یافت [ویدئو]"
+   "id": "07fba5c788"
   },
   {
    "src": "GoogleNews·US data",
@@ -1406,24 +1420,6 @@
     "+"
    ],
    "id": "a176a6e072"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Secret Report Reveals US Air Force Was Unprepared for Iran War and Warns of Vulnerability Against China - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmpVMTlVTXhwaFQ1Y0d2UGtMUzFEMjRDcC1iTW5zS2VTQmFMcEtTXzlPTzZyOHRXbjYybFpqaXJqekk4dkstMS1xd29Jdy1tRGkyZ3ZkUk1PSkhQVEZ5R1BSakdjcUdRdDZMaXNyVUtWUXQ0TnJpMVRSUDl5cnpUeWNJNA?oc=5",
-   "time": "2026-12-29T11:21:01+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "64b1558cfb"
   }
  ],
  "calendar": [
@@ -1461,14 +1457,14 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (62)",
+  "GoogleNews·trade": "ok (61)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (47)",
+  "GoogleNews·dollar": "HTTP 429 (0)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
-  "GoogleNews·gold desks": "ok (100)",
+  "GoogleNews·gold desks": "HTTP 429 (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
