@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:06:17.612410+00:00",
+ "updated": "2026-12-29T21:15:30.239548+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -21,6 +21,21 @@
    ],
    "id": "745403a7eb",
    "title_fa": "قیمت نفت برنت نزدیک به 90 دلار است زیرا حملات نفتکش هرمز و متوقف ماندن مذاکرات ایران خطر عرضه را زنده نگه می دارد"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC Case Against Bank's Technology Officer Exposes Another Side of Cybersecurity Risk - Law.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVzMxdzlDeWZ2SG9JUTV1NTU3cnFTME5lZEZ4WmJBOXVMejY3SkEzUGsweG50UDVocDZ6cmxoZ2tnc3gxOTJpMjdQMDFodU9zTHMxWnFMdDZYalhTMWNlQUROUzRmM05sdU9PRzE0c3lPd3BXczRfTzV5d3lFdlQ5RFFldmtMWmc5UFVTaXVXVUF0MUQzbV9vV3Jhc2VNYTVoWXJ3WS0zbUtNSjBidEpGOFBFQTJWd1VFbzBHWF9oTlZqdkVlc1dQZg?oc=5",
+   "time": "2026-12-29T20:50:28+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "9150cec52d",
+   "title_fa": "پرونده FDIC علیه افسر فناوری بانک جنبه دیگری از خطر امنیت سایبری را افشا می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -392,6 +407,23 @@
    "title_fa": "UKMTO می گوید که یک نفتکش در نزدیکی عراق و دیگری در هرمز مورد حمله قرار گرفت"
   },
   {
+   "src": "GoogleNews·gold desks",
+   "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ?oc=5",
+   "time": "2026-12-29T13:22:50+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "471ac257c9",
+   "title_fa": "UKMTO می گوید که یک نفتکش در نزدیکی عراق و دیگری در هرمز مورد حمله قرار گرفت"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil prices edge up after Iran rejects a U.S. offer of direct talks to end the war - Quartz",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iOUNnNW12OS1ZN1FMT2pFNTFaNkJ5a0ktUURHTno0Tnl0WDhDSWRuWW5Va19fdWN4YmNnRnhXbWdmMlYzbDVVVEdTenVaOXZwQ0xsZG9udUJCODR2QWFyQ1pwUloxRkowMEVkZDl3?oc=5",
@@ -549,6 +581,23 @@
    ],
    "id": "b08e1ea5d2",
    "title_fa": "غول‌های نفت‌کش با افزایش نرخ‌ها توسط بحران هرمز، 27 میلیارد دلار جمع‌آوری می‌کنند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Naval mines: Iran's weapon in the Strait of Hormuz - Forbes España",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLVphb0wyQjhkZmZmMlFqaWMydWxnM2E0YjdQY0ZKOEVmaDN5dlhKYVZWNFpwbVgzaFprWGNjOXpyWUJ4c0RRYmRKOWQzbHBmalUzTFk5d3c0cEg5UUg5czZldVFfNHZTMm1zS2JkVHMxOUhnaFpqX0FFVzJYV01kbXZkb3dYeFVQenBVekVjSTlBdkFwRGZDQVdnVHRZRWg5a0hPR0doaWN4emp3NTJubUNDb2hCMmsxYTIyTldQZkhuMXlMOEE?oc=5",
+   "time": "2026-12-29T10:10:09+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6a1fea4cd2",
+   "title_fa": "مین های دریایی: سلاح ایران در تنگه هرمز"
   },
   {
    "src": "GoogleNews·US data",
@@ -1192,8 +1241,7 @@
     "+",
     "-"
    ],
-   "id": "94a1d5a53d",
-   "title_fa": "با وجود حملات مجدد به نفتکش ها در خاورمیانه، قیمت نفت کاهش می یابد"
+   "id": "94a1d5a53d"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1209,8 +1257,7 @@
     "+",
     "+"
    ],
-   "id": "ecbd05ad2f",
-   "title_fa": "ویدئو: سنتکام پهپاد دریایی سپاه را در تنگه هرمز بیرون آورد"
+   "id": "ecbd05ad2f"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1226,8 +1273,7 @@
     "+",
     "+"
    ],
-   "id": "0cebe912de",
-   "title_fa": "نماینده آمریکا می گوید ایران به کوبا در ذخیره سازی فناوری هواپیماهای بدون سرنشین حوثی کمک کرده است"
+   "id": "0cebe912de"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1344,54 +1390,6 @@
     "?"
    ],
    "id": "18b49101cc"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran War Debate Turns to Exit Strategy, Nuclear Commitments and Regional Security - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjFFczNGX212TjRCdXEtdjZ6WC1BRW1ScmNpaTJLTGZuMWtjZF81UGk0SV9vZ0Y1aXFqX3d3VnFzbVcxZzUzaVdqd1BXaGdXY2pkeWFXdUVyaTdtUndvTzdhOWs1TjRsaGxhNlpmOUdvY2x0VXBEY1podE1Paml0dmJ0UGJzWW0tR0thYk96XzNYQ2E5ZEJuWGZKYXZCeXRmMnJNQmdyM2RPY0xCM0thaUZwTGNFTUtNbnc?oc=5",
-   "time": "2026-12-29T13:40:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "359b975ea5"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Tanker catches fire after projectile strike in Strait of Hormuz - Middle East Eye",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTJfSkEwdnh1Z2VnQlJHZW9CMnJQakVIaVNjaEdwaWlKc1k4RlRzSW1Wa3FYcmZubnNnRzVlN05rOTRvekd4QktRUURhZmlFcTN0a3Z2LTFGZzVzMVpNRzVUUmF1S1Z1NVJfQ2JuRUxRQk9XM3pzOU1LdkdjYldmdjNuRDlFaFJ1NE9jQlJYYmlFYldQN091TWtNeFNOenpJZnVXX2c4N2k2ck9aT0k2ekthTlY?oc=5",
-   "time": "2026-12-29T13:36:00+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "7783e6ac00"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "The Eisenkot Doctrine: Iran’s Nuclear Threat First - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZRXdWaVhvRzkxNmlKODhMVUhMNjVPZEEzZFcxWFphenlVUDQ0Sy1SVkhoaXNYTU54cVdB?oc=5",
-   "time": "2026-12-29T13:04:23+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "0b398fc112"
   }
  ],
  "calendar": [
@@ -1424,19 +1422,19 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (56)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (48)",
+  "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
-  "GoogleNews·gold desks": "HTTP 429 (0)",
+  "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
