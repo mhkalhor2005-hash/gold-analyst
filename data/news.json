@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:11:25.769093+00:00",
+ "updated": "2026-12-29T11:20:42.863881+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -42,6 +42,27 @@
    ],
    "id": "81d2f85dba",
    "title_fa": "قیمت نفت در پی نگرانی‌های مربوط به عرضه سوخت در تنگه هرمز افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Brent Holds Near $90 as Hormuz Tanker Attacks and Stalled Iran Talks Keep Supply Risk Alive - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tdlJielFoamxEcXV6VDhTV1pweEdwOTQ0QlBnS1lHVzNLekdQN1AxNEdNaEJnbVZoaDVJakFUOVkwSkYzQUpVUkt1ZFVMUVpCT2hHMHMtMmRjaHlJQi1RVW50TmVUTDAwOHROZkNiSDdNTHZTa0E?oc=5",
+   "time": "2026-12-29T02:05:00+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "745403a7eb",
+   "title_fa": "قیمت نفت برنت نزدیک به 90 دلار است زیرا حملات نفتکش هرمز و متوقف ماندن مذاکرات ایران خطر عرضه را زنده نگه می دارد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -447,18 +468,20 @@
    "title_fa": "تانکر LNG قطر در هرمز مورد اصابت اشیاء ناشناس قرار گرفت"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTEZLQmNObUlBQk9sTWFHR2NqakZtdURJYWRqT1NVck4tTzlqLTItNzdmSVhSeEpmRFk2UDU3bDBfdzFHWHBFNjdMbXMxMGd2amw4RldpSkpkOVVlWHhPYWUtNjdxcGE2Z0pRNmFMR3RPZm5FM0NpaHZnTFlNY19MZGxUb3VlZHhHai1LVm9rd1g?oc=5",
+   "src": "GoogleNews·oil",
+   "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUktESUNza2wwZjBfT292OWNEQkp6N2ZJSDBjT3hwNW5xcmFZMHFTTEw5WVVubmt5TkxYNHZ1ZFhPTjQ1azlhTUdkQnMxWFl6d3B1QWVfdkJYb3dPa1J4cUxzdXFmdjZWdWktUVdiOTlpbmRTTEFqVGdoT2g3d3JWMkhRUURrd1RqQ0pJZWhiSTEtVVNVM0lSa0RuRHVXT3J2ME1xU2tiQVpTUktIdXZV0gG0AUFVX3lxTFAxYWstRWkyejAyaHdYaGNna2pKTHR4bjRtUEhSdFpTTEhFMkJJZ21tbWs1QVkteFZRTmRZX0tNaC1oVDJ5MlRwZ1RpNGtpcEQ5b0NJVTRzekwzWDVYcUNFMGtITHR0Y2lOaVZyNVUxaU0xR0FKU045TUJ3cVBMN1RuN1NhTUkwMlotdHJrZUZsQmlqRThRVXhzZnFlYmV2SUtQMFZja29McHR4dWdVYUNja1dCcg?oc=5",
    "time": "2026-12-29T07:30:00+00:00",
    "score": 6,
    "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
    ],
    "dirs": [
-    "+"
+    "+",
+    "?"
    ],
-   "id": "b98acd1254",
+   "id": "43ce77a92e",
    "title_fa": "یکی دیگر از ناوهای حامل LNG قطر در تنگه هرمز مورد اصابت قرار گرفت"
   },
   {
@@ -532,25 +555,6 @@
    ],
    "id": "dcdbbb0913",
    "title_fa": "قیمت نفت برنت بیش از 91 دلار به دلیل حملات نفتکش هرمز باعث افزایش نگرانی ها در مورد عرضه شد."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - Arab News PK",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hQaXppSUsyZWJwcWRmODNwVmxWeGlUM3ZGclJFeml4bE95RTVWbktUOHZFWVN3bk5DMVlBU19LM3BvRldaZ0l1N24zbXVDMFc3dmJCNWhXRkJQM1I3Y2FqeWlEeWlqUXk1UC1PdXNmUjctajV2d2U4UGllc2xTMWRyWWJ1MkRqYlJwang1VTJYU05lR0V2ZjA2M1QxbURvcWptY093?oc=5",
-   "time": "2026-12-29T06:55:51+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "61bb738c40",
-   "title_fa": "قیمت نفت در حالی افزایش می یابد که حملات نفتکش هرمز نگرانی عرضه را زنده کرده است"
   },
   {
    "src": "GoogleNews·trade",
@@ -704,6 +708,23 @@
    ],
    "id": "aadb725c7a",
    "title_fa": "برخورد سه نفتکش به مین های دریایی در تنگه هرمز؛ نیروی دریایی سپاه ادعای کنترل آمریکا را به چالش می کشد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran set out 7 conditions for the United States to begin negotiations and reopen the Strait of Hormuz - Українські Національні Новини (УНН)",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlpub05qUWdlVUhuSXJhaU1IT1JJRTd5TUtjMlRZNGNOVVdWZDhPVDFicnoxX2tqVDJIVnQ1RGdyWmx6WXFETUxZMzF1aEFKUktwRVRJRVV6dGQzZC1hcFNkaWk4Wm5Yc3N3VzBlZlJSb1hfbVluTktwclRRV2RWdUF2TFN6XzdhOUpGQUlEMWFabHRyd2oya3RMMVVVYWprb0VGYXJBUHdRTktUY3BxbkRTMC1GVDlLQ1A1MWM0ZFRnZ9IBwAFBVV95cUxPWmVwWlRoTlRSYndjb19mcGRPTHR6NDVOTWt4ZGxWbnFVSnlzQ2h4OTFqejQwQ0Q0X3hkVjhFWTRIZ3AtM3prYjBhN05sOWtuYVpGdkE0bE1sQUI2SUFsSS1rNDFudjhWRzhxRmhnRzEzcVd6RXVMQTRPVGlTNzVFR3Z0d3MwUjYteDBWTGtEbjZuSmdfODFvTlhETUktWXhPLUlqYXhRVWZYTGM0WldhU3ZGNGtNUkg5WU4yOWFaUHc?oc=5",
+   "time": "2026-12-29T05:49:06+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "49be1547e4",
+   "title_fa": "ایران برای آغاز مذاکرات و بازگشایی تنگه هرمز 7 شرط را برای آمریکا تعیین کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -954,6 +975,25 @@
    "title_fa": "با حمله هرمز به نگرانی های عرضه نفت، قیمت نفت بالا می رود"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Oil steadies as Hormuz shipping risks persist, Iran talks remain stalled - Investing.com South Africa",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGh4VWR6NldrY1pLSEFQcGliYml4dzdER2h5TVVaX1VvTnBvMTRWVThWOXRMME1iU01UU0VSTzN6SHFqcnVkeU5wSTdLUGhzRnpmekJ5NG82eTNQOUMzTkdIZjlIOUlobTdJbFNRd3JQU3d6V28ydFFESGE4R29qaEVENW0tazBtdGtEeDFFeThzZWR6MFdLcEJrdEdiUVpWc00wc0N4SjUzaUNuekxudHlkX09mc1BXakZ1UjhhTmtCbGty?oc=5",
+   "time": "2026-12-29T01:16:46+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "8e859ea2cf",
+   "title_fa": "ثابت ماندن نفت با تداوم خطرات کشتیرانی هرمز، مذاکرات ایران به بن بست رسیده است"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Two More Tankers Struck in Strait of Hormuz Near Oman - ClashReport",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHliZm50NUdOckxmeEsxUGV0aDBXSEdQTklfMHhtck1UZFhkMW9sWjRYZFhhUUdCUFlQMzFWWVBIM3hOZVU2OU04a1d3dG56UXc3SFhKb2VMSnFMUFB1a1ZGa3VGZXQtRGlmMTNLUGFLam5YTDl2bnBfbHRNbHM5RGVDMHpQZS1PS3dybmU4Wlo2UmNqY3FtcmJ3OGRRTmVIUG1TdTRLUQ?oc=5",
@@ -967,6 +1007,25 @@
    ],
    "id": "094415071d",
    "title_fa": "دو نفتکش دیگر در تنگه هرمز در نزدیکی عمان مورد اصابت قرار گرفتند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Oil Holds Steady as US-Iran Talks Stall, Strait of Hormuz Tensions Persist - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qSERfcFYybHRpX3YyYm9QZ29YdFdhQlpPTHRaM0dHMGlvdnd4ZnRWVVhVNEZQMjdnNlVCN09HTzZqWUFlTzJKQmNxM25fejk0aDNiOQ?oc=5",
+   "time": "2026-12-29T01:15:16+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c9d050a251",
+   "title_fa": "نفت با توقف مذاکرات ایران و آمریکا و تداوم تنش ها در تنگه هرمز ثابت می ماند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -984,21 +1043,6 @@
    ],
    "id": "16115be92b",
    "title_fa": "حمله نظامی آمریکا به پهپاد ایرانی که احتمالاً قصد مین گذاری در تنگه هرمز را داشته است."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Strait of Hormuz: Two Tankers Hit Off Oman in One Day, One Sailor Hurt - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjRIQnNtY2k4akxMX05uVVpwRldsc1kxa0JnMjd5MmotbG1fMTRQS2tSclJxa3J6aGdpY0tkdGtqa3hnRE0xMXpqQjBEZnBmUnkzdmVQU3hJblVMUXE5YnphRUN6cHJaYml4X2ozVk0tMnJWVmhBVTRrR3VMRkJkRjNnQmNGekpVVno0bVlmZnRsMllMajY5UUZRYWVuS3NCdHVtazE3NlFqZw?oc=5",
-   "time": "2026-12-28T23:24:04+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "a2ba0c317b",
-   "title_fa": "تنگه هرمز: دو نفتکش در یک روز به عمان برخورد کردند، یک ملوان زخمی شد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1099,6 +1143,21 @@
    "title_fa": "دو نفتکش دیگر در نزدیکی تنگه هرمز منفجر شدند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "1 crew member injured as tanker hit off Oman near Strait of Hormuz - Middle East Monitor",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcF9KS2Z0ZHFOQnJ3UHU5ZDF4eGJ5NkJpYUc3emdNR0hzckR4TFo1dGZkaHhMY2NtYmFVRnVoY3RxX3ZndHY3cGNRWHRvSGdPaGNiSTdJWGtJWlRKanJMbGcxdUdYR0FaT2VOVVo5azdNUDhucHdLNlBTTzNOckdUOTd6aUZudS1nNUxCNTI0QTlQMHFHUUxKZWx3X1ZpYVdlbmdYeElSSDlDazc2S2NF0gG0AUFVX3lxTE1Cd0RxQ185UWZRUHF6Si1xbU9yNVpkWW43T2oydmZlZ3dGQmRRZ2ZfQXliVXFXVjJZSlNHY2dTTTlYNHVHRFprY3RqY1dlZ0NkNk50clFhYTRoRjYyVXpER3dVUGIxZnBhVWdUamJJc2hzZTcxbTVvcXRKQUp6dDBtMUcyYUVmRllBdlgzMHFtV2dYNTRuNjlPNUVhZkRBc09PTXFOdVJ6VTU3WWVuNlZNREl3RA?oc=5",
+   "time": "2026-12-28T17:40:03+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "67b9881a20",
+   "title_fa": "بر اثر برخورد نفتکش در عمان در نزدیکی تنگه هرمز یک خدمه مجروح شدند"
+  },
+  {
    "src": "GoogleNews·trade",
    "title": "How 2026 reshaped US politics: Maduro's capture, a tariff showdown, war with Iran and a blue midterm wave - Scripps News",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOXBZeklmTVhiaDB6M1hSUGc3R2tUeDNKSlpBYVJBdGpCaTVHOGZBYS1CUTBhYVVYVEdPMjNXR3o5cjBNN0JXallLaDNpckp1ak13R3Q1aERKeV83QjltVXlLNUZBeXRZQWJZNkxhT3N6aGdWendWVWYzN2FGdEhjNV9DR1Jkd0JGeTFPTFNqVmE5WnF2RXV1T3dJNjdWN2tiTURmZ01KRVRyMHJzOTktRGJIX3duV05uc0wwUk5TZVc5ZVJKUTFFUlc5SnUzdG9Fd3dEZQ?oc=5",
@@ -1118,6 +1177,65 @@
    "title_fa": "چگونه 2026 سیاست ایالات متحده را تغییر داد: دستگیری مادورو، تظاهرات تعرفه ها، جنگ با ایران و موج آبی میان دوره ای"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Hormuz shapes oil prices as the U.S. seeks talks with Iran - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5taW9kU3pMcTV3X2REcXlialJkSzg5WTMtZWNSMW16Qms3OGlONGFydzVXbXdudjVnakpxU29ZZVc2R0c0dDFSM1pSM0J0VG56Y0pzaWI4RGdYb253cHplSzdjNXB2blU?oc=5",
+   "time": "2026-12-28T14:53:14+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "7c5570187f",
+   "title_fa": "هرمز قیمت نفت را در حالی شکل می دهد که آمریکا به دنبال مذاکره با ایران است"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Trump warns of possible world war, blames Congress for China crisis - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnd0pUZzlkNFRLM3RrRkcwWnJwazdTVkFGTUJDSUg4blVla1NJbTJRTG9UOGstZEp6TVpLdnpsNUxZb1Bib0dpZTVNbDcyRVFvVkZEU0VpVHFMUVdQOHk5NVJqQXVRRmZlWXRiMGduWExRdw?oc=5",
+   "time": "2026-12-28T12:53:46+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا",
+    "ترامپ",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?",
+    "+"
+   ],
+   "id": "e3971bedb6",
+   "title_fa": "ترامپ درباره احتمال وقوع جنگ جهانی هشدار داد و کنگره را مقصر بحران چین دانست"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkM4RzJ5LVRGMHlQb29wMFd2QWtmQ2V1amZwYWR4b1VBMmRaZmZWOE1JcXZ1aG85NFRleVdrS1pORGlvWnN1T0VMaUdibTJ2ZGZhV2JWM3F4dFV2OGJrOXdaYVR2YWFlODB0NThuX2o1dkdTWFpBUWg3SW04SE9iUUc2SlFjZy15MDZMQzUxUjFKX3A0aTdrU0N4b2VhOE1mRS1GbXgwSGJQNzM2TTdIa0xkOFJwSGMyQ1oycFNuUlZWZXdRNFA0OUVDQzNVVXdZQ01Z?oc=5",
+   "time": "2026-12-28T11:26:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "6dea93d894",
+   "title_fa": "قیمت نفت پس از حملات آمریکا به کوبا تثبیت می شود زیرا چشم انداز مذاکرات ایران خطرات عرضه خاورمیانه را خنثی می کند."
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "What’s Bigger Threat to U.S. Than Russia or China? Federal Reserve, Says Trump in Post - Credit Union Daily",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1RGSnNxN09NTmdwMEE4Rjdpbm10SmJTaVp1cmt3Z29oWC1UOFIxXzFNUWlBYUIzbWY0X3BNR25JMzVqVXZCS3djUDA4dC1kUDkxOXRSR1lGRjRQRERFZURBSmZyNW5xMFFlRmltSHpKVjRnN2FIdWk5UWxCWnpLS25sVVVVeVo2cndsdlcyRWtsb3c2VHotWkRoYnlULVI2bWl5T2hPVUhPUQ?oc=5",
@@ -1135,8 +1253,7 @@
     "?",
     "?"
    ],
-   "id": "25a43e6073",
-   "title_fa": "چه تهدیدی بزرگتر از روسیه یا چین برای ایالات متحده است؟ ترامپ در پست می گوید فدرال رزرو"
+   "id": "25a43e6073"
   },
   {
    "src": "GoogleNews·oil",
@@ -1154,8 +1271,7 @@
     "-",
     "?"
    ],
-   "id": "07fba5c788",
-   "title_fa": "قیمت نفت خام برنت و دبلیو تی آی به دلیل مشکلات هرمز افزایش یافت و قیمت طلا و نقره همچنان کاهش یافت [ویدئو]"
+   "id": "07fba5c788"
   },
   {
    "src": "GoogleNews·US data",
@@ -1173,8 +1289,7 @@
     "+",
     "?"
    ],
-   "id": "4a67f8d32d",
-   "title_fa": "حملات آمریکا به کوبا نگرانی‌های مالی و تورمی را برانگیخت و بازدهی خزانه‌داری آمریکا را بالاتر برد."
+   "id": "4a67f8d32d"
   },
   {
    "src": "GoogleNews·oil",
@@ -1192,8 +1307,7 @@
     "-",
     "-"
    ],
-   "id": "a6f66c2188",
-   "title_fa": "کاهش قیمت نفت خام به دلیل امیدهای صلح آمریکا و ایران و تقویت دلار"
+   "id": "a6f66c2188"
   },
   {
    "src": "GoogleNews·trade",
@@ -1211,8 +1325,7 @@
     "?",
     "+"
    ],
-   "id": "66c983063a",
-   "title_fa": "شرکت‌های کفش پس از تمدید آتش‌بس، تعرفه چین را تعلیق می‌کنند"
+   "id": "66c983063a"
   },
   {
    "src": "GoogleNews·trade",
@@ -1230,8 +1343,7 @@
     "+",
     "?"
    ],
-   "id": "411f528264",
-   "title_fa": "حملات ترامپ به کوبا، دستیابی به توافق تجاری کانادا و آمریکا را قبل از اول ژانویه حتی دشوارتر می‌کند"
+   "id": "411f528264"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1306,100 +1418,6 @@
     "+"
    ],
    "id": "320e434c1d"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump’s new tariffs shift focus to balance of payments; economists see no crisis - DD News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkdqbWtnb3VkSWpPNWFYMkFYa09RM203MTNjLUQ4XzNJNjBGWEtQOUNVT0V5ZEVyMEp5bXdmQ2tieUY0UVNBajk1dmFlVHJDNVpNeVJpRmJGb3o3WlUyRUQ1RVV5SHJPSDFTYzVwTkF3Tms2Y0xJZ08wWnZUc2VueXJvdGV4emx3bVNkZm4tLWpsR1NNSkZKdmlJSmRDODVISkFhRlpMTQ?oc=5",
-   "time": "2026-12-28T12:16:21+00:00",
-   "score": 5,
-   "tags": [
-    "جنگ تجاری",
-    "ترامپ",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "eb50f47700"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Shafaq News..South Korea expands naval operations closer to Strait of Hormuz - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORXFMbk5BUXBPdXg3MUJPSG90RzN0UUJFdG5hbFlOMkxhQzVONjI2OWZFMG9yTzBHdUs3clp4VHM0Y01nM180Q1g2TmtFdXhUdUpkYmw1alpiZjByZnVFNEZ3U0FPcGhyME5sRUpZRTNoNEQ2Mk80X2VYd2FOOEpZVVM1QVg0UVhkNUhNdlBhZ0pmTDVULXc?oc=5",
-   "time": "2026-12-29T10:45:12+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "5569669b0d"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "3 Oil Stocks Retail Investors Are Watching As Strait Of Hormuz Risk Lifts Crude - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUgyZUtVYTI3SHplYUJxNW0xU3BEQ1dUOUhMR1lzanpyS2ZueU8yUmloX1Q5MXF1a2lNUzhHTGVWeW5tRFVZWVNsN0U4S2dhb1ozcVpONkYtS2pHQjFfcldoT0hOdDVuNFBHMWRobkZCYVFDNVVWdVFaU0V6ZTJHa2t0SHlBcVNtbVdnYzdIWQ?oc=5",
-   "time": "2026-12-29T10:05:58+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "30937c0427"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Edges Higher As Fresh Tanker Attacks Stoke Supply Concerns - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnN2NzBKM0pzMDRQbmFRU0hZeWNNaExiYjdvYlZtdHNkdTBCRldBaldKeXJkdG82SUY0bkFNVkRRR2tiVEt4a2tjVkNGLWVFT2diX1RRcUZMblhEbGllRDA2c0dTMzQwUkxCUVlTVmg3WEtiQXhLLTlnU3dhQURMODNUTTgwTGVFNURSV2huUElVX2Zzc1E?oc=5",
-   "time": "2026-12-29T10:01:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1f1dbbeb2a"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "South Korea expands naval mission closer to Strait of Hormuz - Latest news from Azerbaijan",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTFd3YmhXek1xc1Y1cUxfcnUtTm9yUDBjT3Q2VGVyTlN6VEFXalgweWc0NUs0Wmh5b1pSdWxCTW9zRjg2X1VleWZ2SHdCT1VSVzFJYkZkbEo4al9OU1IycjczWTlQMll4VVpfZTVLeWloY0ZlNU1IM1NQcXNXbjczZUNIQ1hQbklM?oc=5",
-   "time": "2026-12-29T08:34:38+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "e5057a485b"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Brent crude at $90.56 on attacks - Oil & Gas Middle East",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tdzZPNTRLT2Vick1KSllLbktkMnI1SndUQWYxSExZNjZqc1diZEg5YmsycEhkWk9oZkRKX0pwaTVXNVRoRHBLN0VwTHpQMGtqUzRoTGppbVpMdVFBdngtQ0lURWFzcDlPY0k3VzRsQlo0RzZPbjZN?oc=5",
-   "time": "2026-12-29T08:01:28+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6eb3ae09f8"
   }
  ],
  "calendar": [
@@ -1432,14 +1450,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "HTTP 429 (0)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "HTTP 429 (0)",
-  "GoogleNews·trade": "ok (67)",
+  "GoogleNews·Iran nuclear": "ok (100)",
+  "GoogleNews·trade": "ok (63)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (49)",
+  "GoogleNews·dollar": "ok (50)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
