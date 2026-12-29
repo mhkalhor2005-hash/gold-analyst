@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:40:52.242749+00:00",
+ "updated": "2026-12-29T22:50:08.587708+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -72,6 +72,21 @@
    ],
    "id": "b98f933f0a",
    "title_fa": "ایالات متحده و چین تمدید آتش بس تجاری را تضمین می کنند و از جنگ تعرفه ای مضر جلوگیری می کنند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker struck by unknown projectile in Strait of Hormuz: UKMTO - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXM5dUpCaVpJaEJzT0s4eXE5Yk9BaE1ZNF9rNlBmZTcxQU41ckpXUDRkY1ZJR2VQZlZwWl92dkZSUWxHdThib3Y2NVB1eGpkd29mcXpXSDZrQ3FnYmpvQXoxd3BtSGZmLXowYjlTOFdiS1RWYVc1ejUxbkpiN1BqdzFRMTU5X2NGVjJRc0k1aEtPaEN0ZXJfNi1GX0h4UUlpc3JpdQ?oc=5",
+   "time": "2026-12-29T22:40:13+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "5a1eeae9cc",
+   "title_fa": "نفتکش مورد اصابت گلوله ناشناس در تنگه هرمز: UKMTO"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -656,38 +671,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Qatar Confirms Second Attack on Its LNG Tankers in Strait of Hormuz - WANA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3hvb1otbHViaEFKSXUxaW4xMS03Y0NWRE5TRnVZbTV3Y3dheDNBX0YycFNkVEFQbEd2bWd3SlpOUlBtcHpEaVdybU1NczJjMURGMk5CdE5kSUxrbmpSdld4UHh1a3REbEZ4YUxpZmd3QWZ1Q08tYk91M3d1dWFIYVNlLVdtd3VCS2Ric1g3dUY?oc=5",
-   "time": "2026-12-29T08:49:23+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "5daccfd4f5",
-   "title_fa": "قطر دومین حمله به تانکرهای LNG خود در تنگه هرمز را تایید کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Qatari LNG carrier hit by unidentified objects in Strait of Hormuz - Al Arabiya English",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNk1sMDNYZEl5UUZXUUFHd1I4WFpFQk1hMHNuVEdHMlZnVTFXZlVWQlVHN1FPQlBPUHBmVXF1SzlvWl9iUERqbGNTc3RZS3hIVDFBRXIwcDJOakhxVW1Fc25HaWlGMVBBa2VUbzZjLW9mQzNqajMzQ1RObjVJM0M2YV90enZBNEZQcHVHZGZJWUVSUk9ick96dF9wTUpydTNlazlmaFc0Uzlkc0VXVUVBakVGU0dpaUtsTXNxYmJjOTZqQdIBxwFBVV95cUxQWmVwNEZFbEJzcXNYSDEzaTdFckx0dDB2NVEySlk1Q1ZjSFlRV0hxZHlYYUtQNnJOZkluTmJsa0xtOHNENnoyT3p0ZzRWb1hHbVNPQzJ1UXBHazNxdkt1SlYwUWRYRHZ2QVBvWmxnT0FoVV94ZEZUbXJIb2RfWnJRM2lQanUxUUZ0blc3bUtVUWpUclBQOFFoRU9pSlVRYVAyUHJCUXAyTTA2TmQ1QU43ZzB4TFJmVE44bFVubmFuNEYwZVd0cFNN?oc=5",
-   "time": "2026-12-29T08:13:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "f70c52a31f",
-   "title_fa": "یک کشتی حامل LNG قطر در تنگه هرمز مورد اصابت اشیاء ناشناس قرار گرفت"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUktESUNza2wwZjBfT292OWNEQkp6N2ZJSDBjT3hwNW5xcmFZMHFTTEw5WVVubmt5TkxYNHZ1ZFhPTjQ1azlhTUdkQnMxWFl6d3B1QWVfdkJYb3dPa1J4cUxzdXFmdjZWdWktUVdiOTlpbmRTTEFqVGdoT2g3d3JWMkhRUURrd1RqQ0pJZWhiSTEtVVNVM0lSa0RuRHVXT3J2ME1xU2tiQVpTUktIdXZV0gG0AUFVX3lxTFAxYWstRWkyejAyaHdYaGNna2pKTHR4bjRtUEhSdFpTTEhFMkJJZ21tbWs1QVkteFZRTmRZX0tNaC1oVDJ5MlRwZ1RpNGtpcEQ5b0NJVTRzekwzWDVYcUNFMGtITHR0Y2lOaVZyNVUxaU0xR0FKU045TUJ3cVBMN1RuN1NhTUkwMlotdHJrZUZsQmlqRThRVXhzZnFlYmV2SUtQMFZja29McHR4dWdVYUNja1dCcg?oc=5",
    "time": "2026-12-29T07:30:00+00:00",
@@ -1029,6 +1012,40 @@
   },
   {
    "src": "GoogleNews·oil",
+   "title": "Oil prices dip despite Gulf tanker attacks and Strait tensions - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTRKbzM3b2RBbzdGOWJ4Rmwtc2J4eTBvTmJDODB1UTRGR3JndzFzVEt3akRSVjR5RFdDcG84V2xvSWxJZTAtckFRZThKSjctNnF2LWZFMmZmWDRNZ2drM213X3JHclJmQVpuYXJuMHBPUFpiZWY0R0VyUVR5c2h1TDBjTHFqd191SXJVTjYyTC1HbWlJMmNjeFFOT3hERFllN1BmakVrUDBiSjRRSHFWTXhB?oc=5",
+   "time": "2026-12-29T22:41:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "f490b1957d",
+   "title_fa": "قیمت نفت علیرغم حملات نفتکش های خلیج فارس و تنش های تنگه کاهش می یابد"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Oil shortage scenario: Brent at $166 and US inflation at 4.8% - CEO Magazyn",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zY1RIeWl0Y3pMd2xnMUJTUzBCdTBZOThLdUI0c2NRdHMwS1RmSy1hd19WSzF6d0t0dlJudFFKaEVjRVNnYl85R2hGZXNEeEVYc3RhbDZYTnZIQmNrWi15RmhkQnRDMXQ3MFlOR1FHN2Y5SEIzM0pjbHNyTzVPUQ?oc=5",
+   "time": "2026-12-29T22:40:37+00:00",
+   "score": 4,
+   "tags": [
+    "دادهٔ اقتصادی آمریکا",
+    "نفت"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "79a94149dd",
+   "title_fa": "سناریوی کمبود نفت: برنت 166 دلار و تورم آمریکا 4.8 درصد"
+  },
+  {
+   "src": "GoogleNews·oil",
    "title": "Oil Holds Near $90 as Gulf Tanker Attacks Offset Fading Cuba Strike Spike - immigration-analytics.com",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMDJBcWQ3RWRSV2hqbC1ROGJoRXU1MjlfV0FYbzNvOGFsc3RwOXp2TFhxXzNySWl1WWlBbGctTnhQeUhZQmxPeGkwamRWRXdGa2xFZWItS3NCWVhWeUNMOXhSbFgwcTBhd0U1RTFMb09rWTA2d0x6RzFvcER4V2tXODZKcFBsTW5rSGo3aVg4dw?oc=5",
    "time": "2026-12-29T21:47:15+00:00",
@@ -1062,21 +1079,23 @@
    "title_fa": "جنگ واردکنندگان انرژی 680 میلیارد دلار در هزینه سوخت اضافی هزینه کرد"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "US embassies warn of heightened Iran, Houthi threats | America News - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmxwRFh6aW91LWpOQnpTMjMxS3ZLb2w0bWN0TThTMi12VkFRYl9ZN2JKVVhBRm9neVJBbnhHZk94bFBwVzItNDRwcmZxZjhDX0RUckkwbk5rTUN3RFB5S3dPZVlfMWtzb0lYek1oZ0o5YmxpSkJRVVdvMjhNaWxHQmlvTk5BeE9vcWw3Z2xkQW5Eclg4?oc=5",
-   "time": "2026-12-29T20:48:36+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Rubio cites movement in Iran nuclear talks despite mounting ceasefire doubts - WPDE",
+   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOSm1rcU8zNjV1Nm9jT3RHTGhCaFQtUjUtT2pvZnBSeml4ZlVjQnVpeUZNWFNvMkl5Nm52Wld2Mk5qdjdpODJhN1l2dVdGdjVvakpmWWh6cGRyRkUwNVljV3owT29vaEQyTEp2WjV6TGdXbEpZTks2eUhSdzVVSFA0RlB0M0N5Z09nU3JiZlY5TmVxU0RmYm10SUp6TnZTcTZrSVFOR1BNTlBmSy1tVWZPdzUtX1g3UV9sSjFDcC1UUVlzQm1FZ0gtM2FjbGRMMEprM3JjRG1pSDdkbzdUd3F1OGFIUUNtbnpKaUg3NV8yT2U2ZC1UYUp0eGJ3Qms2Nmd4UVRzUkJ6VzdIWUxkTXdZTEJFSEVFbHJfYkdLYk1NMTVkTzlZT1F3bjRMUkFEb1k2a3R1UTJKS2UwMXdfMmRrQWt1VkRDcklQMk9pa3lRa082Zk1hX1JwZ09TdklOdTRBRnJSSGpmTDJBX2pzc0lmQkhQdlNibkRQUlZ3RDJ1N3kyZkoyeTl5WFJxMzY1czdtMFBfR01laUNocXlDWEQtU3NoeHFSNXZJMmM5THJvenZhaFU?oc=5",
+   "time": "2026-12-29T20:39:36+00:00",
    "score": 4,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
    ],
    "dirs": [
+    "-",
     "+",
     "+"
    ],
-   "id": "de486c4d51",
-   "title_fa": "هشدار سفارت های آمریکا در مورد افزایش تهدیدات ایران و حوثی ها | اخبار آمریکا"
+   "id": "4c794c0078",
+   "title_fa": "روبیو به تحرکات در مذاکرات هسته ای ایران علیرغم تشدید تردیدها در مورد آتش بس اشاره می کند"
   },
   {
    "src": "Investing·commodities",
@@ -1228,8 +1247,7 @@
     "+",
     "+"
    ],
-   "id": "0cebe912de",
-   "title_fa": "نماینده آمریکا می گوید ایران به کوبا در ذخیره سازی فناوری هواپیماهای بدون سرنشین حوثی کمک کرده است"
+   "id": "0cebe912de"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1378,22 +1396,6 @@
     "+"
    ],
    "id": "7783e6ac00"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "🎥U.S. forces destroy an Iranian sea drone in the Strait of Hormuz - Great Bend Post",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWeXQ0c3hBeDVEMmtSU2sxelJ5WEdOQ2pYM1UxeE5sUktZWjd5NWhzNnQ0eHhzYkdpQVh2RzZBWE80bUJEa3dsUXNGM29ZUUxkRW5uRFgwQ29BUVdrbU1jbWstTzdETFRRd0l0WVNHVHJpcXZqbEFR?oc=5",
-   "time": "2026-12-29T13:09:43+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "6bd6c51785"
   }
  ],
  "calendar": [
@@ -1410,7 +1412,7 @@
    "country": "USD",
    "date": "2026-12-30T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-0.5M",
+   "forecast": "0.5M",
    "previous": "0.8M"
   },
   {
@@ -1431,7 +1433,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (48)",
+  "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
   "GoogleNews·فارسی": "ok (1)",
