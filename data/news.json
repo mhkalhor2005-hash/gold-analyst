@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:29:37.107347+00:00",
+ "updated": "2026-12-30T19:39:18.442049+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -312,25 +312,6 @@
    "title_fa": "نیروی دریایی ایران می‌گوید چهار نفتکش در شبانه روز در هرمز با مین برخورد کردند، سپاه پاسداران دو مین دیگر را مدعی شد."
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - Times Argus",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRTI1aUZJUjBGcEFoVmNVN1dwcHpHYUpDZ3hFREdSc2JiOTJMcjV1bzRHenNWcUZZWHg3cTJQb05lWEVRMk8td01UZ2NfaUJxNklLbEc3ak5vcENrb2RjMmhWN1I3WXlGeV9CZkczaGRfMGZNV00yY2V0S3VPZEFrbEJ0bjRVbnFzejljLXdBOXQ1MC1HQnludkZKZ1YtckhJaTBJMnRPcGkyZGNiZ2VHYmJDNWFWSTM1M0tnUE81UjA1aDctUmw2emF3aWQ4SlRDUU9TNU50bXp3VjdMSHBqNEtEa2Q3bmc0UmRhWm1LRnBqTXNENUFNR044Wk5aYU96Q2Y0dWd2MXBNTmM?oc=5",
-   "time": "2026-12-30T10:19:18+00:00",
-   "score": 6,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "+"
-   ],
-   "id": "af51a7d577",
-   "title_fa": "بانک مرکزی اروپا برای مهار تورم تشدید شده در اثر جنگ ایران، نرخ ها را یک چهارم افزایش می دهد"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGFuUVprN3RTbEhfYlBSTmRERXNyQnZ3TzFEZWhRUHQwUmlONW92RmowVDVVV0dXQzdQVmt0OC1CM2IxTkRUNmR2cjdqX3pTTldXa3d1REpxYW5LZjZUeEZwX3hhdW44TXVvd000aVk5b0M1UGV5TDBFenZ0M2x1UkwzdjVvXy01M0NaeHI5eC1ZTGdYLVZZci1UZWo3UXUwcnVzSXJaMlJMQ1oydGRfWEJENU9US3ZBS0FVTNIBwgFBVV95cUxQRC1yWHpCX3JjbXBDc2hHTEJodVlTdkE3UV9yLVlEa3lTdnBxRm9WdFVqWVdDeWNSamZMbGtEM2U0T1NIRFVXclRDOVY3NzdXdHBKVmJOd1p1S2tmNnIwUUhkTUw5WDRrSENXQWJZODRpcFY1Z1FScUZsbm5JRVltNy1xdzZaVlFrOVlnd0R1WGZUNEYwelp2R056Z1RETWFEbzdjTEZTN2E1N2JodDU0a3BqX29mZVB1MXBFems4cGRNQQ?oc=5",
@@ -585,6 +566,23 @@
    ],
    "id": "3db6b56f7f",
    "title_fa": "پنتاگون هشدار داد که افزایش نظامی چین خطر بحران را برای ایالات متحده و متحدانش افزایش می دهد"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXE2UWxlSmlOLTczcjM0NmJHRDFiWGQtZVRDdThwOHlmOHFwX2tNeGVtSGNYV0JJb09jOFNuM0M3U3k3TmhyQWlmRVNMU0g2ZzhMY0doaUttVVoyb3BzUDk0SmtrbXAySUZPdUdqdGNYeEYtMGktNVVvbTNrLXZBQzlzanlidDdNd05zSy04X0JCLUk?oc=5",
+   "time": "2026-12-30T19:36:48+00:00",
+   "score": 4,
+   "tags": [
+    "فدرال رزرو",
+    "دادهٔ اقتصادی آمریکا"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "80131bec9e",
+   "title_fa": "فدرال رزرو نشان می دهد که برخی از سیاست گذاران از اقدامات تهاجمی تر برای مهار تورم چسبنده حمایت می کنند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1426,12 +1424,12 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (39)",
+  "GoogleNews·geopolitics": "ok (40)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (82)",
-  "GoogleNews·trade": "ok (47)",
+  "GoogleNews·trade": "ok (48)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
   "GoogleNews·فارسی": "ok (1)",
