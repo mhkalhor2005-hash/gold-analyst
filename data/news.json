@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:08:56.667966+00:00",
+ "updated": "2026-12-30T05:18:18.555424+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -1232,6 +1232,24 @@
    "title_fa": "جنگ واردکنندگان انرژی 680 میلیارد دلار در هزینه سوخت اضافی هزینه کرد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Rubio cites movement in Iran nuclear talks despite mounting ceasefire doubts - WPDE",
+   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOSm1rcU8zNjV1Nm9jT3RHTGhCaFQtUjUtT2pvZnBSeml4ZlVjQnVpeUZNWFNvMkl5Nm52Wld2Mk5qdjdpODJhN1l2dVdGdjVvakpmWWh6cGRyRkUwNVljV3owT29vaEQyTEp2WjV6TGdXbEpZTks2eUhSdzVVSFA0RlB0M0N5Z09nU3JiZlY5TmVxU0RmYm10SUp6TnZTcTZrSVFOR1BNTlBmSy1tVWZPdzUtX1g3UV9sSjFDcC1UUVlzQm1FZ0gtM2FjbGRMMEprM3JjRG1pSDdkbzdUd3F1OGFIUUNtbnpKaUg3NV8yT2U2ZC1UYUp0eGJ3Qms2Nmd4UVRzUkJ6VzdIWUxkTXdZTEJFSEVFbHJfYkdLYk1NMTVkTzlZT1F3bjRMUkFEb1k2a3R1UTJKS2UwMXdfMmRrQWt1VkRDcklQMk9pa3lRa082Zk1hX1JwZ09TdklOdTRBRnJSSGpmTDJBX2pzc0lmQkhQdlNibkRQUlZ3RDJ1N3kyZkoyeTl5WFJxMzY1czdtMFBfR01laUNocXlDWEQtU3NoeHFSNXZJMmM5THJvenZhaFU?oc=5",
+   "time": "2026-12-29T20:39:36+00:00",
+   "score": 4,
+   "tags": [
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+"
+   ],
+   "id": "4c794c0078"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
@@ -1378,22 +1396,6 @@
     "?"
    ],
    "id": "95457ee17e"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Stable Tuesday Morning Despite Attacks on Oil Tankers in The Middle East - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN05SS0pfMFc0Wk5YLXZkNHJFNEl4TlZJQzJRVnYtSzBzSnFfN0o3V0tLak1TdTkxNlM3WWZnU3dPbFc4NW1mejdSQ0xQcUF1UXFmQmNxU3oyUlM5TjRjS0pwWE42dmZKWmtVMzhPb1RiZHl5aTU0SmhkSTZFcXBGYTNmdkJ0LXpuUTZPZWNKZ0w1LUJpMlRUN1BKSkxTcnVEVHRfcEJwNW9UcXV0?oc=5",
-   "time": "2026-12-29T15:28:18+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "4a48fcb8ed"
   }
  ],
  "calendar": [
@@ -1426,7 +1428,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (48)",
+  "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
