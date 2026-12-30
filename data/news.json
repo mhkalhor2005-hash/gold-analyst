@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:48:20.343051+00:00",
+ "updated": "2026-12-30T22:57:37.493712+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -303,25 +303,6 @@
    ],
    "id": "f4da0a1617",
    "title_fa": "سپاه پاسداران انقلاب اسلامی مدعی شد که نفتکش به دو طرف هرمز حمله کرده است"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "UAE Expands Oil Flow Amidst Hormuz Crisis - Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZzNUOUZ3eUNhTm5rSmFBMWZuWHhBSlpyaWRMUDNYVTJXMUVmQ0RicVJHdWlEUmlDbzAwT2RBRjRVRTM1RjZiRVZkT05JZ3ZiOXB4Zlp1UGRwZ2h5?oc=5",
-   "time": "2026-12-30T15:28:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "b3163c0212",
-   "title_fa": "امارات جریان نفت را در بحبوحه بحران هرمز گسترش می دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1271,7 +1252,8 @@
     "+",
     "?"
    ],
-   "id": "af165821cd"
+   "id": "af165821cd",
+   "title_fa": "خطوط لوله ای که از تنگه هرمز عبور می کنند، خروجی های حیاتی نفت خام خاورمیانه را فراهم می کنند - اداره اطلاعات انرژی ایالات متحده (EIA) (.gov)"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1418,6 +1400,22 @@
     "?"
    ],
    "id": "0e456e113e"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
+   "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
+   "time": "2026-12-30T10:24:20+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c94c1ea2f8"
   }
  ],
  "calendar": [
@@ -1454,10 +1452,10 @@
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (85)",
+  "GoogleNews·Iran nuclear": "ok (87)",
   "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (93)",
+  "GoogleNews·dollar": "ok (91)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
