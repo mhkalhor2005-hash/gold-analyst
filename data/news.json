@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:20:25.190676+00:00",
+ "updated": "2026-12-30T19:29:37.107347+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -310,6 +310,25 @@
    ],
    "id": "b51085ac8c",
    "title_fa": "نیروی دریایی ایران می‌گوید چهار نفتکش در شبانه روز در هرمز با مین برخورد کردند، سپاه پاسداران دو مین دیگر را مدعی شد."
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - Times Argus",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRTI1aUZJUjBGcEFoVmNVN1dwcHpHYUpDZ3hFREdSc2JiOTJMcjV1bzRHenNWcUZZWHg3cTJQb05lWEVRMk8td01UZ2NfaUJxNklLbEc3ak5vcENrb2RjMmhWN1I3WXlGeV9CZkczaGRfMGZNV00yY2V0S3VPZEFrbEJ0bjRVbnFzejljLXdBOXQ1MC1HQnludkZKZ1YtckhJaTBJMnRPcGkyZGNiZ2VHYmJDNWFWSTM1M0tnUE81UjA1aDctUmw2emF3aWQ4SlRDUU9TNU50bXp3VjdMSHBqNEtEa2Q3bmc0UmRhWm1LRnBqTXNENUFNR044Wk5aYU96Q2Y0dWd2MXBNTmM?oc=5",
+   "time": "2026-12-30T10:19:18+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+"
+   ],
+   "id": "af51a7d577",
+   "title_fa": "بانک مرکزی اروپا برای مهار تورم تشدید شده در اثر جنگ ایران، نرخ ها را یک چهارم افزایش می دهد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1224,8 +1243,7 @@
     "+",
     "+"
    ],
-   "id": "02635ac4a2",
-   "title_fa": "ایران از گسترش عملیات یگان چئونگهای کره در نزدیکی تنگه هرمز انتقاد کرد."
+   "id": "02635ac4a2"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1295,6 +1313,22 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Iran Nuclear Bomb 'in 10 years' - Islam web - English - إسلام ويب",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkNmh1ZTY1LTNOVVNSSzlMR040M21qRURpQ1JtTkhHV01SVzBnTnNlTm5TQVAtY1VEYjMwV0JjU1oxN0xaTW1yeHFWU1FiWmp2NWFNbXB2ZDlodlF6TXFxNUhBRHRQOVNSTEJCNzU1SHd3eFJTejlhNjhMZVY?oc=5",
+   "time": "2026-12-30T01:10:57+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c1e5dd185f"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "US and Iran remain at odds over war's end - China Daily",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85bWRDT2lJZkpKQWdMWDJJbDRPQmNCaUlkRE5YNGVWaWVZRHRtOTRFVUUzNkwwaGRzZVhkZlRuRlNtcTFFbHJqOU52alNUX3lvVzF5SXhKU1ZUbUo0WlAwUGFyNm9BanFjenlrVkdQTmZINF9zaGZrdlI2eWx6UQ?oc=5",
    "time": "2026-12-30T00:10:48+00:00",
@@ -1360,40 +1394,6 @@
     "+"
    ],
    "id": "4c794c0078"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Gold falls 1.4% as US-Cuba tensions, rising Treasury yields and Fed rate hike bets weigh - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2UxWXZhWF9OUl9kakJfc29seVB2VUhZT1JLMnd0cmZydXRwc3BiWUotRGoxd09tWVhDUlBmX3YzeUNCNnE1REdHSDR5dFlNX0FlRld5YXBuZHN1TTJkOTA4TVJ6UW9EdTg3TVhFekJaQmpsODMyb2RNb2VHcHMwbExYZDJOMnFCSVljU0EzdnRQOF9BQW9GSlY2cFdIdERzTkhYTDI3bGVtblo4cTF1QWlzMkpHWmlZWXhMZ2VIMUIyWUdsbXpqTTRYWmR6LWtYYUpZYjJ4SHZpbU01MXBwdzkwblI1d9IB6wFBVV95cUxPY2tYOUVrSXVtdGgxS0hyRnBzVERZSmNWYzFsYWFsU3RKY2VJWkdRZW9QbU1aSEN6UkVmTEFBazZYT09SX3NaMXdZbGljLWh4Um1DMG9aTFg5aVJqNEoyWUJsWVZLSW45S1ZlRUVtVEpWWjlIaERPdEk3VERubjBKbVBQMVlITHpkY3YwQjdfUHF0MW1CeGY3TTVwcnJqbmhCd1Y4dVdNV0VhcTA3ckMwUDNtb2J4ak9hc1NvYWhlbDVtU3hsSXlEaDc1amFLWEtVN1Z1UzVWejBjUzVrXzNobEFmd1VxVy1LSU5v?oc=5",
-   "time": "2026-12-29T20:05:10+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "بازده اوراق",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "a159ea291b"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
-   "time": "2026-12-29T19:34:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "1c4b732ad9"
   }
  ],
  "calendar": [
@@ -1425,13 +1425,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (40)",
+  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·geopolitics": "ok (39)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (81)",
-  "GoogleNews·trade": "ok (48)",
+  "GoogleNews·Iran nuclear": "ok (82)",
+  "GoogleNews·trade": "ok (47)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
   "GoogleNews·فارسی": "ok (1)",
