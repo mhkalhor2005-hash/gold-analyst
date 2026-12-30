@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:52:21.156685+00:00",
+ "updated": "2026-12-30T19:01:41.093527+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -38,6 +38,27 @@
    ],
    "id": "0976dde8c1",
    "title_fa": "حدود 10000 مشتری IndyMac در روزی که بانک ورشکست شد، بیش از حد FDIC پول داشتند. نحوه عنوان حساب مشخص شد که چه کسی تحت پوشش قرار می گیرد."
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3AybWRhVG9VSVh5bjViVUgwZDM2X1FiRWFLMEpBeEJiazlmaFZwQ0d3WXVKTDdudkVTTjRyV0YwWl92MTVlbmoxTnlKUFhUdGlBeWRXandXNFZhbk9CZjhSanZSSXlZdW9JR0ZTZ1RTRC0za0gtYS03YWFmYUxwZnJ0Ump3YkFqWU1IV2xyd3ZhY2Q5dlBCOHdaOGVUc3hnWEFPN05IQjcyUGZPdlhmX2NyX0p3MzVwUGg0?oc=5",
+   "time": "2026-12-30T17:23:23+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?",
+    "+"
+   ],
+   "id": "b98f933f0a",
+   "title_fa": "ایالات متحده و چین تمدید آتش بس تجاری را تضمین می کنند و از جنگ تعرفه ای مضر جلوگیری می کنند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -98,27 +119,6 @@
    ],
    "id": "51e3e1a3f5",
    "title_fa": "فدرال رزرو و FDIC محدودیت بانک کوچک CRA 2027 را به 1.707 میلیارد دلار افزایش دادند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3AybWRhVG9VSVh5bjViVUgwZDM2X1FiRWFLMEpBeEJiazlmaFZwQ0d3WXVKTDdudkVTTjRyV0YwWl92MTVlbmoxTnlKUFhUdGlBeWRXandXNFZhbk9CZjhSanZSSXlZdW9JR0ZTZ1RTRC0za0gtYS03YWFmYUxwZnJ0Ump3YkFqWU1IV2xyd3ZhY2Q5dlBCOHdaOGVUc3hnWEFPN05IQjcyUGZPdlhmX2NyX0p3MzVwUGg0?oc=5",
-   "time": "2026-12-30T05:48:48+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "کاهش تنش",
-    "چین/شرق آسیا",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?",
-    "+"
-   ],
-   "id": "b98f933f0a",
-   "title_fa": "ایالات متحده و چین تمدید آتش بس تجاری را تضمین می کنند و از جنگ تعرفه ای مضر جلوگیری می کنند"
   },
   {
    "src": "GoogleNews·banks",
@@ -706,6 +706,42 @@
    "title_fa": "اطلاعات آمریکا ادعاهای پیروزی ترامپ در جنگ ایران را به چالش می کشد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US War Aims in Iran Fall Short Despite Trump Victory Claims - Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EZjBwb3NPMmYyT2tkZUc5elY1a2pzOFVQVXVqaF83NEZhc3RDU2JGcVlzVlYzU0F2MGU1cThtQ1FFMWg5RERiOEs3WjlTYm1WTXNZX2hONVRDQ0dXaWpDczNwOXI?oc=5",
+   "time": "2026-12-30T18:20:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "08ace34c60",
+   "title_fa": "با وجود ادعای پیروزی ترامپ، اهداف جنگی ایالات متحده در ایران کوتاه می‌آیند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Fifth oil tanker burns near Strait of Hormuz: Iranian Navy - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zaWx2U2gwdmJmOFF0emIxbURuMDMxTkUwaFIyZUxsVW44OFhCVTY0WEQ2Qkc4VDZOZm1z?oc=5",
+   "time": "2026-12-30T18:13:38+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "47001621b1",
+   "title_fa": "آتش سوزی پنجمین نفتکش در نزدیکی تنگه هرمز: نیروی دریایی ایران"
+  },
+  {
    "src": "GoogleNews·Fed",
    "title": "FOMC minutes set to reinforce hawkish Fed expectations - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSndydnhzRXBCOUEyVUFsMXMzeWFEY0liM1ZKN2ItMU0xY0E3ZkFiTU5fZlBBTmxYRjlNa0RrS3h5cEdtSGo0dTRZWGNiNVluNUFHaHlDZmpYOXRhSXNza3NrT0NSVDU4MjluNzNFenlMVDg2VVB6MkVjcjlEMzM0clRnVlQ5ZHJuT19taTNDa2hFczllaXlkUld4SzNqZw?oc=5",
@@ -762,7 +798,7 @@
    "src": "GoogleNews·Hormuz",
    "title": "Iran reasserts control over Strait of Hormuz - Tehran Times",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnVJdFJWejZ2Mk9PdFIyQ2kwbFczazFCb2R1a21wNHhqSmRxQlU1SXJCLXhoMjNYdzBJbXBHSHdWc3NOc1UxcEI2TWx1ZHFxSmJnN1AzaktDT1owendKQmo3UlpSSFhVbkRpRVM5Y25RSEFIaUV5WDkzTC0xOEYxMXF6ZE12U1YzNGI2cA?oc=5",
-   "time": "2026-12-30T17:28:47+00:00",
+   "time": "2026-12-30T17:29:35+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -829,23 +865,6 @@
    ],
    "id": "53d02228f5",
    "title_fa": "جنگ ایران آمریکا از اهداف دولت ترامپ فاصله دارد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Recruitment Giant Warns AI Is 'Devouring' British Jobs - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVBucG1wTEdLOXJPU1o0d0tVRFpudmV6TTh6bkhkSlNUN0pEWC1TNERRdmZkVEk5aTFMMmZoLVZHcjYyVGNjWnJSTXF3UmZKN0hmSTE1RktwdVhkd3ZGOWFwaGNrY29reS1kRzZRZEFtcnc1RmhpM1lvM3BHalUwQmZORnp5VU8zd1lyR0VnbmNKeHBrQzJ2VVpaNmNTVzhwVlHSAacBQVVfeXFMTjVnQWNSd3hfUENnaDFuMjRrWnU2UHgyWHBNaTZmUk40TmxuU1k4MC1PalZhZkVhUmROOW1hbG5jNTliVWNzU0xaQ0dfSG5RVVMwQWpoVEdycE9jcUo4em5tNjczX1ZNZjc2MXBMblZrNmpiRlE5R3JwZTl1MElMMXMyNm91UHR1Z0JyVjZ2N21SYnVhUDk5X3ZJM20tMVZMMy1TQk9jbXc?oc=5",
-   "time": "2026-12-30T17:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6cb9046df6",
-   "title_fa": "غول استخدام هشدار می دهد که هوش مصنوعی مشاغل بریتانیا را \"بلعیده\" می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1016,23 +1035,6 @@
    ],
    "id": "af165821cd",
    "title_fa": "خطوط لوله ای که از تنگه هرمز عبور می کنند، خروجی های حیاتی نفت خام خاورمیانه را فراهم می کنند - اداره اطلاعات انرژی ایالات متحده (EIA) (.gov)"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran publicly blames Israel for the car-bomb killing of a chemist reportedly linked to its nuclear and chemical programs - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqRkcwMS1kMUViTHlxaEdtRE04NnNOQ2FvWWRCbEhUbGFVeHlLR3VDTzljVVFQYWpxR013LVROUjdXT0dra2lyWFZtNWE4ZlVWSWVTYnJ6VEwyT0F5M01XMmlrX1R2RnJ0d0NBcEc3VFhPM2p0NUI3ZGdhd1pEQQ?oc=5",
-   "time": "2026-12-30T12:55:52+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d08c826fbc",
-   "title_fa": "ایران علناً اسرائیل را مقصر قتل یک شیمیدان با بمب گذاری در خودرو می‌داند که گفته می‌شود با برنامه‌های هسته‌ای و شیمیایی این کشور مرتبط است."
   },
   {
    "src": "GoogleNews·Fed",
@@ -1418,15 +1420,15 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (41)",
+  "GoogleNews·geopolitics": "ok (42)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (84)",
   "GoogleNews·trade": "ok (48)",
-  "GoogleNews·central banks": "ok (100)",
+  "GoogleNews·central banks": "HTTP 429 (0)",
   "GoogleNews·dollar": "ok (100)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
