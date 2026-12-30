@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:39:18.442049+00:00",
+ "updated": "2026-12-30T19:48:43.823676+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -423,7 +423,7 @@
    "src": "GoogleNews·oil",
    "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
-   "time": "2026-12-30T03:00:00+00:00",
+   "time": "2026-12-30T03:01:36+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -583,6 +583,27 @@
    ],
    "id": "80131bec9e",
    "title_fa": "فدرال رزرو نشان می دهد که برخی از سیاست گذاران از اقدامات تهاجمی تر برای مهار تورم چسبنده حمایت می کنند"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "World War III: Did Trump Just Reveal His Red Line for China Over Taiwan? - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc05fRlpaVDlzcy1kdzZqdzZLTGlvVWZsVktkNXhNaU1OUld5cnNGYlpXeXV5b25HQXFrdk5vczFDZEdROU1DVnJwU1dXZk81REcyaGN0Skp5WVVabDRnWkg2aE52dFRZeFlmV1A1ZDZPOTJHVW1iVE9pcF9TdWVwNi1pZ0Z5WTgwaTFHcE1VQnNNVUxSclJoYzlEYWZqUXdORnhBVEpR?oc=5",
+   "time": "2026-12-30T19:36:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "d00b6a79d3",
+   "title_fa": "جنگ جهانی سوم: آیا ترامپ فقط خط قرمز خود را برای چین بر سر تایوان آشکار کرد؟"
   },
   {
    "src": "GoogleNews·oil",
@@ -1224,8 +1245,7 @@
     "+",
     "+"
    ],
-   "id": "4016eeacc7",
-   "title_fa": "بیست سال از جنگ مخفیانه موساد علیه ایران"
+   "id": "4016eeacc7"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1374,24 +1394,6 @@
     "?"
    ],
    "id": "c7b415f84d"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Rubio cites movement in Iran nuclear talks despite mounting ceasefire doubts - WPDE",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOSm1rcU8zNjV1Nm9jT3RHTGhCaFQtUjUtT2pvZnBSeml4ZlVjQnVpeUZNWFNvMkl5Nm52Wld2Mk5qdjdpODJhN1l2dVdGdjVvakpmWWh6cGRyRkUwNVljV3owT29vaEQyTEp2WjV6TGdXbEpZTks2eUhSdzVVSFA0RlB0M0N5Z09nU3JiZlY5TmVxU0RmYm10SUp6TnZTcTZrSVFOR1BNTlBmSy1tVWZPdzUtX1g3UV9sSjFDcC1UUVlzQm1FZ0gtM2FjbGRMMEprM3JjRG1pSDdkbzdUd3F1OGFIUUNtbnpKaUg3NV8yT2U2ZC1UYUp0eGJ3Qms2Nmd4UVRzUkJ6VzdIWUxkTXdZTEJFSEVFbHJfYkdLYk1NMTVkTzlZT1F3bjRMUkFEb1k2a3R1UTJKS2UwMXdfMmRrQWt1VkRDcklQMk9pa3lRa082Zk1hX1JwZ09TdklOdTRBRnJSSGpmTDJBX2pzc0lmQkhQdlNibkRQUlZ3RDJ1N3kyZkoyeTl5WFJxMzY1czdtMFBfR01laUNocXlDWEQtU3NoeHFSNXZJMmM5THJvenZhaFU?oc=5",
-   "time": "2026-12-29T20:39:36+00:00",
-   "score": 4,
-   "tags": [
-    "کاهش تنش",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "+"
-   ],
-   "id": "4c794c0078"
   }
  ],
  "calendar": [
@@ -1424,11 +1426,11 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (40)",
+  "GoogleNews·geopolitics": "ok (41)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (82)",
+  "GoogleNews·Iran nuclear": "ok (81)",
   "GoogleNews·trade": "ok (48)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
