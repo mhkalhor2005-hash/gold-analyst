@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:53:42.928388+00:00",
+ "updated": "2026-12-30T04:03:34.538289+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -965,7 +965,7 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil Traders Underestimating Cuba Risk? Texas Oil Tycoon Warns Shipping Is the Key - finance.biggo.com",
+   "title": "Oil Traders Underestimating Cuba Risk? Texas Oil Tycoon Warns Shipping Is the Key - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03UXd6VzRXaG1QVDVTOHQzSTBHVHNnMmRoRXhkbHNpZGcweTFvYjh1WHZsek5EVC1HbkdwZ1hOZWs1TGVJX1lwbFQxUVYzbzcyYUU0Q29PdjFkbzBpSWdXclRNZ09YY283QU1qMXBmbmZiZUpvY0E?oc=5",
    "time": "2026-12-30T03:36:00+00:00",
    "score": 4,
@@ -1034,7 +1034,7 @@
    "title_fa": "ایران از کره جنوبی به دلیل گسترش استقرار نیروی دریایی خود در نزدیکی تنگه هرمز انتقاد می کند"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "WTI slips below $78.50 on surprise US inventory build despite Strait of Hormuz risks - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3ZkYTVaQjNKSWhwb2p3ZUNfQ0x1MEdnV2x0TmZGdV9Nc3EzSXQ1UXhKQXVFb3N1eXJVT1JjQzZhTzRMbFBhOTUtQkxxTENjcUZpcmhNc0pFTXMwUmFJWmswQUItOW9OU25pcVY1WHFiQkR6cy1nUkRuRlk3Rks4b3I5Z1RGbEl5QlZDeng2dTNyb2ZYYVkxVTNqWllLVFRhTEY2V25PZ09PdHczTVBsUjRzcE5HYWdmRElJdmFmYUNidUE?oc=5",
    "time": "2026-12-30T01:46:56+00:00",
@@ -1100,6 +1100,23 @@
    ],
    "id": "cdb888aeb3",
    "title_fa": "نفت با حملات کشتی های خاورمیانه و ذخایر در تمرکز ثابت است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran condemns South Korea’s expansion of naval operations near Strait of Hormuz - US Muslims",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0JoRlBTM1llNGh2YkJBa2NUdTFRZElKcGdnM0JXTHhNdFM3SmtjSEZiOVB1YlRrOFU2Z1UxNVhZSkZIUWpIOXFtV2FmbGZaZS1pNEJqQ0xoOENTRnpXLXdoalVqUGZQQ0t0TjdrOUZ5Y2E1YXAzblY0ZUJWdGdVaGJpRHMtT2w2clFoX2RjaG9rajVYZ29FZk1uTnFSQmlXNVlBaVJkc3hmb2t6M2hnY0tvcjFKaEnSAccBQVVfeXFMT2NTbkNGQ04zWl9ZU3A4UFNIRjNLeTlUVEI4bUhvSGpYaUFtN3VPSWZFc0l1aDB0LW55cExtTFFNeGxGa1FBMDVMTFdLVVRhUnpJQUFOWDJ0b3ZMaGhwR2VRSDI4Y3VvTjRRMWVTNXJwMUstbmlaeHhEOUhlY3hZRHNxbDN1UjJwOG5PNHJaWmxvaklSQmRmQk9EdENnLUQ1d2w5dFJ3Q1I1Sks1RzBSeVFEc081YTRjcjdVZHA5eWdiYUppclVITQ?oc=5",
+   "time": "2026-12-29T23:02:31+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "603ea18015",
+   "title_fa": "ایران گسترش عملیات دریایی کره جنوبی در نزدیکی تنگه هرمز را محکوم می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1234,8 +1251,7 @@
     "+",
     "?"
    ],
-   "id": "5e8ccbc299",
-   "title_fa": "Iran looks to taxpayers as falling oil revenues strain budget"
+   "id": "5e8ccbc299"
   },
   {
    "src": "GoogleNews·oil",
@@ -1268,24 +1284,6 @@
     "+"
    ],
    "id": "de486c4d51"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Rubio cites movement in Iran nuclear talks despite mounting ceasefire doubts - WPDE",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOSm1rcU8zNjV1Nm9jT3RHTGhCaFQtUjUtT2pvZnBSeml4ZlVjQnVpeUZNWFNvMkl5Nm52Wld2Mk5qdjdpODJhN1l2dVdGdjVvakpmWWh6cGRyRkUwNVljV3owT29vaEQyTEp2WjV6TGdXbEpZTks2eUhSdzVVSFA0RlB0M0N5Z09nU3JiZlY5TmVxU0RmYm10SUp6TnZTcTZrSVFOR1BNTlBmSy1tVWZPdzUtX1g3UV9sSjFDcC1UUVlzQm1FZ0gtM2FjbGRMMEprM3JjRG1pSDdkbzdUd3F1OGFIUUNtbnpKaUg3NV8yT2U2ZC1UYUp0eGJ3Qms2Nmd4UVRzUkJ6VzdIWUxkTXdZTEJFSEVFbHJfYkdLYk1NMTVkTzlZT1F3bjRMUkFEb1k2a3R1UTJKS2UwMXdfMmRrQWt1VkRDcklQMk9pa3lRa082Zk1hX1JwZ09TdklOdTRBRnJSSGpmTDJBX2pzc0lmQkhQdlNibkRQUlZ3RDJ1N3kyZkoyeTl5WFJxMzY1czdtMFBfR01laUNocXlDWEQtU3NoeHFSNXZJMmM5THJvenZhaFU?oc=5",
-   "time": "2026-12-29T20:39:36+00:00",
-   "score": 4,
-   "tags": [
-    "کاهش تنش",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "-",
-    "+",
-    "+"
-   ],
-   "id": "4c794c0078"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1437,7 +1435,7 @@
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (52)",
+  "GoogleNews·trade": "ok (54)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
   "GoogleNews·فارسی": "ok (1)",
