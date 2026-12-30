@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:38:58.574584+00:00",
+ "updated": "2026-12-30T22:48:20.343051+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -693,25 +693,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Beyond the nuclear threat: IDF prepares Israel for potential Iranian chemical attacks - World Israel News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1F4Tm0zUW9ZVU5DZ1Brck9JVTNhLWpid0VHTGMwSEljODhjeG5QZXdGd1ZoOFB2YVNueDdBNHJyQ1lsaHZ4alZKTmpHMjBzYUtvVHVRYW12VWtEX1F4QkxYNHdGbUNFbUZZODd5ZGlvLUt4a3VJVXpzMElJdUt2SmxPbExMdTlPNGd4QXlqM0s1b1NJaGYteV9qc2JUM3E0QzFSTXZ0bnlNNEVYVl81Q2l2QdIBuAFBVV95cUxOaXpQbDYzV1BIRTV4UndNYVV4MTZhUEE3ZTJqV3VITXFpbzJPWlEyUXFCQVpjSjhBQ3NtTkZrSGtlMWIzWmQ2RGVlYm5ZOTNUSGFkTWV6eFpuZkdUVmEzUkxzS0ZaT0pDbzJBQ0VRUEJjRmF0REdFNmhFNTRPYlR0XzhWU0dxZk9uTk9ucEZKOVZ0dUVPYTl3eWliNG9vNHFsVE11eEY4bDBZWnpJYnktcDNjX3djV3A1?oc=5",
-   "time": "2026-12-30T20:54:21+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "974c41e9a4",
-   "title_fa": "فراتر از تهدید هسته ای: اسرائیل اسرائیل را برای حملات شیمیایی احتمالی ایران آماده می کند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Trump and Hegseth misled Americans over claims of military victory in Iran, Washington Post investigation finds - ProtoThema English",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM3VlOTMzcEtNeFV5V0dSQTFZSVFxTXpLR2hWYkt0dFNYaVBiaFZqUFZ1Uy11TFJTTHBMY3RkaHNxdGoxa2ZKd1BjWDZHNVZWYkdkd2lGcjBYdXY2M3E3bk9lMHZ2Q1NmSU9qSUM4NnBzYTd0S09BejB1eEc3b3o2ZjhkTnRhbjJJSzBFOWZMS3ZwQ0s5cndYcm9DZmRGMUtwcnhndDg5RzNkLVh1Q2huTXFmb0o0WnVqdGZkZnlQWGwwWkhraWsxY2FaV1h4QUhUaEhic200OEdnOVlUdmFLeQ?oc=5",
    "time": "2026-12-30T20:50:16+00:00",
@@ -1273,7 +1254,8 @@
     "?",
     "?"
    ],
-   "id": "098b772acd"
+   "id": "098b772acd",
+   "title_fa": "در حالی که جهان حمله ترامپ به کوبا را محکوم می کند، قیمت طلا و نقره به پایین ترین حد خود در 15 ماه گذشته رسید."
   },
   {
    "src": "GoogleNews·oil",
@@ -1418,6 +1400,24 @@
     "+"
    ],
    "id": "97d3cfe224"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Inside Trump’s Deceptive War On Iran - Political Wire",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41X2JLLUJpY1g2TUpxbzFJbmFjZUZIc0c0VURaMzRyTHpJOWJjbFpuQWU0VHhIVFdtWndGdm9fN1hsVXJlcDBwdk4zZDBueWYwalVUTjllbF9hOTJrVDdsX3ZTYjhyUVBfZlptc0RwTXFBN3ljNWQxZW9FRk1xQQ?oc=5",
+   "time": "2026-12-30T10:29:45+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "0e456e113e"
   }
  ],
  "calendar": [
@@ -1450,11 +1450,11 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (44)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (97)",
+  "GoogleNews·Iran nuclear": "ok (85)",
   "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (93)",
