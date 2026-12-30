@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:44:05.483350+00:00",
+ "updated": "2026-12-30T03:53:42.928388+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -653,6 +653,25 @@
    "title_fa": "سه نفتکش در تنگه هرمز با مین برخورد کردند"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaV9EbW1neml4Q29fLU45T3BvRFZkMWZ3WTJkcllEZDg4X1VaQWNqOEtCRXRSeGhPTEZqZm5VN0lIRTJXV2pkVGo3YXpLQzNuektHT0Y4bDBnTUI1WjlkMEFFVE9Uc3pSLVhjMFhUX3NKUVV6NHhaRHZCNW9zUDhDSTQ0LUdkbXFxQlNLbFZJMVRGNk1sZk1Gbm5jOUR1aEFvMXg3dkpOZUU3UdIBrwFBVV95cUxQaEd3VFVrOFVOSzNTSEVKUFBzYXZEelJIaGpOSThJRXdqanJVT053SzRJYWxKN0g5NklGSVZrZ0ZFMEhNVFYzUWp3WDhuNU5ENGRZN1ZDeFhoYmI5bUVGOHhLTzNmT1h6dGpNdTBCUjBNVnBOSUNDZDlZdUNIV3l6Zi03eHRpcF9aNUFONUtCd0c0RFZvRWkzbFQ5Q2xUckllbC1uYkhRQTJhUlVoQXBN?oc=5",
+   "time": "2026-12-29T12:30:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1c598aaf7c",
+   "title_fa": "عراق در حالی که هرمز به کوهستان حمله می کند، نفت خام را به سوریه می فرستد"
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
@@ -1232,8 +1251,7 @@
     "+",
     "?"
    ],
-   "id": "520ddf03a6",
-   "title_fa": "جنگ واردکنندگان انرژی 680 میلیارد دلار در هزینه سوخت اضافی هزینه کرد"
+   "id": "520ddf03a6"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1382,31 +1400,38 @@
     "?"
    ],
    "id": "3727ac088f"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold price today, Tuesday, December 29, 2026: Gold reaches largest yearly deficit following Cuba airstrikes - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQLUdKdjNpWDVVMTNPSVFHeElMMVdCRFZkZktnQ3Q1bE83UDZUT3dSWmw5dnJNbFROem4xclZHUW52X3Z5cDItS05JOEM3OVVybUlTa1pMUGxGbUhacy1mWkcxSEM2NTVid3d4WU5wSlhvQnhPbm1XbDNWcTE1bFVsUGozTVRCcnVHSkVkSm8tbk4zcWRKVmNBNTNZYVh4THJ0ZGN5SUxaWEdxZmlvN21fT3FuaHBnaEkyYVM4X19EOXNFYzdNT1FkVnk4dkxXUFloNmdRLXlhYm9tTElPNTZLQlQzcXpKWVl6dlhGT3FycWZpZXV4dzNiWms0T1FMSi1SbUJsREVpbEgwSVU?oc=5",
-   "time": "2026-12-29T16:21:13+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "طلا",
-    "ریسک مالی/سیاسی آمریکا"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "12ff5109dd"
   }
  ],
- "calendar": [],
+ "calendar": [
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2026-12-28T09:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Crude Oil Inventories",
+   "country": "USD",
+   "date": "2026-12-30T10:30:00-05:00",
+   "impact": "Low",
+   "forecast": "0.5M",
+   "previous": "0.8M"
+  },
+  {
+   "title": "FOMC Meeting Minutes",
+   "country": "USD",
+   "date": "2026-12-30T14:00:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  }
+ ],
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (55)",
+  "GoogleNews·banks": "ok (54)",
   "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1426,6 +1451,6 @@
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
   "FederalReserve": "ok (20)",
-  "calendar": "Expecting value: line 1 column 1 (char 0) (0)"
+  "calendar": "ok (3)"
  }
 }
