@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:08:41.660766+00:00",
+ "updated": "2026-12-30T02:18:08.708152+00:00",
  "items": [
   {
    "src": "GoogleNews·banks",
@@ -992,6 +992,23 @@
    "title_fa": "حملات آمریکا به کوبا نگرانی‌های مالی و تورمی را برانگیخت و بازدهی خزانه‌داری آمریکا را بالاتر برد."
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran criticises South Korea for expanding naval deployment near Strait of Hormuz - TRT World",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JcnNFZk50d2N0U0JscUNxMUJJMDFpZ1oxRnFyVzRiQjNIUjVvdlpmNDFJQ3FEWFIyVWY0cldscF9SVFlaU054YThCMFpxMkpoQ29fVkV1REM?oc=5",
+   "time": "2026-12-30T02:15:28+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "613d91cffa",
+   "title_fa": "ایران از کره جنوبی به دلیل گسترش استقرار نیروی دریایی خود در نزدیکی تنگه هرمز انتقاد می کند"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "WTI slips below $78.50 on surprise US inventory build despite Strait of Hormuz risks - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3ZkYTVaQjNKSWhwb2p3ZUNfQ0x1MEdnV2x0TmZGdV9Nc3EzSXQ1UXhKQXVFb3N1eXJVT1JjQzZhTzRMbFBhOTUtQkxxTENjcUZpcmhNc0pFTXMwUmFJWmswQUItOW9OU25pcVY1WHFiQkR6cy1nUkRuRlk3Rks4b3I5Z1RGbEl5QlZDeng2dTNyb2ZYYVkxVTNqWllLVFRhTEY2V25PZ09PdHczTVBsUjRzcE5HYWdmRElJdmFmYUNidUE?oc=5",
@@ -1041,23 +1058,6 @@
    ],
    "id": "4fa5db08a6",
    "title_fa": "با وجود حملات نفتکش های خلیج فارس، قیمت نفت برنت در 29 دسامبر به کمتر از 90 دلار می رسد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran condemns South Korea’s expansion of naval operations near Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUl9ZSU1QbmliSll2Yk05U2VsNF9LYzBkSUJMVVdHU1JrVmpNeHh1TEZzSWNteGswTEN1SENPZ1BFaHBKT3VZVl80cnljVzNIU3ptTGtNUDQzTDBZdnd1RVR4QkEzdC15SUZMSkcxVk85eFlsN3hWTFZtcHJCc0g4aHd3dnJKZjNwZG9Xd1loMS1UalBkeWFpVDJkU0tlTGRlZ1dtTy1QQ0tqQllDRmZZenotQnZRWUdzV051dQ?oc=5",
-   "time": "2026-12-29T23:18:26+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "603ea18015",
-   "title_fa": "ایران گسترش عملیات دریایی کره جنوبی در نزدیکی تنگه هرمز را محکوم می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1426,7 +1426,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (55)",
-  "GoogleNews·geopolitics": "ok (47)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
