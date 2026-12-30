@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:17:40.640136+00:00",
+ "updated": "2026-12-30T17:27:33.240321+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -23,6 +23,21 @@
    ],
    "id": "4c17e450fd",
    "title_fa": "حمله ترامپ به کوبا پس از ونزوئلا و ایران، آسیای جنوب شرقی نسبت به تعرفه ها را آزمایش می کند"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed and FDIC Announce 2027 Community Reinvestment Act Thresholds - Consumer Finance Monitor",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXByQjktei10ZlpDUzRxMGxWYWtHZ1hpb3hFTWdoS29CMGVJYzF2QmFEUXppb0ZGNjZybGtPV3Q0cm9HTkM1ZUpQYnJreUVJd3FUUmpkRTFwTENqRGtZeWltdjFNUFMyX24xVmd3RDltWWRQYUQxTmU3ZWFnUTE1bjZVakk4QWowTG9Gdk5JVk5ELS0wRjFzSGFJYVpvelpqSVRPc1VOMkNIaDJfVTlONXdVRVBfUQ?oc=5",
+   "time": "2026-12-30T17:20:51+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "fc4c615cec",
+   "title_fa": "فدرال رزرو و FDIC آستانه قانون سرمایه گذاری مجدد جامعه را در سال 2027 اعلام کردند"
   },
   {
    "src": "GoogleNews·banks",
@@ -68,6 +83,21 @@
    ],
    "id": "51e3e1a3f5",
    "title_fa": "فدرال رزرو و FDIC محدودیت بانک کوچک CRA 2027 را به 1.707 میلیارد دلار افزایش دادند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "US Federal Deposit Insurance Corporation Issues Report Summarizing Fourth Quarter Financial Results For FDIC-Insured Institutions - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRGZvdjZSY2JrZ29BNDBzNk4zMXdRWWJBVXg2QWdVc1RrMHJRZlJQOVdDSTZxSlVoc0RLNk1rV01MbjlwTmhNWjF2ZlE5OWU1dkE4dzVMRjVYeFh0cFZhaFZrMExEQ0x5djZYbzA0QnVILVJZdjl1NTI1MEtwT09JOUk5QjdwVGVDcHRkX0dJMTV0ekpRYkpyR1AwNFlKWGVUYjhoNTZ4YzNydkVlbGhueW1BNzZYSUYwZlVLNnd0UnJ0VHNCMUQ3N3N1TXpNbERUV0tKZzBGaXpNdmVPOXEyMENxQnRUSDRPMDI1OEphTFRPQllYSDA1ZjdrT3lJdFRRZWk1MTlnRklFWC1qTGxoR0NzX0lOcUxzLVhqOGhNcTlXWnlSNFRxeA?oc=5",
+   "time": "2026-12-30T05:30:28+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "4fcf7aad6a",
+   "title_fa": "گزارش مسائل مربوط به شرکت بیمه سپرده فدرال ایالات متحده که نتایج مالی سه ماهه چهارم را برای مؤسسات بیمه شده FDIC خلاصه می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -194,25 +224,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran hits oil tanker as December attack toll grows - Upstream Online",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZV9oSlluSzdQSEkxajVLOEI5UEE1eTIybmFIdGRiTS1SNzVydkQ1TzZNcWdJODh1OXlwR1JnVElGMlI4QklITFpIODVnNHBWWThxQmExb05SWDdUaTRUZURNQ1o1c3luSk4yZmE5VGsxRFRhZXNaVWF2RW9ZUmVuSkxHXzc3T2F5T29GQWlvZlUtTFNkREg1YjlON2FKWFRKT0JYaGhtT1FwZnRmZHc?oc=5",
-   "time": "2026-12-30T14:26:15+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "b91a882de2",
-   "title_fa": "همزمان با افزایش آمار حملات دسامبر، ایران به نفتکش حمله کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "South Korea Moves Naval Mission Closer to Hormuz, but Says It Is Not Joining the Iran War - Latin Times",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkNrT2JrT2RIS3ZsT1BmSTB1UHA3QmFDcnI1Q0pHbkp5UV9QNlRmTTFhdnZYb1BlSmJzYjM5MTA5eDZWZlR5WjRsdkFfWGlTUy1KNnBUaGRwbENtdnU4RHZ0bUVvODhLY3NfT05sU0pFYllFbjhWT241RlZSQ3ItZFpUUjhrRk5D?oc=5",
    "time": "2026-12-30T14:18:04+00:00",
@@ -229,6 +240,25 @@
    ],
    "id": "7668f4a57f",
    "title_fa": "کره جنوبی ماموریت دریایی خود را به هرمز نزدیک می کند اما می گوید به جنگ ایران نمی پیوندد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran hits oil tanker as December attack toll grows - Upstream Online",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZV9oSlluSzdQSEkxajVLOEI5UEE1eTIybmFIdGRiTS1SNzVydkQ1TzZNcWdJODh1OXlwR1JnVElGMlI4QklITFpIODVnNHBWWThxQmExb05SWDdUaTRUZURNQ1o1c3luSk4yZmE5VGsxRFRhZXNaVWF2RW9ZUmVuSkxHXzc3T2F5T29GQWlvZlUtTFNkREg1YjlON2FKWFRKT0JYaGhtT1FwZnRmZHc?oc=5",
+   "time": "2026-12-30T12:17:18+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b91a882de2",
+   "title_fa": "همزمان با افزایش آمار حملات دسامبر، ایران به نفتکش حمله کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -261,6 +291,25 @@
    ],
    "id": "b51085ac8c",
    "title_fa": "نیروی دریایی ایران می‌گوید چهار نفتکش در شبانه روز در هرمز با مین برخورد کردند، سپاه پاسداران دو مین دیگر را مدعی شد."
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - Times Argus",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRTI1aUZJUjBGcEFoVmNVN1dwcHpHYUpDZ3hFREdSc2JiOTJMcjV1bzRHenNWcUZZWHg3cTJQb05lWEVRMk8td01UZ2NfaUJxNklLbEc3ak5vcENrb2RjMmhWN1I3WXlGeV9CZkczaGRfMGZNV00yY2V0S3VPZEFrbEJ0bjRVbnFzejljLXdBOXQ1MC1HQnludkZKZ1YtckhJaTBJMnRPcGkyZGNiZ2VHYmJDNWFWSTM1M0tnUE81UjA1aDctUmw2emF3aWQ4SlRDUU9TNU50bXp3VjdMSHBqNEtEa2Q3bmc0UmRhWm1LRnBqTXNENUFNR044Wk5aYU96Q2Y0dWd2MXBNTmM?oc=5",
+   "time": "2026-12-30T10:19:18+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+"
+   ],
+   "id": "af51a7d577",
+   "title_fa": "بانک مرکزی اروپا برای مهار تورم تشدید شده در اثر جنگ ایران، نرخ ها را یک چهارم افزایش می دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -565,25 +614,6 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks - International Business Times UK",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5",
-   "time": "2026-12-30T15:36:20+00:00",
-   "score": 5,
-   "tags": [
-    "فدرال رزرو",
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "4c518d5aac",
-   "title_fa": "پل کروگمن می گوید بازارها ترامپ را به عنوان یک دلقک ناتوان در برابر حملات فدرال رزرو او می بینند."
-  },
-  {
-   "src": "GoogleNews·Fed",
    "title": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%. - 富途牛牛",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
    "time": "2026-12-30T13:04:02+00:00",
@@ -659,6 +689,25 @@
    "title_fa": "پنتاگون هشدار داد که افزایش نظامی چین خطر بحران را برای ایالات متحده و متحدانش افزایش می دهد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump misled Americans about ‘nearly every element of Iran war,’ damning report says - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXpkNTE5WlY0VG4zMlM3NmNCNnFYWEdVY0lpYjRKZFFNR1hJSmQ3OXlKU2ZjX1VMSnlvbi15aHQweUFhVnFtTDl0UjRnTDRlUW1RY0g5aFVNNUY4bDlfRkdqRkRDd1BGOERLWFRwYVlIZGRFN015MTRULW9ab1l1SGV4UXJsVGhRUUd3Z3ZocURkaXF4VjBzWXhsVktRLWJaRVhKTl9uVnZWcFVQNnJXNmtFV1NxaUs2dl9PMEM3MXE?oc=5",
+   "time": "2026-12-30T17:17:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5230629e46",
+   "title_fa": "گزارش اهانت آمیز می گوید که ترامپ آمریکایی ها را در مورد «تقریباً همه عناصر جنگ ایران» گمراه کرد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026 - WWD",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUpwcnplZUt5RHlSUU5KMFJ3Q1JFLVhpX2hrT0J1Z2JXdjRPaVIxeXNqOFI5YXRuWDRxT21DWjNJQ3dGRzJEdndSNGZfVmZCbUFaTkZ3bTN4cy11MkFvajRkRlUydDN2a1NpRm52V2tDTG1QQ1cxYnlFS1RCWVc3SjItb0RjZXp5UEl6eVhSekczaWhjY0g1WV8zLVpIVEVfS0lsZlZaQU1qYTJTeU01QnZsQXJwZFBhaWc?oc=5",
@@ -710,6 +759,21 @@
    ],
    "id": "6cb9046df6",
    "title_fa": "غول استخدام هشدار می دهد که هوش مصنوعی مشاغل بریتانیا را «بلع» می کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Strike near Strait of Hormuz leaves vessel on fire - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdG9CeG02a2ZySHdpUFQtSTcwTVFnNHdkNTNkbk5yZVZ3ME5qa3FzXzFGS1g3bV92bDFOQ3h3cDIwekY2VmU1bzU5N3F4YkFzMDR6cWxOSnA4SWFNblk1bnZIS0tWVkp3YzI2X2ZiS0R5bGNNZXhTVXRRUWFMT3pXdzRWSGRFcGfSAYwBQVVfeXFMTzhZWlhUWm9KZm8wS2JhZG1FYVFTb2dFMXZLRTVmSXE2d0hnOEV2c3JGYWJ2akR6bmdQcXRjdktWT0Y4M01aUXkxYXE1MU1OMDFzdnB0M0RMY3RxajBjTGFIakpQTThvUWJpVkFoSk5KYzFwRVJoTXB3TkFKNm96Y21UZjNjcWZhbUYxQ3g?oc=5",
+   "time": "2026-12-30T16:48:00+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "ace5c7a210",
+   "title_fa": "حمله به تنگه هرمز باعث آتش گرفتن کشتی شد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -817,23 +881,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iraq turns to naval buildup as tanker attacks threaten oil export recovery - Rudaw",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BQkx4Y25JNjZNdHlwcnB0bVBLaFBoUDhaTi1ka3RqMmMybG9ORGlDdFlNSEVKMmtXdWhDUURKRXNLa01qbzFFTThDeDdZemV1MGI2clhlZXhlMlVmTEtJbVJkOA?oc=5",
-   "time": "2026-12-30T15:11:03+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "15c694b713",
-   "title_fa": "در حالی که حملات نفتکش ها بهبود صادرات نفت را تهدید می کند، عراق به تقویت نیروی دریایی روی می آورد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iran hits aframax tanker as December attack toll grows - TradeWinds News",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGxXYmF1SW9ocUNoNjI5Wk10QS0yeEFRMmZqUXJWLS1vdVNCbFVTVkJSblRsb2hLZGpFMlpVN0M1ekdGb0RjMGpqamMycWZDcHAxbjZDQ09mSWtLd2Q0Rkx5cHU1NTBGVEwzLVMwUm1uNEFjZUZzZGtYRW5ZcEcwbnVDendyX2tlRmRheVdiV1NSa3M4YkdYcGx2VkQxdEh4LWNTNVlzYmM3RkRQLWtQbUxUYVNOZDJzTUNrelF3?oc=5",
    "time": "2026-12-30T14:47:51+00:00",
@@ -938,8 +985,8 @@
   },
   {
    "src": "GoogleNews·Fed",
-   "title": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZW5xekV2d2FyY1BUUmN2UWI1U2U5b2sxLUNsRkZKTzVQV0VScWFrT3Z3akRDTjA5aGo2OGRZa2t0N0xBWW00cE9oMFN6OVUxbnhYdlJZX3dCMklFT2dTZklydzY0cjI2c1ZlU210VlVhMDlvQkVUYkNyVlFBRTJROWVvRDZvQkMzYkU4d3M3OXJyU3lsWHpGMUdlQnJ0OU5fQ2MweW92QUw4N290SkYzVXR0WUs?oc=5",
+   "title": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFE5SWo4Z0o3TUdySTl0OFhYeDV6SlRabERfWGZGM09ndTV2eS1sek1yUEVUTjJjeGxFbENtUkFJZFpHVzE4UHRnWnRndVNxMWVwd1dyLUVhOTZkSnRkLXNFNUNzU3B1cy1jLTk3eW5kV2ZWd2tXa1FfTnMyUVNhOVdyNWJjWnB6UWlOUQ?oc=5",
    "time": "2026-12-30T12:08:00+00:00",
    "score": 4,
    "tags": [
@@ -950,7 +997,7 @@
     "-",
     "?"
    ],
-   "id": "0ca04001a0",
+   "id": "5fbac44754",
    "title_fa": "مناطق ETF در کانون توجه به دلیل پیش بینی دقایقی نادرست فدرال رزرو"
   },
   {
@@ -1190,8 +1237,7 @@
     "+",
     "+"
    ],
-   "id": "27c4976d06",
-   "title_fa": "سپاه پاسداران می‌گوید دو نفتکش پس از انفجار در نزدیکی تنگه هرمز آتش گرفتند"
+   "id": "27c4976d06"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1209,8 +1255,7 @@
     "?",
     "?"
    ],
-   "id": "a2d90a1f1a",
-   "title_fa": "طلا با بدترین سال در 13 سال گذشته روبرو می شود زیرا ترس از تورم باعث افزایش بازده خزانه داری آمریکا می شود."
+   "id": "a2d90a1f1a"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1226,8 +1271,7 @@
     "+",
     "+"
    ],
-   "id": "613d91cffa",
-   "title_fa": "ایران از کره جنوبی به دلیل گسترش استقرار نیروی دریایی خود در نزدیکی تنگه هرمز انتقاد می کند"
+   "id": "613d91cffa"
   },
   {
    "src": "GoogleNews·trade",
@@ -1344,54 +1388,6 @@
     "+"
    ],
    "id": "4c794c0078"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
-   "time": "2026-12-29T19:34:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "1c4b732ad9"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve independence remains a key market consideration heading into 2027 - Oil & Gas 360",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNnZJazAtRndzbzE1cnBJNm9LNGtvejR3X2dKenNPVkE1cEdnZXhpUkYxY24wRkl5aXl1NVc1aDlmNkd5VkktS3phek00cnB5RHpCM1pQNlB5X0EyM3R2TWtodmx0b3ZjUlBVdDBlZWhybmNLN2VnM2JPTVR5czk0YnZuNFRWdm03VDhsRE1kblhnZkhzRmxyYjJrOGRXMHptSmpZd2NYYTg0ZnBiWW1sag?oc=5",
-   "time": "2026-12-29T19:05:09+00:00",
-   "score": 4,
-   "tags": [
-    "فدرال رزرو",
-    "نفت"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "bc5ab4825c"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5",
-   "time": "2026-12-30T16:50:34+00:00",
-   "score": 3,
-   "tags": [
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?"
-   ],
-   "id": "4a832b126c"
   }
  ],
  "calendar": [
@@ -1425,10 +1421,10 @@
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (40)",
-  "GoogleNews·US data": "HTTP 429 (0)",
+  "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (82)",
+  "GoogleNews·Iran nuclear": "ok (80)",
   "GoogleNews·trade": "ok (47)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
