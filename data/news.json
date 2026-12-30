@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:30:58.281547+00:00",
+ "updated": "2026-12-30T16:40:09.016009+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -209,25 +209,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran hits oil tanker as December attack toll grows - Upstream Online",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZV9oSlluSzdQSEkxajVLOEI5UEE1eTIybmFIdGRiTS1SNzVydkQ1TzZNcWdJODh1OXlwR1JnVElGMlI4QklITFpIODVnNHBWWThxQmExb05SWDdUaTRUZURNQ1o1c3luSk4yZmE5VGsxRFRhZXNaVWF2RW9ZUmVuSkxHXzc3T2F5T29GQWlvZlUtTFNkREg1YjlON2FKWFRKT0JYaGhtT1FwZnRmZHc?oc=5",
-   "time": "2026-12-30T12:17:18+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "b91a882de2",
-   "title_fa": "همزمان با افزایش آمار حملات دسامبر، ایران به نفتکش حمله کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Monitoring body reports vehicle carrier hit near Strait of Hormuz - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2Jld0psemV3RnhLcEtlRVQwNF9kODlaanpxN2ZvTDR2M3J5UG8tbERGRHVrREN0Z0dLRk1UWlh3Y0dWMDFFNEhkc0hWYlhYcHVxZTFfSFU1RjFJYjBDTTVaVGt1Qkd3NnJocy1XNVhJaGU1NnU4R3AyVmlOTjFwRFI2SVNRLUQwclAzRWFrTTMzLVNadUNQTmFRY3g?oc=5",
    "time": "2026-12-30T11:18:37+00:00",
@@ -257,6 +238,25 @@
    ],
    "id": "b51085ac8c",
    "title_fa": "نیروی دریایی ایران می‌گوید چهار نفتکش در شبانه روز در هرمز با مین برخورد کردند، سپاه پاسداران دو مین دیگر را مدعی شد."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Says Two More Oil Tankers Exploded Near the Strait of Hormuz - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlF6SS1ub3lnQ2JFWXEwdVpGNkl6NXJjcURvbURSMjVuWTl6SW9aWlBCV3VmdWZEWWNLQ0p0dEFfTXFQbmRGUmM2RFVKM25qeG15VFVTR3JrYW1TS1FTZFlCcTFaSUQwVHRBLW1MX0xuR0dUVkVKMlNfVDBiYTl5QUYxVVBhUTlHT1RUSVJEaUh3b1hDWmpv?oc=5",
+   "time": "2026-12-30T10:02:29+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "cc144b843a",
+   "title_fa": "ایران می گوید دو نفتکش دیگر در نزدیکی تنگه هرمز منفجر شده است"
   },
   {
    "src": "GoogleNews·oil",
@@ -633,6 +633,42 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+   "time": "2026-12-30T16:37:53+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "37df3baee1",
+   "title_fa": "در داخل جنگ فریبنده ترامپ علیه ایران"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Germany Faces Daily Attacks on Its Grids - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRjR5M2sycG1yVkd6aE53eHNiUl96NE9qbmdobkEyR0NaSmltWmlScFNIbThzTWF5azNoRVUyckdObzhBRE1zRWFZUFlwVWlSWVBfRk5HamVsVk9sRFpxa3NrSkZiQVFqc2ZNbGVFTGxPN3NKRUkwcWFmMmpuWFBVMDljcmw0N1JLd3dDU09tWlZzak9FVmVwN0FhLXDSAaIBQVVfeXFMTU9lVVJKMHJqZlpRa3NpN1QtNFkwQ0c5aU1HcDlKeFNtM1ZoQ1FPLU9HMkhoTDdDQ182ZFA2VkdUbUZMc1FEZmJUT3pPNFd3TXRLck5NSWN5NjR0TXhqa2tISmprRXpkSGt3WkZBREppQU5SN0dCSnNIem0xaEpjdnEyWHFMcVJpWXpRU0lHUDJBQWo4N0c4dTVCS19PZDFwRTVn?oc=5",
+   "time": "2026-12-30T16:30:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "a1ee50fade",
+   "title_fa": "آلمان با حملات روزانه در شبکه های خود مواجه می شود"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Beyond Nuclear Weapons: Is AI the New Global Threat? | TV7 Editor’s Note - TV7 Israel News",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tckNjd2dmZU5fM3R2MUE5b3F6ak5qSFo0R0wwX0tKYkxIS2VBTGw4N2FST3BoQjUxNm5WMnp4QXpfUEVNaFR5Mk4yVndCVWpRcjl2WExZeVM3UUQ5VVBlOC1ReVhiLVZUUW01emd1R1ZzZnlTUFVN?oc=5",
    "time": "2026-12-30T16:05:22+00:00",
@@ -647,25 +683,6 @@
    ],
    "id": "862e8137b0",
    "title_fa": "فراتر از سلاح‌های هسته‌ای: آیا هوش مصنوعی تهدید جهانی جدید است؟ | یادداشت سردبیر TV7"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-   "time": "2026-12-30T16:02:05+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "37df3baee1",
-   "title_fa": "در داخل جنگ فریبنده ترامپ علیه ایران"
   },
   {
    "src": "GoogleNews·US data",
@@ -858,6 +875,23 @@
   },
   {
    "src": "GoogleNews·Fed",
+   "title": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFE5SWo4Z0o3TUdySTl0OFhYeDV6SlRabERfWGZGM09ndTV2eS1sek1yUEVUTjJjeGxFbENtUkFJZFpHVzE4UHRnWnRndVNxMWVwd1dyLUVhOTZkSnRkLXNFNUNzU3B1cy1jLTk3eW5kV2ZWd2tXa1FfTnMyUVNhOVdyNWJjWnB6UWlOUQ?oc=5",
+   "time": "2026-12-30T12:08:00+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "5fbac44754",
+   "title_fa": "مناطق ETF در کانون توجه به دلیل پیش بینی دقایقی نادرست فدرال رزرو"
+  },
+  {
+   "src": "GoogleNews·US data",
    "title": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - TradingView",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZW5xekV2d2FyY1BUUmN2UWI1U2U5b2sxLUNsRkZKTzVQV0VScWFrT3Z3akRDTjA5aGo2OGRZa2t0N0xBWW00cE9oMFN6OVUxbnhYdlJZX3dCMklFT2dTZklydzY0cjI2c1ZlU210VlVhMDlvQkVUYkNyVlFBRTJROWVvRDZvQkMzYkU4d3M3OXJyU3lsWHpGMUdlQnJ0OU5fQ2MweW92QUw4N290SkYzVXR0WUs?oc=5",
    "time": "2026-12-30T12:08:00+00:00",
@@ -1097,23 +1131,6 @@
    "title_fa": "نیروی دریایی سپاه پاسداران ایران از آتش گرفتن ۲ نفتکش در تنگه هرمز خبر داد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Minutes Due December 30 After Unanimous Rate Hike - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNW1QODdrNVdUc3l3eFpUSXJyLXNOdV9rQ2hCUXJDS1BhY1VGU0ZHUmVTXzdkUjJ1UUF2THpKd2dwVkVIcUZ3NERYWjBxblpjNi11TlNIMkJ1QTRVZXBsX3BEbUxMdGhiNml6djZ2aUhiS3JvX0RLd1ZLd1dzWEQxVldhQkVob0dIWnk2QzB6V1paUXFLSTA5RFNKRUxBS21QTlkwVWxDNmZuSmRub1FSSVVrZTI?oc=5",
-   "time": "2026-12-30T05:24:23+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "0c30400b3d",
-   "title_fa": "دقایق فدرال رزرو در 30 دسامبر پس از افزایش یکپارچه نرخ بهره"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "IRGC says two tankers catch fire after blasts near Strait of Hormuz - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWbGd6OExzcWZsbHY0S2ZvYlB0RGhqdWw0V0VxTTZzZm0zQ2xGbHpaZGlVU29QN1NRYldLeVZXY1ZlMjNiMXlhaTJDQ09ma0dtR0E?oc=5",
@@ -1216,8 +1233,7 @@
     "+",
     "?"
    ],
-   "id": "77491295ed",
-   "title_fa": "آمریکا و ایران بر سر پایان جنگ با هم اختلاف دارند"
+   "id": "77491295ed"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1318,22 +1334,20 @@
    "id": "bc5ab4825c"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump still considering renewing strikes on Iran: Axios - Roya News English",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdF9UU0xjaG1aU1RISFIwTWlUTmlvd0szRkJHQ3hlZFJ4MWtnbnBZZFlYQVNOallWUnIzNUxiQzM5ekFIeFBlZzRtSVNrQ0ZCZkhyQ09vbkxRTkE4Ty1RVjVTNHJRajd6RzJycDRGSjB1TTExalVQZGN1RkNnR1E0Q1Z4QUlmN18zSlFaVDZTRzBnVG5Cc0E?oc=5",
-   "time": "2026-12-29T16:36:26+00:00",
-   "score": 4,
+   "src": "GoogleNews·gold",
+   "title": "Gold price steadies ahead of Fed minutes as annual losses mount - Mining.com.au",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUV9DeVFoaU5wVkZyd2FZR04zMWVHdDg3eTJySm5jaWxNRVF2aExZbDFGOVdzUFUzWHp1Z000Uzk3YUtMdWZtNmRDY25WZlg4S2x1eGJPMzc3WTJFTTUyV3Ewdkw3RFVWZWUzaA?oc=5",
+   "time": "2026-12-30T16:36:01+00:00",
+   "score": 3,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
+    "فدرال رزرو",
+    "طلا"
    ],
    "dirs": [
-    "+",
-    "+",
+    "?",
     "?"
    ],
-   "id": "3727ac088f"
+   "id": "cf82a6322a"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1366,22 +1380,6 @@
     "?"
    ],
    "id": "2b7b584e9a"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Donald Trump hit Cuba in one night. What is his verdict for Iran? - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OMTM1eVJRREN3LURkSWNpSFVaRUp2S0NxWjdZOEdLS29DbG1nSUp0aFhTckRic0oxYjJPRUNmUWJSek5KNzFkWXVtMXFsdEZieGpIZWdDNA?oc=5",
-   "time": "2026-12-30T16:00:00+00:00",
-   "score": 3,
-   "tags": [
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "3f8e5ab82f"
   }
  ],
  "calendar": [
@@ -1413,13 +1411,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (37)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (84)",
-  "GoogleNews·trade": "ok (47)",
+  "GoogleNews·Iran nuclear": "ok (83)",
+  "GoogleNews·trade": "ok (48)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
   "GoogleNews·فارسی": "ok (1)",
