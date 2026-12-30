@@ -17,7 +17,7 @@
   "geram18_short": "متمایل به صعود"
  },
  "move_pct": 1.5,
- "t_periodic": 1798615268.700356,
+ "t_periodic": 1798615830.9738407,
  "chart_sent": [
   "2026-11-27:شکست سقف دیروز",
   "2026-11-29:شکست سقف دیروز",
@@ -68,13 +68,8 @@
   "2026-12-30:اشباع خرید (RSI>70)"
  ],
  "news_sent": [
-  "d24fd704e2",
-  "27e44ac120",
-  "369a07f388",
-  "7e5ff4fcbd",
-  "109e86749a",
-  "fd2c00bd04",
   "0b706cb80b",
+  "d81ac2f0f2",
   "d00d7b6e68",
   "e5fdcd01f6",
   "fbd4ad4301",
@@ -82,11 +77,9 @@
   "1dcec7715f",
   "c334ffcc4c",
   "01dda969cb",
-  "bc056e3f24",
+  "1951fea143",
   "66437e1faf",
-  "f90a6ff9a3",
   "5cb8ee7b94",
-  "629b23944c",
   "e19e87219f",
   "f1bbb715b0",
   "b0dac490be",
@@ -106,6 +99,7 @@
   "8b04bb31c3",
   "9b4c8a4355",
   "520da4b43f",
+  "33d2c75cd7",
   "4e50d6bb80",
   "13d4854802",
   "611dcc4d3b",
@@ -119,21 +113,24 @@
   "c591ea1db6",
   "3df550fb11",
   "bce4214116",
-  "93f76df55c",
   "cbb8f54f2d",
   "1b3e87383c",
   "c9a31bed5c",
   "5998e833b7",
   "69d477744d",
+  "f90a6ff9a3",
   "c013c5afc0",
   "bff0199f0f",
   "1073f245ec",
   "f8a586fa85",
   "afd031a283",
+  "1e6b65dfd6",
   "dd5c510975",
+  "a9169bfc67",
   "2965243613",
   "7c5d2b69ec",
   "2341d4ee7a",
+  "912eeab183",
   "0ae2581546",
   "413f5e873d",
   "225d7f5e63",
@@ -268,6 +265,7 @@
   "20b641da5c",
   "5d9f9e4ab2",
   "7c132ee6c3",
+  "713a051a64",
   "26a062c170",
   "80daf4d951",
   "447e7b62fd",
@@ -280,6 +278,7 @@
   "9d256ee317",
   "d6dba8cef2",
   "47fcf10528",
+  "772d4c1b31",
   "9ba6669d3f",
   "5a4e2315f7",
   "b6ae131b34",
@@ -412,6 +411,7 @@
   "e396cef9a8",
   "2ce4b9769f",
   "fe3ee20ea2",
+  "0e928e1391",
   "24764243c1",
   "9c0770f8b8",
   "3c6721f3a9",
@@ -469,25 +469,13 @@
   "9e0928ad37",
   "a9efd40927"
  ],
- "t_ai": 1798615190.288733,
+ "t_ai": 1798615752.3995166,
  "mkt_open": true,
  "pending": {},
  "names": {
   "108115017": "Hamed Kalhor"
  },
  "sent_titles": [
-  [
-   "injured",
-   "member",
-   "anadolu",
-   "crew",
-   "oman",
-   "hormuz",
-   "strait",
-   "tanker",
-   "ajans",
-   "near"
-  ],
   [
    "proposed",
    "information",
@@ -1253,6 +1241,18 @@
    "morning",
    "wary",
    "south"
+  ],
+  [
+   "shafaq",
+   "saudi",
+   "iran",
+   "hormuz",
+   "blasts",
+   "arabia",
+   "news",
+   "tanker",
+   "reports",
+   "نيوز"
   ]
  ],
  "t_digest": 1798613555.527383,
@@ -1294,5 +1294,5 @@
  "t_sharp": 1797950859.955207,
  "close_px": 3542.16,
  "preopen_sent": "2026-12-28T02:30:00+03:30",
- "last_open_px": 3562.6
+ "last_open_px": 3560.88
 }
