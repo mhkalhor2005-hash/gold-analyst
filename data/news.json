@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:33:31.426188+00:00",
+ "updated": "2026-12-30T12:42:51.641894+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -23,27 +23,6 @@
    ],
    "id": "4c17e450fd",
    "title_fa": "حمله ترامپ به کوبا پس از ونزوئلا و ایران، آسیای جنوب شرقی نسبت به تعرفه ها را آزمایش می کند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices fall despite Hormuz tanker attacks - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HdWRjU2VhamE2VGxiM29Bb214blFzU0VIOTZUSTlGSmxuc1ljM2pIUjdRem5zY2h4NVozUzV4Yl9kdFA4bU5mM2FwWXlLT3lZN3c?oc=5",
-   "time": "2026-12-29T20:24:53+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "-"
-   ],
-   "id": "cc54d74d75",
-   "title_fa": "قیمت نفت علیرغم حملات نفتکش هرمز کاهش می یابد"
   },
   {
    "src": "GoogleNews·banks",
@@ -74,6 +53,21 @@
    ],
    "id": "51e3e1a3f5",
    "title_fa": "فدرال رزرو و FDIC محدودیت بانک کوچک CRA 2027 را به 1.707 میلیارد دلار افزایش دادند"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "US Federal Deposit Insurance Corporation Issues Report Summarizing Fourth Quarter Financial Results For FDIC-Insured Institutions - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRGZvdjZSY2JrZ29BNDBzNk4zMXdRWWJBVXg2QWdVc1RrMHJRZlJQOVdDSTZxSlVoc0RLNk1rV01MbjlwTmhNWjF2ZlE5OWU1dkE4dzVMRjVYeFh0cFZhaFZrMExEQ0x5djZYbzA0QnVILVJZdjl1NTI1MEtwT09JOUk5QjdwVGVDcHRkX0dJMTV0ekpRYkpyR1AwNFlKWGVUYjhoNTZ4YzNydkVlbGhueW1BNzZYSUYwZlVLNnd0UnJ0VHNCMUQ3N3N1TXpNbERUV0tKZzBGaXpNdmVPOXEyMENxQnRUSDRPMDI1OEphTFRPQllYSDA1ZjdrT3lJdFRRZWk1MTlnRklFWC1qTGxoR0NzX0lOcUxzLVhqOGhNcTlXWnlSNFRxeA?oc=5",
+   "time": "2026-12-30T05:30:28+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "4fcf7aad6a",
+   "title_fa": "گزارش مسائل مربوط به شرکت بیمه سپرده فدرال ایالات متحده که نتایج مالی سه ماهه چهارم را برای مؤسسات بیمه شده FDIC خلاصه می کند"
   },
   {
    "src": "GoogleNews·banks",
@@ -212,6 +206,23 @@
    "title_fa": "ایران می گوید دو نفتکش دیگر در نزدیکی تنگه هرمز منفجر شدند"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "Five oil tankers hit mines and caught fire in the Strait of Hormuz - TodayPress.tv",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1VfWGxIS1N5d0JlVGJubWlMTzd4LTNGeWRneEZSWThqREszUmszaTFuMHBEQWxsMk1pMXBVdXFtYmlFSWJ2UTNRUnRwcTlsMjlvdmk5eFFhclRjVkhhUHRIWmw1bFR5cGlaUlNURExGWkUxdkZ1SHdwQUNOYllZZHJXSVhrZ2pJNW1aUXh6NmRIdC1oNWc4U0otYlJ5QQ?oc=5",
+   "time": "2026-12-30T09:12:55+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "0f45e58171",
+   "title_fa": "پنج نفتکش در تنگه هرمز با مین برخورد کردند و آتش گرفتند"
+  },
+  {
    "src": "GoogleNews·gold desks",
    "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw?oc=5",
@@ -297,23 +308,6 @@
    ],
    "id": "9c42c6bb1e",
    "title_fa": "سپاه پاسداران می‌گوید دو نفتکش با مین‌های دریایی در تنگه هرمز برخورد کردند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait - Tasnim",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlotMzlOYmRkZzVCejVTcVJMTGF0Z29hSE5Nb0R4QTdMNmF3d3k4MnNBa3FOMjd0SGV2aC1UbVZ3OVJtbUVwSlNMRUFCU0tEWjRqYVNqSHR4UUk2eUl2YkpSeEF1X0pfeHJ2UWo3LUJkN1Rpa1lldUxzRnRGUnNTVE51RFRnS25kTFhPb1RLRExkNkpiWmNRMjBySWw0N0FEY2ZGN1p3T1U0QXRRZS1fcmxDUzFpYTFXY2NIMVo2RTFTdGIw0gHKAUFVX3lxTE52WW50THo3bGRZZmkxaFZGX0UzRnp1cVNYblNVcF82Y3hBYzlYWTBzYzE0T29sd0ZuV2Fyd2JVaGVaOFg2ZGM0UjNoVGFvTDdvMEtQbGJMLXE0SnpSenRtbC1pZnZHSzR1RGhESElCUXpCMDR3WGt6UXdaWVZ6dXJHYVI1djQ5a3VOLWIxbHJQaEtMWkstaDd4OUM5WHBhbTVuSGRMMl9UWU52LW5ES2JmNHBrcmlXX0dFRWQ3Y1Vyd3VHcndPckYtS3c?oc=5",
-   "time": "2026-12-30T06:08:15+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "830df730d4",
-   "title_fa": "سپاه پاسداران انقلاب اسلامی از انفجار دو نفتکش حامل نفت از طریق تنگه هرمز خبر داد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -708,6 +702,27 @@
    "title_fa": "پنتاگون هشدار داد که افزایش نظامی چین خطر بحران را برای ایالات متحده و متحدانش افزایش می دهد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Neither China nor Russia: Trump Calls Federal Reserve America’s ‘Greatest Enemy’ - Aviamost",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUV4eU9kVENhRWhtdEJuVVA2T3RNSXVGTUlrbFprV29YN19zZzBXakdNeWNxLUM4VlN5MlJrWU5GbndzTklCMkFMcE9yYjVrQmJfWXhURGZLZWZQYlhSYklnV3dtNmVUZE5uMXNRMXVJS1NRMzVZY3R0cDVIMmRkM25QT1cwSG45QjZUTkFtRlpCcVNOZjRtQWt0b2h6QQ?oc=5",
+   "time": "2026-12-29T15:02:49+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "روسیه/اوکراین",
+    "چین/شرق آسیا",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "169187a2fb",
+   "title_fa": "نه چین و نه روسیه: ترامپ فدرال رزرو را \"بزرگترین دشمن\" آمریکا می خواند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "5 oil tankers catch fire in Strait of Hormuz: Iranian media - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVdPVnNNNE5NRjZtOGViSUU3cjdFZFBlSXU2MElqcXoxUWtaMkdJWThFWURaTkZmejZrTDlSYmp4a2o0dVVvMEN5QkV1ZjU5MGhkdmJDUzlFTHBGVjl5N0V4cTlxemRsa1FFa3FjSkU3TFhQMzYwX29vbE1VNFlvZUx5QXYtSGFXM3BXUnVpSzFULUpCLXFORUhxVVlHU3dqYmlmQkJn?oc=5",
@@ -848,10 +863,10 @@
    "title_fa": "درون جنگ فریبنده ترامپ علیه ایران"
   },
   {
-   "src": "Investing·commodities",
-   "title": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
-   "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-   "time": "2026-12-30T10:24:20+00:00",
+   "src": "GoogleNews·gold desks",
+   "title": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5",
+   "time": "2026-12-30T10:23:23+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -880,6 +895,23 @@
    ],
    "id": "778e299a5e",
    "title_fa": "نیروی دریایی سپاه پاسداران ایران از آتش گرفتن ۲ نفتکش در تنگه هرمز خبر داد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMENIbXRqMlpVMTZOSTFHbnMwX2JzNk9VY3IyRmRtRzNBYjRJdEhwTXRTTDFpcUtWZHdtRUZMNE01Z2V5T1RscFd2ei1HdEVKOVJFX0t5aklURUVXM3pPcG5FV1FpSWNlV1NqeGxCbXBSSURXWTE0UmlzeDJ0QnlOV2tETGFYdDR0Z1A3S1g4ci1JNl9oOUppVDJqZmxuQQ?oc=5",
+   "time": "2026-12-30T08:37:13+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "54a16ff40d",
+   "title_fa": "نفت با حملات کشتی های خاورمیانه و ذخایر در تمرکز ثابت است"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1124,21 +1156,23 @@
    "title_fa": "قیمت نفت علیرغم حملات نفتکش های خلیج فارس کاهش می یابد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONURPMWE1dnpYdlV4MEtabHM0UnM0ZDJiOTlGZHJLR09BZEswRWZqbzlEb2szQkllNzRxWmlHRkZILW92YkQ1NThzYnJJODlQbzdnQzJGUTNLY2dMajloRERkelhvYVA2UTNhMVBRR19HS0NhUVlBTnQwMDV3Um9uX0pjUHlBVUpocUs0cjV3LTRMdWg2SkFpZjQ2MFpUdElYLUJZSUdORDdVQdIBrwFBVV95cUxQLXZyU2dfdDIyU2ZqRThiY2V6dEt2Q2Y5Y2ZYcEFNRi14dXB3Q1ZPV0VGcURBSS13a19fdU5ad2NTV01Fc1dxSUFqSnFHRGNDNW00d1ROaHpIU3h2djIzdmV6SDNDemYxZC1uMG4zRnVqV1Npc0U1NUxjeTNyb3VjWEdtY3RQWUNDRU5wUndPQ0dQd3RBTVZIbEItWXBnQnJxY1dNdG5UZmhoYV8yZTZJ?oc=5",
-   "time": "2026-12-29T21:00:00+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Rubio cites movement in Iran nuclear talks despite mounting ceasefire doubts - WPDE",
+   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOSm1rcU8zNjV1Nm9jT3RHTGhCaFQtUjUtT2pvZnBSeml4ZlVjQnVpeUZNWFNvMkl5Nm52Wld2Mk5qdjdpODJhN1l2dVdGdjVvakpmWWh6cGRyRkUwNVljV3owT29vaEQyTEp2WjV6TGdXbEpZTks2eUhSdzVVSFA0RlB0M0N5Z09nU3JiZlY5TmVxU0RmYm10SUp6TnZTcTZrSVFOR1BNTlBmSy1tVWZPdzUtX1g3UV9sSjFDcC1UUVlzQm1FZ0gtM2FjbGRMMEprM3JjRG1pSDdkbzdUd3F1OGFIUUNtbnpKaUg3NV8yT2U2ZC1UYUp0eGJ3Qms2Nmd4UVRzUkJ6VzdIWUxkTXdZTEJFSEVFbHJfYkdLYk1NMTVkTzlZT1F3bjRMUkFEb1k2a3R1UTJKS2UwMXdfMmRrQWt1VkRDcklQMk9pa3lRa082Zk1hX1JwZ09TdklOdTRBRnJSSGpmTDJBX2pzc0lmQkhQdlNibkRQUlZ3RDJ1N3kyZkoyeTl5WFJxMzY1czdtMFBfR01laUNocXlDWEQtU3NoeHFSNXZJMmM5THJvenZhaFU?oc=5",
+   "time": "2026-12-29T20:39:36+00:00",
    "score": 4,
    "tags": [
-    "ژئوپلیتیک",
-    "نفت"
+    "کاهش تنش",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
    ],
    "dirs": [
+    "-",
     "+",
-    "?"
+    "+"
    ],
-   "id": "520ddf03a6",
-   "title_fa": "جنگ واردکنندگان انرژی 680 میلیارد دلار در هزینه سوخت اضافی هزینه کرد"
+   "id": "4c794c0078",
+   "title_fa": "روبیو به تحرکات در مذاکرات هسته ای ایران علیرغم تشدید تردیدها در مورد آتش بس اشاره می کند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1207,8 +1241,7 @@
     "+",
     "?"
    ],
-   "id": "3727ac088f",
-   "title_fa": "آکسیوس: ترامپ همچنان در حال بررسی حملات مجدد به ایران است"
+   "id": "3727ac088f"
   },
   {
    "src": "GoogleNews·gold",
@@ -1226,8 +1259,7 @@
     "?",
     "+"
    ],
-   "id": "12ff5109dd",
-   "title_fa": "قیمت طلا امروز، سه شنبه، 29 دسامبر 2026: طلا در پی حملات هوایی کوبا به بیشترین کسری سالانه رسید."
+   "id": "12ff5109dd"
   },
   {
    "src": "GoogleNews·oil",
@@ -1328,68 +1360,36 @@
    "id": "0b398fc112"
   },
   {
-   "src": "Investing·commodities",
-   "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
-   "link": "https://www.investing.com/news/commodities-news/russia-launches-around-55-missiles-and-350-drones-at-ukraine-zelenskiy-says-5107156",
-   "time": "2026-12-30T11:36:19+00:00",
+   "src": "GoogleNews·Iran nuclear",
+   "title": "World: IAEA says strikes near Iran nuclear power plant 'must - NewVision.co.ug",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmVJWFVuUFlhWUxDTEV5MGdmU3RrUjZGaGxyMm5FRExKT3pvWC14NVNzaTZDV24xVmM2UTNaTF94WHdaWEtORHRSTXA5OHRzSHZ0WWt3b2pJTFdMX1NGVjFOMXozTnNtN0JCelhndzNxaktyY21zZkJsUXdaalVUUFgwQll1Z0hvdHBBcV9VcldWRjQ0b2FWNmk2bEYzTmZscE4yYlNudmI?oc=5",
+   "time": "2026-12-29T13:00:05+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "3becababf2"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "KSE Institute: Russia’s oil export revenues fell by $4.7 billion in November - Київська школа економіки (KSE)",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWtMdU5UblJUQjYyMmN3SGhzYi1zcWFYelJSa0ZiYTF1d3lhSjQ4aFE2alVodFRPNk5LdUxZdHpyMnNwRG1ONWJDQV9FU2dUeGwyUUlQQ3NQeG9jdHpnalVCSk1TNWRmdlZuZk9RakNRdGtPc05kMEtPY3BJODktVmxvUE9NSHFYbEtNVG5NYUNjbjZISXVtaHpFUDZ0QQ?oc=5",
+   "time": "2026-12-30T11:37:38+00:00",
    "score": 3,
    "tags": [
-    "ژئوپلیتیک",
+    "نفت",
     "روسیه/اوکراین"
    ],
    "dirs": [
-    "+",
+    "?",
     "+"
    ],
-   "id": "42590836f4"
-  },
-  {
-   "src": "GoogleNews·gold desks",
-   "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-   "time": "2026-12-30T11:22:52+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "a8cc60e7f8"
-  },
-  {
-   "src": "GoogleNews·geopolitics",
-   "title": "Chilling Pentagon report warns China’s Taiwan war games risk sparking US clash - The Independent",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHFQN0ZjVlBxQjI2WG11Ry1BTy1OU0hBaktGbjlVTEZlNHZRSkVLWUR2MUc3bk90R1gySUw4cTF1RW1GRFBnU3cxSnFtODRkREwwMzhWbjE1NEF5OU9nZ3hmZk4zdnltQzFYV0RMd0FzMVpHYWZYcXE5RTVtZEs3T3JkVEI2ek95T1ZFel8xS01zWWwxaE5j?oc=5",
-   "time": "2026-12-30T11:21:00+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "524d269792"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "US debt crisis may be only way to force fiscal reform, warns senator - Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUzZ1UlBJSXliY3RXejR0aDdtMk5rMUNfU1pJOFJrc1dRQk81VzFVSlE2OXpzeVdPU1RHOTVZdEx4bU9VaFJFTW5FQ3IxdmVIX2JuME5CWGlYZUpWUEJROVBQbmp5ZkVHWHhKWGdkRmJMM2VGaU00aWFSaGhfbkNYcDhGSms?oc=5",
-   "time": "2026-12-30T11:00:03+00:00",
-   "score": 3,
-   "tags": [
-    "ژئوپلیتیک",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "01a6004394"
+   "id": "ca7d21d0ef"
   }
  ],
  "calendar": [
@@ -1426,7 +1426,7 @@
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (86)",
+  "GoogleNews·Iran nuclear": "ok (90)",
   "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
