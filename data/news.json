@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:59:30.176148+00:00",
+ "updated": "2026-12-30T14:08:51.889763+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -40,7 +40,7 @@
    "title_fa": "شکاف های پوشش FDIC، تقلب سایبری هوش مصنوعی، و مسئولیت بانک | معنی آن برای بانک ها: نوشته جان زازرا"
   },
   {
-   "src": "GoogleNews·banks",
+   "src": "GoogleNews·Fed",
    "title": "Fed and FDIC Raise 2027 CRA Small Bank Limit to $1.707B - JournalArta",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc29xbWljWXdVVEFTeW1fZGtzOGVJQmJLU2VTR2tNWjF0Y01wei1YV0JmeDJkWXFGY2NidV9Hb2ZXNHV3R1hISl9jWTJseEl2MHgzWGY1RkR0U1RCRmxvVlVsUkJFdzV6OTVVZmNEd2hDWVJhMDV3UEdWN0xBSG9PVXZWRm5scS12UFdpWnVR?oc=5",
    "time": "2026-12-30T12:16:59+00:00",
@@ -297,23 +297,6 @@
    ],
    "id": "9c42c6bb1e",
    "title_fa": "سپاه پاسداران می‌گوید دو نفتکش با مین‌های دریایی در تنگه هرمز برخورد کردند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC reports explosions, fires aboard two oil tankers in Strait of Hormuz - Trend News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wNTNiN2hia2NxWEZiR2M0dXlMY1lZMTFzVzk0RVpKWkdGclZrS0dxTFdVZDBFa1dLUkR2MF8yOVJ3WHJXcnd3RE4zeFZ5b2M?oc=5",
-   "time": "2026-12-30T05:57:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "fbbce9383a",
-   "title_fa": "سپاه پاسداران از انفجار و آتش سوزی در دو نفتکش در تنگه هرمز خبر داد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -617,6 +600,25 @@
    "title_fa": "پنتاگون هشدار داد که افزایش نظامی چین خطر بحران را برای ایالات متحده و متحدانش افزایش می دهد"
   },
   {
+   "src": "GoogleNews·gold",
+   "title": "Gold and Silver Near 15-Month Lows as World Condemns Trump's Cuba Attack - BullionVault",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVdQQ1ZRTVF1aTRZWEdLdnNmVnBQLXE3RGRVYzFVSzlTYTJzYXIzOUp0MWdJTVd0LUFBbHZwbmdBY2FMRFA5c0cyVDRJZjZlWmVlYy1VeDQ2MzJtRFJ6UjFBQWo0OWJxdnZBbTcwd2k4VEpqZDFGQVUwRjFkYzRUQ1BVS1piUzJaLUhoS0lsMVQ?oc=5",
+   "time": "2026-12-30T14:06:45+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ترامپ",
+    "طلا"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "098b772acd",
+   "title_fa": "در حالی که جهان حمله ترامپ به کوبا را محکوم می کند، قیمت طلا و نقره به پایین ترین حد خود در 15 ماه گذشته رسید."
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
@@ -891,23 +893,6 @@
    ],
    "id": "4016eeacc7",
    "title_fa": "بیست سال از جنگ مخفیانه موساد علیه ایران"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil prices dip despite Gulf tanker attacks - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSkFTc2FWWG5MQktOQ1pFejRHcXBUdWlCZTRXS2tOclFKeVJvcWxqbFdyaXp5TmxNQWxsN2p2WU5kV29zaXJtMC1BelZLS1FBcXdRM2IzMHNka1p2aHlWVHB1YTNCRmZtWTlrdUJPaW1TZFpZZEhmRDkweTJ0aF9DbEdFQ3ROYXdud2Qya3BQTUNxTktFYjN2ck02OVJrOVB5TFl5SzZrLUVSanJ2d2p0clJSOG5XWi1VbVBWdnRtUlM5VkdxZ09YLXJfMEkzS0JORExrZFRKdmxEZw?oc=5",
-   "time": "2026-12-30T06:32:56+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1cb973432e",
-   "title_fa": "قیمت نفت علیرغم حملات نفتکش های خلیج فارس کاهش می یابد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1239,7 +1224,8 @@
     "+",
     "?"
    ],
-   "id": "18b49101cc"
+   "id": "18b49101cc",
+   "title_fa": "Energy Aspects درباره نوسانات نفت خام در سال 2027 هشدار می دهد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1306,20 +1292,20 @@
    "id": "d1d5665ebb"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Gold Hits One-Month Low on Strong Dollar, Fed Rate Hike Fears - Rediff Money",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTzQ4cmFGRXZIMVAzMFJfT2JWZ3NCOVRNaEZnSWUwak9pbHl4T05NWnpNdDdLTGdfUDVKcGRyeThQZFhndVFvNXIwMWwwdXVrVGNhRzdDUnhXX0xrMGZVQTVxLVFpbFEyeDFldkZzTFJQVmk3MXBUSlpjNy1ZRFBZYVA0ZUMtWlhIMVVSY21iNXAteW5RTm4zU3BUYnp3eUhyYkRCd2J5R0VsSk5YLUpXcVln0gG3AUFVX3lxTE5tMmF5MlJKMkJyUXNLcHNIbjFoWkMxU3poaElZbWh4eGdScmVoTHVyR0RXV0JiOHJna0d6ZG9WcWx4XzNhR2JlOHRfWlhxZjdiZEtNbnhSdWJyZFRYZGdFNFZGZ1ctZTZsaEU5Zi1wSlc0VnV5Y1UyVnJCVlc3LWFsWlZHVGNsZVhxajZ3MEFZSzIzWU0xbktOcDR5ckZUYmVPQk9HNFJUc0RPOXpqd0ZZakJxVVFmZw?oc=5",
-   "time": "2026-12-30T12:44:21+00:00",
+   "src": "GoogleNews·geopolitics",
+   "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan - Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmSE1VM0FJand2Q290ZEtKUEZIazBtdzJUakljYUVCMkxtR1RfZG45bEkyaUsxOHNza2Fjd1NCWGttSVRmUHM0MXZOV2draGhUS1NXWlh6ektwSEk2djc0dDlxLUtDUnFXMFdXNU1fOExEQXhZR2huQw?oc=5",
+   "time": "2026-12-30T12:36:47+00:00",
    "score": 3,
    "tags": [
-    "سیاست پولی انقباضی",
-    "طلا"
+    "ژئوپلیتیک",
+    "چین/شرق آسیا"
    ],
    "dirs": [
-    "-",
+    "+",
     "?"
    ],
-   "id": "6ec9d899c7"
+   "id": "4124b4fd1a"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1370,20 +1356,36 @@
    "id": "e5d4c51814"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Brent's Outlook Hinges on China's Oil Demand. Forecast as of 30.12.2026 - LiteFinance",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOWkzWWN3M1ZSek9wYm5KdVlxRjFLQ0pkVnM4VkYtc3dUbnl2ak9RQ3pvNm5ZUnV2OTByVU11Yll1V1IyNUhnSnJxNHhpekd5dlBCMzdiMzNrc3hOb2NvZk1rRDh4Z0laeDF6dWt6bnZrUnpWR25nTm1xNXNKOUQwSGhJRXhjN3c5UndOLUhEMzJXNDhFM2RFV2xFbFNYLU90dTVhX3h4ZllzZ01CcW9pUlVVNG9nSDZZb21QRUN1NmhJMkVUcnppaUJFVEZEelUzelMybEFlWnc3UU9mc1BDSFF3?oc=5",
-   "time": "2026-12-30T12:13:04+00:00",
+   "src": "GoogleNews·Fed",
+   "title": "Treasury Yields Rise Before Federal Reserve Minutes - Oz Arab Media",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LU1VUU19TTy1oeGhYRWZIem8xNkFMZ2xjQWI4d0tBOUkybHBiWjRGdmQ1bm9FWEhrYUxkMjdyeExtemtPRmRtT2xhU2pocHhZNFhrOXhEcWk3THJVNUM0V3c1cEZwY245Q2QyMmJjMTBsdmd5RTJ2ZXY2RXhSZw?oc=5",
+   "time": "2026-12-30T12:00:36+00:00",
    "score": 3,
    "tags": [
-    "نفت",
-    "چین/شرق آسیا"
+    "فدرال رزرو",
+    "بازده اوراق"
    ],
    "dirs": [
     "?",
     "?"
    ],
-   "id": "b2836e38c2"
+   "id": "a0072b6b6d"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "KSE Institute: Russia’s oil export revenues fell by $4.7 billion in November - Київська школа економіки (KSE)",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWtMdU5UblJUQjYyMmN3SGhzYi1zcWFYelJSa0ZiYTF1d3lhSjQ4aFE2alVodFRPNk5LdUxZdHpyMnNwRG1ONWJDQV9FU2dUeGwyUUlQQ3NQeG9jdHpnalVCSk1TNWRmdlZuZk9RakNRdGtPc05kMEtPY3BJODktVmxvUE9NSHFYbEtNVG5NYUNjbjZISXVtaHpFUDZ0QQ?oc=5",
+   "time": "2026-12-30T11:37:38+00:00",
+   "score": 3,
+   "tags": [
+    "نفت",
+    "روسیه/اوکراین"
+   ],
+   "dirs": [
+    "?",
+    "+"
+   ],
+   "id": "ca7d21d0ef"
   }
  ],
  "calendar": [
@@ -1415,13 +1417,13 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (35)",
+  "GoogleNews·banks": "ok (54)",
+  "GoogleNews·geopolitics": "ok (34)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (93)",
-  "GoogleNews·trade": "ok (50)",
+  "GoogleNews·Iran nuclear": "ok (90)",
+  "GoogleNews·trade": "ok (49)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
   "GoogleNews·فارسی": "ok (1)",
