@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:26:16.680810+00:00",
+ "updated": "2026-12-30T23:35:42.332561+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -305,7 +305,7 @@
    "title_fa": "کوبا ادعای هواپیماهای بدون سرنشین آمریکا را رد کرد. ایران از حملات نفتکش هرمز خبر می دهد"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTc3Y1BkeWplSXB2enk1MUtMVzBELUx3ZWE3VEtodXhxQ0tmdkFfZ1hneldkZzliNExEZ2xaZUN1clNaSXI1cUtzUE5Ddk96anNIaUw5U0xMY3JTUVNPc0tkWlhjUFFMQTZMa3FKOXZzZ2cwcUktRXhNV3ZJelRzX0hvbE9ZaDBWVmN1bW56M0xqSzU4YW02cDBNQlZyM3FpbFhqRWh6ZS1SMkROV0FybUNFU0Y?oc=5",
    "time": "2026-12-30T16:05:06+00:00",
@@ -523,6 +523,25 @@
    ],
    "id": "7a3fe07852",
    "title_fa": "قیمت طلا در فدرال رزرو به پایین ترین حد بیش از یک ماه اخیر به زیر 3550 دلار رسید"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed minutes show almost all officials backed December rate hike, inflation risks remain high - China Labour Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEY0TUw3dzNjOHlTOTV2NUphRVliaFd2SVZXZG5MTkRzS2hMazNVUzhtZk1NNnpTMGF6NXdEMF9MRlhoOENwLVIxb0hrY245U0xQSk9pa0lGd0p4OVZrck9HdlI1WTQ2d2ljQ0JDeHpiMWo3VnFIQ0VZQ2M2czUwakFmMVpmZ0FNaUpqR2NKd1ZULU5DMWEzWDFfVWNxN2c?oc=5",
+   "time": "2026-12-30T22:30:18+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "b354e5b530",
+   "title_fa": "صورتجلسه فدرال رزرو نشان می دهد که تقریباً همه مقامات از افزایش نرخ بهره در ماه دسامبر حمایت کردند، ریسک تورم همچنان بالاست"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1250,24 +1269,7 @@
     "+",
     "+"
    ],
-   "id": "2d00046332",
-   "title_fa": "با افزایش آمار حملات دسامبر، ایران به نفتکش و ناو خودروی آفرامکس حمله کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Houthis warn 7 Saudi ports to evacuate, putting oil exports at risk - Al-Monitor",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMG5RdFduNjNVdTRaUVpOd0pQdUFrMEZ2MW1IR3lPM0Vfb1hZNUI3UExwd3BTX3NVSDlRcHNvRVhSMC1mZ1BBblJ2clZtXzVwMFA3dnpTZnVzOUI3YjZkd0lIamhNYU10VVJVRUgybXpLZXR4N0t4SnIzcVFxaHM0Nk9iSHNXLWdudU1WWG0tUEw1eGhRTGhBTFNIZWlVa2xOVHdHeVh0VUc?oc=5",
-   "time": "2026-12-30T14:45:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1e8874132e"
+   "id": "2d00046332"
   },
   {
    "src": "GoogleNews·gold",
@@ -1446,7 +1448,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (47)",
+  "GoogleNews·geopolitics": "ok (46)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
