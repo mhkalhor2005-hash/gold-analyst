@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:43:51.001709+00:00",
+ "updated": "2026-12-30T15:53:11.285866+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -174,19 +174,23 @@
    "title_fa": "کره جنوبی ماموریت دریایی خود را به هرمز نزدیک می کند اما می گوید به جنگ ایران نمی پیوندد"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "Bank of England CPI Letter Flags February Rate Rise Risk - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmd1WWE3ZjBkTzR6S3YwTEoxODFQdEZhckw0ejc3TFpWR0NfUm11RzNmODBLRG5DUk1lRnkxTTRmNjY3emxFcG1lUVZRZnZFS2I3TUxDcldLTmtHSFA4RWZ6S1FSaktYX0l6TmJ3bTh6VlQ1QkxzbkJod1lIZG5XNHFiMm83N1J1cGNtX00xaXpPdXkwS1F2S2VacEFRX2JmOXQ5U1JLYjA5UQ?oc=5",
-   "time": "2026-12-30T13:37:12+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran hits oil tanker as December attack toll grows - Upstream Online",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZV9oSlluSzdQSEkxajVLOEI5UEE1eTIybmFIdGRiTS1SNzVydkQ1TzZNcWdJODh1OXlwR1JnVElGMlI4QklITFpIODVnNHBWWThxQmExb05SWDdUaTRUZURNQ1o1c3luSk4yZmE5VGsxRFRhZXNaVWF2RW9ZUmVuSkxHXzc3T2F5T29GQWlvZlUtTFNkREg1YjlON2FKWFRKT0JYaGhtT1FwZnRmZHc?oc=5",
+   "time": "2026-12-30T12:17:18+00:00",
    "score": 6,
    "tags": [
-    "بانک‌های مرکزی دیگر"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
    ],
    "dirs": [
+    "+",
+    "+",
     "?"
    ],
-   "id": "77e4433307",
-   "title_fa": "نامه بانک مرکزی انگلستان به قیمت افزایش نرخ بهره در فوریه خطر افزایش نرخ را نشان می دهد"
+   "id": "b91a882de2",
+   "title_fa": "همزمان با افزایش آمار حملات دسامبر، ایران به نفتکش حمله کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1131,23 +1135,6 @@
    "title_fa": "بمب هسته ای ایران در 10 سال - وب سایت اسلام - انگلیسی"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Today: Brent Slips Below $90 Despite Hormuz Tensions, US Crude Stockpiles Surge - NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOVFySmpNSGx6Y0RfRnJyR093bFZ6aWU5a2V3aW1rRFpQWjI0WEQ4OHpnOUhNQjA5NGg3RFY1d0ZscmVIMG9IaUZEa1plZkRmQkxzc0N4VjJnejhhN1RkWWcwdDdVbGR6UjcyRm5zQ3lNR2VwVGF2T0NUOC1VVmtFczlONTZTb1R1YW1RTExlRUMweUtOMV9TTHJYMVVpTnJuMXpCOEZiX2pRRjNLUWlSN29KU2tNcW1hbXJYWF9QVzVTWGNOb29Ib2tENk9qT3k2WkV0N1NZc1pocmJqbjkwNVBNQm1LekxUSlE0T1VEOE9zVnVKam1HRVJyQlhvTzBvS09NblRGSEhTZ9IBkgJBVV95cUxOSEVtMGlKYmZwMG5LTXZpYlc3YlhvT3hwYy04NnRtcWlPLU1BcTF2Y0N6UDE2UGNBWUdRLUpzajg1YndndlZuUUtYbTQ5R2JXbWdCX1NoOGJGX2VkSU0zSGphWlJ3UEtsbUxPODF0X25oTnNKZTNobFU0YWJmc2RGaDBzRkFkdktyU205SE90QUtqSVE2a2lpY0ptenJTYzF2ZEstM1dhblBQT1NkVGktTU9hM3NPeTJvaGhtbEVQSUNOVEpDM1E2XzFOeGZUaXgzM2xadkxtbFVaVmVtanUxUjljeHlTbEtqWUtjVjFZeUpHYVFMaGJxcDRldFdWZ1hCOVRWMHFwQlpBeXRJNFRSWFN3?oc=5",
-   "time": "2026-12-30T00:30:29+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "67c3b9ca1c",
-   "title_fa": "قیمت نفت امروز: برنت با وجود تنش‌های هرمز به زیر 90 دلار سقوط کرد، ذخایر نفت خام آمریکا افزایش یافت"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "US and Iran remain at odds over war's end - China Daily",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85bWRDT2lJZkpKQWdMWDJJbDRPQmNCaUlkRE5YNGVWaWVZRHRtOTRFVUUzNkwwaGRzZVhkZlRuRlNtcTFFbHJqOU52alNUX3lvVzF5SXhKU1ZUbUo0WlAwUGFyNm9BanFjenlrVkdQTmZINF9zaGZrdlI2eWx6UQ?oc=5",
@@ -1233,7 +1220,8 @@
     "+",
     "+"
    ],
-   "id": "4c794c0078"
+   "id": "4c794c0078",
+   "title_fa": "روبیو به تحرکات در مذاکرات هسته ای ایران علیرغم تشدید تردیدها در مورد آتش بس اشاره می کند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1302,6 +1290,22 @@
     "+"
    ],
    "id": "12ff5109dd"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "Treasury Yields Split As Investors Await Fed Minutes - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOXzBPSkNlT1FFU3AwSUdFbDhmRW9pMXFfVnJEWGZGTF9uUEs0UjNjTTRkRXBnbEJaSm9XSEdWLTFVX1N5VU9TSGpRUHd6UFliUXBNaXpkOXdwV1BMTF9qc2R1T2FQTVJJaFhjb21jT0ZHX3c1cVJDaTd4TFByRG45YVNISDE4THMz?oc=5",
+   "time": "2026-12-30T15:48:24+00:00",
+   "score": 3,
+   "tags": [
+    "فدرال رزرو",
+    "بازده اوراق"
+   ],
+   "dirs": [
+    "?",
+    "?"
+   ],
+   "id": "5393757ac6"
   },
   {
    "src": "GoogleNews·dollar",
@@ -1414,7 +1418,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (39)",
+  "GoogleNews·geopolitics": "ok (38)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
@@ -1425,7 +1429,7 @@
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
-  "GoogleNews·بانک مرکزی و سکه": "ok (0)",
+  "GoogleNews·بانک مرکزی و سکه": "HTTP 429 (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
