@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:28:58.313403+00:00",
+ "updated": "2026-12-30T22:38:58.574584+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -305,6 +305,25 @@
    "title_fa": "سپاه پاسداران انقلاب اسلامی مدعی شد که نفتکش به دو طرف هرمز حمله کرده است"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "UAE Expands Oil Flow Amidst Hormuz Crisis - Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZzNUOUZ3eUNhTm5rSmFBMWZuWHhBSlpyaWRMUDNYVTJXMUVmQ0RicVJHdWlEUmlDbzAwT2RBRjRVRTM1RjZiRVZkT05JZ3ZiOXB4Zlp1UGRwZ2h5?oc=5",
+   "time": "2026-12-30T15:28:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "b3163c0212",
+   "title_fa": "امارات جریان نفت را در بحبوحه بحران هرمز گسترش می دهد"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "South Korea Moves Naval Mission Closer to Hormuz, but Says It Is Not Joining the Iran War - Latin Times",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkNrT2JrT2RIS3ZsT1BmSTB1UHA3QmFDcnI1Q0pHbkp5UV9QNlRmTTFhdnZYb1BlSmJzYjM5MTA5eDZWZlR5WjRsdkFfWGlTUy1KNnBUaGRwbENtdnU4RHZ0bUVvODhLY3NfT05sU0pFYllFbjhWT241RlZSQ3ItZFpUUjhrRk5D?oc=5",
@@ -322,6 +341,42 @@
    ],
    "id": "7668f4a57f",
    "title_fa": "کره جنوبی ماموریت دریایی خود را به هرمز نزدیک می کند اما می گوید به جنگ ایران نمی پیوندد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran’s Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More - The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DNmdLU1YwTktTMEFLT0FMRWNBTFJuYWE2YmIyTFhfSFNhVUs3bFkweGkyLWd6VmkzT2xJaUFiM1pRLThTbDhMeFVoVk4xVXNReHI4Vzk5R25sNEU2RXVEZWhjVmY3NUxIWFdvX0pVbXNIUQ?oc=5",
+   "time": "2026-12-30T10:31:22+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b51085ac8c",
+   "title_fa": "نیروی دریایی ایران می‌گوید چهار نفتکش در شبانه روز در هرمز با مین برخورد کردند، سپاه پاسداران دو مین دیگر را مدعی شد."
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - Times Argus",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRTI1aUZJUjBGcEFoVmNVN1dwcHpHYUpDZ3hFREdSc2JiOTJMcjV1bzRHenNWcUZZWHg3cTJQb05lWEVRMk8td01UZ2NfaUJxNklLbEc3ak5vcENrb2RjMmhWN1I3WXlGeV9CZkczaGRfMGZNV00yY2V0S3VPZEFrbEJ0bjRVbnFzejljLXdBOXQ1MC1HQnludkZKZ1YtckhJaTBJMnRPcGkyZGNiZ2VHYmJDNWFWSTM1M0tnUE81UjA1aDctUmw2emF3aWQ4SlRDUU9TNU50bXp3VjdMSHBqNEtEa2Q3bmc0UmRhWm1LRnBqTXNENUFNR044Wk5aYU96Q2Y0dWd2MXBNTmM?oc=5",
+   "time": "2026-12-30T10:19:18+00:00",
+   "score": 6,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "-",
+    "+",
+    "+"
+   ],
+   "id": "af51a7d577",
+   "title_fa": "بانک مرکزی اروپا برای مهار تورم تشدید شده در اثر جنگ ایران، نرخ ها را یک چهارم افزایش می دهد"
   },
   {
    "src": "GoogleNews·oil",
@@ -531,25 +586,6 @@
    "title_fa": "پل کروگمن می گوید بازارها ترامپ را به عنوان یک دلقک ناتوان در برابر حملات فدرال رزرو او می بینند."
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "LNG Tankers Change Course After Trump's Strikes on Cuba - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2JnOGhPTGdibjFBTkZOTWhjZDJ4bk1XY3dqU04xVFZ2R3dmSkdVdGVCa0owNlk1UE8xNEtRTzhyTGtEdUdGbGM2SnRmQWM0OXM5cTZ3aU1oME1pTU1nMG0zeXd2YlBBYnlNSklqZmpEQWY4cGN1clN0aTNMbzZNVVU1ZEozVTdxcWhMY3pQSkVWbmR1cVFsRVBJb2l0RlhEOXl1RkYxTzJoc1ZFZE4w0gG0AUFVX3lxTE12NmRfU2N6NXBRcmduUml5ZmZTdnFwT3JKWDFwU0FDdkVvd1U1VjlYNjNwQnY2V2pZazRSN3hpbEJIUldLc3JHYS12ZzAzYjBXbWlOQV93LUxXMkpxS3Q3SzNXZU9lY05McTNiY0EzMnRWODZkekNBMTBZSXExSklYTTF5NF9TXzAwenVSN0Fta0dBR3ZKZXBjSUd3MW4xUHhOYmtpa1llMFpqdTRTeU1ZTjZMTw?oc=5",
-   "time": "2026-12-30T08:15:00+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "4fbef690b0",
-   "title_fa": "تغییر مسیر تانکرهای LNG پس از حملات ترامپ به کوبا"
-  },
-  {
    "src": "GoogleNews·dollar",
    "title": "U.S. Treasury yields edged higher as investors awaited Fed minutes; oil prices fell ahead of U.S. inventory data. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVBGTTJXVy1oUGlrTXpaa0dnWUd0OTNROUs2dHFNZnA5Q1BaUW9SdmNXMXVUdGl4Z0c4SmF2c0ZQdnJJcnFadkxneVgxODV3UHRBbGltSFVLeHprU0NiZDRhYWlQNEtWS05oSlZvV3hDWUc4R2k4OE14eWdPcjA0YXNyMlVyUUtvQXVmOWtWNnd0d0YtcE1ZSXV2M0tHT2RG?oc=5",
@@ -657,6 +693,25 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Beyond the nuclear threat: IDF prepares Israel for potential Iranian chemical attacks - World Israel News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1F4Tm0zUW9ZVU5DZ1Brck9JVTNhLWpid0VHTGMwSEljODhjeG5QZXdGd1ZoOFB2YVNueDdBNHJyQ1lsaHZ4alZKTmpHMjBzYUtvVHVRYW12VWtEX1F4QkxYNHdGbUNFbUZZODd5ZGlvLUt4a3VJVXpzMElJdUt2SmxPbExMdTlPNGd4QXlqM0s1b1NJaGYteV9qc2JUM3E0QzFSTXZ0bnlNNEVYVl81Q2l2QdIBuAFBVV95cUxOaXpQbDYzV1BIRTV4UndNYVV4MTZhUEE3ZTJqV3VITXFpbzJPWlEyUXFCQVpjSjhBQ3NtTkZrSGtlMWIzWmQ2RGVlYm5ZOTNUSGFkTWV6eFpuZkdUVmEzUkxzS0ZaT0pDbzJBQ0VRUEJjRmF0REdFNmhFNTRPYlR0XzhWU0dxZk9uTk9ucEZKOVZ0dUVPYTl3eWliNG9vNHFsVE11eEY4bDBZWnpJYnktcDNjX3djV3A1?oc=5",
+   "time": "2026-12-30T20:54:21+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "974c41e9a4",
+   "title_fa": "فراتر از تهدید هسته ای: اسرائیل اسرائیل را برای حملات شیمیایی احتمالی ایران آماده می کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Trump and Hegseth misled Americans over claims of military victory in Iran, Washington Post investigation finds - ProtoThema English",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM3VlOTMzcEtNeFV5V0dSQTFZSVFxTXpLR2hWYkt0dFNYaVBiaFZqUFZ1Uy11TFJTTHBMY3RkaHNxdGoxa2ZKd1BjWDZHNVZWYkdkd2lGcjBYdXY2M3E3bk9lMHZ2Q1NmSU9qSUM4NnBzYTd0S09BejB1eEc3b3o2ZjhkTnRhbjJJSzBFOWZMS3ZwQ0s5cndYcm9DZmRGMUtwcnhndDg5RzNkLVh1Q2huTXFmb0o0WnVqdGZkZnlQWGwwWkhraWsxY2FaV1h4QUhUaEhic200OEdnOVlUdmFLeQ?oc=5",
    "time": "2026-12-30T20:50:16+00:00",
@@ -743,6 +798,23 @@
    ],
    "id": "7eee35e271",
    "title_fa": "دقایق Hawkish فدرال رزرو برای افزایش بیشتر نرخ بهره تقویت می‌شود (US10Y)"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s Healthcare Crisis and the Exodus of Doctors - Iran Focus",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHN3cnJVTFd2TXFDQnlQR0J6amNxc1BlZTMwLXJEQ3JiYzNHQk1nSTBVQk53M0ZjeWp3ekZCOW0zTWJJT094T2VHUktsUkd3SW1SR3NTU29CQjJUTVpOSVA3amFQeFlENV9RNjdhNE5WX0tUQWJEQV85cFdNRngzR09CMHBCVlB2RHdj0gGQAUFVX3lxTFAzYmpPdDJrb3ZqcXdQdGo0TmtvN2dJQ0d6Q2IyeEp1NlJDVWUtdXNrQlJQbXdRazAyMnppZ1R4bmhKaUc4NzNhdzRGOVNsSV9hVGNzVlZ6d19zOG5GajhTNklGUHNnSHE1SnpKSVdYVHhpX1lxN1VuSVd4cWs5bmpEdHk0NG9ORHhKS01DWVhUTw?oc=5",
+   "time": "2026-12-30T20:15:52+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "6b1965e43e",
+   "title_fa": "بحران بهداشت و درمان ایران و خروج پزشکان"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1084,23 +1156,6 @@
    "title_fa": "جنگ ایران آمریکا از اهداف دولت ترامپ فاصله دارد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Recruitment Giant Warns AI Is 'Devouring' British Jobs - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVBucG1wTEdLOXJPU1o0d0tVRFpudmV6TTh6bkhkSlNUN0pEWC1TNERRdmZkVEk5aTFMMmZoLVZHcjYyVGNjWnJSTXF3UmZKN0hmSTE1RktwdVhkd3ZGOWFwaGNrY29reS1kRzZRZEFtcnc1RmhpM1lvM3BHalUwQmZORnp5VU8zd1lyR0VnbmNKeHBrQzJ2VVpaNmNTVzhwVlHSAacBQVVfeXFMTjVnQWNSd3hfUENnaDFuMjRrWnU2UHgyWHBNaTZmUk40TmxuU1k4MC1PalZhZkVhUmROOW1hbG5jNTliVWNzU0xaQ0dfSG5RVVMwQWpoVEdycE9jcUo4em5tNjczX1ZNZjc2MXBMblZrNmpiRlE5R3JwZTl1MElMMXMyNm91UHR1Z0JyVjZ2N21SYnVhUDk5X3ZJM20tMVZMMy1TQk9jbXc?oc=5",
-   "time": "2026-12-30T17:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "6cb9046df6",
-   "title_fa": "غول استخدام هشدار می دهد که هوش مصنوعی مشاغل بریتانیا را \"بلعیده\" می کند"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Strike near Strait of Hormuz leaves vessel on fire - The Hill",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdG9CeG02a2ZySHdpUFQtSTcwTVFnNHdkNTNkbk5yZVZ3ME5qa3FzXzFGS1g3bV92bDFOQ3h3cDIwekY2VmU1bzU5N3F4YkFzMDR6cWxOSnA4SWFNblk1bnZIS0tWVkp3YzI2X2ZiS0R5bGNNZXhTVXRRUWFMT3pXdzRWSGRFcGfSAYwBQVVfeXFMTzhZWlhUWm9KZm8wS2JhZG1FYVFTb2dFMXZLRTVmSXE2d0hnOEV2c3JGYWJ2akR6bmdQcXRjdktWT0Y4M01aUXkxYXE1MU1OMDFzdnB0M0RMY3RxajBjTGFIakpQTThvUWJpVkFoSk5KYzFwRVJoTXB3TkFKNm96Y21UZjNjcWZhbUYxQ3g?oc=5",
@@ -1131,23 +1186,6 @@
    ],
    "id": "1d86fae585",
    "title_fa": "جنگ آمریکا علیه ایران نتوانست توانایی های نظامی تهران را از بین ببرد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Germany Faces Daily Attacks on Its Grids - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRjR5M2sycG1yVkd6aE53eHNiUl96NE9qbmdobkEyR0NaSmltWmlScFNIbThzTWF5azNoRVUyckdObzhBRE1zRWFZUFlwVWlSWVBfRk5HamVsVk9sRFpxa3NrSkZiQVFqc2ZNbGVFTGxPN3NKRUkwcWFmMmpuWFBVMDljcmw0N1JLd3dDU09tWlZzak9FVmVwN0FhLXDSAaIBQVVfeXFMTU9lVVJKMHJqZlpRa3NpN1QtNFkwQ0c5aU1HcDlKeFNtM1ZoQ1FPLU9HMkhoTDdDQ182ZFA2VkdUbUZMc1FEZmJUT3pPNFd3TXRLck5NSWN5NjR0TXhqa2tISmprRXpkSGt3WkZBREppQU5SN0dCSnNIem0xaEpjdnEyWHFMcVJpWXpRU0lHUDJBQWo4N0c4dTVCS19PZDFwRTVn?oc=5",
-   "time": "2026-12-30T16:30:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "a1ee50fade",
-   "title_fa": "آلمان با حملات روزانه در شبکه های خود مواجه می شود"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1235,8 +1273,7 @@
     "?",
     "?"
    ],
-   "id": "098b772acd",
-   "title_fa": "در حالی که جهان حمله ترامپ به کوبا را محکوم می کند، قیمت طلا و نقره به پایین ترین حد خود در 15 ماه گذشته رسید."
+   "id": "098b772acd"
   },
   {
    "src": "GoogleNews·oil",
@@ -1252,8 +1289,7 @@
     "+",
     "?"
    ],
-   "id": "af165821cd",
-   "title_fa": "خطوط لوله ای که از تنگه هرمز عبور می کنند، خروجی های حیاتی نفت خام خاورمیانه را فراهم می کنند - اداره اطلاعات انرژی ایالات متحده (EIA) (.gov)"
+   "id": "af165821cd"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1382,40 +1418,6 @@
     "+"
    ],
    "id": "97d3cfe224"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Inside Trump’s Deceptive War On Iran - Political Wire",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41X2JLLUJpY1g2TUpxbzFJbmFjZUZIc0c0VURaMzRyTHpJOWJjbFpuQWU0VHhIVFdtWndGdm9fN1hsVXJlcDBwdk4zZDBueWYwalVUTjllbF9hOTJrVDdsX3ZTYjhyUVBfZlptc0RwTXFBN3ljNWQxZW9FRk1xQQ?oc=5",
-   "time": "2026-12-30T10:29:45+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "0e456e113e"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
-   "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-   "time": "2026-12-30T10:24:20+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "c94c1ea2f8"
   }
  ],
  "calendar": [
@@ -1448,14 +1450,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (46)",
+  "GoogleNews·geopolitics": "ok (44)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (85)",
-  "GoogleNews·trade": "ok (50)",
+  "GoogleNews·Iran nuclear": "ok (97)",
+  "GoogleNews·trade": "ok (51)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (95)",
+  "GoogleNews·dollar": "ok (93)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
