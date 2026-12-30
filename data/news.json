@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:45:22.479865+00:00",
+ "updated": "2026-12-30T20:54:52.430635+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -151,21 +151,6 @@
    "title_fa": "نیازهای بانکی خود را برای سال پیش رو مرور کنید - شرکت بیمه سپرده فدرال (FDIC) (.gov)"
   },
   {
-   "src": "GoogleNews·banks",
-   "title": "FDIC Case Against Bank's Technology Officer Exposes Another Side of Cybersecurity Risk - Law.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVzMxdzlDeWZ2SG9JUTV1NTU3cnFTME5lZEZ4WmJBOXVMejY3SkEzUGsweG50UDVocDZ6cmxoZ2tnc3gxOTJpMjdQMDFodU9zTHMxWnFMdDZYalhTMWNlQUROUzRmM05sdU9PRzE0c3lPd3BXczRfTzV5d3lFdlQ5RFFldmtMWmc5UFVTaXVXVUF0MUQzbV9vV3Jhc2VNYTVoWXJ3WS0zbUtNSjBidEpGOFBFQTJWd1VFbzBHWF9oTlZqdkVlc1dQZg?oc=5",
-   "time": "2026-12-29T20:50:28+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "9150cec52d",
-   "title_fa": "پرونده FDIC علیه افسر فناوری بانک جنبه دیگری از خطر امنیت سایبری را افشا می کند"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Looking back: The lasting effects of Trump's tariff war with China - NPR",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkwwYVNhM3RsWTFSLTNfR2Fxb0R4YTVlcGNLdXlCMGI0THQ0a2xIaWhHaWpRUW41SjQtXzF0YlJBQ1ZXZUFPZERCNVhTQUJySUFOeTg3QWk2WUR5OGdwczJ4eXF5Yl8zQ202VE4tVnNlTTdnRWM1M3NmMUoyVk11TDVLeERSWWJlUHZJU003Mzl0Z3phWnBrWTdBMWZWb0p6RE5JZElBRG10TnpkclE?oc=5",
@@ -221,6 +206,25 @@
    ],
    "id": "cb28eeab30",
    "title_fa": "تنگه هرمز زیر آتش: نفتکش پس از نفتکش در میان بلاتکلیفی در مورد حمله منبع — New Turk Post"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Network of Gulf oil transfers shifts to evade Iran attacks - Transport Topics",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfamV4bmJ1VlJhaVQxY1g4dG9uYU1DQVhrNzVYOERsUWg4R1hjX0lwVVZTZU5wRklHbzFhcHNyRm1HajJUQ3JRSnZtNklxSmIySXQ2ZVY0dm5Lb1otR2pFU3B1ek1INVJy?oc=5",
+   "time": "2026-12-30T16:21:45+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "804559ab79",
+   "title_fa": "شبکه انتقال نفت خلیج فارس برای فرار از حملات ایران تغییر می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -610,6 +614,25 @@
    "title_fa": "پنتاگون هشدار داد که افزایش نظامی چین خطر بحران را برای ایالات متحده و متحدانش افزایش می دهد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump and Hegseth misled Americans over claims of military victory in Iran, Washington Post investigation finds - ProtoThema English",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM3VlOTMzcEtNeFV5V0dSQTFZSVFxTXpLR2hWYkt0dFNYaVBiaFZqUFZ1Uy11TFJTTHBMY3RkaHNxdGoxa2ZKd1BjWDZHNVZWYkdkd2lGcjBYdXY2M3E3bk9lMHZ2Q1NmSU9qSUM4NnBzYTd0S09BejB1eEc3b3o2ZjhkTnRhbjJJSzBFOWZMS3ZwQ0s5cndYcm9DZmRGMUtwcnhndDg5RzNkLVh1Q2huTXFmb0o0WnVqdGZkZnlQWGwwWkhraWsxY2FaV1h4QUhUaEhic200OEdnOVlUdmFLeQ?oc=5",
+   "time": "2026-12-30T20:50:16+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "c3b2c38573",
+   "title_fa": "تحقیقات واشنگتن پست نشان می دهد که ترامپ و هگزث آمریکایی ها را به دلیل ادعای پیروزی نظامی در ایران گمراه کردند"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMXR3UFIzRlIwbXMwOFlscXRkVXVJeGZNWHhjeHM5SmREY0k1UnNtVHhySTY0QzFubV9sN25TY0dHWkZBOXp3Rk1tR0RFYTM1amtrZkR1WUluZkQyVHNMQ0dwcERPdlVvS2ZGdWNCUlBYd2JMRmllVmtsaGhoU05GQ0FLOWp3bTF4dE96X3dZdk9LRWVtMDdKM3VwWXU1UU5RU183M3JIWFd4akZKUUEzNXFNUG5fV01xTmU3R002VUw?oc=5",
@@ -659,6 +682,23 @@
    ],
    "id": "d575b7a616",
    "title_fa": "دقایق فدرال رزرو: مقامات هشدار می دهند که تورم سرسخت است و احتمال افزایش بیشتر نرخ ها وجود دارد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
+   "time": "2026-12-30T19:53:10+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "9b1443bbb4",
+   "title_fa": "دقایق فدرال رزرو نمایش همه مقامات از افزایش نرخ در دسامبر پشتیبانی می شود"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -750,23 +790,6 @@
    ],
    "id": "a53cf4bd25",
    "title_fa": "با بازگشت مشکلات به تنگه هرمز، قیمت نفت افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
-   "time": "2026-12-30T19:00:01+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "9b1443bbb4",
-   "title_fa": "دقایق فدرال رزرو نمایش همه مقامات از افزایش نرخ در دسامبر پشتیبانی می شود"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1236,8 +1259,7 @@
     "+",
     "+"
    ],
-   "id": "88365a4734",
-   "title_fa": "مقایسه قدرت نظامی ایالات متحده و ایران در سال 2026: چه کسی برتری دارد؟"
+   "id": "88365a4734"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1384,24 +1406,6 @@
     "+"
    ],
    "id": "778e299a5e"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Gold faces worst year in 13 years as inflation fears drive up US Treasury yields - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYUR5UXZsNVplNDZsenFOaGtvVVIzckgycWdneGhoTnd2QU8zLTV6VWtlUnVpVXlOMmtDOE9Nd1REWG9IUXd4MDBfeDdTRXYzYjdscWdHb0hDUEJmY0Vmb28zeFdZNU9IM1VWOXgxaHRjd1NyZVNGakZTOC02RTF5QnFnNnJSQlNXQVhjWGkwb09GWXZ0VnY2TUFXN1R5dDRvWEZMdjM0Ti0tOGQ5djE5X0pQYlY?oc=5",
-   "time": "2026-12-30T02:23:04+00:00",
-   "score": 4,
-   "tags": [
-    "دادهٔ اقتصادی آمریکا",
-    "بازده اوراق",
-    "طلا"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "a2d90a1f1a"
   }
  ],
  "calendar": [
@@ -1438,7 +1442,7 @@
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (81)",
+  "GoogleNews·Iran nuclear": "ok (83)",
   "GoogleNews·trade": "ok (50)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
