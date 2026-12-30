@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:56:57.990480+00:00",
+ "updated": "2026-12-30T00:06:23.263659+00:00",
  "items": [
   {
    "src": "GoogleNews·Iran nuclear",
@@ -859,25 +859,6 @@
    "title_fa": "به گزارش UKMTO، دو نفتکش در نزدیکی عمان در تنگه هرمز مورد اصابت پرتابه قرار گرفتند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - Classic Rock 103.5 WIMZ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQkpaVmJ5blNCUEkxTEtMWVczWkpkcEZmQ2Q2ZnMzVjNDTVdLb2pPVUJWbzJLUDFWQ0xXSEp4NFMzaExpaWdTbm5mNEtYZEo2WFIzNmJVZlY5OS1aUUZvbWRWXzItRjN4VE85V3VRVGQxVWx3a1VQbnpkTXJlcXZXTm1Ncm9kN00?oc=5",
-   "time": "2026-12-29T06:06:19+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "b909471a3f",
-   "title_fa": "قیمت نفت در حالی افزایش می یابد که حملات نفتکش هرمز نگرانی عرضه را زنده کرده است"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Qatari LNG tanker struck by ‘unidentified objects’ in Strait of Hormuz, crew unharmed - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEg5Undwd3dhMjdaRHdJcVFyOVZPX2FkOUlVQjBLTWtjZkNvc0NGNFBKT3pUZDBNWnQ0elRHNFJtY2twelpuQlBXYUJlT213dlNlVHY1Nk5NamFSaEJKVzE3OHY3T2pFTldfNzlCaklHUHdiRVR4RGV5RnhMWW5PRTdxRjRnWkVmLTdFRlptZ0xyTnN2UTJ2V1ZlVnkzaTZDVjUwV0FzdGlOVzAtTGs0TlVvYktHZG5kT3JET1FUU3owZ2QwUnc?oc=5",
@@ -1245,7 +1226,8 @@
     "+",
     "-"
    ],
-   "id": "4263191c39"
+   "id": "4263191c39",
+   "title_fa": "قیمت نفت علیرغم حملات نفتکش های خلیج فارس کاهش یافت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1396,6 +1378,20 @@
     "+"
    ],
    "id": "359b975ea5"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Tanker catches fire after projectile strike in Strait of Hormuz - Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTJfSkEwdnh1Z2VnQlJHZW9CMnJQakVIaVNjaEdwaWlKc1k4RlRzSW1Wa3FYcmZubnNnRzVlN05rOTRvekd4QktRUURhZmlFcTN0a3Z2LTFGZzVzMVpNRzVUUmF1S1Z1NVJfQ2JuRUxRQk9XM3pzOU1LdkdjYldmdjNuRDlFaFJ1NE9jQlJYYmlFYldQN091TWtNeFNOenpJZnVXX2c4N2k2ck9aT0k2ekthTlY?oc=5",
+   "time": "2026-12-29T13:36:00+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "7783e6ac00"
   }
  ],
  "calendar": [
@@ -1428,7 +1424,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (55)",
-  "GoogleNews·geopolitics": "ok (48)",
+  "GoogleNews·geopolitics": "HTTP 429 (0)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
@@ -1436,8 +1432,8 @@
   "GoogleNews·trade": "ok (48)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (100)",
-  "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "ok (0)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
+  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
