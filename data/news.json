@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:05:08.017877+00:00",
+ "updated": "2026-12-31T11:14:36.317557+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -67,6 +67,27 @@
    ],
    "id": "d7c731e469",
    "title_fa": "گزارش جهش نفت در ایران، افزایش مس در تعرفه ها: بسته بندی بازارها"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
+   "time": "2026-12-31T10:43:30+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "5cfef4f385",
+   "title_fa": "با افزایش 5 درصدی نفت در پی گزارش حملات احتمالی آمریکا به ایران، قیمت‌های آتی وال استریت کاهش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -695,7 +716,7 @@
    "title_fa": "یک نفتکش دیگر در تنگه هرمز به مین برخورد کرد"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil prices rise more than 2% following fresh Houthi attacks on Saudi Arabia - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tcHpzVEx3SlBEc2NLcmxKODdROW0wSHp0eGptblNwU1NhNlVEd0FnUnY0MFYwUUdRUmk2dXNoT2lhV2I4bDNUbEU3ZnFpdE5LRFE?oc=5",
    "time": "2026-12-31T03:30:06+00:00",
@@ -811,6 +832,44 @@
    "title_fa": "کوبا ادعای هواپیماهای بدون سرنشین آمریکا را رد کرد. ایران از حملات نفتکش هرمز خبر می دهد"
   },
   {
+   "src": "GoogleNews·trade",
+   "title": "Facing US tariff threats, Beijing and Ottawa deepen trade truce through 2028 - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDJaTlozNHBJcTlWMFd1NE9CVUJuREdKV1hwcTdEVElxX3Fka041UGtwN1lIcW1GZkRtZUtTNkU0ektpTmNoSkMwTEdxUEM0YUo3aUFaM3pBX1RxZ1FKUTUxTUpTOFdLNk9zdlVJYWtsS25MVzZIR0VhRWJQVEU0UlVub0FiRmNTaVZ4dE1hT3JwRFcyQlQ0eHA2Qi1iY0hWQ3F6VjhpRDhVbEZxanNxdVpiOWpRSHNscnRlcUdlc3BlbUI0dFZQVzlybjNUU3lGVmI40gHTAUFVX3lxTE1OMUZPQkozSVZMcHpNR3VCVmptZFNPcTR2ZlV6VXZqZVRObV9JRno5NHlLVEVnTk82TVZOTTJqaXhiSlk2cWZhREE5MElneXZobTZVbWY3R3VzOTlPOTN5ZlhPSG5CTlVwOHFROWRrQnV5STZVTTZUVGRHcmVjdFRobmNDY0ZIWmpfa01xTzFfcERVY2pQMXRuVEhXeDRmSjYyanh6OFN5ZTdWVUF6cGNvYl8yR3FiUFptYXNpOFNfbTVxYjRQNWhWaG1tWFY4TG1kMTQ?oc=5",
+   "time": "2026-12-31T11:00:10+00:00",
+   "score": 5,
+   "tags": [
+    "کاهش تنش",
+    "چین/شرق آسیا",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+"
+   ],
+   "id": "3a92e33781",
+   "title_fa": "پکن و اتاوا در مواجهه با تهدیدات تعرفه ای آمریکا، آتش بس تجاری را تا سال 2028 عمیق تر می کنند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Rise Over 5% as Trump Weighs Iran Strikes - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
+   "time": "2026-12-31T09:48:00+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "d20d1a4991",
+   "title_fa": "قیمت نفت بیش از 5 درصد افزایش یافته است، زیرا ترامپ به حملات ایران می پردازد"
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil Prices Surge 5% as Trump Weighs Fresh Iran Strikes - Share Talk",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSy1JZEdZUHNaaXRVc1NicDB5b3daYzJkcFQwZFZ4QU9TWkhaVnIyUV9vQ0dILWp5cF91aHBOUnBsT2cyMmRwRlhWdXZ4cFB5NHdSR2FCU2l0QzNNejdUNk56NlpmaWdsTm9kZmhIUW1RbklEblF1WG9ZU3NsYjByNjFDa0pvbkhH?oc=5",
@@ -850,25 +909,6 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Oil Prices Rise Over 4% as Trump Weighs Iran Strikes - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
-   "time": "2026-12-31T08:07:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "8029afd22d",
-   "title_fa": "قیمت نفت بیش از 4 درصد افزایش یافت، زیرا ترامپ به حملات ایران فشار می آورد"
-  },
-  {
-   "src": "GoogleNews·oil",
    "title": "Oil prices surge over 4% as Iran reports 7 tanker fires, Trump reportedly weighs fresh strikes - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOE9fbnlNMjhEQi1EOFlWMHd0ZnJYdU1ldFN5a2JLVTR4VFRjZVpaRXFHM2FMTG54aDc4cjhIVU5uZTl6TnNvQkFnRC1JWHB3a3ctS3JPbzVaNk5HWTRJQ25vNlhOZmZXZ1VqSkljSlFHQVpoZGMzNkZiUkRZd1lhVnptaThUSFBpOVE5S08ybE5raU9TN1pVMVdkVVVUcXBQd01tNnhCN3FHZzZSbGZsR2tIeFdheW10SDFaeUp3VUZFSk50dm5Tbg?oc=5",
    "time": "2026-12-31T07:30:36+00:00",
@@ -885,6 +925,25 @@
    ],
    "id": "377b5ec30e",
    "title_fa": "قیمت نفت بیش از 4 درصد افزایش یافت زیرا ایران از آتش سوزی 7 نفتکش خبر داد، ترامپ در حال بررسی حملات جدید است."
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
+   "time": "2026-12-31T00:05:00+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "25572ac452",
+   "title_fa": "کاهش قیمت طلا به دلیل افزایش انتظارات از افزایش نرخ بهره در پی انتشار صورتجلسه فدرال رزرو"
   },
   {
    "src": "GoogleNews·dollar",
@@ -904,6 +963,25 @@
    ],
    "id": "a0ece192b2",
    "title_fa": "شاخص دقیقه هاوکیش فدرال رزرو دلار را به 106.95 رساند. نرخ مبادله وون-دلار در بالای 1330 ثانیه در نوسان است"
+  },
+  {
+   "src": "GoogleNews·central banks",
+   "title": "Fed Minutes Lean Hawkish, Dollar Stays Elevated; Gold Down More Than 18%, On Pace for Worst Year Since 2013 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yYm1tMWZCcHFaS3k3c3o4V1lSZ3FHbnN0MkNIa2xpTEhEeDVwM3FOTGdqOU5IV0MyQTRQdkxfRHZBRzgzOTlxVkkyU3Q5cGVoeS1fVWRvQ0xENG5INHRZdTE3aFVMcHc0cVJWMUM0R3BydnY4VVE?oc=5",
+   "time": "2026-12-30T23:25:00+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "91e73adc4b",
+   "title_fa": "دقایق فدرال رزرو Lean Hawkish، دلار بالا می ماند. کاهش بیش از 18 درصدی طلا در بدترین سال از سال 2013 تاکنون"
   },
   {
    "src": "GoogleNews·gold",
@@ -1001,6 +1079,23 @@
    "title_fa": "شاخص دلار پیش از دقایقی پیش از فدرال رزرو به بالاترین حد 22 ماهه رسید! تحلیلگر نسبت به اصلاح هشدار داد"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "FOMC minutes: Despite unanimous December decision, a jumbo Fed rate hike was discussed - Scotsman Guide",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOek9tck9mdms2VUF0Ri03MlZ1ZXltWkRXMkEwQU5ORERGZlVMcDg4NUFQZXpjR1BNUWlHbld4Vkk1RnZJeWp0Y00xZzdvYktST2pjdEhFWnZTUm9BSDZ2dmZSeWZ1MzN1ZWw2bUFNcG5TUHVZTVM3bmZaZy1KQlg2bkJ5R0NMN0w0Q1JxWFVSUzNjZ21JM0szb19sTmNqOVpCYkNFNEQ4MlVlTkVJY1ZaRGN3V0FETjlCck5ZVw?oc=5",
+   "time": "2026-12-31T11:03:45+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "2b52799be8",
+   "title_fa": "دقیقه FOMC: علیرغم تصمیم به اتفاق آرا در ماه دسامبر، افزایش نرخ بهره بانک مرکزی مورد بحث قرار گرفت"
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed - Fortune",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
@@ -1016,6 +1111,23 @@
    ],
    "id": "10f7e957da",
    "title_fa": "سهام: R.I.P. رالی بابا نوئل، که در اثر نمایشی از واشنگتن از طریق تعرفه های مس، جنگ و فدرال رزرو کشته شد"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil prices up 6% after report that US is weighing new Iran strikes",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+   "time": "2026-12-31T10:54:53+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "4023ad0ec4",
+   "title_fa": "پس از گزارشی مبنی بر اینکه آمریکا در حال بررسی حملات جدید ایران است، قیمت نفت 6 درصد افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1126,23 +1238,6 @@
    "title_fa": "پس از حمله جدید به کوبا، ترامپ در حالی که به طور جدی در حال بررسی حملات جدید ایران است، مقامات کابینه را تشکیل می دهد"
   },
   {
-   "src": "Investing·commodities",
-   "title": "Oil prices up 5% after report that US is weighing new Iran strikes",
-   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "time": "2026-12-31T09:06:24+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "b1fb0b1041",
-   "title_fa": "پس از گزارشی مبنی بر اینکه آمریکا در حال بررسی حملات جدید ایران است، قیمت نفت 5 درصد افزایش یافت"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil prices up 5% after report that US is weighing new Iran strikes - The Lufkin Daily News",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPd2NLcFlXdHBQY25pX0FnaEREOWFnZFNrVFN0MXRyb1pTUjI4VXF2eEdEeHBFekVoeEs1UDJyMG5sZDNXYnJlR1Zwc2NKZThfakZPV29ybElLVzB4ZUZYYmdTREZHQWZ4ajhOV0pGRlVlakxpbHBsZnFoLTBqUGVTMGp4YWdSMVBRdl9XdU1JS08wZEM1UjJ3MThRVGE0aF9GalFVMmlyeHhfdHptanRsa1g3NHVnbGpmSTlzZDJMWHN5UER2UDBFT2ItZUdLX3dfX2FpY3lISEh0aVhhcTVMSjdidUlPNmVKOVZRMThQUmdDYnAyR19MSA?oc=5",
@@ -1217,23 +1312,6 @@
    "title_fa": "آیا تعرفه مس ترامپ جبهه جدیدی در رقابت اقتصادی آمریکا و چین است؟"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices up over 4% after report that US is weighing new Iran strikes - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTFdGWF9QeWluR1FCOUVYX0ltdTRmZm5objkybHF6aVJjQUVmMXNNQy1nM1hVdHMtSmlwTkVfdmJPdzRwOVdwLTczUGk4c3pxRGQxTXYwQkJqNEFVUXFFdkZHMU9FbzBUbGJLOTlldG5kcnkwMlp3eDM1X1JvUC1KSUNtSWVMNEhKaWhjMTZBaFlVTTRwN2V2VE1walJHNnBjM083d2dPR0hmb1loSDM3RFNPa3NQcURwNVozMTF2SmcxaG1Fc1dnZjhvUFVwZWl1UnpidXJMazR6aG04U0h0bWx5NlJWVjV5OXdnX0YzN0FremhCZnQtdjhGUV9acWM?oc=5",
-   "time": "2026-12-31T07:41:05+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "5e639c27c7",
-   "title_fa": "پس از گزارشی مبنی بر اینکه آمریکا در حال بررسی حملات جدید ایران است، قیمت نفت بیش از 4 درصد افزایش یافت"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Trump weighs new strikes on Iran as talks stall and tanker attacks rise - سانا",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aemhVYXBmc0dxblpIcXUyak9ZU1gyUVQ4bW9LbzlKUzVVRWVsZGJXSXdHWHhYd0VDaGpsdjZoOFZWVEptRUZITmF4Ym10OUZ5aXhJ?oc=5",
@@ -1249,8 +1327,7 @@
     "+",
     "?"
    ],
-   "id": "5ea7cbdd0d",
-   "title_fa": "ترامپ همزمان با توقف مذاکرات و افزایش حملات نفتکش ها، حملات جدید به ایران را ارزیابی می کند"
+   "id": "5ea7cbdd0d"
   },
   {
    "src": "GoogleNews·oil",
@@ -1266,8 +1343,7 @@
     "+",
     "?"
    ],
-   "id": "b827965e76",
-   "title_fa": "برنت با 3.7 درصد افزایش به 87.43 دلار (حدود 321 درهم) در پی گزارشی که آمریکا در حال بررسی حملات جدید ایران است."
+   "id": "b827965e76"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1285,8 +1361,7 @@
     "+",
     "?"
    ],
-   "id": "7c5f2a5d42",
-   "title_fa": "گزارش: ترامپ به طور جدی در حال بررسی حملات مجدد علیه ایران است"
+   "id": "7c5f2a5d42"
   },
   {
    "src": "GoogleNews·oil",
@@ -1302,24 +1377,7 @@
     "+",
     "?"
    ],
-   "id": "f9d5a01458",
-   "title_fa": "ترکیب سهام آسیایی در جلسه نهایی 2026؛ تجمعات نفتی درباره نگرانی های ایران"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHlrN1JNVGFBYms5ajZFRC01LVFnM2FLMVZLd0FBdVExaWxqZUxkUEJ1Qm1QSV90SUlablY4RWJocDVoTEd1THlTNG9MdEF6VGRHU0JJbFdtRVpwTE5MdzFiUGw5RDVWY0hTb284ZGZoTnV1c05VQ21rb0FfSEllOTdjdHd5bXhTbG0xbmF5bHAybHNGc3BkR2w3MGxnbzhaYWlXUDUwRzFVT25ackNXQ2JKbUI5dlUzeVE?oc=5",
-   "time": "2026-12-31T06:45:45+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "7908f1da59"
+   "id": "f9d5a01458"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1390,6 +1448,22 @@
    "id": "7843cba6c6"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices up over 4% after report that US is weighing new Iran strikes By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHJ6a1lOQW5IR3JDSF9CUWpBTnowYTJSMk1RZ2pPQWFoTWpwdUhBMTJndl9lT1NLVDNSaU1wYmpaTGZWWEE5Nk9VcWY5TmpFMG9sMHYtanhJUGRyb2FpSmZaaDZFY19jc3JRMGhwdTVCSEtvOHpCRTBGaWN6ZVBpWG42MmpwNFFOVm1TSVZlT1NxZ3BabU9NVGljcmFER0ltYUFFN0RHTnFwdkV6ZUo5UjFNTkdGeU0wVHJVTg?oc=5",
+   "time": "2026-12-31T05:26:05+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "5e639c27c7"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump weighs strikes on Iran's Pickaxe Mountain nuclear site as advisers divided - Ynetnews",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hd0tMTGRDRUpEelVfQXRyLUxFck1vaXdrMThldm9YcHU5VVBwWGJscWRwb21VN19FTFhRczJQbVN3R1Y2cGlRT05EUXdUY3FQQ25IdHl3?oc=5",
@@ -1408,80 +1482,6 @@
     "?"
    ],
    "id": "b39bb045b5"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump misled Americans on Iran war, report claims - News Karnataka",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUUU2ZTJydmNzSm4yYjgxaENaWGpraDA1QVNZUnZWVjNvUGl4OGkwTHY1ZzRuU0RMTWRkQi1JVlVrZGstNnNKOFgtcHZfWUc4UEJYTmZLZjlHaVpGV1IyMzZOdTdLQVVtdjFQYlNBdlMyUHZONHlGQVJXUlNsTzNLN2g0T2lkYzluWEx2WTRCQ2VFcHE3?oc=5",
-   "time": "2026-12-31T04:51:18+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "a5bba9955a"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump considers striking Iran’s Pickaxe Mountain nuclear site, CNN reports - Roya News English",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHZXTDFTWGFKSE1HdmNDUGV5V3lQeFB5Rm14b1dIMUZnZlAxUTQ0cF9RMy1NRERsTVVhYzc1aTFuNTR1RTdrQThGTTQ4cm1CWjVjLTBZTURacEpzYU1BY2k0TU13STRVY2VzSzdBNE5rVjhTY21fd0hfcG92OW1GY2RmWlhMeE9RcVR1c0F3YWtKdjdzbmNDaDI1TzdPMGVkcEdLZE9JUzl0VVVTRnJOdk5vMmdDMTdVR3c?oc=5",
-   "time": "2026-12-31T04:17:40+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "9cf93134b5"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "After Cuba Strikes, Trump Weighs Fresh Iran Attack, Calls Security Meeting Nuclear Site In Focus - ABP Live English",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX1BBVVhXSWVBWmlQWVJMOEY1LWQwSXBYQ25tbnNxLU1oRkdEaDFDT0YxemlESUJQTk1kbG9UTmpUTE5YSGFEdmg2SFdqRXdWdktCNHdGUWdqQURyTEpSYnNBOTU0MHhhUkRmSzdaLWVUelZvLXlzZGxiOFp1RXJOam1jTlNlV0RJLVpZd1pxWVctZmtUcTg5RWpvb1ZmTWFUbkpYTTAtX1EydEdiNk0xWlpPSi0xRHdxNk1VVXVxckdCdk1kWV96M25LTF9XLXRaN2N5NE80NzVHYnN5bjlFdWRhR3VxcjA5LVF30gHwAUFVX3lxTE8yRTI4VGFTY21sY0pvVldOUVFVNWlBSXllNDRQbXVGaWYtODN5TUhLNWxSbHRzcjNmQUVhWTJHbGFuZ3hWWDBRT2k0anppUEZrdXBKdVMzcmNNYmVMUzhaakl5Y1kxTjRXMGtKV1VWVl8yQTdfblZWZnNDVEhreWw1dmhjMlhJYVU0WmJ6WTVMMGduSzkwXzZ4NnNRcWdKb3lOMmR3UlV3YjV6cllHNjI2aHUzT2V3Q1lqazRNNmlZamhKUGkzeDVNMlJNdkxyS1JYWEh1Z1JuTnVMNEY5NVhrTnFCTFZQY1g4SW1YT0o4OQ?oc=5",
-   "time": "2026-12-31T03:16:07+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "e575268cb1"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump meets with national security team to weigh fresh strikes on Iran - Axios",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-   "time": "2026-12-31T02:58:22+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "41aa000450"
   }
  ],
  "calendar": [
@@ -1514,14 +1514,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (55)",
+  "GoogleNews·geopolitics": "ok (56)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (85)",
   "GoogleNews·trade": "ok (100)",
-  "GoogleNews·central banks": "HTTP 429 (0)",
-  "GoogleNews·dollar": "ok (63)",
+  "GoogleNews·central banks": "ok (100)",
+  "GoogleNews·dollar": "ok (64)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
