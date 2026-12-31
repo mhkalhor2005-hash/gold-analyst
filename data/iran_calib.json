@@ -1,42 +1,42 @@
 {
- "asof": "2026-12-29",
- "rows": 3593,
+ "asof": "2026-12-30",
+ "rows": 3594,
  "range_g18": {
-  "last": 25212400.0,
-  "sigma_day_pct": 1.6,
+  "last": 25258800.0,
+  "sigma_day_pct": 1.55,
   "h": {
    "day": {
     "68": {
-     "pct": 1.39,
-     "toman": 352326,
-     "lo": 24864930,
-     "hi": 25564726,
+     "pct": 1.35,
+     "toman": 342293,
+     "lo": 24921083,
+     "hi": 25601093,
      "coverage": 65.7,
      "n": 864
     },
     "90": {
-     "pct": 2.55,
-     "toman": 651923,
-     "lo": 24576909,
-     "hi": 25864323,
+     "pct": 2.48,
+     "toman": 633249,
+     "lo": 24641039,
+     "hi": 25892049,
      "coverage": 89.5,
      "n": 864
     }
    },
    "week": {
     "68": {
-     "pct": 3.83,
-     "toman": 985006,
-     "lo": 24264429,
-     "hi": 26197406,
-     "coverage": 65.7,
+     "pct": 3.72,
+     "toman": 956604,
+     "lo": 24337103,
+     "hi": 26215404,
+     "coverage": 65.8,
      "n": 859
     },
     "90": {
-     "pct": 8.09,
-     "toman": 2124895,
-     "lo": 23252671,
-     "hi": 27337295,
+     "pct": 7.85,
+     "toman": 2062279,
+     "lo": 23352189,
+     "hi": 27321079,
      "coverage": 88.4,
      "n": 859
     }
@@ -45,8 +45,8 @@
  },
  "bubble_rev": {
   "median_2y": -1.16,
-  "dev_now": 2.08,
-  "half_life_days": 2.8,
+  "dev_now": 3.13,
+  "half_life_days": 2.9,
   "half_life_by_era": {
    "2014-2018": 3.5,
    "2019-2022": 1.5,
@@ -55,10 +55,10 @@
   "after_jump": {
    "up": {
     "1": {
-     "n": 416,
-     "median_change": -0.71,
-     "gave_back_half_pct": 39.7,
-     "same_dir_pct": 29.3
+     "n": 417,
+     "median_change": -0.7,
+     "gave_back_half_pct": 39.6,
+     "same_dir_pct": 29.5
     },
     "3": {
      "n": 416,
@@ -88,10 +88,10 @@
      "same_dir_pct": 28.7
     },
     "5": {
-     "n": 414,
+     "n": 415,
      "median_change": 0.91,
-     "gave_back_half_pct": 43.2,
-     "same_dir_pct": 33.1
+     "gave_back_half_pct": 43.4,
+     "same_dir_pct": 33.0
     },
     "stable": false
    }
@@ -110,7 +110,7 @@
     "stable": true
    },
    "-1..1": {
-    "n": 1257,
+    "n": 1258,
     "median_5d": -0.12,
     "toward_median_pct": 45.3,
     "stable": true
@@ -131,7 +131,7 @@
   "gram_fwd": {
    "1": {
     "base": {
-     "n": 3342,
+     "n": 3343,
      "mean": 0.18,
      "up": 51.3
     },
@@ -164,16 +164,16 @@
      "years_same_sign": "6/13"
     },
     ">2": {
-     "n": 589,
-     "mean": 0.05,
-     "up": 48.9,
+     "n": 590,
+     "mean": 0.06,
+     "up": 49.0,
      "excess": -0.13,
      "years_same_sign": "6/12"
     }
    },
    "3": {
     "base": {
-     "n": 3340,
+     "n": 3341,
      "mean": 0.55,
      "up": 57.0
     },
@@ -192,7 +192,7 @@
      "years_same_sign": "7/13"
     },
     "-1..1": {
-     "n": 1259,
+     "n": 1260,
      "mean": 0.61,
      "up": 56.4,
      "excess": 0.06,
@@ -215,7 +215,7 @@
    },
    "5": {
     "base": {
-     "n": 3338,
+     "n": 3339,
      "mean": 0.92,
      "up": 58.7
     },
@@ -234,9 +234,9 @@
      "years_same_sign": "8/13"
     },
     "-1..1": {
-     "n": 1257,
+     "n": 1258,
      "mean": 0.9,
-     "up": 58.6,
+     "up": 58.7,
      "excess": -0.02,
      "years_same_sign": "7/13"
     },
@@ -264,7 +264,7 @@
    "beta_same_day": 0.39
   },
   "other_days": {
-   "n": 2951,
+   "n": 2952,
    "beta_same_day": 0.09
   },
   "sunday_catchup_beta": 0.05,
@@ -286,15 +286,15 @@
   }
  },
  "coin_vs_gram": {
-  "coin_bubble": 3.96,
-  "gram_bubble": 0.91,
-  "spread": 3.05,
-  "lo": 3.13,
-  "hi": 12.76,
-  "zone": "coin_cheap",
+  "coin_bubble": 5.39,
+  "gram_bubble": 1.98,
+  "spread": 3.41,
+  "lo": 3.12,
+  "hi": 12.29,
+  "zone": "normal",
   "coin_bubble_p20_p80": [
    1.08,
-   12.11
+   12.07
   ],
   "relative": {
    "week": {
@@ -305,7 +305,7 @@
      "years_same_sign": "9/11"
     },
     "normal": {
-     "n": 1579,
+     "n": 1580,
      "coin_minus_gram_pct": 0.13,
      "coin_better_pct": 51.3,
      "years_same_sign": "8/13"
@@ -325,7 +325,7 @@
      "years_same_sign": "9/11"
     },
     "normal": {
-     "n": 1575,
+     "n": 1576,
      "coin_minus_gram_pct": 0.27,
      "coin_better_pct": 54.2,
      "years_same_sign": "8/13"
