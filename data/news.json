@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:48:52.328775+00:00",
+ "updated": "2026-12-31T13:58:13.766394+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -46,6 +46,27 @@
    ],
    "id": "bccc26515c",
    "title_fa": "با افزایش قیمت نفت پس از انتشار گزارشی مبنی بر اینکه کاخ سفید در حال بررسی حملات علیه ایران است، بازدهی خزانه‌داری آمریکا افزایش یافت."
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices climb as Trump weighs new strikes on Iran - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZG5VWlVKMk5BWDJncjdDRVNLbXh2ZFZQd1BXMzBGcndQT2o3U1hjb0g5OWtqLTJNai1aVE5IVmI5bE9PdVU5ajh6TXVZYmZJQTRrV2wzVXl4dmtOV1NLcWM3WUFaekRhSXdNMkh5ZHpYNjhfLUNLR0Z1NlhrU0ZnNXZGOGl4WEZEMjNPNWJsTHpRYmd5R0J4cEo5b0oyeElP?oc=5",
+   "time": "2026-12-31T13:43:24+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "c22b7faa19",
+   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -151,27 +172,6 @@
    ],
    "id": "2514a7c93f",
    "title_fa": "در حالی که ترامپ در نظر دارد حملات جدیدی به ایران انجام دهد، قیمت نفت افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Crude Oil Price Rises Over 5% on Last Trading Day of 2026 as Trump Weighs Fresh Military Strikes on Iran - Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORTFESEVrVVZQSFlTU185bVpRNjNleGpydW91ZUJIYXlBaWVqeVhjdHBXdk15Tmd2c09SVUdZS2RLWVlPMldVUmR6STM0X05qSmdDQlN4OW1zaHd1VG8xNkxBUXN5SklVRGxQemlYNlZrUEJxVHF0bXNoQlpfZkN6VkZHYkpxRWxyTjRTaGpnN1dUYVVnamdUM2hwYkRQZWdTZmhENE1uWjBOREdTNnIweDVsR1RvWEJteHVhTk1fRi11VEh0VFdCaHVUZmNxVkZ2bkZRYWxNWEJOMzhfdl9xcVNWdVA5UnhPVnc?oc=5",
-   "time": "2026-12-31T10:11:30+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "841fbaa2d5",
-   "title_fa": "قیمت نفت خام در آخرین روز معاملاتی سال 2026 بیش از 5 درصد افزایش یافت زیرا ترامپ در حال بررسی حملات نظامی جدید علیه ایران است."
   },
   {
    "src": "GoogleNews·oil",
@@ -367,6 +367,23 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Did seven tankers hit mines in the Strait of Hormuz? Iran says so, but no one has confirmed it - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2ducTk0MUJFdHgwN09yZnBXdTVYZ3N5NENJdjBqejVfYk81emROVHZPcVhGeXgxLXkxZGFjSjFta1J6OHBNZ1NQNWlhNDhZbThkMzNWS3pTM1gxT3FTZzRfXzFRM0x0WDJ6N2hDSjhld0dVdlVqQUp2R19YYks3eDBaUXNLZkVBbHRPQkZjdG5OUHRpMFN6cHBIazRsREtJbG82emFrRHVOLUZiWEtaYVZuRQ?oc=5",
+   "time": "2026-12-31T13:51:15+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "938a8bec37",
+   "title_fa": "آیا هفت نفتکش در تنگه هرمز با مین برخورد کردند؟ ایران این را می گوید، اما هیچ کس آن را تایید نکرده است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "US naval escorts alone won’t reopen the Strait of Hormuz - Asia Times",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUVlwSlc3MTgwZXcwaUpDdm1aMWpWa3RsZFByd0cxd3dLSUlUYmlQSVFWZ0ltSVBXUEJuSHl0aW1YbVA3X29LVnREMjhHd0wxVjhIeHFySkJFOGJuMnhnZURWSDU5NVJXU09mdmVaNHJtWTBZY1NGb3U4d19uRXNDQ0lVazU0LXJUdV9mZG9EVQ?oc=5",
    "time": "2026-12-31T13:19:59+00:00",
@@ -416,7 +433,7 @@
     "?"
    ],
    "id": "2e323a1dd6",
-   "title_fa": "Oil Prices Surge More Than 6% as Potential U.S. Strikes on Iran Fuel Supply Fears on Final Trading Day of 2026"
+   "title_fa": "افزایش بیش از 6 درصدی قیمت نفت به دلیل نگرانی احتمالی آمریکا از عرضه سوخت ایران در روز پایانی معاملات 2026"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -657,23 +674,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Iran says seven tankers caught fire after hitting naval mines in Strait of Hormuz - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXYtS1FRNEpnaHhZbG1YNWQzakVNUUdySjhleTVUb2E5STB3dUh1cXNGWERrM21ram9MOGZYLXZxTHRoY19HVS1NOVVfdExOU3R6aHRGSU90TXBhb2lRS1llYnJkY1FjeXkyRjY2R1hMSmNRUUFuekF2N19ERHN0cjR6TGpKRVRWTFkzYmtISmZpbGtjeUJRQThRa3JLMnQxU0hlbDZfYWlCQk14UEgzS0FjdTVlcjZ4Ym5mTExWVl9ObGFXSlE?oc=5",
-   "time": "2026-12-31T09:01:21+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d9c6ffc48b",
-   "title_fa": "ایران می گوید هفت نفتکش پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iran: 13 oil tankers caught fire in the Strait of Hormuz over two nights - جريدة القدس",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2dSM3VnWWNIUm5mMVAxczVXOF9maXI4SEkxSHc3bmZzM2hkcTFkOVNfS1BzVVgxZXpvTTBDMEZkQ01rTXJLeFdiUW1kOHJmelRHSEUyZDF6SWZWOXhmckNwU1UtaGxkTllRTkliZGlDWENodnhNTC1DdWVablcwZFYwTngzYXZpZ0h4R3g1cWRNQm9uellRRVZxODlod2w5QUNpTDZhN2N1UQ?oc=5",
    "time": "2026-12-31T08:52:00+00:00",
@@ -779,6 +779,23 @@
    ],
    "id": "5ef2ef7770",
    "title_fa": "ایران: 7 نفتکش پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفت."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says seven tankers caught fire after hitting naval mines in Strait of Hormuz - The Express Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmtLZXJCdnZRMTdCNUpTc2k4Y2IyVjVCUi1KajBwYmo1SDVZcXlsc1BXYW5zZ3JIVFprYXU1VUkzWFJIbVVkXzI5RVFVdlRCNENrZ0haQUxhTWtmQmVsQmlkTzJmYXk2T3dINWRvV09oaG9hREJCaFhodWxJNnllTE9tMjdocXBkeS1zTmo1b2VEWEVaWVZoeDRoUFlyQk0wc0JlT0dTOHlJNDJvT1BOd3ZNcWlrQjNqTkHSAcIBQVVfeXFMUHdKeUNjQ0d3NGxUWVRHUmNkVV9WVXhvNEFhWjljYlRVODJpOVFJSTRETVRvcGhpUmFYdTZleFR6cTJ6RnBqUXpwV1FjV3pTektLNEswaG14V3JRYkhxUnhzeTBJanRKOUhaYW9TUnFwUngzUWdWWWpPaFhkS1VTeFpSdWQtei1PeWMtRVN0N0F5SmpjTVRsMjRROWR4MVVJZ2xpUmF3YXpMbEhYVjBmbWIzaHJ0cGcwSGd1UjRCUldJeGc?oc=5",
+   "time": "2026-12-31T06:40:55+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d9c6ffc48b",
+   "title_fa": "ایران می گوید هفت نفتکش پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفتند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -926,7 +943,7 @@
     "+"
    ],
    "id": "8c36eecfd1",
-   "title_fa": "Oil surges on Iran worries, stocks struggle at year-end"
+   "title_fa": "افزایش قیمت نفت بر ایران نگران است، سهام در پایان سال با مشکل مواجه می شود"
   },
   {
    "src": "GoogleNews·oil",
@@ -1211,7 +1228,7 @@
     "?"
    ],
    "id": "051be6c73e",
-   "title_fa": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes"
+   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید است، ایران به جنگ «دردناک» خاورمیانه تهدید می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1228,7 +1245,7 @@
     "+"
    ],
    "id": "1f14679dc7",
-   "title_fa": "Iran’s Foreign Minister Holds Talks with Houthi Official Amid Escalating Tensions Between Yemen , Saudi Arabia"
+   "title_fa": "گفتگوی وزیر امور خارجه ایران با مقامات حوثی در بحبوحه تشدید تنش ها بین یمن و عربستان سعودی"
   },
   {
    "src": "GoogleNews·oil",
@@ -1316,8 +1333,7 @@
     "+",
     "?"
    ],
-   "id": "c6e322dee2",
-   "title_fa": "حمله ترامپ به ایران: سایت های هسته ای یا رهبران رژیم"
+   "id": "c6e322dee2"
   },
   {
    "src": "Investing·commodities",
@@ -1466,22 +1482,6 @@
     "?"
    ],
    "id": "8d7b2c0130"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Crew refuses to reboard sanctioned tanker after air attack at Yemeni port - Baird Maritime",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjI0aThQa0UyTDFtTGo0NTUwUmJ1azRzRTVURWpjdHk1bDdfU3JLNjdJc25UTUdQc195ZlNydld2ekxWbjduOHlhMlU0S215clNISDBDMHJaWjFPVHktaDNUWEVoR2NSazBUZnpiVE5pNUREMmhxUG0xOUFsc1hUb3FJTmt3N0pZdzVhV9IBmgFBVV95cUxNaW04eklxMTVZUDVYamdqdHktWk10TlB1VnVWbk93blpNcHdDVEtmektuN1VJSzhQcEExVndqaHphd3FsZ1dFd20wNFZmOHBBS3hoT09VaUVFMGVaNTgzN2d5MFNQZnAwQS1xN1VLbHkwQWpuNFZwNnNMd0FseWthczE5ZjlKTXFvNjdFMWxzZlBIb2E3WFpHQ0Fn?oc=5",
-   "time": "2026-12-31T10:18:47+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "8b9d4d0959"
   }
  ],
  "calendar": [
@@ -1523,7 +1523,7 @@
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (57)",
   "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "ok (0)",
+  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
