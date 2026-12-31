@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:24:46.343473+00:00",
+ "updated": "2026-12-31T08:34:03.418324+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -309,7 +309,7 @@
    "title_fa": "7 نفتکش پس از اصابت به مین های دریایی در تنگه هرمز آتش گرفتند"
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz - investingLive",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGJ5dExWZnhrVHdHeFl5cVdMX1ZHZzdDNEo1dHVFVXFHWFV3Z2o3alVZRm95cE9jYzJSV1lkRllFNy1MTnZ0dnFCRDYyaHBBZUQwMWNtLTlQcWFyU1JLLWxNbnJEM2lVaU1PT3RJcVVFRmxJbWxZZ3drOHdzc0hGa2xaTzhyWWkxWE5ha04tdDBuMFZ3R19PNjZ0Z2t4cjF4cDVRaHBaSFhybXdhcm5PcEZUMA?oc=5",
    "time": "2026-12-31T06:46:18+00:00",
@@ -326,23 +326,6 @@
    ],
    "id": "5ef85881ee",
    "title_fa": "ایران مدعی است که هفت نفتکش با مین های دریایی در تنگه هرمز برخورد کرده است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran: Fire breaks out in 7 tankers after colliding with naval mines in the Strait of Hormuz - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRll6Wk5BSGJGQU9lZER2cjU5YlhuekgyZXJJNk01X0hudzBFZ1phZFZjdnZRN0xlRnJGUEZXREtyMzliXzdKWTNBZHhYVnFrMU9La0NqdmYwODlWV0NlcVkzX21fUXRRVUhSWU9lVmEzVTR3X1hEVnVuem5YeG8wN3VFZ2owekdIWVFQRjNVVjRhY3NHc0wxQW5peU5UZ0xuUko0SEdQTnJlTVU4azhnWG1GMGdLTHM0a2ltRGhPbmRhQXlSY2pzS0hIdTNRNlBS?oc=5",
-   "time": "2026-12-31T06:45:26+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "5ef2ef7770",
-   "title_fa": "ایران: 7 نفتکش پس از برخورد با مین های دریایی در تنگه هرمز آتش گرفت."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -449,7 +432,7 @@
    "title_fa": "قیمت نفت به دلیل ترس از حمله جدید ایران افزایش یافت"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Oil prices rise more than 2% following fresh Houthi attacks on Saudi Arabia - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tcHpzVEx3SlBEc2NLcmxKODdROW0wSHp0eGptblNwU1NhNlVEd0FnUnY0MFYwUUdRUmk2dXNoT2lhV2I4bDNUbEU3ZnFpdE5LRFE?oc=5",
    "time": "2026-12-31T03:30:06+00:00",
@@ -466,6 +449,25 @@
    ],
    "id": "9160449920",
    "title_fa": "قیمت نفت در پی حملات جدید حوثی ها به عربستان سعودی بیش از 2 درصد افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Four oil tankers catch fire near Strait of Hormuz, claims Iran - Mid-Day",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQelFnTDA5OGFiYXhKZlhiT2phZ21KMW5mZ2VDbjdheXlMZEtsNVJYTWhIQVQxclZwWC1sMHZGLWZlWFZ3RjQ1LTVIdWVmN0M0ZVhDZEdNdEZJR19TeUVENFlITWtHYkxQT0tLaWpoLWVGSXk0UHdBRWd1ZV9MRUpEaWFQS0RSRlNVVk5jSGNvQ2pyWmVPOTlIMDhVZjljdFIzVWVFVjdCTFFJaC1TY21Mcnl1Nzl2a0hSdmUtaEszWlliTmlfd05aSUxXWC03QXI3OVlnT0tHODhSRDg3WkxrQQ?oc=5",
+   "time": "2026-12-31T03:22:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "f8dcf14e10",
+   "title_fa": "ایران - میانه روز ادعا می کند که چهار نفتکش در نزدیکی تنگه هرمز آتش گرفته اند"
   },
   {
    "src": "GoogleNews·Fed",
@@ -564,6 +566,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Network of Gulf oil transfers shifts to evade Iran attacks - Transport Topics",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfamV4bmJ1VlJhaVQxY1g4dG9uYU1DQVhrNzVYOERsUWg4R1hjX0lwVVZTZU5wRklHbzFhcHNyRm1HajJUQ3JRSnZtNklxSmIySXQ2ZVY0dm5Lb1otR2pFU3B1ek1INVJy?oc=5",
+   "time": "2026-12-30T16:21:45+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "804559ab79",
+   "title_fa": "شبکه انتقال نفت خلیج فارس برای فرار از حملات ایران تغییر می کند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "IRGC claims oil tanker attacks either side of Hormuz - Quantum Commodity Intelligence",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFlDSmlZZVhPaWNTbWpucUZGRTVmVmJabVIwSTV1UVk5TFZvQUp4RTJWMU4tb1NaVmFvcW1OLS1FRnlGM2ZmUFdQWnR0NlRGVGxncnJlRWc0NUhZN0xsMVFEdGxpVzRzWElPMk92MC1wRW5WbkJRUmpNTXFnaUpXZVFjZ2x0V0pNUnZSMV9mNElrY2lUS2wxdkRUWQ?oc=5",
    "time": "2026-12-30T15:50:53+00:00",
@@ -618,6 +639,25 @@
    ],
    "id": "2625cde15d",
    "title_fa": "ایران می گوید دو نفتکش دیگر در نزدیکی تنگه هرمز منفجر شدند"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump imposes 15% tariff on refined copper - Crisis Monitor",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTGotZWRGUjh4d0EwdWl5bld0RGNMRWN6SlpLMGxKNTZBV0lPNkRiWUo1aFYxSVVsYzFqdTVzUXUwYW5JUEg2eW9rcWRzV0RJVDRPX25WX1RDRFpZcDlNdUEtSUNDdy1waTNDV1ozR25nRmd1cUxtRnIzdEMwOTBVUjhoaGFxb1o3bEIzelUyM0s5aTA?oc=5",
+   "time": "2026-12-31T08:24:59+00:00",
+   "score": 5,
+   "tags": [
+    "جنگ تجاری",
+    "ترامپ",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "b67586482e",
+   "title_fa": "ترامپ تعرفه 15 درصدی بر مس تصفیه شده اعمال کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -696,7 +736,7 @@
    "title_fa": "شاخص دقیقه هاوکیش فدرال رزرو دلار را به 106.95 رساند. نرخ مبادله وون-دلار در بالای 1330 ثانیه در نوسان است"
   },
   {
-   "src": "GoogleNews·gold",
+   "src": "GoogleNews·central banks",
    "title": "Fed Minutes Lean Hawkish, Dollar Stays Elevated; Gold Down More Than 18%, On Pace for Worst Year Since 2013 - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yYm1tMWZCcHFaS3k3c3o4V1lSZ3FHbnN0MkNIa2xpTEhEeDVwM3FOTGdqOU5IV0MyQTRQdkxfRHZBRzgzOTlxVkkyU3Q5cGVoeS1fVWRvQ0xENG5INHRZdTE3aFVMcHc0cVJWMUM0R3BydnY4VVE?oc=5",
    "time": "2026-12-30T23:25:00+00:00",
@@ -829,7 +869,7 @@
    "title_fa": "شاخص دلار پیش از دقایقی پیش از فدرال رزرو به بالاترین حد 22 ماهه رسید! تحلیلگر نسبت به اصلاح هشدار داد"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·trade",
    "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
    "time": "2026-12-31T07:58:10+00:00",
@@ -1086,7 +1126,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump meets with national security team to weigh fresh strikes on Iran - Axios",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-   "time": "2026-12-31T03:21:57+00:00",
+   "time": "2026-12-31T03:29:51+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1263,8 +1303,7 @@
     "+",
     "?"
    ],
-   "id": "a1764f9372",
-   "title_fa": "دونالد ترامپ، رئیس‌جمهور آمریکا، در حالی که تیم امنیتی‌اش جلسه دارد، در حال بررسی حملات جدید به ایران در چند روز آینده است."
+   "id": "a1764f9372"
   },
   {
    "src": "GoogleNews·Fed",
@@ -1280,8 +1319,7 @@
     "?",
     "+"
    ],
-   "id": "68067f6908",
-   "title_fa": "دقایق فدرال رزرو بزرگترین هشدار پوپلاوا را برای سهام در حال پیشروی به سال 2027 تقویت می کند"
+   "id": "68067f6908"
   },
   {
    "src": "GoogleNews·trade",
@@ -1414,38 +1452,6 @@
     "?"
    ],
    "id": "82c63fde8f"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXFSSUFXOFM5bnVrOFZTWFV2dFRBZWpzTk1fc194R3NkUzhhdi02OXFmazZSNk1tVnR1TXRVVU10Q0lCcmltTmxWZzUxVW94bGQxVlpOb1F6SVhLb0wyLTdMQVBxbndVUjBnM09UcDhGN0ZERnNFNzF0Um1xcUtmTFFtVTZ5dUE2clhtUUVLbUVlal8zVFVB?oc=5",
-   "time": "2026-12-30T20:19:59+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "-",
-    "?"
-   ],
-   "id": "7eee35e271"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s Healthcare Crisis and the Exodus of Doctors - Iran Focus",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHN3cnJVTFd2TXFDQnlQR0J6amNxc1BlZTMwLXJEQ3JiYzNHQk1nSTBVQk53M0ZjeWp3ekZCOW0zTWJJT094T2VHUktsUkd3SW1SR3NTU29CQjJUTVpOSVA3amFQeFlENV9RNjdhNE5WX0tUQWJEQV85cFdNRngzR09CMHBCVlB2RHdj0gGQAUFVX3lxTFAzYmpPdDJrb3ZqcXdQdGo0TmtvN2dJQ0d6Q2IyeEp1NlJDVWUtdXNrQlJQbXdRazAyMnppZ1R4bmhKaUc4NzNhdzRGOVNsSV9hVGNzVlZ6d19zOG5GajhTNklGUHNnSHE1SnpKSVdYVHhpX1lxN1VuSVd4cWs5bmpEdHk0NG9ORHhKS01DWVhUTw?oc=5",
-   "time": "2026-12-30T20:15:52+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "6b1965e43e"
   }
  ],
  "calendar": [
@@ -1477,7 +1483,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (53)",
+  "GoogleNews·banks": "ok (57)",
   "GoogleNews·geopolitics": "ok (55)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
