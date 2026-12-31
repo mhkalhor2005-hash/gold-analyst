@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:25:51.856397+00:00",
+ "updated": "2026-12-31T05:35:13.145660+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -176,21 +176,6 @@
    ],
    "id": "8367d14530",
    "title_fa": "آیا استیبل کوین ها FDIC بیمه شده اند؟ قانون 18 ژانویه برای دارندگان"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "US Federal Deposit Insurance Corporation Issues Report Summarizing Fourth Quarter Financial Results For FDIC-Insured Institutions - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRGZvdjZSY2JrZ29BNDBzNk4zMXdRWWJBVXg2QWdVc1RrMHJRZlJQOVdDSTZxSlVoc0RLNk1rV01MbjlwTmhNWjF2ZlE5OWU1dkE4dzVMRjVYeFh0cFZhaFZrMExEQ0x5djZYbzA0QnVILVJZdjl1NTI1MEtwT09JOUk5QjdwVGVDcHRkX0dJMTV0ekpRYkpyR1AwNFlKWGVUYjhoNTZ4YzNydkVlbGhueW1BNzZYSUYwZlVLNnd0UnJ0VHNCMUQ3N3N1TXpNbERUV0tKZzBGaXpNdmVPOXEyMENxQnRUSDRPMDI1OEphTFRPQllYSDA1ZjdrT3lJdFRRZWk1MTlnRklFWC1qTGxoR0NzX0lOcUxzLVhqOGhNcTlXWnlSNFRxeA?oc=5",
-   "time": "2026-12-30T05:30:28+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "4fcf7aad6a",
-   "title_fa": "گزارش مسائل مربوط به شرکت بیمه سپرده فدرال ایالات متحده که نتایج مالی سه ماهه چهارم را برای مؤسسات بیمه شده FDIC خلاصه می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -535,25 +520,6 @@
    "title_fa": "قیمت طلا در فدرال رزرو به پایین ترین حد بیش از یک ماه اخیر به زیر 3550 دلار رسید"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "Fed minutes show almost all officials backed December rate hike, inflation risks remain high - China Labour Bulletin",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEY0TUw3dzNjOHlTOTV2NUphRVliaFd2SVZXZG5MTkRzS2hMazNVUzhtZk1NNnpTMGF6NXdEMF9MRlhoOENwLVIxb0hrY245U0xQSk9pa0lGd0p4OVZrck9HdlI1WTQ2d2ljQ0JDeHpiMWo3VnFIQ0VZQ2M2czUwakFmMVpmZ0FNaUpqR2NKd1ZULU5DMWEzWDFfVWNxN2c?oc=5",
-   "time": "2026-12-30T22:30:18+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "چین/شرق آسیا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "b354e5b530",
-   "title_fa": "صورتجلسه فدرال رزرو نشان می دهد که تقریباً همه مقامات از افزایش نرخ بهره در ماه دسامبر حمایت کردند، ریسک تورم همچنان بالاست"
-  },
-  {
    "src": "GoogleNews·dollar",
    "title": "Treasury Yields Inch Lower as Fed Minutes Point to More Tightening - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2x3cUg3Uy10UXhzTF9keENhWXM2ZHNtbGFSYzFuaFBpMHFaYVJCN0hHanU5eGdiZUtWLS11ZUZ5bUhEbV9KbE1LNDdyUGlQMXhPOGptbHkyS1NkTHRVT0trYmpud3o2ZlhmWDE3NTlfaWItYmFYMUZwV2ZiZ2RldE9kd2dSMGNvNktEMnBnUWcwQQ?oc=5",
@@ -571,6 +537,25 @@
    ],
    "id": "617bd90bde",
    "title_fa": "بازده خزانه داری اینچ کاهش می یابد زیرا دقایق فدرال رزرو به انقباض بیشتر اشاره می کند"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "Fed minutes show almost all officials backed December rate hike, inflation risks remain high - China Labour Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEY0TUw3dzNjOHlTOTV2NUphRVliaFd2SVZXZG5MTkRzS2hMazNVUzhtZk1NNnpTMGF6NXdEMF9MRlhoOENwLVIxb0hrY245U0xQSk9pa0lGd0p4OVZrck9HdlI1WTQ2d2ljQ0JDeHpiMWo3VnFIQ0VZQ2M2czUwakFmMVpmZ0FNaUpqR2NKd1ZULU5DMWEzWDFfVWNxN2c?oc=5",
+   "time": "2026-12-30T21:28:38+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "b354e5b530",
+   "title_fa": "صورتجلسه فدرال رزرو نشان می دهد که تقریباً همه مقامات از افزایش نرخ بهره در ماه دسامبر حمایت کردند، ریسک تورم همچنان بالاست"
   },
   {
    "src": "GoogleNews·trade",
@@ -631,12 +616,12 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump announces 25 percent tariff on countries trading with Iran - Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0tXQnRfbjVyTUhoWkg2dVFjWkFvdWl4Q0VBTTR0d21jZWNkVUV2Si1haE55TFc1RFBqTjlsNTJoeldYMnA0Yk9KeDBRRF9GampoZ1Fubjl3Q2F2WXFja01IZ1VuSG4xZy1FM2NJMk4zbFpXTnJWRkVMZl9pNE1TOTdwbWsyTG5nekd1V0hRY2JNSFE1aks2V2x3WlZwd3k3UWhRVkc3Mm1tTzh0NmxzSlBod0FtTU9Ua25LQmVR?oc=5",
-   "time": "2026-12-30T18:09:52+00:00",
+   "title": "US senators call for insider trading probe into Trump over tariff pause - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNek1VeGxtTVRaN3VQd0xMRGxWcUR1V0lIcjVXVmhSaTFSbVpIRUZ1S3lnQ2phT0hoelBZYjRiZUtQSUUzNklYMl9QdmFUZXRjNFp3MlU1eDhQSEpfdC1CM1ZxSW43RVRrTlRKLXRaNzlMclp2aU9CbnZJbVJnZDQ3eA?oc=5",
+   "time": "2026-12-30T17:36:32+00:00",
    "score": 5,
    "tags": [
-    "ایران/خاورمیانه",
+    "سیاست پولی انبساطی",
     "جنگ تجاری",
     "ترامپ"
    ],
@@ -645,8 +630,8 @@
     "+",
     "?"
    ],
-   "id": "840d706bdb",
-   "title_fa": "ترامپ تعرفه 25 درصدی را برای کشورهای مبادله‌کننده با ایران اعلام کرد"
+   "id": "591c867ad6",
+   "title_fa": "سناتورهای آمریکایی خواستار تحقیقات تجاری داخلی درباره ترامپ در مورد توقف تعرفه ها شدند"
   },
   {
    "src": "GoogleNews·dollar",
@@ -780,8 +765,8 @@
   {
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump considers striking Iran’s Pickaxe Mountain nuclear site, CNN reports - Roya News English",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwYmJra1BhNmU1SFpqNlZBQ2ZiUWRYR0xmMkFaSnBLdzJvWVk0T0p3ZEhFWVlTbnF0dFNPS0gwWDIyYXhTYVczVg?oc=5",
-   "time": "2026-12-31T04:17:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHZXTDFTWGFKSE1HdmNDUGV5V3lQeFB5Rm14b1dIMUZnZlAxUTQ0cF9RMy1NRERsTVVhYzc1aTFuNTR1RTdrQThGTTQ4cm1CWjVjLTBZTURacEpzYU1BY2k0TU13STRVY2VzSzdBNE5rVjhTY21fd0hfcG92OW1GY2RmWlhMeE9RcVR1c0F3YWtKdjdzbmNDaDI1TzdPMGVkcEdLZE9JUzl0VVVTRnJOdk5vMmdDMTdVR3c?oc=5",
+   "time": "2026-12-31T04:17:40+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -800,7 +785,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump meets with national security team to weigh fresh strikes on Iran - Axios",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-   "time": "2026-12-31T03:19:15+00:00",
+   "time": "2026-12-31T03:33:19+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1287,7 +1272,8 @@
     "+",
     "?"
    ],
-   "id": "b0843b63bb"
+   "id": "b0843b63bb",
+   "title_fa": "شفق نیوز..سپاه از آتش سوزی نفتکش در شرق هرمز خبر داد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1442,6 +1428,22 @@
     "+"
    ],
    "id": "ace5c7a210"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US War on Iran Fails to Destroy Tehran's Military Capabilities - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NnN3M1JsWllJVm1EX2FVSDVSaThuVG01OU9yaURWVUcyVllJbDF6LXY1QzNyQ0tMN2JIZ2pOTXBCRThfS3MtZ0o0ay1HbnZUeDdkdUdob29sdldwUlhUSGhxc0J2ekdK?oc=5",
+   "time": "2026-12-30T16:46:33+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "1d86fae585"
   }
  ],
  "calendar": [
@@ -1474,18 +1476,18 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (46)",
+  "GoogleNews·geopolitics": "ok (48)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (86)",
-  "GoogleNews·trade": "ok (92)",
+  "GoogleNews·trade": "ok (94)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (75)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
-  "GoogleNews·بانک مرکزی و سکه": "HTTP 429 (0)",
+  "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
