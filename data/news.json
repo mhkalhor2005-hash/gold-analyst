@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:27:00.182683+00:00",
+ "updated": "2026-12-31T20:36:27.122424+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -113,6 +113,21 @@
    ],
    "id": "b94f0bc729",
    "title_fa": "سهام با سقوط نفت، جهش بازدهی خزانه داری در مورد احتمال حمله به ایران"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "Stablecoins Aren’t FDIC-Insured – Use Them to Move Money, Not to Save It - Money Crashers",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UWHo3ZTB2NDlISGFmV01jY2lsb2IwSjJiU3czT3ctd0Z5Y1FzR2dJZUt2TVJtVkVCQlR3TWE4ei1MZU5UMHVKMHJibnlraExac3NyRmR1Z1ZGQ05PS3R6RnVFSHFsRk9iZVpR?oc=5",
+   "time": "2026-12-31T19:50:00+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "55a20d55c0",
+   "title_fa": "استیبل کوین ها تحت بیمه FDIC نیستند - از آنها برای انتقال پول استفاده کنید نه برای پس انداز"
   },
   {
    "src": "GoogleNews·oil",
@@ -426,7 +441,7 @@
   {
    "src": "GoogleNews·oil",
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL?oc=5",
    "time": "2026-12-31T08:40:01+00:00",
    "score": 7,
    "tags": [
@@ -464,6 +479,44 @@
    ],
    "id": "1021a742bc",
    "title_fa": "طلا و نقره با کاهش دقایق تندرو فدرال رزرو در وال استریت، سقوط نفت خام - گزارش کیتکو PM، ضررهای خود را افزایش دادند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Four oil tankers explode near Strait of Hormuz: IRGC - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE83eTRQUDY1LVVnWGZUQ21vVUJYa0RCUkdvNGJ5WGV3UGV5M3h4Nmt6bGJycHRFVW5nb0Fz?oc=5",
+   "time": "2026-12-31T20:25:55+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "961d4ff52a",
+   "title_fa": "انفجار چهار تانکر نفت در نزدیکی تنگه هرمز: سپاه پاسداران انقلاب اسلامی"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+   "time": "2026-12-31T20:06:31+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "616cffc616",
+   "title_fa": "در حالی که ترامپ از سرگیری حملات ایران را ارزیابی می کند، نفت 7 درصد افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -532,27 +585,6 @@
    ],
    "id": "9963c75627",
    "title_fa": "در بحبوحه چشم انداز اقدام نظامی مجدد آمریکا علیه ایران، قیمت نفت بیش از 6 درصد افزایش یافت"
-  },
-  {
-   "src": "Investing·commodities",
-   "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
-   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "time": "2026-12-31T17:00:22+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "616cffc616",
-   "title_fa": "در حالی که ترامپ از سرگیری حملات ایران را ارزیابی می کند، نفت 7 درصد افزایش یافت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1219,8 +1251,8 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Will gas prices rise? Oil jumps on Iran tensions - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDVnl6bHI1c25HTm9RdXZtY091ZkM1ZlEwUHZDbl9HXzVaN0hNdWdwalRmQ0RrUmJYNGhHVEh2Z1BvUjFMQkhtZUVseWVMdVVHaWRfdUJ2YWhvRWYxMmM0ZDdNcHk3SUpsdzVZT3V3Y0oxVHZZWXVxUw?oc=5",
+   "title": "Will gas prices rise? Oil jumps on Iran tensions - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52N3I2RzgxcXVQaW9vdkwwQWJUbnJSMmpzNmpGRXBvODlPaWFUanBtOWRCcTVzTXVRcldRN1lMNFItTDl4Y2FUSVQ4Q0tlWEUtYXl2OVlGOU9RVUtiNEV6bzRvbDhWMEYxSEhqaVNPbld2RlZ2YnotTFotWGxVSEk?oc=5",
    "time": "2026-12-31T16:25:40+00:00",
    "score": 5,
    "tags": [
@@ -1233,7 +1265,7 @@
     "?",
     "+"
    ],
-   "id": "539a14ed9a",
+   "id": "7d972a7264",
    "title_fa": "آیا قیمت بنزین افزایش می یابد؟ جهش نفت بر تنش های ایران"
   },
   {
@@ -1309,8 +1341,7 @@
     "+",
     "?"
    ],
-   "id": "6d81f6bc3b",
-   "title_fa": "ترامپ نه راه رو به جلو یا عقب دارد. تنگه هرمز همچنان در کنترل ایران است"
+   "id": "6d81f6bc3b"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1328,8 +1359,7 @@
     "?",
     "?"
    ],
-   "id": "377b5ec30e",
-   "title_fa": "قیمت نفت بیش از 4 درصد افزایش یافت زیرا ایران از آتش سوزی 7 نفتکش خبر داد، ترامپ در حال بررسی حملات جدید است."
+   "id": "377b5ec30e"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1386,7 +1416,7 @@
    "id": "7a3fe07852"
   },
   {
-   "src": "GoogleNews·dollar",
+   "src": "GoogleNews·Fed",
    "title": "Surging Treasury Yields, Hawkish Fed Reinforce Puplava’s Warning for Stocks Heading Into 2027 - Financial Sense",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRV9DekE2TU4wWVl5SVBhbG9IbE5NdzRIMVFuQUJITHpiTTFFR29YZ3hVcXNoWXExSGZLZ0VyRW41X1dNbF96dTVDYXBKcUFnVDVfdzMzZGgtUzVfbmZzTGNhZFFRRE50QVFtS3QyN0JOQ3NhaHkzNl9YSDBjLUtpSV9jNGtMQkdxWGlLd1o1UUdmWWoxMDZ0eTFyUFRIa3lkZzlwU0lWSFdZQnRpYVZrMzI1Y0N2VGNOSU5DX3Z3YWo3Zw?oc=5",
    "time": "2026-12-30T22:28:00+00:00",
@@ -1420,24 +1450,6 @@
     "?"
    ],
    "id": "aa2af83203"
-  },
-  {
-   "src": "GoogleNews·gold",
-   "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUW5yNTFqaUVoMFkwTjVvT1NSRm1obVFEUXlGZFplUmEwQVpvWW0zdHRzNGU2ZGsxcU8yeGxlV0t0d2psX1VObEFiRHhTbFBib091T1NndUpzYmJpY3ZaVFdGY0NZc2wzeEF5MDZFYXRIM0hYSWw2MDRKX2VPd0F1bW1OY3ljQ0IwcVR5VnlkN2ozenlRTV9pcHk2bmxvblF0ekcwOWtOT3E?oc=5",
-   "time": "2026-12-30T20:28:56+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "46a4a3848c"
   },
   {
    "src": "GoogleNews·oil",
@@ -1486,22 +1498,6 @@
     "+"
    ],
    "id": "1f14679dc7"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Carnival stock drops as oil prices surge on Iran fears - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHd5LUkzRFFBLWNUM3lJQ29jMEl4ckxYQW8zemJkN3ZMVVdjYTJ0enAxX0lrQUtZcFNtSEYxVHJoRUtYY0VtNGMtTDFNcVhtanNBcmRzdllCNUtKQVNhZk9nTEJ0aVkwU2tsOUF5RzhLanZTdzBsV08tX0U3MFVQWGNQY2E5OTVQdldBMGlGU1RCQ3R0ZlMtdGVMY1Utd05Rbi1zQlpVcjhPVGps?oc=5",
-   "time": "2026-12-31T19:21:41+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "a19c909b0b"
   }
  ],
  "calendar": [
@@ -1534,14 +1530,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (42)",
+  "GoogleNews·geopolitics": "ok (79)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (60)",
+  "GoogleNews·dollar": "ok (59)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
