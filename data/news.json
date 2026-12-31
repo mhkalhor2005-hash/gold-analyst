@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:41:08.693671+00:00",
+ "updated": "2026-12-31T03:51:01.662727+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -44,27 +44,6 @@
    ],
    "id": "542037d4a2",
    "title_fa": "ترامپ حملات جدید ایران را در شرایطی که تنش‌های هرمز تهدید می‌کند، ارزیابی می‌کند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Jump Over 3% as Trump Considers Resuming Military Strikes on Iran - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSno4cFJjSWp5RXJBSFMtOW5oVEhBek45NHhrM2FFR0w4bW5NazJpZnRudHdsSjU4UnJpczdoWFYtc01ReHFISmxaQ2xfWnQzQUtaY2pGSkdOeGc4V0dCLW9PY0VQV3RQT2M0eEJsTjZtRTkxdU1Dak80bC1JSWVGN1F1ZkQ5Ym53OFh5amxJWF9YVEpUR3JVZG5jUDRkb0pyNG5HUm9HZ3RrQWNON0xaTEZnaGZURlBEdmZ3cW81R1lDTkxQUWpQVUhQT1Y4ZXZPSVE?oc=5",
-   "time": "2026-12-31T01:38:46+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "03868f039c",
-   "title_fa": "در حالی که ترامپ در نظر دارد حملات نظامی علیه ایران را از سر بگیرد، قیمت نفت بیش از 3 درصد جهش کرد"
   },
   {
    "src": "GoogleNews·gold",
@@ -407,25 +386,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "South Korea Moves Naval Mission Closer to Hormuz, but Says It Is Not Joining the Iran War - Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkNrT2JrT2RIS3ZsT1BmSTB1UHA3QmFDcnI1Q0pHbkp5UV9QNlRmTTFhdnZYb1BlSmJzYjM5MTA5eDZWZlR5WjRsdkFfWGlTUy1KNnBUaGRwbENtdnU4RHZ0bUVvODhLY3NfT05sU0pFYllFbjhWT241RlZSQ3ItZFpUUjhrRk5D?oc=5",
-   "time": "2026-12-30T14:18:04+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "7668f4a57f",
-   "title_fa": "کره جنوبی ماموریت دریایی خود را به هرمز نزدیک می کند اما می گوید به جنگ ایران نمی پیوندد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGFuUVprN3RTbEhfYlBSTmRERXNyQnZ3TzFEZWhRUHQwUmlONW92RmowVDVVV0dXQzdQVmt0OC1CM2IxTkRUNmR2cjdqX3pTTldXa3d1REpxYW5LZjZUeEZwX3hhdW44TXVvd000aVk5b0M1UGV5TDBFenZ0M2x1UkwzdjVvXy01M0NaeHI5eC1ZTGdYLVZZci1UZWo3UXUwcnVzSXJaMlJMQ1oydGRfWEJENU9US3ZBS0FVTNIBwgFBVV95cUxQRC1yWHpCX3JjbXBDc2hHTEJodVlTdkE3UV9yLVlEa3lTdnBxRm9WdFVqWVdDeWNSamZMbGtEM2U0T1NIRFVXclRDOVY3NzdXdHBKVmJOd1p1S2tmNnIwUUhkTUw5WDRrSENXQWJZODRpcFY1Z1FScUZsbm5JRVltNy1xdzZaVlFrOVlnd0R1WGZUNEYwelp2R056Z1RETWFEbzdjTEZTN2E1N2JodDU0a3BqX29mZVB1MXBFems4cGRNQQ?oc=5",
    "time": "2026-12-30T09:30:00+00:00",
@@ -447,7 +407,7 @@
    "src": "GoogleNews·central banks",
    "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations - WSJ",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
-   "time": "2026-12-31T00:07:45+00:00",
+   "time": "2026-12-31T00:05:00+00:00",
    "score": 5,
    "tags": [
     "سیاست پولی انقباضی",
@@ -559,6 +519,25 @@
   },
   {
    "src": "GoogleNews·trade",
+   "title": "US senators call for insider trading probe into Trump over tariff pause - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnLTBXZnBZVWFlMzk2TklZdXZuMFBsdFVGeHdZVDBVT2xsVkliLUt1QXVnTG1wMzlLZFhnZ0I2YUcxendRTDJhZWJOY0VrTXpKenVtbG9VYlhxY19SemE1Tk50T1pfM1ZKUHplc24xak9lSFJJNVZSc0M0Zw?oc=5",
+   "time": "2026-12-30T21:37:54+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انبساطی",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "591c867ad6",
+   "title_fa": "سناتورهای آمریکایی خواستار تحقیقات تجاری داخلی درباره ترامپ در مورد توقف تعرفه ها شدند"
+  },
+  {
+   "src": "GoogleNews·trade",
    "title": "Mexico Pushes to Resume Cuba Oil Shipments Despite Trump Tariff Threats - gadget.qoo10.co.id",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTm9vZ2g3LVZreGNHeFdRME1jM1I3NXZsUXJMN18tc3o0NE9GNTVSWFQyN1VoMGhyWHlZNW9UQUVDRlFGcnZKQ2hDcWhhczZyeG1DSmFQU2dpSHlaZVpQOWtEUjBUM1hJWkZfSUpkSzd4bVk1UXdYSEJzWURxYjNnMTd1c0NMME13Wkt6ZWNibVBXUmNOLWF6bw?oc=5",
    "time": "2026-12-30T20:47:51+00:00",
@@ -597,12 +576,12 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "US senators call for insider trading probe into Trump over tariff pause - New Age BD",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNek1VeGxtTVRaN3VQd0xMRGxWcUR1V0lIcjVXVmhSaTFSbVpIRUZ1S3lnQ2phT0hoelBZYjRiZUtQSUUzNklYMl9QdmFUZXRjNFp3MlU1eDhQSEpfdC1CM1ZxSW43RVRrTlRKLXRaNzlMclp2aU9CbnZJbVJnZDQ3eA?oc=5",
-   "time": "2026-12-30T17:36:32+00:00",
+   "title": "Trump announces 25 percent tariff on countries trading with Iran - Bota Sot",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0tXQnRfbjVyTUhoWkg2dVFjWkFvdWl4Q0VBTTR0d21jZWNkVUV2Si1haE55TFc1RFBqTjlsNTJoeldYMnA0Yk9KeDBRRF9GampoZ1Fubjl3Q2F2WXFja01IZ1VuSG4xZy1FM2NJMk4zbFpXTnJWRkVMZl9pNE1TOTdwbWsyTG5nekd1V0hRY2JNSFE1aks2V2x3WlZwd3k3UWhRVkc3Mm1tTzh0NmxzSlBod0FtTU9Ua25LQmVR?oc=5",
+   "time": "2026-12-30T18:09:52+00:00",
    "score": 5,
    "tags": [
-    "سیاست پولی انبساطی",
+    "ایران/خاورمیانه",
     "جنگ تجاری",
     "ترامپ"
    ],
@@ -611,8 +590,8 @@
     "+",
     "?"
    ],
-   "id": "591c867ad6",
-   "title_fa": "سناتورهای آمریکایی خواستار تحقیقات تجاری داخلی درباره ترامپ در مورد توقف تعرفه ها شدند"
+   "id": "840d706bdb",
+   "title_fa": "ترامپ تعرفه 25 درصدی را برای کشورهای مبادله‌کننده با ایران اعلام کرد"
   },
   {
    "src": "GoogleNews·dollar",
@@ -693,7 +672,7 @@
    "title_fa": "ایالات متحده «در انتظار حملات جدید ایران» است، تهران ویدیوی ترور ترامپ را منتشر کرد"
   },
   {
-   "src": "GoogleNews·gold desks",
+   "src": "GoogleNews·Fed",
    "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
    "time": "2026-12-31T02:22:00+00:00",
@@ -1077,6 +1056,23 @@
    "title_fa": "جنگ جهانی سوم: آیا ترامپ فقط خط قرمز خود را برای چین بر سر تایوان آشکار کرد؟"
   },
   {
+   "src": "GoogleNews·Fed",
+   "title": "Watch All Fed Officials Supported Rate Hike, FOMC Minutes Show - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM29YblNwSkZZdmJQSlhXUU1HRTNKWlg2c3Mtd25PUkdtVU1Oa3F1RFhoYkIxNm13dWh3MkIxTFozLTl2UGRyXzROdjFPdG5VZ1ZoVTlUUXk2RHE3Z2dXTzVtUG1ZRU9xSTdqNTROeFZYdVpEUVR6d2JNMXlXUUhJR2lwcDBNd3RTeFM0OEtPVHkzRFN2QVlYUGRyMWQwZzZrTGdIMnVGV1l3WkRweU1N?oc=5",
+   "time": "2026-12-30T19:32:30+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "74c1fecc2f",
+   "title_fa": "طبق صورتجلسه FOMC، همه مقامات فدرال رزرو از افزایش نرخ بهره حمایت کردند"
+  },
+  {
    "src": "GoogleNews·gold desks",
    "title": "Japanese Yen trims gains as hawkish Fed minutes boost the USD - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2I1LTRSZlNPYWxwRHRPTk1tcms4Tm82WTJmMUlYYnZkQ3dXUkZVd09wSEJ3ZmhSbzdwOVV6MFdWdjZCWjFxU3ZtaW9vVjl3dUVRdHo2bXBJVkFmUEZMV1FXQ0J5WVI4Z29fYWhZTWNncGlMUkVJOFNmQkFrSlZVRFU1QzhCVXhkYnh0Uktvc1NvQ2lva0FENHJROER1OTFqRURyYmNRSGNuQmtPQnc?oc=5",
@@ -1307,24 +1303,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "I swore that Trump said that all of Iran's nuclear p - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU0lqNllESzdEd3VIbEplZUtJT0ZrVDNYMXJpRVg5Rmt6STJ3Q3V0aWJfeUZQcEIxTXlBU0hWRjJEdndleEJDY3ZUSmVZdEJjLWRMMnpreVVLSTlBZlFyQXJuTGdmWmp1Ui01ZHFGZ2FBVXBPemRhdEl3dUtMVzZBTFBvZm8wNTVTSjNjTFhIWXpqSDRqQ3FteHltQ1BWYm9MejdyRG9iQndIeF9GaTI3Qm5NVS1uQXZMNk43TFdhT2dLN0Y1ZjhwZzNvSQ?oc=5",
-   "time": "2026-12-30T16:41:38+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "66a6ff7cd3"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "Beyond Nuclear Weapons: Is AI the New Global Threat? | TV7 Editor’s Note - TV7 Israel News",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tckNjd2dmZU5fM3R2MUE5b3F6ak5qSFo0R0wwX0tKYkxIS2VBTGw4N2FST3BoQjUxNm5WMnp4QXpfUEVNaFR5Mk4yVndCVWpRcjl2WExZeVM3UUQ5VVBlOC1ReVhiLVZUUW01emd1R1ZzZnlTUFVN?oc=5",
    "time": "2026-12-30T16:04:53+00:00",
@@ -1436,6 +1414,24 @@
     "?"
    ],
    "id": "af165821cd"
+  },
+  {
+   "src": "GoogleNews·gold",
+   "title": "Gold and Silver Near 15-Month Lows as World Condemns Trump's Cuba Attack - www.bullionvault.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3RPMXhHaVpIOElheWoya0o1SDViSGJjX1JVQmg2MTN0cEJRVHlza3l1QzdOcU8zWVhybDRULU5TRmM0NWtwLUNIRkpfN3E3bjY1RGs0YjVNTWJuZlh6S2YwRjEwQmNKMXlXM3VNRlB1ZGFxcUd4UEp3NC1lRDY3TmtENk51QjdpZDJKdmJOZE5TbHc?oc=5",
+   "time": "2026-12-30T14:00:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ترامپ",
+    "طلا"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "098b772acd"
   }
  ],
  "calendar": [
@@ -1468,14 +1464,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (51)",
+  "GoogleNews·geopolitics": "ok (54)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (83)",
-  "GoogleNews·trade": "ok (62)",
+  "GoogleNews·trade": "ok (68)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (71)",
+  "GoogleNews·dollar": "ok (70)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
