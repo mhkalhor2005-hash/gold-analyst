@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:38:29.810767+00:00",
+ "updated": "2026-12-31T04:47:55.939989+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -23,6 +23,27 @@
    ],
    "id": "4c17e450fd",
    "title_fa": "حمله ترامپ به کوبا پس از ونزوئلا و ایران، آسیای جنوب شرقی نسبت به تعرفه ها را آزمایش می کند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Intl Oil Prices Soar ~4% amid Reports Trump Mulls Renewed Major Military Strikes on Iran - AASTOCKS.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONmoyWDdHam4ybkZPdHdmRkF6bDBSV0EwbS1hN09qWDFsQm92b2NVX0wwYjQ5LWE4RkYzMVNJQk5IcTlNUWdwMGR1eHl2ajZpa3ZiLVJVQl9SS3J3X2MzZkoxUFFyQWdiX21wSi1aaEdwdXBqWldyVHZaQVJ1Wm1WV1o1N3RPQQ?oc=5",
+   "time": "2026-12-31T04:07:00+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "67182c957a",
+   "title_fa": "قیمت نفت بین‌المللی در پی گزارش‌هایی مبنی بر تجدید حملات نظامی بزرگ علیه ایران توسط ترامپ، 4 درصد افزایش یافت."
   },
   {
    "src": "Investing·economy",
@@ -440,7 +461,7 @@
    "title_fa": "سقوط سهام آسیایی، افزایش قیمت نفت در حالی که ترامپ حملات ایران را سنگین می کند"
   },
   {
-   "src": "GoogleNews·central banks",
+   "src": "GoogleNews·Fed",
    "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations - WSJ",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
    "time": "2026-12-31T00:05:00+00:00",
@@ -649,6 +670,23 @@
    "title_fa": "بازدهی خزانه داری ایالات متحده افزایش یافت زیرا سرمایه گذاران منتظر دقایق فدرال رزرو بودند. قیمت نفت پیش از آمار موجودی انبارهای آمریکا کاهش یافت."
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT3Z5OEZMbFBhZi1xZ2ZrNXA0T1ZwY1NpY0VIWk55X3p0NThJdFFRTmY0aVBPYk1JR3RsMk5ZX1pnNWFyYU9RNlZndVoyc3NRQWpld3RWdlpIRlpBMElTQW1TYnloWnZ3SmlobnhrV3lDbzZ4VkRqdlUyWjJ3WHp1MG9kTjg1bUlOMkNPR1lqdXNZZk5SSExCTV94VkhvRVZoR1YyMTgyM2VOU2UzTWIxWEplSkgzaEd1bWNtTFM2UW5BeXRBa1ExMg?oc=5",
+   "time": "2026-12-31T04:35:19+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "7908f1da59",
+   "title_fa": "به دنبال گزارشی مبنی بر اینکه آمریکا در حال بررسی حملات جدید ایران است، قیمت نفت نزدیک به 4 درصد افزایش یافت"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump considers striking Iran’s Pickaxe Mountain nuclear site, CNN reports - Roya News English",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwYmJra1BhNmU1SFpqNlZBQ2ZiUWRYR0xmMkFaSnBLdzJvWVk0T0p3ZEhFWVlTbnF0dFNPS0gwWDIyYXhTYVczVg?oc=5",
@@ -687,26 +725,7 @@
    "title_fa": "گزارش ها: ترامپ در حال بررسی حملات جدید علیه ایران است"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump meets with national security team to weigh fresh strikes on Iran - Axios",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-   "time": "2026-12-31T03:37:12+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "41aa000450",
-   "title_fa": "ترامپ با تیم امنیت ملی دیدار کرد تا حملات جدید علیه ایران را ارزیابی کند"
-  },
-  {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Fed",
    "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
    "time": "2026-12-31T03:29:00+00:00",
@@ -742,6 +761,25 @@
    ],
    "id": "e575268cb1",
    "title_fa": "پس از حملات کوبا، ترامپ حمله جدید به ایران را ارزیابی کرد و نشست امنیتی را بر سایت هسته‌ای متمرکز خواند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump meets with national security team to weigh fresh strikes on Iran - Axios",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
+   "time": "2026-12-31T02:45:28+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "41aa000450",
+   "title_fa": "ترامپ با تیم امنیت ملی دیدار کرد تا حملات جدید علیه ایران را ارزیابی کند"
   },
   {
    "src": "GoogleNews·US data",
@@ -882,6 +920,23 @@
    ],
    "id": "68067f6908",
    "title_fa": "دقایق فدرال رزرو بزرگترین هشدار پوپلاوا را برای سهام در حال پیشروی به سال 2027 تقویت می کند"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMlIwNnBGSXJDdWI2Zk52RFlHYjFXbUxOMlNkMTlIODlPbFFjaEM3WkNjM3JMSllrV19LQ0lDazRpOTBsNVVWY052UW9vUll0S1NUM3Z0VlVaZk9VbmQwV0lSZUUzMGpVMHNxQ00wOGI1aTl4SHFsTUx3UWpOS1FvdENSWk5YZlhxblJSX2hPQTBmMWg4WkJUVlJtcTc5QQ?oc=5",
+   "time": "2026-12-30T22:24:23+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "4b572dec67",
+   "title_fa": "بازدهی کانادا کاهش می یابد زیرا دقایقی تندرو فدرال رزرو، زیان سهام به سمت اوراق قرضه حرکت می کند"
   },
   {
    "src": "GoogleNews·trade",
@@ -1234,8 +1289,7 @@
     "+",
     "?"
    ],
-   "id": "08ace34c60",
-   "title_fa": "با وجود ادعای پیروزی ترامپ، اهداف جنگی ایالات متحده در ایران کوتاه می‌آیند"
+   "id": "08ace34c60"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1253,8 +1307,7 @@
     "+",
     "?"
    ],
-   "id": "37df3baee1",
-   "title_fa": "در داخل جنگ فریبنده ترامپ علیه ایران"
+   "id": "37df3baee1"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1270,8 +1323,7 @@
     "+",
     "+"
    ],
-   "id": "8cb71cf6fd",
-   "title_fa": "ایران بار دیگر بر تنگه هرمز کنترل می کند"
+   "id": "8cb71cf6fd"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1388,54 +1440,6 @@
     "?"
    ],
    "id": "fa4acfcd17"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran’s navy reports fifth tanker fire near Strait of Hormuz - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lTVJLY19HRk4xMFZqSndvTEU1d25nQ2FkS29VUW9Mc1VRYmFxWHNpTll3dTZFem5tN2hpSUJNc3N1dWJHOGxDcEgtVEhvQ2NydXc?oc=5",
-   "time": "2026-12-30T15:33:39+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "df3b4c8763"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran hits aframax tanker as December attack toll grows - TradeWinds News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGxXYmF1SW9ocUNoNjI5Wk10QS0yeEFRMmZqUXJWLS1vdVNCbFVTVkJSblRsb2hLZGpFMlpVN0M1ekdGb0RjMGpqamMycWZDcHAxbjZDQ09mSWtLd2Q0Rkx5cHU1NTBGVEwzLVMwUm1uNEFjZUZzZGtYRW5ZcEcwbnVDendyX2tlRmRheVdiV1NSa3M4YkdYcGx2VkQxdEh4LWNTNVlzYmM3RkRQLWtQbUxUYVNOZDJzTUNrelF3?oc=5",
-   "time": "2026-12-30T14:47:51+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "89e31f0f91"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtU0VXLWs0YWlqdnc2dFQwb19TOHJlQWlmYWZfbXVrakc4QkxIWlVnM0ZpZElXTHlRY0JydEpGSWdmVE93UHNkdGJWeHdaUUk4Rm9nSzZvd09DaHVKRUhUQlVtcw?oc=5",
-   "time": "2026-12-30T14:04:53+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "af165821cd"
   }
  ],
  "calendar": [
@@ -1468,14 +1472,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (54)",
+  "GoogleNews·geopolitics": "ok (50)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (84)",
-  "GoogleNews·trade": "ok (76)",
+  "GoogleNews·trade": "ok (75)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (75)",
+  "GoogleNews·dollar": "ok (74)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
