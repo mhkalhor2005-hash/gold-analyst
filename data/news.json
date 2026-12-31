@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:55:29.599332+00:00",
+ "updated": "2026-12-31T03:05:26.211783+00:00",
  "items": [
   {
    "src": "Investing·economy",
@@ -89,6 +89,20 @@
    ],
    "id": "42590836f4",
    "title_fa": "زلنسکی می گوید روسیه حدود 55 موشک و 350 پهپاد به سمت اوکراین پرتاب می کند"
+  },
+  {
+   "src": "ForexLive",
+   "title": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
+   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/",
+   "time": "2026-12-31T02:53:48+00:00",
+   "score": 2,
+   "tags": [
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "783061c72f"
   },
   {
    "src": "Investing·commodities",
@@ -531,32 +545,7 @@
    "id": "7aa17cf91a"
   }
  ],
- "calendar": [
-  {
-   "title": "President Trump Speaks",
-   "country": "USD",
-   "date": "2026-12-28T09:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Crude Oil Inventories",
-   "country": "USD",
-   "date": "2026-12-30T10:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.5M",
-   "previous": "0.8M"
-  },
-  {
-   "title": "FOMC Meeting Minutes",
-   "country": "USD",
-   "date": "2026-12-30T14:00:00-05:00",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  }
- ],
+ "calendar": [],
  "status": {
   "GoogleNews·gold": "HTTP 503 (0)",
   "GoogleNews·Fed": "HTTP 503 (0)",
@@ -570,7 +559,7 @@
   "GoogleNews·central banks": "HTTP 503 (0)",
   "GoogleNews·dollar": "HTTP 503 (0)",
   "GoogleNews·فارسی": "HTTP 503 (0)",
-  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
+  "GoogleNews·دلار و ارز": "HTTP 503 (0)",
   "GoogleNews·مذاکره و تحریم": "HTTP 503 (0)",
   "GoogleNews·بانک مرکزی و سکه": "HTTP 503 (0)",
   "GoogleNews·gold desks": "HTTP 503 (0)",
@@ -580,6 +569,6 @@
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
   "FederalReserve": "ok (20)",
-  "calendar": "ok (3)"
+  "calendar": "Expecting value: line 1 column 1 (char 0) (0)"
  }
 }
