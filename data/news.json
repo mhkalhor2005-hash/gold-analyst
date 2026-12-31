@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:35:13.145660+00:00",
+ "updated": "2026-12-31T05:44:32.538068+00:00",
  "items": [
   {
    "src": "GoogleNews·trade",
@@ -785,7 +785,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump meets with national security team to weigh fresh strikes on Iran - Axios",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-   "time": "2026-12-31T03:33:19+00:00",
+   "time": "2026-12-31T03:41:24+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -822,6 +822,25 @@
    "title_fa": "پس از حملات کوبا، ترامپ حمله جدید به ایران را ارزیابی کرد و نشست امنیتی را بر سایت هسته‌ای متمرکز خواند"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US ‘eyes new Iran attacks,’ Tehran publishes Trump kill video - The Australian",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUJNbkxTeEJDb0tKNnRneTVlS0I5Y3hud3NsY3ZyUGp4Um9hQnJvX0xFeklVeGFBTTFZTWFEZ2oyLVRPQmpRb3FITnIzVlRRdEthZGRkMmxaRDY5akhqYXE0dXNJZVpzQU5fQkRwak9jZGlKSjJQZ2tiTWxNUFFkbDEzZHJGakllSjA4dWVPNXhtWEwyUUN0V3Y0bzJxbkdCaENKb3JjWGNFWkw3bUhIQjRrb19ScUZnN1lPT0VDbHkzV2R4T2Z2NA?oc=5",
+   "time": "2026-12-31T02:39:44+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "be5b996b74",
+   "title_fa": "ایالات متحده «در انتظار حملات جدید ایران» است، تهران ویدیوی ترور ترامپ را منتشر کرد"
+  },
+  {
    "src": "GoogleNews·US data",
    "title": "Fed minutes point to more rate hikes in 2027 as US inflation stays elevated - www.dukagjini.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHEteTBSelFjcHlEd1l3dVdCa1BpQXhoSTVXTVpkZDkxVUF6bDAwWERFamczOWRwRUM0eVZtOTFFTDZVSmZYVVlKSm9XdUluYUxTWG5kUTYzdzNNTzhORmtCREZiWkNmamMwN0FTZ1ZnNmkyaC1uc25aZW1ubUVJM2ZBTVZYNVc3SWlSVlNuTkpEQkhI?oc=5",
@@ -837,25 +856,6 @@
    ],
    "id": "f180677afb",
    "title_fa": "دقایق فدرال رزرو به افزایش بیشتر نرخ بهره در سال 2027 اشاره می کند زیرا تورم ایالات متحده همچنان بالاست"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US ‘eyes new Iran attacks,’ Tehran publishes Trump kill video - The Australian",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUJNbkxTeEJDb0tKNnRneTVlS0I5Y3hud3NsY3ZyUGp4Um9hQnJvX0xFeklVeGFBTTFZTWFEZ2oyLVRPQmpRb3FITnIzVlRRdEthZGRkMmxaRDY5akhqYXE0dXNJZVpzQU5fQkRwak9jZGlKSjJQZ2tiTWxNUFFkbDEzZHJGakllSjA4dWVPNXhtWEwyUUN0V3Y0bzJxbkdCaENKb3JjWGNFWkw3bUhIQjRrb19ScUZnN1lPT0VDbHkzV2R4T2Z2NA?oc=5",
-   "time": "2026-12-31T02:10:14+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "be5b996b74",
-   "title_fa": "ایالات متحده «در انتظار حملات جدید ایران» است، تهران ویدیوی ترور ترامپ را منتشر کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1476,14 +1476,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (48)",
+  "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (86)",
-  "GoogleNews·trade": "ok (94)",
+  "GoogleNews·Iran nuclear": "ok (87)",
+  "GoogleNews·trade": "ok (97)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (75)",
+  "GoogleNews·dollar": "ok (74)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
