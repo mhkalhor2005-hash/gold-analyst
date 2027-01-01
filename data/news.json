@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:37:47.618534+00:00",
+ "updated": "2027-01-01T01:47:04.011307+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -353,6 +353,27 @@
    ],
    "id": "07fef81105",
    "title_fa": "قیمت نفت در حالی افزایش می‌یابد که گفته می‌شود ترامپ حملات علیه ایران را تحت فشار قرار داده است"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices climb as Trump weighs new strikes on Iran - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZG5VWlVKMk5BWDJncjdDRVNLbXh2ZFZQd1BXMzBGcndQT2o3U1hjb0g5OWtqLTJNai1aVE5IVmI5bE9PdVU5ajh6TXVZYmZJQTRrV2wzVXl4dmtOV1NLcWM3WUFaekRhSXdNMkh5ZHpYNjhfLUNLR0Z1NlhrU0ZnNXZGOGl4WEZEMjNPNWJsTHpRYmd5R0J4cEo5b0oyeElP?oc=5",
+   "time": "2026-12-31T13:43:24+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "c22b7faa19",
+   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -966,25 +987,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - WEAR-TV",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHRhZmJpZDRIcUEwSDBrQkNjUGw2Rkt1Vm1xS0RoWDh2Tmpwb042c1NtU3lPY25XT0dzOHVjcHZRczRtelJGMjg5R2dUci1FV21pQVNNOWlIaDk4VDV0V05PaVJTaklfMU5qS0hydHo3VjFKSHBtN0Nna013VVFPeDV0ckJxajJhV3YtbWlQOTR3YXlSandPckdiaWFRMXltUmc?oc=5",
-   "time": "2026-12-31T22:41:14+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "a21b538ab0",
-   "title_fa": "ترامپ تعرفه خودروهای کانادایی را به 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد - WEAR-TV"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
    "time": "2026-12-31T22:31:46+00:00",
@@ -1022,6 +1024,25 @@
    "title_fa": "با افزایش قیمت نفت در گزارش اعتصاب ایران، بازدهی خزانه داری افزایش یافت"
   },
   {
+   "src": "GoogleNews·trade",
+   "title": "Reckless Airstrikes and Tariff Pressure: A Year Shaken by Trump - SBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WdGpCMHNac05wT2lYTVAtT3hsWHY1N1dsSzFjZnFuOWZkN05nVjdqMnl6RGNvWVNhSEJZZ0xQM2paMm5QSm9kMFl2RDJHbkw0R2xtTWZpdUdRVVV5NExETVFuZENZQUFfTFZWWW530gFmQVVfeXFMTVk1c1JWNkl4SHprMjJQcDM4NVRQbnlMTHF0MFBDTTRnUVJnVVRkYUcxRG1zUl9OLU0yVVB3d21PSEdFUUE1bFRCcTdHdmo2THVRR01HZElUSHVHalV6bENnQWNQaFpn?oc=5",
+   "time": "2026-12-31T22:15:02+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "3a9506a94b",
+   "title_fa": "حملات هوایی بی پروا و فشار تعرفه ها: سالی که ترامپ تکان داد"
+  },
+  {
    "src": "GoogleNews·dollar",
    "title": "Treasury Yields Hit 5.2% as Oil Rallies on Iran Report - Limapagi",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QZUVScjVUdUJpR3Q5dzlmLXd5LUl2dEQ0YkxIdGMyMlgxVXNZSEQ1RFpZRzloOWx3blp4SlpGb3o5cF85RW1NRnltZUdhSHZaRGl1X2xQeU1GZElxU2xKNDlmNUswT1JXOHc?oc=5",
@@ -1039,25 +1060,6 @@
    ],
    "id": "9b4072c070",
    "title_fa": "بازدهی خزانه داری آمریکا با افزایش قیمت نفت در ایران به 5.2 درصد رسید"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5",
-   "time": "2026-12-31T21:49:00+00:00",
-   "score": 5,
-   "tags": [
-    "نفت",
-    "جهش نفت/تورم",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "?",
-    "+",
-    "+"
-   ],
-   "id": "9fb151de96",
-   "title_fa": "بازار سهام امروز، 31 دسامبر: داو، اس اند پی 500 و نزدک سقوط کردند زیرا افزایش قیمت نفت و تعرفه های مس وال استریت را در روز پایانی معاملات 2026 به لرزه درآورد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1395,22 +1397,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-   "time": "2027-01-01T00:31:24+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "e311119fc7"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "US raises tariff on Canadian autos, intensifying trade war - The Lufkin Daily News",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT3hHbTZoNXV1WGZDSXhKckN3cnl6VS1INF9DdHo0X04weHIxOXRWR2xEYzNmZWIxOG9ESGplejV2c2Z5RF96TlBpS0MxMUdhVjVpMXBFSVFnZllLT1hDanhKZWMzWUQ3Q2Q3RVJTVklSeUVXZjhObnR6MjFQZnJDX0YyVjRrRC03enF6a3ZwU21IZ0dnV0lIbnEwZkNSc3Via25jdWwzZ2xDSXpleDFoQWZtTVNZdE1EenBkT01HSldRanBZdzA1c3lzbDRXdmdNM0Z1TDRMT3ZSTk03TE9zbUs2bUhCWXZ0bGhoRklB?oc=5",
    "time": "2027-01-01T00:30:26+00:00",
@@ -1462,6 +1448,22 @@
     "?"
    ],
    "id": "518a2935b1"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "US raises tariff on Canadian autos, intensifying trade war By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDgxNUtRbGNGMFJnQmpNdVhlRzUza01DSXNOSXppRzYtWEticnk2bDJVMW5fYTRyTnhUczFFRkNET0ZnUDVrTGE5dzFCSl9DejNDSTY0SkJlU1NxRXdkOGFjM1ZSRHM0Zm9FN3d0UlZ3MjJMX2JHSkhMaTFtLXl5eTN1TEdzWEt4cFVtV0xlX2FhRmJ1Q1dvOE13UjExMVZiUk42MVRCcktnajV0NGYxMGFwTQ?oc=5",
+   "time": "2026-12-31T23:54:47+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "5e6d672717"
   },
   {
    "src": "GoogleNews·trade",
@@ -1527,7 +1529,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (51)",
+  "GoogleNews·banks": "ok (50)",
   "GoogleNews·geopolitics": "ok (38)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1535,7 +1537,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (81)",
+  "GoogleNews·dollar": "ok (82)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
