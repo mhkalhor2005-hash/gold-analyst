@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:50:54.478468+00:00",
+ "updated": "2027-01-01T23:00:23.592148+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -340,7 +340,7 @@
    "title_fa": "محاصره آمریکا جریان نقدینگی را خفه می‌کند: درآمد نفتی ایران برای اولین بار به صفر می‌رسد، ۴۳ میلیون بشکه نفت در خلیج فارس گیر افتاده است."
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline. - International Business Times",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkhPOXpSNUpYUEhvLVhmTm5aUXdHVnQyLXpIcG5QUk1rQXk4RmpHY01XVUR0VFlEMDRhNWYwTnJpYzVVZm12cVlaQ3pfWUk1bWpDdjJJcjBjaG5QUGVwQlJDLUszT0FVY283XzJjSFVUVUNQRXdQMkdBOTdGeHJHeDk3bURVQ2pjeTVr?oc=5",
    "time": "2027-01-01T13:43:57+00:00",
@@ -374,6 +374,23 @@
    ],
    "id": "bcf08d1d31",
    "title_fa": "شفق نیوز..ایران از انفجار یک ابر نفتکش در نزدیکی هرمز خبر داد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ00wZDZWRTZra3hkNkNaeXhmUi1WUlYyOVhGUTRZOEU0UkdEd0VsbVgyejBqYTdHZkRYTlVIc1h6b3dtQW9reTN2NlQ4U29UZlNOOGowZ0ZIMzZjazJRSzRUMmc3cC12TGVPcW9zX1NZV2hfMlJhS0pDRE9KeXloRi1CdFdWNHBCNE9RY25wM05YbjdLb1dla09ibHVHMGo4RW9PUWFHSFVRc1Y2dnRQRlByWHM3X3Z3RUM5V05pSl8zSHhhQ0lvRVdhbENiMUh5Tjhz?oc=5",
+   "time": "2027-01-01T12:34:56+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "c143762208",
+   "title_fa": "سپاه پاسداران انقلاب اسلامی می‌گوید دو نفتکش مین‌خورده و در نزدیکی هرمز آتش گرفته‌اند: مقایسه 5 رسانه"
   },
   {
    "src": "GoogleNews·oil",
@@ -1272,8 +1289,7 @@
     "+",
     "?"
    ],
-   "id": "24e74bc3db",
-   "title_fa": "جنگ ترامپ با ایران در آستانه سال جدید است"
+   "id": "24e74bc3db"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1424,24 +1440,6 @@
     "?"
    ],
    "id": "1ed585084a"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "editors take crude 90 dollar index bond yield jan - Zee Business",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXFPR1MwNXluUzlLZlNZRXBtaVlfX1pBazBEMGsxZFByVS1NT3h0UW4zSlZob3Z5VDNWU3R3dmNUeVd4RzAyRVk5b0FtZ2pnVmlQSVNRdGRYS0RKUzBJSjhFMUt4VzFManhWbmw5NnRzT2ZZR2M3dkgtUEwzOThWWG1qRzh5RWNZU2hLd3JzSFJoRXhwUkpVRnAzSEc4clBLRmRscFJxVkk?oc=5",
-   "time": "2027-01-01T05:30:01+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "دلار جهانی",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "?",
-    "-",
-    "?"
-   ],
-   "id": "dc0f92a5a0"
   }
  ],
  "calendar": [
@@ -1472,8 +1470,8 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (44)",
-  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·Fed": "ok (45)",
+  "GoogleNews·banks": "ok (53)",
   "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1481,7 +1479,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·dollar": "ok (40)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
