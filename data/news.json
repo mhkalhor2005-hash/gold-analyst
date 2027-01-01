@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:02:24.521195+00:00",
+ "updated": "2027-01-01T03:11:27.656385+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -824,23 +824,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "22 vessels struck in Strait of Hormuz in December, maritime center says - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00OG1NYUFXWGp6bVZjTnRzQXhfUlducGVoaVNBMGdwcVRuTlBnN0o5TmFiMXpnekxhT2tmc2RSWFZFN2pJQVZRT2VadTc?oc=5",
-   "time": "2026-12-31T08:35:13+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "deb5d5ea07",
-   "title_fa": "مرکز دریانوردی می گوید 22 کشتی در ماه دسامبر در تنگه هرمز مورد اصابت قرار گرفتند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "Iran says 13 ships hit mines near Hormuz over past two nights - Arab News",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmp6dG1oZ0Z6YkFpc1pJVmlBVmk0ektrbk45NnNOUUhjUjBCYVRWcGtMWVNWakVuNklpdTlocVJQcXF6eHpIc3pmTHlva2RmTG1sZHM2RUhpaGZnMTVOMU1jcjJRT2xWdURzT1EtelhEdzJTc2NqbVY5VVRSaFBWaG96M3lrV2dZLXo1cjVHcTY5SFhHTFV4MkdyWDZ1aHl3bjh3VUYyNG9CQQ?oc=5",
    "time": "2026-12-31T08:13:21+00:00",
@@ -1343,7 +1326,8 @@
     "?",
     "?"
    ],
-   "id": "377b5ec30e"
+   "id": "377b5ec30e",
+   "title_fa": "قیمت نفت بیش از 4 درصد افزایش یافت زیرا ایران از آتش سوزی 7 نفتکش خبر داد، ترامپ در حال بررسی حملات جدید است."
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1498,6 +1482,24 @@
     "+"
    ],
    "id": "99083d9556"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5",
+   "time": "2026-12-31T23:42:33+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "27cf370a89"
   }
  ],
  "calendar": [
@@ -1530,7 +1532,7 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (39)",
+  "GoogleNews·geopolitics": "ok (40)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
@@ -1548,7 +1550,7 @@
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "HTTP 404 (0)",
+  "FederalReserve": "ok (20)",
   "calendar": "ok (3)"
  }
 }
