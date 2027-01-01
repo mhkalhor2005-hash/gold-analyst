@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:17:49.121804+00:00",
+ "updated": "2027-01-01T04:27:00.855107+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -768,25 +768,6 @@
    "title_fa": "اسکورت نیروی دریایی آمریکا به تنهایی تنگه هرمز را بازگشایی نخواهد کرد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Dow Jones Futures Fall As Oil Prices, Yields Jump On Risk Of Fresh Iran Attacks - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3FYaWtuQ0FJaDJqQ19IMWpPRGE2d0QyeUhodzRST2x2QW1PMGFRQUNJX2RJZWNJVG44ZmhCbF9oRi1hSDFDUG93aU1ZVVl1T1lLTVFZWlpyZEt6MVlkMEtRbjk5MExMVTZROF9YbHRoRU5EajI5Z0FkYmMyU000eUpHcXF4WGY3UUQ1OExrN2FRNWdmWjBEeVh4b2V5ejJxWmxNemJlY1g1MjByS0JQbmZENFFQMHp4NzhEXzNHRQ?oc=5",
-   "time": "2026-12-31T13:02:00+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "6b4d333618",
-   "title_fa": "معاملات آتی داوجونز با کاهش قیمت نفت و افزایش بازدهی در خطر حملات جدید ایران"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Hormuz attacks boosted the Gulf Coast's importance. Cuba attacks expose its vulnerability. - Politico",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUXE1eGMtQ1d1ekpLSnBvYzdGVnpZRXdPVTNwOHd6ell0REowaUpEYkszd19VWlgtT2hkMVJyRVF0WkROekc0ejlselQ4VG5uMVNZOWxYX2xka2ZMUzNaYXlfYTZGVi1ERGxBbzJpQkZMSlUzblkwR2x1MHFnQzY0YUxuVlpNdw?oc=5",
@@ -1343,7 +1324,8 @@
     "?",
     "?"
    ],
-   "id": "c3eccde9e8"
+   "id": "c3eccde9e8",
+   "title_fa": "با توجه به گزارش افزایش قیمت نفت بر ایران، بازدهی 10 ساله خزانه داری تا پایان سال 2026 به 5.2 درصد رسید."
   },
   {
    "src": "GoogleNews·oil",
@@ -1414,6 +1396,22 @@
     "+"
    ],
    "id": "cdd28b0422"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "US raises tariff on Canadian autos, intensifying trade war - The Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbUZ5X3RmQWNLVGUwaXRZNEFzX3o3VWhYWG5BbGhvb2xJZUVscXBhaWFicms4NGROWU5hMmlURGd4emtqRGkyLUZBQmxEd21xOWV3Tm11QWpjMHBfbmN5RXA1YXFFZmRfWnFfT2ZSOGdaTDBYU3lod3BsZEJ5NWlUcmx4NGllVmpSWlVONzlyUU1MY2dyLWpvRnRRVjRlTGVs?oc=5",
+   "time": "2027-01-01T03:24:25+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b71487322e"
   },
   {
    "src": "Investing·economy",
@@ -1529,7 +1527,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (50)",
+  "GoogleNews·banks": "ok (48)",
   "GoogleNews·geopolitics": "ok (41)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1548,7 +1546,7 @@
   "Investing·economy": "ok (10)",
   "CNBC·economy": "ok (30)",
   "MarketWatch": "ok (10)",
-  "FederalReserve": "ok (20)",
+  "FederalReserve": "HTTP 404 (0)",
   "calendar": "ok (3)"
  }
 }
