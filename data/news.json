@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:43:51.052542+00:00",
+ "updated": "2027-01-01T02:53:03.568386+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -191,27 +191,6 @@
    ],
    "id": "86b9933237",
    "title_fa": "قیمت نفت در بحبوحه گزارش هایی مبنی بر اینکه ترامپ در حال بررسی حملات جدید علیه ایران است، افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices jump as President Trump reportedly weighs military strikes on Iran - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JdElocFk5dTVsbVNLeWNrcko1WXZoNkFhWk9udWJXcWg2eVBoa0pwOFV6cVlBOXFhbFFlakxFX0k5VGdKWFBCZlREWWJ0YnNUNHE3MXBkMlFkOVU?oc=5",
-   "time": "2026-12-31T19:15:04+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "239d617dcc",
-   "title_fa": "قیمت نفت در حالی افزایش می‌یابد که طبق گزارش‌ها، رئیس‌جمهور ترامپ حملات نظامی علیه ایران را ارزیابی می‌کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -534,27 +513,6 @@
    ],
    "id": "6a401fbc13",
    "title_fa": "در حالی که ترامپ از سرگیری حملات ایران را ارزیابی می کند، نفت 7 درصد افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Euronext Markets: Real-time Stock Market Data | live",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUlST0thcFdoUU5WZ3hsOVRWSkZRZGNVU1ZWeWVYOTVMOGk5QlllckpXbVNtbi0tajE0U2ZGcnVhT0RpcEFITm1lQTFGU3RtcDZiYjdKZXZ0RHVyWV9COWQtRGJZemJuOElXYTMzM0htTGMtV3VMUHdsTEFtQXBGcE9TdVFmdnZoNnV3TmtUTkNDMGdKV1E?oc=5",
-   "time": "2026-12-31T20:02:21+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "89dce6cd01",
-   "title_fa": "قیمت نفت 7 درصد افزایش یافت زیرا ترامپ از سرگیری حملات ایران را ارزیابی می کند - Euronext Markets: داده های لحظه ای بازار سهام | زندگی می کنند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -953,7 +911,7 @@
    "src": "GoogleNews·trade",
    "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "time": "2027-01-01T01:16:43+00:00",
+   "time": "2027-01-01T02:39:53+00:00",
    "score": 5,
    "tags": [
     "ژئوپلیتیک",
@@ -967,6 +925,25 @@
    ],
    "id": "21d45ec36e",
    "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+   "time": "2026-12-31T23:49:15+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "e7f1e6985b",
+   "title_fa": "ترامپ در تشدید جنگ تجاری، تعرفه های خودروی آمریکا بر کانادا را افزایش داد"
   },
   {
    "src": "GoogleNews·trade",
@@ -1345,7 +1322,8 @@
     "?",
     "-"
    ],
-   "id": "12f28580ec"
+   "id": "12f28580ec",
+   "title_fa": "دلار کانادا با بهبود قیمت نفت و افزایش قیمت دلار برای نفس کشیدن، تقویت می شود"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1380,24 +1358,6 @@
    "id": "364346aa0b"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran's Araghchi warns of ‘prompt, decisive response’ to aggression as Trump weighs fresh strikes - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbEZ1aGpfaVIxekdWWFVJbGRTUFhDVVA1d1BMNGV1UnZRaGkzTXRkUUFzVEhLSGxqVkRxeDE3VXdTYkdsTDA4RVAtZzBkaWQ4TjVyR0pMMlZDVzhqdVBfWlhHeEFsT0JxTWxYX1RvS3hLSHhaaE01dHdRQVJ1NURDWXBuSG9ZUHJNdjFlYThhYW5HcmhtWTNobFVBV3Q3bGhXVk9yNU95b2NmcWkxMkZCb0RpNW9NZGJtRGdWaVhIZjIzNlRSYkpkUGI5Q1k2SVQxZDdybm1heDd1aUV5R0lvUm9oTTHSAeoBQVVfeXFMTVYtLWFzb1hUdkNVbmxHWFQwYVNPRU1ZZlFIaFdJRTdCQnJRR3pnRXRDdlYxRG1ZQjl5Ri1oQjFqNFNBamxLTW1ON0Y3Q0dlbjZORlhNQnJvSDg1d0JPNDR5MGVvY1VpR3FSYU1nbVhNVWRIQ3M4Q1NQQUxRdFU0c0ZkX21Qd3VZTXdPd1gxYWNWc1ZUaFR2bFJGdjdOdTNlU0JNTW5KM3VQV0VEdGVrX2NzZ1F0WGxtZ0tVZmhMRC1iZHBWRlBUZHBSSmtvYXR1UVg1NGNNeXVsRV9kTDVjdXc5Y3ZYTnc1ZWRn?oc=5",
-   "time": "2027-01-01T02:05:15+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "6665715a55"
-  },
-  {
    "src": "GoogleNews·dollar",
    "title": "10-Year Treasury Yields Hit Multi-Week Highs, Dow Jones Industrial Average (DJIA) Slides As Oil Surges On Final Trading Day Of 2026 - Foreign Policy Journal",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdk5vYndFSVFZZDA2SHhhMEFHZlBURDJxQ0IzTUk3VU1hdWUyQU0xb19yMEN3RHpTQVVzbzJrNmxIM1ZhZDN3ZjdpTHNsOUdFR2JwTk5KdF9VQ2pLYVZzYXQ0RVhzRkFla2xaNHVEVEkxZ1l5TzZJUVI5NkJlc3Q0eW9rV1JGLUFnaXpPNDBrYWp3WTlLMWQ4R25xalFibVZQeVEzV1hNa0FTTGxjTEJ0VkhRRERiTEtaMjJ5TkFjX2FlRmNOMm5oRXp5OHhXRmg0LVpVS3pQVmlLVFJaUzc3MkZhekhqckJNemNpWlhyR1FvdTI0T1J5VU5lQklMenlEMzZVbUkwWWc?oc=5",
@@ -1417,22 +1377,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian autos, intensifying trade war - Macon Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02cHhMUVpldnBlQjdaQ1l3REVUZE0wYzRYbkFRcHFFYmtlTFRnSzZlcGxhd2VTWHB4X2E4OVBVRGpJeWJSclo1NEthZ1EwZDBzeDZPOEJ2bzBrWFhQbklpUy1uOEc1Q2VV?oc=5",
-   "time": "2027-01-01T00:40:06+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "859850bc68"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "US raises tariff on Canadian autos, intensifying trade war - The Lufkin Daily News",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT3hHbTZoNXV1WGZDSXhKckN3cnl6VS1INF9DdHo0X04weHIxOXRWR2xEYzNmZWIxOG9ESGplejV2c2Z5RF96TlBpS0MxMUdhVjVpMXBFSVFnZllLT1hDanhKZWMzWUQ3Q2Q3RVJTVklSeUVXZjhObnR6MjFQZnJDX0YyVjRrRC03enF6a3ZwU21IZ0dnV0lIbnEwZkNSc3Via25jdWwzZ2xDSXpleDFoQWZtTVNZdE1EenBkT01HSldRanBZdzA1c3lzbDRXdmdNM0Z1TDRMT3ZSTk03TE9zbUs2bUhCWXZ0bGhoRklB?oc=5",
    "time": "2027-01-01T00:30:26+00:00",
@@ -1446,6 +1390,24 @@
     "+"
    ],
    "id": "1b7b98595a"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump Weighs New Iran Strikes as Nuclear Talks Stall - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGpad2dfWEkxbVBFLXNjTW5zMW1EMERzZFNwNFN1ZjVyQ1EtTWNYRHBSVWtxbnl4VWZ1bTNmaVJjbEp4VVZodWpjTGNiWjFpREZwOFVUUm9VbVBDWFVMTGpuMS03WkpCWWZwMTdUTXN5NkhQOHJyT1lRWjYtNnkwMmg1Q25nX2p1SGM3UQ?oc=5",
+   "time": "2027-01-01T00:13:29+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b6ff2a4af8"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1498,6 +1460,42 @@
     "+"
    ],
    "id": "99083d9556"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5",
+   "time": "2026-12-31T23:42:33+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "27cf370a89"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "time": "2026-12-31T23:26:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "?"
+   ],
+   "id": "8658e3428b"
   }
  ],
  "calendar": [
@@ -1529,7 +1527,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·banks": "ok (48)",
   "GoogleNews·geopolitics": "ok (39)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1537,7 +1535,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (82)",
+  "GoogleNews·dollar": "ok (81)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
