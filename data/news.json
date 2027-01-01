@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:54:52.073416+00:00",
+ "updated": "2027-01-01T08:04:12.477132+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -1001,25 +1001,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "time": "2027-01-01T02:39:53+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "21d45ec36e",
-   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "New year, new tariffs: Trump raises duties on Canadian cars to 35% as trade tensions escalate - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQ3V2Z1V6eHZmX1RWemZZUjhJUjdpTjhydGZ5aUE2c3VZeldvaDhsVlVjSjlXMEdEa2dtYWgzeWZ5dFo2XzYxclBxVnZrNUI3b2lvbGVrOVo4TGNwLTZDV0w5Y2RGTllQOG5UQTVIZUhzOC1kOXZwalFIRXpnZS12LU95TktGYmNaYS15N2xhYjluQWhJbWVId05iN1BwN3lpQUJLaWVQUjYtNUNyV1hxUjJQRXlVc05nT3BZSGVMVzRFTFB2T1QyQVVsVGFuVWF5eVFkekRhOG40WVUtRmFyV2hvYS1KdVdHM2FrTTFRMldycG5Vc3FhaW95VdIBgAJBVV95cUxNRXU0cVlzZURpeWJrWmszNGVZSWVnbkhPVF9SSm9tMnRNQldWeVZjWTUwNlJ6VWJMd296emVpeXVZcmM1SGZKTlU0X0p5eGd5bFQ0blprVEZ2Umt4djRUMVFEbEs1eHJjWWp4eFBkaDZRUk9nRlp0cXgwRjlSSkVDZi0wazJ6VVBkc1paOXkyZmpYdFo5bW9oM3BKTVZydGNZZnVKNDl6Z1JaY3RxVkZxeTlWME5BRTY0ejVmSkFyYjNDcVdfUmlVYVNfejdkNmljMjd0YzFDZV9uUlZIQVVtaWJ2eWRaUTdwWWFrTW1jSVY5TkdLdVFzenI1NmRVOWN3?oc=5",
    "time": "2027-01-01T01:53:55+00:00",
@@ -1131,6 +1112,25 @@
    ],
    "id": "9fb151de96",
    "title_fa": "بازار سهام امروز، 31 دسامبر: داو، اس اند پی 500 و نزدک سقوط کردند زیرا افزایش قیمت نفت و تعرفه های مس وال استریت را در روز پایانی معاملات 2026 به لرزه درآورد."
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "time": "2026-12-31T21:46:51+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "21d45ec36e",
+   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1540,16 +1540,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (88)",
+  "GoogleNews·Fed": "ok (90)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (46)",
+  "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (85)",
+  "GoogleNews·dollar": "ok (86)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
