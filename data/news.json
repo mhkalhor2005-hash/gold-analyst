@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:12:14.700101+00:00",
+ "updated": "2027-01-01T22:21:16.911839+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -588,25 +588,6 @@
    "title_fa": "با تشدید جنگ تجاری ترامپ با کانادا، کارنی به عقب راندن می پردازد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2FuRkJvaUpvNWNyN2QxWjN2UHE1WlJLQXA5ampZNkdpdEhPUElPV1dzV2s2OGgyZ09URmYwOGMxSDltemQySUlSUXNjcmdRNDRUdXFxSzRaUXNlcnV4eWFOUDE4SjBId3dCYlExemJ1ODhTR1JoUlJEN2lMZkctNUhCMXlYRDJqWGZJaw?oc=5",
-   "time": "2027-01-01T17:12:49+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "0f9fb47ead",
-   "title_fa": "لبه های طلا کاهش یافت زیرا لحن تندرو فدرال رزرو آمریکا و دلار قوی همچنان در کانون توجه قرار دارند"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
@@ -702,7 +683,7 @@
    "title_fa": "چین تعرفه های کمتری را بر واردات روغن زیتون منتخب اعمال می کند"
   },
   {
-   "src": "GoogleNews·Fed",
+   "src": "GoogleNews·US data",
    "title": "Stocks slump, dollar jumps as inflation boosts US rate hike bets - AFP.com",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5UG5aVlJLMmEtNGRNSXFKSVh2R29ZQkxtUGpnM2hhczFFdklNdmRKTVl4SzRHb0lPaDhYMUF2ZXRadGYxYk9aZ0xpbw?oc=5",
    "time": "2027-01-01T10:32:17+00:00",
@@ -890,25 +871,6 @@
    ],
    "id": "c0d14c9732",
    "title_fa": "با افزایش قیمت نفت در گزارش اعتصاب ایران، بازدهی خزانه داری افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Treasury Yields Hit 5.2% as Oil Rallies on Iran Report - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QZUVScjVUdUJpR3Q5dzlmLXd5LUl2dEQ0YkxIdGMyMlgxVXNZSEQ1RFpZRzloOWx3blp4SlpGb3o5cF85RW1NRnltZUdhSHZaRGl1X2xQeU1GZElxU2xKNDlmNUswT1JXOHc?oc=5",
-   "time": "2026-12-31T22:15:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "9b4072c070",
-   "title_fa": "بازدهی خزانه داری آمریکا با افزایش قیمت نفت در ایران به 5.2 درصد رسید"
   },
   {
    "src": "GoogleNews·oil",
@@ -1295,7 +1257,8 @@
     "+",
     "+"
    ],
-   "id": "e311119fc7"
+   "id": "e311119fc7",
+   "title_fa": "آمریکا تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1313,7 +1276,8 @@
     "+",
     "?"
    ],
-   "id": "24e74bc3db"
+   "id": "24e74bc3db",
+   "title_fa": "جنگ ترامپ با ایران در آستانه سال جدید است"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1446,6 +1410,42 @@
     "+"
    ],
    "id": "fedf83bab5"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Shafaq News..Trump: No imminent US strikes on Iran - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQnNqRS1xNEw2eGoxRG5HaEZpWkVUVmxleXJEdk1UMTdEeFNBZXdxSkQ1Ni1qYWpsaWE5SU5QQlRveVR6T2hCNDlDYUNfQ1pNT3Z2X2s0UjZIYWkwdW5jTVNGRjAxZHQ3UEphN2xvQ1NWQQ?oc=5",
+   "time": "2027-01-01T06:08:57+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1ed585084a"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "editors take crude 90 dollar index bond yield jan - Zee Business",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXFPR1MwNXluUzlLZlNZRXBtaVlfX1pBazBEMGsxZFByVS1NT3h0UW4zSlZob3Z5VDNWU3R3dmNUeVd4RzAyRVk5b0FtZ2pnVmlQSVNRdGRYS0RKUzBJSjhFMUt4VzFManhWbmw5NnRzT2ZZR2M3dkgtUEwzOThWWG1qRzh5RWNZU2hLd3JzSFJoRXhwUkpVRnAzSEc4clBLRmRscFJxVkk?oc=5",
+   "time": "2027-01-01T05:30:01+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "دلار جهانی",
+    "بازده اوراق"
+   ],
+   "dirs": [
+    "?",
+    "-",
+    "?"
+   ],
+   "id": "dc0f92a5a0"
   }
  ],
  "calendar": [
@@ -1476,7 +1476,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (44)",
+  "GoogleNews·Fed": "HTTP 429 (0)",
   "GoogleNews·banks": "ok (53)",
   "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
@@ -1485,8 +1485,8 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (50)",
-  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·dollar": "ok (48)",
+  "GoogleNews·فارسی": "HTTP 429 (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
