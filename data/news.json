@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:41:29.713095+00:00",
+ "updated": "2027-01-01T08:50:54.749570+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -338,6 +338,27 @@
    "title_fa": "پس از اینکه ترامپ گفت در حال بررسی حملات جدید علیه ایران است، قیمت نفت جهش کرد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Jump 6% After Trump Weighs Restarting Iran Attacks - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc3I5NkpPUlM1RW03RkktVXpyMmlSSnBYVzhNMUtZWDVRZ0tFMTZnWjhvVjZmSl9xZXdXR0s2OUVtUWFPSG1POVdkaVo2NUEzdTJzcGxYOGUyb1FtX1JqODZHbEZlQmRJNFFkX0pDclFOTnZWel9QUXJZM21iakRZdTB4bGVxNzlGV04xTkVpWVJkZ0VuNzh5c1FpX0RBd1VhUDJlazdXQQ?oc=5",
+   "time": "2026-12-31T17:00:22+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "c1f02aec45",
+   "title_fa": "پس از اینکه ترامپ درباره شروع مجدد حملات ایران تاکید کرد، قیمت نفت 6 درصد افزایش یافت"
+  },
+  {
    "src": "GoogleNews·banks",
    "title": "IMF: BSP prepares bank failure rules after reviewing 5 ‘too-big-to-fail’ lenders - Manila Bulletin",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhySU1CUFNMVXlTcHpxXzFKaHR0VUZyTnA3SjNUMHUxTXdBVmphMUIyQlN4QVV5TlY2XzY4MW5MYy1vajV5ZmN1bUhEMmRyYnJCSlItQ2UzYjJzX25LQVhBOElqckg1T2tzREtiamtfWEJWWmVrOFl5UjVJTGtDNXZWeExFb3hRdVVvWGpOVWpBb0k4RGdHN2loU3BEVDlmekNqckY3TmVLZw?oc=5",
@@ -585,21 +606,6 @@
    ],
    "id": "2102dad117",
    "title_fa": "همزمان با صدور هشدار دریایی بریتانیا در نزدیکی تنگه هرمز، نفتکش از انفجار در سواحل عمان خبر داد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two Indians missing after vessel struck by projectile in Strait of Hormuz – What we know - WION",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEFBQS1FdGp2LUxyVk9hQlVFdXV0b0J5aUxWWnpjTno3Z3FyRTB2cUh2eUs0VFZDZ2xzOC1lNDZkZTdybVRPa2tEaXQ0d0U0blhTTVlkNTNab2g2bWZmRXV4am9NZG5NQXM4VlZWYXY4UXp2eE10aDRHV1JvdUh0Si0wRU1ud0ZXYk9CZ2Zqc2I1ZlVURmJjU1MyVndRUEdIVU9XM01fcFVPUjFNQ05Xd2JaT0pPTy0tcUJmR0hWelFDNXM0cGxkX1BnTEbSAdIBQVVfeXFMUDJ0VTN0aWhHQ1FkZ1d4ZXAyQUh0NUliVVdZM3Bpb0t5SUYzaWdWcW53Wk5RTW9BTXUzazlzUExMTTNxc1hXd2U1NUZSa2Q5VmRaZWxMN3N3S05Fa3l6S25OcEREd1Y1X3J6RngtY3JsTUUxVmFJT0VyV1ZaX3puMUQtYkNQTUFBT2tKdGduUEZoc2dURENzeVdJMlV4TG1xbkRyWWcteEV4RFpBS3ZSajdPQU9sRW1BemlqbHM0ZnpIX3hBNE5aeElDeFlEcHQxZGJB?oc=5",
-   "time": "2027-01-01T03:25:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "528797e114",
-   "title_fa": "مفقود شدن دو هندی پس از اصابت گلوله به کشتی در تنگه هرمز - آنچه می دانیم"
   },
   {
    "src": "GoogleNews·oil",
@@ -1018,25 +1024,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "time": "2027-01-01T02:39:53+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "21d45ec36e",
-   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "New year, new tariffs: Trump raises duties on Canadian cars to 35% as trade tensions escalate - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQ3V2Z1V6eHZmX1RWemZZUjhJUjdpTjhydGZ5aUE2c3VZeldvaDhsVlVjSjlXMEdEa2dtYWgzeWZ5dFo2XzYxclBxVnZrNUI3b2lvbGVrOVo4TGNwLTZDV0w5Y2RGTllQOG5UQTVIZUhzOC1kOXZwalFIRXpnZS12LU95TktGYmNaYS15N2xhYjluQWhJbWVId05iN1BwN3lpQUJLaWVQUjYtNUNyV1hxUjJQRXlVc05nT3BZSGVMVzRFTFB2T1QyQVVsVGFuVWF5eVFkekRhOG40WVUtRmFyV2hvYS1KdVdHM2FrTTFRMldycG5Vc3FhaW95VdIBgAJBVV95cUxNRXU0cVlzZURpeWJrWmszNGVZSWVnbkhPVF9SSm9tMnRNQldWeVZjWTUwNlJ6VWJMd296emVpeXVZcmM1SGZKTlU0X0p5eGd5bFQ0blprVEZ2Umt4djRUMVFEbEs1eHJjWWp4eFBkaDZRUk9nRlp0cXgwRjlSSkVDZi0wazJ6VVBkc1paOXkyZmpYdFo5bW9oM3BKTVZydGNZZnVKNDl6Z1JaY3RxVkZxeTlWME5BRTY0ejVmSkFyYjNDcVdfUmlVYVNfejdkNmljMjd0YzFDZV9uUlZIQVVtaWJ2eWRaUTdwWWFrTW1jSVY5TkdLdVFzenI1NmRVOWN3?oc=5",
    "time": "2027-01-01T01:53:55+00:00",
@@ -1058,7 +1045,7 @@
    "src": "GoogleNews·trade",
    "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
-   "time": "2026-12-31T23:14:59+00:00",
+   "time": "2026-12-31T23:33:13+00:00",
    "score": 5,
    "tags": [
     "ژئوپلیتیک",
@@ -1148,6 +1135,25 @@
    ],
    "id": "9fb151de96",
    "title_fa": "بازار سهام امروز، 31 دسامبر: داو، اس اند پی 500 و نزدک سقوط کردند زیرا افزایش قیمت نفت و تعرفه های مس وال استریت را در روز پایانی معاملات 2026 به لرزه درآورد."
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "time": "2026-12-31T21:46:51+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "21d45ec36e",
+   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1392,22 +1398,6 @@
    "id": "f1ad91ad45"
   },
   {
-   "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian autos, intensifying trade war - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOXBFVk0zVzVtdk00b21rd3N6THY4c1FiSnJILVdOVkhhVTh1dUxRTWVIeWZVQmY0X0JfQVFldk9tT29vWk16Y0JYdGJsNjlKWU16azVPWFg1b08weWNaNDRBc3hWc3NoLTdnNHhRVjVBRHljRDR0czRyajN1QlJIN3ZwSTdvSU9hRmhRUTFqZkQwUXM5T3dhX2ItVDJoOHZ1SWFNdWt6WFBGZ2ZlZlRIRHlLb01hTTgwUW4ydkI2SGdGUXZmTDZsb0J1UHRibDk3a0VFVVJ1V0VHY1RVSFI5dm9RUnhzdnphYXBFQlJR?oc=5",
-   "time": "2027-01-01T06:33:45+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1b7b98595a"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Crude oil price sharply up on escalating Middle East tensions - Business Standard",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLW9fVG9pRjZjQTRybVFGdGtuVE1LUVJ6ZG9YQVNvYWN1YnZfZE5xRW9jejl4NTZ2XzdyRURuZDVQLUR4V2JMV2NrOW8zelNuZlBIaVE2RDhzYWZzanRRVURtSVNwVTNRM3ZSbFZtSjhBMVlhV3pZVUJCTHhQNVFzZ0xNR0pCWXFMOE5TNlluUnV5ODNGVGlSX2laRjhEUVlUWTM1bHNoR0hWLVdJMUIwWFdVRmNWV0tJTnl4eHQwekdNaEdOc1ZB0gHMAUFVX3lxTE1fMDdqME9KdGI3RTZHZG5FTE16UVllMmJwci1jT2F4WlI1eDc4enFnSS03MW5YTGJlcU1BdlFXeHdXdjgxbHZBdi1SVmVUbnhQTTROV3VDbENPTC1tZ1BnN3NFOWtiZFdJU1drR21WT241WDNlWDFPWHI2czUzQ0JVV2xqbVRWVXY3SmZJLW9yQ2pUQk1CVzRSZWs5OG5GeVhOZlhIRExfbjhTcmJ1ajgyZXdVb0JLM2RxZkxsX01Ka3FrYkFZcWVVcXAtcQ?oc=5",
@@ -1477,21 +1467,21 @@
   },
   {
    "src": "GoogleNews·dollar",
-   "title": "US Stocks Retreat as Oil Surges Over 5% and Treasury Yields Climb - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGJQQW9Cam5wZ0F1ZHVuUUxqQmpxamlBZUNFUG1CTGxtdHhsTnlZcXRvblJtYmZtTnNJUFR0UFNfc2hwSmtfSFFzYi1MSnNqYTJRbkpzSFdYaW5mSVNVdVFENDhzS3k2YUFhNVJORVBXMTZCRFJ1bE9YZ1VNRlgzcDJkSzZPS2JObnFGdHpVaVV0a09ZbkdoZ2E4VFhlVWtHN2hrY1pR?oc=5",
-   "time": "2027-01-01T05:38:59+00:00",
+   "title": "editors take crude 90 dollar index bond yield jan - Zee Business",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXFPR1MwNXluUzlLZlNZRXBtaVlfX1pBazBEMGsxZFByVS1NT3h0UW4zSlZob3Z5VDNWU3R3dmNUeVd4RzAyRVk5b0FtZ2pnVmlQSVNRdGRYS0RKUzBJSjhFMUt4VzFManhWbmw5NnRzT2ZZR2M3dkgtUEwzOThWWG1qRzh5RWNZU2hLd3JzSFJoRXhwUkpVRnAzSEc4clBLRmRscFJxVkk?oc=5",
+   "time": "2027-01-01T05:30:01+00:00",
    "score": 4,
    "tags": [
     "نفت",
-    "جهش نفت/تورم",
+    "دلار جهانی",
     "بازده اوراق"
    ],
    "dirs": [
     "?",
-    "+",
+    "-",
     "?"
    ],
-   "id": "a3088a2a2e"
+   "id": "dc0f92a5a0"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1508,6 +1498,22 @@
     "+"
    ],
    "id": "256f9a12c4"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5",
+   "time": "2027-01-01T04:32:53+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "cdd28b0422"
   }
  ],
  "calendar": [
@@ -1538,16 +1544,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (92)",
+  "GoogleNews·Fed": "ok (93)",
   "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "ok (47)",
+  "GoogleNews·geopolitics": "ok (48)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (83)",
+  "GoogleNews·dollar": "ok (82)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
