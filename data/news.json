@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:28:08.602273+00:00",
+ "updated": "2027-01-01T01:37:47.618534+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -97,7 +97,7 @@
    "src": "GoogleNews·oil",
    "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5",
-   "time": "2026-12-31T23:04:00+00:00",
+   "time": "2027-01-01T00:11:00+00:00",
    "score": 7,
    "tags": [
     "ژئوپلیتیک",
@@ -353,27 +353,6 @@
    ],
    "id": "07fef81105",
    "title_fa": "قیمت نفت در حالی افزایش می‌یابد که گفته می‌شود ترامپ حملات علیه ایران را تحت فشار قرار داده است"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices climb as Trump weighs new strikes on Iran - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZG5VWlVKMk5BWDJncjdDRVNLbXh2ZFZQd1BXMzBGcndQT2o3U1hjb0g5OWtqLTJNai1aVE5IVmI5bE9PdVU5ajh6TXVZYmZJQTRrV2wzVXl4dmtOV1NLcWM3WUFaekRhSXdNMkh5ZHpYNjhfLUNLR0Z1NlhrU0ZnNXZGOGl4WEZEMjNPNWJsTHpRYmd5R0J4cEo5b0oyeElP?oc=5",
-   "time": "2026-12-31T13:43:24+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "c22b7faa19",
-   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -1290,6 +1269,25 @@
    "title_fa": "ترامپ نه راه رو به جلو یا عقب دارد. تنگه هرمز همچنان در کنترل ایران است"
   },
   {
+   "src": "GoogleNews·dollar",
+   "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
+   "time": "2026-12-31T08:51:40+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "بازده اوراق"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "c3eccde9e8",
+   "title_fa": "با توجه به گزارش افزایش قیمت نفت بر ایران، بازدهی 10 ساله خزانه داری تا پایان سال 2026 به 5.2 درصد رسید."
+  },
+  {
    "src": "GoogleNews·oil",
    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes - CNBC",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5",
@@ -1529,7 +1527,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (38)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1537,7 +1535,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (80)",
+  "GoogleNews·dollar": "ok (81)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
