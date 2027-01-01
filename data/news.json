@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:41:27.285381+00:00",
+ "updated": "2027-01-01T22:50:54.478468+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -175,27 +175,6 @@
    "title_fa": "با افزایش قیمت نفت خام به دلیل ترس از جنگ ایران، سهام کاهش می یابد"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "US stocks sink as oil surges on reports of possible strikes on Iran - KLSE Screener",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTNoZ28wajVFYVlYX2R0bDAyb1RicFdESkEzV1VCZU1tTnFaZ05UTl82amRVV1hDaDVVa29YT2ZOQ1A5VlVIYWJXQjVxSDdLUUZjNGxfTV9EVU9JNnNTT08xMnlmMlNOdzQ5R1kwRjNQUlhfVWZZRVFVTVVqZ19lVjFhLV9nU3BBQzlZMkg0R0tfeVMtb0tUTEJxSGo5dGZkN0pLd09CVGhGcGo1TDBlVExoTjRKWFZO?oc=5",
-   "time": "2027-01-01T03:21:40+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "e66762f01d",
-   "title_fa": "US stocks sink as oil surges on reports of possible strikes on Iran"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil prices jump 7% as Trump considers fresh strikes on Iran - Nation Thailand",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WFBRR1RHMnZwX19UZERRWEVQTFVpRzB5d2tXbURucFFoNmM3UmdFR2VqVmZCTndtNHg0d1VybThxVUpCS0ZXT083YTB5R3FhU0d5djh3T1MtdDRqNmpZ?oc=5",
@@ -281,6 +260,25 @@
    ],
    "id": "5fa0c20688",
    "title_fa": "CENTCOM آمریکا جزئیات جدیدی از محاصره تنگه هرمز منتشر کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US obliterates suspected mine-laying Iranian drone in Strait of Hormuz as Trump weighs new strikes - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaU9FQy1abG1rTFZJM2ttWFRQS2ZCS01vbTZCWlFtcnNPTGpHR1oweHhFX21FNWJock1RUVl2TFhyTnBiVWZFNUpMOXAySDNHd1p3WUpNbmVSNlpkaWpncXAzTEtYVkxSWDJqMnlTVnZMVGZnRlRxSF92MU1pVk8xOGFwRkxsUkktUC1WT0dR?oc=5",
+   "time": "2027-01-01T15:50:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "7aef5d5715",
+   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید است، ایالات متحده پهپاد مظنون به مین‌گذاری ایران را در تنگه هرمز نابود می‌کند"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -569,27 +567,6 @@
    "title_fa": "بازارها در پایان سال با تعرفه های جدید و ترس از حملات آمریکا به ایران نوسان می کنند"
   },
   {
-   "src": "GoogleNews·dollar",
-   "title": "Treasury Yields Reach 5.2% as Oil Surges on Possible Iran Action Report - gadget.qoo10.co.id",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmt5elBRLTR3NEFhVkV3X201S1JtSy1XSHlvOGsyd2JlR3hqLWVEZHNuR0lNV2gxdmhsS3ZjcmNkWlhRcl9McGdOY0o0Tl9aTUthcDJONjAtS0RSVi1RZ01iOC1CYjZUTE1leTd2emxNYXFEN1FkSHFHOVJoTE4yd2tDMG5RUnl4R0hqMg?oc=5",
-   "time": "2026-12-31T22:48:43+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "316812b482",
-   "title_fa": "با افزایش قیمت نفت در گزارش اقدام احتمالی ایران، بازدهی خزانه داری به 5.2 درصد رسید."
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
@@ -856,25 +833,6 @@
    "title_fa": "ترامپ تعرفه خودروها و قطعات خودروهای کانادایی را به 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
   },
   {
-   "src": "GoogleNews·dollar",
-   "title": "Treasury Yields Hit 5.2% as Oil Prices Rally on Iran Report - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VNVdFM2hzb3hjd1oyTGhsQUxPb09aWDdUVFhUS2tGN2RXeExCVnpKT2FfZDFlUFZ2R0UyM1hqNmJfN1BMUWRQNUEwajZrZW5Sa2dPNEtMejQ5YWd2MUxNeVdwM2c?oc=5",
-   "time": "2026-12-31T22:47:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "e03f530336",
-   "title_fa": "با افزایش قیمت نفت در گزارش ایران، بازدهی خزانه داری به 5.2 درصد رسید"
-  },
-  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Trump orders new strikes on Iran, escalating war after 10 months of fighting - New York Post",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
@@ -891,7 +849,7 @@
     "?"
    ],
    "id": "3109441e0b",
-   "title_fa": "Trump orders new strikes on Iran, escalating war after 10 months of fighting"
+   "title_fa": "ترامپ دستور حملات جدیدی به ایران را صادر کرد و پس از 10 ماه درگیری، جنگ را تشدید کرد"
   },
   {
    "src": "GoogleNews·oil",
@@ -925,7 +883,7 @@
     "+"
    ],
    "id": "cc590555a4",
-   "title_fa": "Becoming a Homeowner in a Basement: Iran’s Housing Crisis"
+   "title_fa": "صاحب‌خانه شدن در یک زیرزمین: بحران مسکن در ایران"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1295,7 +1253,8 @@
     "+",
     "+"
    ],
-   "id": "e311119fc7"
+   "id": "e311119fc7",
+   "title_fa": "آمریکا تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1313,7 +1272,8 @@
     "+",
     "?"
    ],
-   "id": "24e74bc3db"
+   "id": "24e74bc3db",
+   "title_fa": "جنگ ترامپ با ایران در آستانه سال جدید است"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1446,6 +1406,42 @@
     "+"
    ],
    "id": "fedf83bab5"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Shafaq News..Trump: No imminent US strikes on Iran - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQnNqRS1xNEw2eGoxRG5HaEZpWkVUVmxleXJEdk1UMTdEeFNBZXdxSkQ1Ni1qYWpsaWE5SU5QQlRveVR6T2hCNDlDYUNfQ1pNT3Z2X2s0UjZIYWkwdW5jTVNGRjAxZHQ3UEphN2xvQ1NWQQ?oc=5",
+   "time": "2027-01-01T06:08:57+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1ed585084a"
+  },
+  {
+   "src": "GoogleNews·dollar",
+   "title": "editors take crude 90 dollar index bond yield jan - Zee Business",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXFPR1MwNXluUzlLZlNZRXBtaVlfX1pBazBEMGsxZFByVS1NT3h0UW4zSlZob3Z5VDNWU3R3dmNUeVd4RzAyRVk5b0FtZ2pnVmlQSVNRdGRYS0RKUzBJSjhFMUt4VzFManhWbmw5NnRzT2ZZR2M3dkgtUEwzOThWWG1qRzh5RWNZU2hLd3JzSFJoRXhwUkpVRnAzSEc4clBLRmRscFJxVkk?oc=5",
+   "time": "2027-01-01T05:30:01+00:00",
+   "score": 4,
+   "tags": [
+    "نفت",
+    "دلار جهانی",
+    "بازده اوراق"
+   ],
+   "dirs": [
+    "?",
+    "-",
+    "?"
+   ],
+   "id": "dc0f92a5a0"
   }
  ],
  "calendar": [
@@ -1475,9 +1471,9 @@
   }
  ],
  "status": {
-  "GoogleNews·gold": "HTTP 429 (0)",
-  "GoogleNews·Fed": "ok (45)",
-  "GoogleNews·banks": "ok (53)",
+  "GoogleNews·gold": "ok (100)",
+  "GoogleNews·Fed": "ok (44)",
+  "GoogleNews·banks": "ok (52)",
   "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1485,7 +1481,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (46)",
+  "GoogleNews·dollar": "ok (41)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
