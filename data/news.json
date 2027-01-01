@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:21:21.622352+00:00",
+ "updated": "2027-01-01T03:30:46.748662+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -1368,6 +1368,22 @@
    "id": "12f28580ec"
   },
   {
+   "src": "GoogleNews·trade",
+   "title": "US raises tariff on Canadian autos, intensifying trade war - The Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbUZ5X3RmQWNLVGUwaXRZNEFzX3o3VWhYWG5BbGhvb2xJZUVscXBhaWFicms4NGROWU5hMmlURGd4emtqRGkyLUZBQmxEd21xOWV3Tm11QWpjMHBfbmN5RXA1YXFFZmRfWnFfT2ZSOGdaTDBYU3lod3BsZEJ5NWlUcmx4NGllVmpSWlVONzlyUU1MY2dyLWpvRnRRVjRlTGVs?oc=5",
+   "time": "2027-01-01T03:24:25+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b71487322e"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5",
@@ -1419,9 +1435,9 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian autos, intensifying trade war - Macon Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02cHhMUVpldnBlQjdaQ1l3REVUZE0wYzRYbkFRcHFFYmtlTFRnSzZlcGxhd2VTWHB4X2E4OVBVRGpJeWJSclo1NEthZ1EwZDBzeDZPOEJ2bzBrWFhQbklpUy1uOEc1Q2VV?oc=5",
-   "time": "2027-01-01T00:40:06+00:00",
+   "title": "US raises tariff on Canadian autos, intensifying trade war - WDEZ",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlpBVEZlLVo0aVdDajRXWnlabEJRbU5jVEFUMXVxX1JIbDNYQWNVeUp0LTRXaHBsY1VYS1oxWUNCWV9KeFc3NkRhWTMwZ0dmSlF5dDBoNURyeE5TOHM1SkxTa1VtekM4U3UwV0Y3cHZMTjFEd0JIbFJZRlVnTndBMHVGUnZWSlVLUVdWWUlGeEdXWGkw?oc=5",
+   "time": "2027-01-01T00:59:11+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1431,7 +1447,7 @@
     "+",
     "+"
    ],
-   "id": "859850bc68"
+   "id": "135b977582"
   },
   {
    "src": "GoogleNews·trade",
@@ -1486,22 +1502,6 @@
     "?"
    ],
    "id": "518a2935b1"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian autos, intensifying trade war By Reuters - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDgxNUtRbGNGMFJnQmpNdVhlRzUza01DSXNOSXppRzYtWEticnk2bDJVMW5fYTRyTnhUczFFRkNET0ZnUDVrTGE5dzFCSl9DejNDSTY0SkJlU1NxRXdkOGFjM1ZSRHM0Zm9FN3d0UlZ3MjJMX2JHSkhMaTFtLXl5eTN1TEdzWEt4cFVtV0xlX2FhRmJ1Q1dvOE13UjExMVZiUk42MVRCcktnajV0NGYxMGFwTQ?oc=5",
-   "time": "2026-12-31T23:54:47+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "5e6d672717"
   }
  ],
  "calendar": [
@@ -1534,14 +1534,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (39)",
+  "GoogleNews·geopolitics": "ok (40)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (82)",
+  "GoogleNews·dollar": "ok (83)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
