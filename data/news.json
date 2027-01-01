@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:12:35.192120+00:00",
+ "updated": "2027-01-01T00:22:34.981362+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -437,6 +437,25 @@
    "title_fa": "بازارها در پایان سال با تعرفه های جدید و ترس از حملات آمریکا به ایران نوسان می کنند"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
+   "time": "2026-12-31T21:06:10+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "873c0fcfde",
+   "title_fa": "جهش قیمت نفت یادآور خسارت اقتصادی جنگ ایران است"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Four oil tankers explode near Strait of Hormuz: IRGC - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE83eTRQUDY1LVVnWGZUQ21vVUJYa0RCUkdvNGJ5WGV3UGV5M3h4Nmt6bGJycHRFVW5nb0Fz?oc=5",
@@ -726,25 +745,6 @@
    "title_fa": "افزایش بیش از 6 درصدی قیمت نفت به دلیل نگرانی احتمالی آمریکا از عرضه سوخت ایران در روز پایانی معاملات 2026"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
-   "time": "2026-12-31T12:08:49+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "873c0fcfde",
-   "title_fa": "جهش قیمت نفت یادآور خسارت اقتصادی جنگ ایران است"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Hormuz attacks boosted the Gulf Coast's importance. Cuba attacks expose its vulnerability. - Politico",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUXE1eGMtQ1d1ekpLSnBvYzdGVnpZRXdPVTNwOHd6ell0REowaUpEYkszd19VWlgtT2hkMVJyRVF0WkROekc0ejlselQ4VG5uMVNZOWxYX2xka2ZMUzNaYXlfYTZGVi1ERGxBbzJpQkZMSlUzblkwR2x1MHFnQzY0YUxuVlpNdw?oc=5",
@@ -853,21 +853,6 @@
    ],
    "id": "8621dc5535",
    "title_fa": "ایران می گوید هفت نفتکش دیگر پس از برخورد با مین در تنگه هرمز آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Video: Federal Reserve Raises Key Interest Rate - Vancouver Sun",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT19FNmZ6YzR6RGdvNDdOV3EteGRDaUJuMHZvdVBmYU1hODRhWkxzZ0ZUS3p1ZTdvM1ZnWFZjU21yWE1XUGFWcU5XbkhhVXJLcFYtMzBfYzBvclhsckpxV1MzNVRsdXowNEpvaUMwVEVqY0dNbXJJQUl5cG80VEhDVDhpc2o1dw?oc=5",
-   "time": "2026-12-31T08:50:43+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "af49fcc0ab",
-   "title_fa": "ویدئو: فدرال رزرو نرخ بهره کلیدی را افزایش داد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -996,9 +981,9 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - KTXS",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRlIxanFmYTNTOE1kdG5SeEpSY3paZ1lkcmR6akE3c092SzJDNTQyTlcyTlp2OUxlNFhIMnFOdkowQlpIMTFQc1UtaTZQWGFsS2czQzg0dkFFUGFqNnlUczlLdHN6WmNuWjFELWdKRWxERklLMWM1QkdSWWQ0aFFneWtZYWFFcmJnT1M3dzNOLWZEOTdDYXNNaUxRdVhfSWs?oc=5",
-   "time": "2026-12-31T22:44:47+00:00",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - WBFF",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLVZlUVFuUEh1S3ZXYTY2UW5sTFVRaEE0QXFXRFFNOWU3REExZ2VuTlkwWXZSV1lDbXVnN0ZIRE02Z2Fld2Vzb2ZSc3Fsb2p3ZXNzNWRTTUxpel82NHBRRXJfb21TcU5YMEJjVUJCd2p3QndfU0YxYUNzTU12V1c2X3RhamlBMlBGN1pXVFlaZG03YlJhYjEwdFR5UFowMTMzUnVGYjNxR0V1Zw?oc=5",
+   "time": "2026-12-31T22:46:06+00:00",
    "score": 5,
    "tags": [
     "ژئوپلیتیک",
@@ -1010,7 +995,26 @@
     "+",
     "?"
    ],
-   "id": "07451b0635",
+   "id": "0a3844c27c",
+   "title_fa": "ترامپ تعرفه خودروهای کانادایی را تا 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - WSET",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHlyRDZjMVZNTTVXVW5xaGVjM0FVVG11ak96c2kxdDdvaHJDcldCN0ZFUGhCRDFsekhkY21Hbkw5UVYzWF90WmdvNmoxYmRiVXBqeFgwdXZlM3pYbW1YWWs2TmpJUGMzekttZ3l4ZWRpUmlRTjFVbG5tMnN0QmFzSlNZeG94Z29rYy1IVkFnOU9GR09PWWVoME5uRU80SGM?oc=5",
+   "time": "2026-12-31T22:40:45+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "499416ccec",
    "title_fa": "ترامپ تعرفه خودروهای کانادایی را تا 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
   },
   {
@@ -1069,25 +1073,6 @@
    ],
    "id": "9b4072c070",
    "title_fa": "بازدهی خزانه داری آمریکا با افزایش قیمت نفت در ایران به 5.2 درصد رسید"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Breaking News: President Trump said he would raise tariffs on Canadian cars and auto parts, reigniting a monthslong trade war. https://nytimes.visitlink.me/_eoazP - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSUZEcHpsZmRzZWNMSXF3emJFUUZnOFU0S1Y0cVNXRGw4dFExaU1GZnF0ckRIeGRrcEN6N2R5aTUyM1hpNXJhN0NGa0R1dXFhQXZWcTZZNnU5LWlCRG9kcnktcDc0aHlTQzNITUtCNzI2VVJYd3Z4LWFrTmhCUUJFZENjNkI1U05qeUt3REVrTlVzWU81QnFEZy0xV28ydGFVWGtsLXYxcG80TlI0cHM5Y19rbkJLMXhfMFRiZ3JHRlo5eVZ1Qjd5MFo0cWFRNEtGam5n?oc=5",
-   "time": "2026-12-31T22:10:03+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "562afff0ff",
-   "title_fa": "آخرین خبر: پرزیدنت ترامپ گفت که تعرفه خودروها و قطعات خودروهای کانادایی را افزایش خواهد داد و جنگ تجاری چند ماهه را دوباره شعله ور خواهد کرد. https://nytimes.visitlink.me/_eoazP"
   },
   {
    "src": "GoogleNews·oil",
@@ -1333,7 +1318,8 @@
     "?",
     "?"
    ],
-   "id": "5d2f4bf8e5"
+   "id": "5d2f4bf8e5",
+   "title_fa": "قیمت نفت بیشترین افزایش سالانه در 5 سال اخیر را به خود اختصاص داده است، زیرا ترامپ در حال بررسی حملات مجدد ایران است"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1370,6 +1356,24 @@
     "-"
    ],
    "id": "12f28580ec"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump Weighs New Iran Strikes as Nuclear Talks Stall - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGpad2dfWEkxbVBFLXNjTW5zMW1EMERzZFNwNFN1ZjVyQ1EtTWNYRHBSVWtxbnl4VWZ1bTNmaVJjbEp4VVZodWpjTGNiWjFpREZwOFVUUm9VbVBDWFVMTGpuMS03WkpCWWZwMTdUTXN5NkhQOHJyT1lRWjYtNnkwMmg1Q25nX2p1SGM3UQ?oc=5",
+   "time": "2027-01-01T00:13:29+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b6ff2a4af8"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1515,7 +1519,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (51)",
+  "GoogleNews·banks": "ok (52)",
   "GoogleNews·geopolitics": "ok (38)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
