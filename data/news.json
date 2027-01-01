@@ -1,554 +1,6 @@
 {
- "updated": "2027-01-01T19:21:58.840053+00:00",
+ "updated": "2027-01-01T19:33:52.970050+00:00",
  "items": [
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Trump Threatens to Attack Iran. Treasury Yields, Oil, Gold Jump - MishTalk",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzNocWdOUVJERTZ3Q01UOGhaS1dicS1DczdTeThTWnplbGhjUVlzZzN2dHI4bWUyS2RJeHIyTHFwUk1MTjBXUW53eEdfdHlkSHF0NTYxNDdMU2hWd0tBckNFSHdGNHA5M05DbkxDa0xZWWhNekI1Tk16X2xkLXYwYmN4V1BLRlo5Y3czb0NGZmZ6S2FqUmo4?oc=5",
-   "time": "2026-12-31T19:26:13+00:00",
-   "score": 9,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ",
-    "بازده اوراق",
-    "طلا"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "5dcb839b16",
-   "title_fa": "ترامپ ایران را تهدید به حمله کرد. بازده خزانه، نفت، جهش طلا"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Jumps 7% to $90 as Trump Weighs New Strikes on Iran - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTJjYUNYRFI4OUU0QW9PM2pIbW9DMU1VcWw1TEpTRU42cFV3Z0tCRjM2dGZOTEt5Sjg4RW54WjN1M1FJVWZqYWNveWVjemZxVWR5clFjMXpTb0NDdzBrSlhRZWNGQUM4LUc4ZGVpcWpLTHJ2UDJwalRjMTVNYTZ4Y1E1RHpENVVa?oc=5",
-   "time": "2027-01-01T07:16:29+00:00",
-   "score": 8,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "79e93b821f",
-   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت 7 درصد جهش کرد و به 90 دلار رسید"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "FDIC FIL-74-2026 Raises Restitution Threshold to $50,000 Jan. 1 - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanBfUEpCclB0MEhFajNCZlhhWmU0QzZwNGs1Y0FWeGtvUjNnZFd3Z0tjcDZicnNMUEdJdkEzaVBuWWdXOEg3WGRfSEFzLXQ4ZzFHUzJOeERwNlk3d2l6bzFBWU9sSmd6LVZZMUJLREV2NFhDRVZMT05MVWtEem52V3dBWmRoOHFqSUdkTXozd3RUVEk3UkNBN0hB?oc=5",
-   "time": "2027-01-01T16:48:50+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "b35e4676b5",
-   "title_fa": "FDIC FIL-74-2026 آستانه بازپرداخت را به 50000 دلار افزایش می دهد."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Emerges as Top Gainer in 2026 Amidst Strait of Hormuz Crisis; Gold Declines Nearly 37% from Peak - صحيفة مال",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0NUQTRnYkdGYmhMMnBBR0JuZnIzWW40dkRBTmszWkZZQkFVRTYzVk1fdElMWXpxVHNMWVRNQ0QxZW9nTXZvOHE2WlJWWmxFYzdSX1pGVjFYbW1xc3lEcEdITzJ0NVdZY2pGcGRQWTdrajg5MjFBMERXdHRLNEppM3NLbERSVnZiaHBfLUM2aVk3c2lYdzk4?oc=5",
-   "time": "2027-01-01T13:26:23+00:00",
-   "score": 7,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت",
-    "طلا",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "-",
-    "?",
-    "+"
-   ],
-   "id": "8b90b2acbe",
-   "title_fa": "نفت در سال 2026 در میان بحران تنگه هرمز به عنوان برترین سودآور ظاهر می شود. طلا نسبت به پیک نزدیک به 37 درصد کاهش یافت"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "OCC and FDIC GENIUS Act Rules Take Effect January 18, 2027 - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzRHckl5NlRJVHR4by11RENfaXdZSFFuNW1KN2l1V19ad29xWDhyWEZXQW1mWnA5VUZfd29ybGhEYjBDWWNEak5mSS1aQ3lLM09VYmpjMjRCZ1VKdEVXM0UxOHYtaTJOLWFEQ1Z6SmMzbXNJcUoxQXhVMk91ZUh4bU1MRmd0Umk1S1dXaEZRNzd2blZOR1E?oc=5",
-   "time": "2027-01-01T13:01:09+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "bdcf089b0b",
-   "title_fa": "قوانین OCC و FDIC GENIUS از 18 ژانویه 2027 اجرایی می شود"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "BSP is writing a rulebook for a big bank failure by June 2028, and the IMF says the leverage risk is already here - astig.ph",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0NzblNxd3dva1dhUE5mX0NhTGhnSXQxM012dWhzV3BFVVN2WlZXd2loRjZPUTdwQmgzNWxEU3Uwa1I0c2p4M1ZZb0xJZ2Z6ZDdjN3RXZno5dGZBc18yNWJYRjNqSHRqdlFZYXphMS1KQl9PakFaOHlvUVJkQkdERg?oc=5",
-   "time": "2027-01-01T06:35:19+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "543c009cbe",
-   "title_fa": "BSP در حال نوشتن آیین نامه ای برای یک ورشکستگی بزرگ بانکی تا ژوئن 2028 است و صندوق بین المللی پول می گوید که ریسک اهرمی در حال حاضر وجود دارد."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5",
-   "time": "2027-01-01T04:48:00+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "a0d5b4bbef",
-   "title_fa": "با افزایش قیمت نفت خام به دلیل ترس از جنگ ایران، سهام کاهش می یابد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices jump 7% as Trump considers fresh strikes on Iran - Nation Thailand",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WFBRR1RHMnZwX19UZERRWEVQTFVpRzB5d2tXbURucFFoNmM3UmdFR2VqVmZCTndtNHg0d1VybThxVUpCS0ZXT083YTB5R3FhU0d5djh3T1MtdDRqNmpZ?oc=5",
-   "time": "2027-01-01T00:25:00+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "294cef9b71",
-   "title_fa": "در حالی که ترامپ در نظر دارد حملات جدیدی به ایران انجام دهد، قیمت نفت ۷ درصد افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "A sole proprietor’s business checking shares one FDIC limit with personal savings and CDs, leaving $10,000 of $260,000 uninsured in the agency’s example - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQR0h5YW1tektEU3JlYURTX0xmcnBjckI4bDZLanZBYmh2Qm51ckFxU25od3UzTTlqYkttVUdJZnBqSGNHSHdRb2NLOTZDVjR3VFFFb0hKMHBGZU1NdzE4ZFYtVXJRcU5IM1N6R3I2eVZzTHAyUWpmd1NCdU1kV1Z6XzltdVdZSU04SFUyRVlQTW4xQ3B0cy1YTVl4ajFZV0t0Uk1XZmpLQVJmOU5xaDNkT2JkeV9IY1J4UHhiVW92SXhqZEdiOF85bmJEZXF5amh3ZTZxclM2dmZ4N0FKRG5QU2dvaS1ub2lFSGlHQWpDY3pzNlcya1RtRXY3cHhuVXFxMlBBRzNXTDJhTTFWajQ3QjNzY00xcHZIamFiR1ZGZUp1azhNTnItbzFJOFFzZ29rYW5aV1RxbE1qdU56Wi0w?oc=5",
-   "time": "2026-12-31T23:01:47+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "4247869adb",
-   "title_fa": "چک تجاری یک مالک انحصاری یک محدودیت FDIC را با پس‌اندازها و سی‌دی‌های شخصی به اشتراک می‌گذارد که در مثال آژانس، 10000 دلار از 260000 دلار بدون بیمه باقی می‌ماند."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices surge 6% as Trump weighs renewed strikes on Iran - upi",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOakJUUDJUZkQ5ZldobWtYMHZ5RWRHdWI5ajY4aXZqTjlMSzdtREthVzhKRXA4dmJOSzhyY19uYzdYRWU5ODA4RU9XbWZUeVBBbGNsbE9EQTdsUlJGRHU5ZDFXWURYTTlYUzVCMnZUMHpDRWFwQTgtR3pnb2ZFaS1tbjRyZkloUdIBiwFBVV95cUxOd3ZmQXVONk1wZHNybnZWakswZ0VPVXBiZW16d29wR3hRRE15SnFfaXJNeDNfell3OFZnbld0ZjQ2UHQ0UU05NF9LWm9GQ2d2SU94S0cyeDc0TFM3WnA3c3I3a2t0ejhPdnc2dkZsaFpScjNRQk9MQUFoZGhaRDJUSU9OSVBsN0ZXT2tR?oc=5",
-   "time": "2026-12-31T20:12:38+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "01c4f19278",
-   "title_fa": "قیمت نفت 6 درصد افزایش یافت زیرا ترامپ در حال بررسی حملات مجدد علیه ایران است"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-   "time": "2026-12-31T20:09:00+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "b94f0bc729",
-   "title_fa": "سهام با سقوط نفت، جهش بازدهی خزانه داری در مورد احتمال حمله به ایران"
-  },
-  {
-   "src": "GoogleNews·banks",
-   "title": "Stablecoins Aren’t FDIC-Insured – Use Them to Move Money, Not to Save It - Money Crashers",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UWHo3ZTB2NDlISGFmV01jY2lsb2IwSjJiU3czT3ctd0Z5Y1FzR2dJZUt2TVJtVkVCQlR3TWE4ei1MZU5UMHVKMHJibnlraExac3NyRmR1Z1ZGQ05PS3R6RnVFSHFsRk9iZVpR?oc=5",
-   "time": "2026-12-31T19:50:00+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "55a20d55c0",
-   "title_fa": "استیبل کوین ها تحت بیمه FDIC نیستند - از آنها برای انتقال پول استفاده کنید نه برای پس انداز"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Supertankers Explode in Strait of Hormuz; Trump Faces Weapons and Energy Reserve Crises - نورنیوز",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGNoQkpKbUhaT1JDQjJEN0dwWUxhbDQtYXZhQUZILVIxRjdMcVpEWElJbFpTa1ZqVkRMOTY4WFRpcC1lWFRXMk14RHQ3TGdEZ254RUxka3JwRnFZLXF5aWZBZWp4MW1mN3F3NGpaZjFHQ2pJVHNrdzFWT1FOc2hvNFI0R2t6Z2w0azJUbGcwY1UzbVZWTy15UFh2eEhEM1p5YW55SjlzWWJiYTJpb01kcGtGWmZBSC10d0NScUN3?oc=5",
-   "time": "2027-01-01T17:24:45+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "be9cde57f2",
-   "title_fa": "انفجار ابر نفتکش در تنگه هرمز ترامپ با بحران تسلیحات و ذخایر انرژی مواجه است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US CENTCOM releases new details on Strait of Hormuz blockade - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZMUJ0dDU5TV90NHpPdHVmbzlEaVJsRFhpZEk3S2VDeTJfUDRJSU1hR1RVYmxxSU9XU2k1Z2dlWVlrcmtrd2V5a1kydFdnUVJVZjJoVDdfdlh1eEJu?oc=5",
-   "time": "2027-01-01T16:09:31+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "5fa0c20688",
-   "title_fa": "CENTCOM آمریکا جزئیات جدیدی از محاصره تنگه هرمز منتشر کرد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz - Middle East Monitor",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3BkQi1VNjAzX2N1Qm9USExhOGtxeHFpSF9FLXZlYVdpRU5fand4V0R1U1R2ekF1WTBhVEcxSDZ0X01tSGsxSVB4My1DZW5PZFRGbnRhUU9sQThidFNyb2tNb09Namw5V3pBc20xbnhVVUJfZS1lREYzZVpFRlhNa3ZEcWFJTmpSZzliS3JncGtOcmRmUmNSRW1CQ0hXenJVbjl3RmZ6UldsajJtUGpkZE9mRmNIaDRicTY3bjFjdDFhTk3SAcgBQVVfeXFMTlJOT0ZOd2lRSkx4UGJPRnVwQldBcGFJSy1PWXJVLVF5X05sM2pfRmJwT1RNYkR4cElOa2l1d0lxREk1d3RDOWkwODRQTGx4dm94MjZEOWp2c2M2SUNMZzZCN3JaVE53bkhuLWw2YlVkQ2hjU0xVSXMybk5lcEpHLXRzeENlVUEtMV82NmExQVFDWk5mMjlSWlY4YkdNSmNqUFMydzV4bEdubGhCWnpNNzVHYmVybjBtc1dmRnNnSkdRc1oxVTBjdWo?oc=5",
-   "time": "2027-01-01T14:05:15+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "7dee42c76a",
-   "title_fa": "ایران می گوید دو نفتکش پس از اصابت به مین دریایی در تنگه هرمز آتش گرفتند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "U.S. Blockade Chokes Off Cash Flow: Iran's Oil Revenue Estimated to Hit Zero for First Time, 43 Million Barrels Stranded in Persian Gulf - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xalJ1aDRoYkZDdXhTZS1wWnFBWkNoNHhGQjhrZnR1QXpkeVAwS2ZxcWRMMzhNZm5jWm1lbVJ4ZlNubW9yVEUxUnduZVFqajRHVk9iM3RvU2ZXLVRDdVJoWkFrcU9JTWY4VG94N0tOMVV3NHNDMUE?oc=5",
-   "time": "2027-01-01T14:05:00+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "b3fea4219b",
-   "title_fa": "محاصره آمریکا جریان نقدینگی را خفه می‌کند: درآمد نفتی ایران برای اولین بار به صفر می‌رسد، ۴۳ میلیون بشکه نفت در خلیج فارس گیر افتاده است."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline. - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkhPOXpSNUpYUEhvLVhmTm5aUXdHVnQyLXpIcG5QUk1rQXk4RmpHY01XVUR0VFlEMDRhNWYwTnJpYzVVZm12cVlaQ3pfWUk1bWpDdjJJcjBjaG5QUGVwQlJDLUszT0FVY283XzJjSFVUVUNQRXdQMkdBOTdGeHJHeDk3bURVQ2pjeTVr?oc=5",
-   "time": "2027-01-01T13:43:57+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "f5f2b833d2",
-   "title_fa": "عربستان سعودی برای فرار از تهدید هرمز ایران به دریای سرخ روی آورد. اکنون متحدان تهران خط حیات نفتی آن را تهدید می کنند."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Shafaq News..Iran reports supertanker explosions near Hormuz - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVDhqMi0tbXJndkp3RHpyY08yYzhEUlU1R0x0TGNJUDZCcGNRRDREZEJBOGNNRVZVbDJNM2thQWVzeWZySndnVXRPdURaN2dfVUxmU1V2QjNEVUFWeDd4eFlXRDlIUWhNVVEtZjNoMlJuelNkYVpza2J6cHNrZ3A5YQ?oc=5",
-   "time": "2027-01-01T12:46:05+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "bcf08d1d31",
-   "title_fa": "شفق نیوز..ایران از انفجار یک ابر نفتکش در نزدیکی هرمز خبر داد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Jump 5% over possible New US strikes on Iran - GBC Ghana Online",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHI0LTB0NGVHZy1fTUFMRzZ3dW55a09faUFhY0J1OHljbU80RkZHYnowWXVxOHA5UGsxRmNVTGRLSEJieTlQTnZhRG16d21QNG9tUDZWRmswN3AxVGs4SGZrenptMEItNEVEMElpMGg0dk1LQV9VRmRINW0yTjktSmhtallRZEtyaFNxLXNkZFlyUnZt?oc=5",
-   "time": "2027-01-01T12:32:40+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "12e38b94cc",
-   "title_fa": "افزایش 5 درصدی قیمت نفت در پی حملات احتمالی جدید آمریکا به ایران"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC Navy: Two Tankers Explode; US Cannot Guarantee Tankers Security in Hormuz - WANA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXFCNjQzYklUMHJabC1lZV9zbkoxZUdsOXNpeXRqc0V1U2oxekhoUFd2a2prZXI1LXNEZUpwWTlZZVF0RjVpT1hzUHBvaDBRelE3T0dscTlQRXJvVGxxZzFKSTBsakYyWHJ1NmgzT2NyN1VKdWFNQV9OdDZWSVB2anc4N2Z0TklQdXl6SGhzM0xXY2Vpa0NzaFByMmY?oc=5",
-   "time": "2027-01-01T11:57:21+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "1a0ac20189",
-   "title_fa": "نیروی دریایی سپاه: دو نفتکش منفجر شد. آمریکا نمی تواند امنیت نفتکش ها را در هرمز تضمین کند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Jumps Nearly 6% on Report Trump Weighs New Iran Strikes, Nears Best Year Since 2021 - immigration-analytics.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmt1YmhLMVNjR1AyWFVvWlZlSjlTQTc3WGJCeVkwTmI0Ulcza1h1bkd1M2lmWUxUNW5pN2lLWk0tUkNMZzdhbHAtT1VXTG9xU1BRdHIzcDlwR0cyRDNOVXo4X1FEd0tjQ1JLY1duWFJyTzlTQVpXa1VvTG15Z25GUHlualVUdHFlbGNZQjZpTFFoekJrZGVJUndCVQ?oc=5",
-   "time": "2027-01-01T10:56:53+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "4b87a9ed43",
-   "title_fa": "قیمت نفت نزدیک به 6 درصد جهش کرد بر اساس گزارش ترامپ درباره حملات جدید ایران وزن می‌دهد و به بهترین سال از سال 2021 نزدیک می‌شود - immigration-analytics.com"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Two more violating tankers suffer explosions in Strait of Hormuz: Iran Navy - PressTV",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTdFNnRvZ1k4M09NNTlkcGVpZWV5T0d5a0ZHRW5fandoOFo0R1M4VGpMTkE3c2NXUlUyNDBBVDlQWXhJdjNiSXBYMzlaUGdGZzZpcDFYQ3NuMEd6alBHUlZUUEw5cFliTkFnUXNFeFI0M2VjZlVVWUNwUnFxbXdaM2I0aXFRM0xfaHF6RlZWYmZIU1BSSnlPbEVzdDhnZkdzMHVXaWRRNTNVOUJpTlVvRlIyQWJKRm82MkY2WlFJemVlSmc?oc=5",
-   "time": "2027-01-01T10:52:33+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "c71959374e",
-   "title_fa": "دو نفتکش متخلف دیگر در تنگه هرمز دچار انفجار شدند: نیروی دریایی ایران"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says two other tankers collided with naval mines in Strait of Hormuz - The New Region",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YQ0FvYzlyUE0zanFfVVlSVDBvOFFxVXNleEItcHRwY2xwUXc2TnhyVjFsUW1qZWRZVnJ0Q3hOY2c0NE9FN2t0cEVzTQ?oc=5",
-   "time": "2027-01-01T09:52:03+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "b554b071cb",
-   "title_fa": "ایران می گوید دو نفتکش دیگر با مین های دریایی در تنگه هرمز برخورد کردند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Saudi-Led Coalition Clears 26 Suspected Houthi Naval Mines From Red Sea Shipping Routes - The Media Line",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2J3NzRuRmdFaUpXUFp1RzJzbmFqcXEtbkNPMy1Jd2tsSXc3UTRGcGlmdDJiMlZ3RkFHX2xrUkdockdLMU5QUmlYZGhuSzI0TWdURk91MFVBMDNzenk1RWpSeUYxdWc0TGtjQmZKQ09adW1PQkpmWElyWks4Q0kxWjFlR21IVnZvOFU1bURjT2ZUT3lGbnhzNHVJMFkwX2E5aGJFbFhHMEFpaUhCd19CaXEtZGpLV2NSRVlRODZwMWc?oc=5",
-   "time": "2027-01-01T09:21:45+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "0954f56a07",
-   "title_fa": "ائتلاف تحت رهبری عربستان 26 مین مشکوک دریایی حوثی را از مسیرهای کشتیرانی دریای سرخ پاکسازی کرد."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
-   "time": "2027-01-01T09:00:27+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1540e73df2",
-   "title_fa": "آمریکا کشتی های مین گذار در تنگه هرمز را در بحبوحه محاصره ای که بازارهای جهانی نفت را مختل می کند هدف قرار می دهد - ABC News"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "IRGC Navy says four tankers suffer explosions around Strait of Hormuz - 巴士的報",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWlh5Vk5Jc2djX2V1Z1RYWjlKM0ZiZGZNdFFGOGtxbmR1dVYyVXR3N1luSG45TlRTaXFCdlIwWVppV1l3bFB1VUE3YmhpS1pYdXJKRWZHUTUtRTBpNldha0tJdGQtZk9FaEFRVEJGZ3ZDd0NoNXgxaGF3WjlNdENDMlBDb2NoSHpkTGJFV2hfdFhCWWwwLXNiWUFlUTRTektXcXZHRlBjSHIyZzFPUW4xT2g0azlnd3lLMWh3QnJB?oc=5",
-   "time": "2027-01-01T08:10:00+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "195dd94922",
-   "title_fa": "نیروی دریایی سپاه از انفجار چهار نفتکش در اطراف تنگه هرمز خبر داد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes - Middle East Monitor",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGlISmRTSUZUM09RblpQOUZoTTZiaDlxZDVBbTd6d2NJOGR3bUZNemw0cmp4WDh3R1VMVElsUFdIdUswUVE1TGZfRjVDWmZUOEdzanhJX2dNWlBlOExXUUgzcDk4blpFVTdTc0d5dGRxV2w0UllZeVpERVRYaEFUNElEdlBHS1FGOF9BVUtLYjEzMzNLazF5Nm9xSHB5Uy1XZnI3emRVQzdQaXAwNzlwSlZfRHVEQmV0VjA3VldKUGpOVXpyYXc4bGUtQVBuQdIB0wFBVV95cUxOdUw0RUFyY3BLZ294OVZ4cDZ1WUhTY2p2RldfTnlhaVphNFhYT0drSTlwWWxlS0NNRUNkNDFocDF3a1lrU2RyRTBMTUM2Y1BSVDQwbXA3X1lBaUZ4NlRaUV8zZ3lSRmxPb2FhckR6ekM4dVN0UnZoWUFINzNScThma3ljeEZrdy1CQWw4YkQ5ZUVOUlpiUkFlZUR0alh1d1YxWVExM2hpdk1ESEZIOE5GU2pCSWl0V2pXRGdseGk2cmktU3Z2SVIwNkJmSHZXNE43Y0xB?oc=5",
-   "time": "2027-01-01T08:01:14+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "c27a5d2a42",
-   "title_fa": "ایران کنترل تنگه هرمز را تشدید می کند و به کشتی ها در مورد استفاده از مسیرهای غیرمجاز هشدار می دهد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-   "time": "2027-01-01T03:24:49+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "7058736692",
-   "title_fa": "بازارها در پایان سال با تعرفه های جدید و ترس از حملات آمریکا به ایران نوسان می کنند"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Treasury Yields Reach 5.2% as Oil Surges on Possible Iran Action Report - gadget.qoo10.co.id",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmt5elBRLTR3NEFhVkV3X201S1JtSy1XSHlvOGsyd2JlR3hqLWVEZHNuR0lNV2gxdmhsS3ZjcmNkWlhRcl9McGdOY0o0Tl9aTUthcDJONjAtS0RSVi1RZ01iOC1CYjZUTE1leTd2emxNYXFEN1FkSHFHOVJoTE4yd2tDMG5RUnl4R0hqMg?oc=5",
-   "time": "2026-12-31T22:48:43+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "316812b482",
-   "title_fa": "با افزایش قیمت نفت در گزارش اقدام احتمالی ایران، بازدهی خزانه داری به 5.2 درصد رسید."
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
-   "time": "2026-12-31T21:06:10+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "873c0fcfde",
-   "title_fa": "جهش قیمت نفت یادآور خسارت اقتصادی جنگ ایران است"
-  },
   {
    "src": "Investing·commodities",
    "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
@@ -571,723 +23,6 @@
    "title_fa": "در حالی که ترامپ از سرگیری حملات ایران را ارزیابی می کند، نفت 7 درصد افزایش یافت"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "time": "2026-12-31T20:03:15+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "6a401fbc13",
-   "title_fa": "در حالی که ترامپ از سرگیری حملات ایران را ارزیابی می کند، نفت 7 درصد افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pUXQ3ZWtFdDRRWkEtQlVXY2dVQUhZdFgyVDROQ3M1VjJBYkdkLXcwMW5MMnZqaEZJa3ZBa05nNGRIYzBUa3lrbjZMS1czbXJQcUtRZTdUU2Izb1l3N09HdEN2R0p0THhfR2tKaUtjSXlpb2RmM2p3?oc=5",
-   "time": "2026-12-31T20:02:21+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "+",
-    "?"
-   ],
-   "id": "e9a2bdc054",
-   "title_fa": "در حالی که ترامپ از سرگیری حملات ایران را ارزیابی می کند، نفت 7 درصد افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·Fed",
-   "title": "Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2FuRkJvaUpvNWNyN2QxWjN2UHE1WlJLQXA5ampZNkdpdEhPUElPV1dzV2s2OGgyZ09URmYwOGMxSDltemQySUlSUXNjcmdRNDRUdXFxSzRaUXNlcnV4eWFOUDE4SjBId3dCYlExemJ1ODhTR1JoUlJEN2lMZkctNUhCMXlYRDJqWGZJaw?oc=5",
-   "time": "2027-01-01T17:12:49+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "فدرال رزرو",
-    "طلا"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "?"
-   ],
-   "id": "0f9fb47ead",
-   "title_fa": "لبه های طلا کاهش یافت زیرا لحن تندرو فدرال رزرو آمریکا و دلار قوی همچنان در کانون توجه قرار دارند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "How Trump’s tariff increase to 35 per cent is a ‘tactic’ in the trade war: Lisa Raitt - CTV News",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGRYVUZ4MW1BaFNGaTVlcVlZMDJ3WkVtMGFqTVpSSjVNelRuSW1Ud0JpMjk5ald4ZlFWMXZWWWFVaG5fNndaYmNJbkVJcXhvMlFXM1pjOXFGcWtaOFlCNDRmVjhhYzNReGoxTXRZSlpsenZ0Vll5WEpWWi04aWVIQ25sWU1QQjFIZ1ltdDMwN3JiMFRvYlNEaEl4XzRSbTV6UWU4YXlTNDBXZnpOdWZYV3A3Vi15dlZsNFFZTFpFUQ?oc=5",
-   "time": "2027-01-01T15:45:32+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "e2ee9f2d82",
-   "title_fa": "لیزا رایت: چگونه افزایش تعرفه ترامپ به 35 درصد یک \"تاکتیک\" در جنگ تجاری است"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
-   "time": "2027-01-01T14:18:30+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "e40a1bcf98",
-   "title_fa": "ترامپ تعرفه‌های خودروی کانادا را افزایش می‌دهد: چرا این تشدید بزرگ جنگ تجاری است"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump's Tariff War Reignites as U.S. Hits Copper, Bars Chinese Cars and Raises Duties on Canadian Autos - Garowe Online",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWJxSWJmRklxY3NMNnV3aHdwR0ZVZ3hxLWFxVUdCZlJUU1J1MFRFQmU5VFhwTDhNZjFTUkxsXzRNZTRnMmV4T2ZWWlV0eGZGeVJQN1l2cjc4QzNUVFNsWmhkSi1PUU81VHVnV0F4T2hxeGxqOTBBRXBicU5udkNid25oSjA5TXNFSzJZSkozekdVS2VwRnRyV3U4ZmhNX2k5cWhjUXhfVjFvaVk3RXRyN3NyNXJ2V2c1bG1BanlsZEdLRkVBR0U0bTE1bFFnUU5ubFhKUTNUa0gzb1hDSFFqRDJB?oc=5",
-   "time": "2027-01-01T13:37:29+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "2c200a2d65",
-   "title_fa": "جنگ تعرفه‌های ترامپ با ضربات مس آمریکا، بستن خودروهای چینی و افزایش تعرفه خودروهای کانادایی دوباره شعله‌ور می‌شود."
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "China Implements Lower Tariffs on Selected Olive Oil Imports - Olive Oil Times",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYXRQZHFuRlo4ZDBKWm8wZWxKWklQQ1JLcm9rb1NjZ1FvMzRDd3RtUXFySGh0b2dSOENRSklNQnU4dklQSXlnUVJkaENGZ3pld0dKVG9Dc2NOeE1SR0JhZ2cxenFESktRamhRQ0FfYzc2aUdRRnN5LTg4U3pleGhpU3AtTDBKNWFSVld0RUR0X21POTlQU1V0eHd1Sk5RNEhPdEE1VGdEWFhhdw?oc=5",
-   "time": "2027-01-01T10:46:00+00:00",
-   "score": 5,
-   "tags": [
-    "نفت",
-    "چین/شرق آسیا",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "+"
-   ],
-   "id": "863e6d6d17",
-   "title_fa": "چین تعرفه های کمتری را بر واردات روغن زیتون منتخب اعمال می کند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkIxQVc2c2ZGb1pUdTZiQkpTa2FhSmRMYUg0SldwN2xPMmZvbjlJY2hOS2RtS1Q4YUpIUDd2Um13eVF1Z3pTVUJrcTVuNkxCalhxaDg0NHJCTUU1UHkzQnVUci1TRzVrYmZ3Z1AtZExTOHB5UWRFZWlNXzc3dklZNlRNZzM5c0t3VmdXcUNCTTYxSmdRMFB6ZkUwcmpiTjhCbEFzeW55QkNOdkFYR2pKVzNWN1dUZ096dnlV?oc=5",
-   "time": "2027-01-01T10:29:49+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "446eb6f46d",
-   "title_fa": "دونالد ترامپ با افزایش تعرفه ها بر خودروها و قطعات خودروهای کانادایی، جنگ تجاری را دوباره شعله ور می کند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Escalating 'Foolish Trade War,' Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35% - Common Dreams",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oTkNLUGZaVGU0dmpwb3RoRkVSVWpaZk9vM1FYdUpOME5LaEdLbWNQNGRfMDV5VEE2c3JxSHQyTnJFVUtQWTNOR216dVlpOHU1QUFvQ0dOOWtzS2hCUWEzOWdmeXJyUGd0Zm9n?oc=5",
-   "time": "2027-01-01T10:18:07+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "f10b9b28e7",
-   "title_fa": "تشدید «جنگ تجاری احمقانه»، ترامپ تعرفه خودروهای کانادایی و قطعات خودرو را به 35 درصد افزایش داد"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates - Motor1.com",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwV054WHZETjBLcFJfLW90YkotdG5WSVlpRFdRVDBoLThtejBsVUhRaGkwQ3kxUUJVaUVQVHYxc2FueTZEVHNDMnFVQkR0eGU1bkRsN2dELVhLVWJCazhLam0tMzVnLXRIY1FMOA?oc=5",
-   "time": "2027-01-01T07:25:00+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "0a7c3394ad",
-   "title_fa": "ترامپ با تشدید جنگ تجاری، تعرفه 35 درصدی را بر خودروهای کانادایی امضا کرد"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
-   "time": "2027-01-01T04:10:27+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "e7f1e6985b",
-   "title_fa": "ترامپ در تشدید جنگ تجاری، تعرفه های خودروی آمریکا بر کانادا را افزایش داد"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
-   "time": "2026-12-31T23:23:16+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "2459be67bd",
-   "title_fa": "ترامپ قصد دارد تعرفه های خودرویی را بر کانادا افزایش دهد و جنگ تجاری را تشدید کند"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Treasury Yields Hit 5.2% as Oil Prices Rally on Iran Report - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VNVdFM2hzb3hjd1oyTGhsQUxPb09aWDdUVFhUS2tGN2RXeExCVnpKT2FfZDFlUFZ2R0UyM1hqNmJfN1BMUWRQNUEwajZrZW5Sa2dPNEtMejQ5YWd2MUxNeVdwM2c?oc=5",
-   "time": "2026-12-31T22:47:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "e03f530336",
-   "title_fa": "با افزایش قیمت نفت در گزارش ایران، بازدهی خزانه داری به 5.2 درصد رسید"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Treasury Yields Surge as Oil Rises on Iran Strike Report - Peradaban.id",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIQ2RVSmI1Tl85Z2Z1NWRLVkJ1Z0x4ZE5SX1RGRkNxUlVrNkdObzhocTlrT3VCTzhaVi10LWtPT2hRQ0FieHc0S2prZV9EOEdDT0xhdlNVMTREaFYw?oc=5",
-   "time": "2026-12-31T22:28:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "c0d14c9732",
-   "title_fa": "با افزایش قیمت نفت در گزارش اعتصاب ایران، بازدهی خزانه داری افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Treasury Yields Hit 5.2% as Oil Rallies on Iran Report - Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QZUVScjVUdUJpR3Q5dzlmLXd5LUl2dEQ0YkxIdGMyMlgxVXNZSEQ1RFpZRzloOWx3blp4SlpGb3o5cF85RW1NRnltZUdhSHZaRGl1X2xQeU1GZElxU2xKNDlmNUswT1JXOHc?oc=5",
-   "time": "2026-12-31T22:15:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "9b4072c070",
-   "title_fa": "بازدهی خزانه داری آمریکا با افزایش قیمت نفت در ایران به 5.2 درصد رسید"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "time": "2026-12-31T21:46:51+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "21d45ec36e",
-   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
-   "time": "2026-12-31T20:42:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "66f142870d",
-   "title_fa": "همزمان با بررسی حملات جدید ترامپ به ایران، قیمت نفت افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Jump As Trump Says He Hasn’t Made Decision On Further Strikes In Iran - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZU16RnhVSDh6Z1Ric203eXJIM3ZWRVVMcjlmWmo1Y3VESmo5MklSOEpXMTlYblpuMjJlSDVjWmtNMUw3d1Uyc0d5UEdXVWdGVHR2Vk0wMENsV1RCNTF5dS1naW1aYjFBYmhQVTVSalF0cUR1RnVYSXR6ZHNSb2U5Q3g4S2tuMjV2T1M2VF9oajBkbnpBNF9ST29MV19CcUpLam1pcTBKeVV6UXRtQXFLV1d1Z1lzY2kxVUJyZDkzcG14dE5SLWI4Q3Q5R2E?oc=5",
-   "time": "2026-12-31T20:41:26+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "09044e620f",
-   "title_fa": "قیمت نفت جهش کرد زیرا ترامپ می گوید تصمیمی برای حملات بیشتر در ایران نگرفته است"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "Treasury Yields Top 5.1% as Oil Rallies on Iran Report - Demokratis.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaEZoM3c1TUdEVGVCNUVkM2xxdGMxQlRYaEdpc2IxNENWX0JYeHZ0OU5vUUEwVTJOSU9QSm5ENWp1Y0dnUDFGVEI0U3FENHdnTW9CUS1lcGc2WW02QnRZOXd3Nnc3RlZfUXc?oc=5",
-   "time": "2026-12-31T20:39:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "dea144057d",
-   "title_fa": "بازدهی خزانه داری 5.1 درصد بالاتر از گزارش رالی نفت در ایران"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes - globaloilshock.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMWFHWGMtbV9zUkxPRWR2Y0wxa1dOck9lRkM3eXZic3BEM21kMlhjN2xQYzNULThoNjFkUGU5a2RiWVZGOVJNREVLV1JpTDkxTzlrZmoxbkp0TGpjU0JuRTkzSlhLYXFZQjVxX0pwMGp5ZHhQYUQ5UlJnZ2hTSGhmTDJoT1BUYl9hRFVQX1ctNlpESWlNY3JESU5wNlp0aktSNVVLaVZ3?oc=5",
-   "time": "2026-12-31T20:18:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "1c910b6ff0",
-   "title_fa": "قیمت نفت برنت: 90.33 دلار در حالی که ترامپ حملات ایران را می سنجد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s sanctions-evasion networks find another gateway through Turkey’s corporate and financial system - BLiTZ - Fears None But God",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPem5FSng1VG9HU3E2Ynl4cTNuWm91ZHNub0s4R2dkMmxpN3p3RnN2TzNBMHBsY2tiN2hfS1E3eEZVWHFQR2RSSzJxUW5YZXNnNGtGTHBiRkpSaHplVzFaOXNGVnNGczVRSXJsb0YwYVQzMWV2QjBSTEtJTlAxYkVfZ2o4Vm4zUVJmaDlqQUZzcUVaZEhsQlVMSE5n?oc=5",
-   "time": "2027-01-01T18:35:06+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تحریم"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "24b37f284b",
-   "title_fa": "شبکه‌های فرار از تحریم ایران دروازه دیگری را از طریق سیستم مالی و شرکتی ترکیه پیدا می‌کنند - BLiTZ"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers - The Maritime Executive",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGVXYlFwTGRab3lzNWdRMElpdnU5c3NzS1RTQVAya1ZKRmtIZWh0akdkV000NUZXX2w5OHhCMWhqSHI4dGN6WXdiT0lhcFZHNDVLbWk4bHBINFhlTHZJQjhrVU9tUmh4SFFoS3dlREt4X00zTV9ucHplTTU1MnlUak5IcnBscHI4UmdqT3ZGZzhwd2FTTzU2U2ZGNVM?oc=5",
-   "time": "2027-01-01T17:14:04+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "292ea108fa",
-   "title_fa": "ایران سال 2026 را با سیل ادعاهای حمله به نفتکش ها به پایان می رساند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran says it is ready for war as Washington weighs next steps - Goa Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQODUtZU5HdmdpVnNNRnlvR3lsUDZhaG5jbXYxcXFVZkZBN0tLMnhuZ0VQeVl4dmJRei1wTEpQRGNtWFRvdzRVb2RlUG00WFUyN0oydjBUWWZFSFYxcEd5eGU3YWZobU5mTEdyaDZSWDdZeF9EQU8xWklYNHVYU3pYNGc0TUdSbVpGZnVyNlpOV2Y?oc=5",
-   "time": "2027-01-01T16:54:19+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "7ce735b8f7",
-   "title_fa": "ایران می گوید که آماده جنگ است زیرا واشنگتن گام های بعدی را می سنجید"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump weighs fresh strikes on Iran as Tehran warns of retaliation: What is driving the decision? - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGFPNWhaektiVjVjUFNNY1FiY1pUOXVkMFBNOE02UTh3a2JKMWI5aVo0S2FQV1VSek1zQ0pVbXhpQVJpMldpUkNZQ1BRMlpnNGtyRTd5M1ZqMVNIOHkwQ0VvV1JBSzVBcXItYTBxTzlOOUw2cmtMOTlja3V0NmdwT190aDdyQWtHQkhxUkQ3UmpRaEd6dFdUaXNPTHo2ZzhKa0dXaXlzNXhpMkZqV1FOcDF4Q3l1UDYzWnhpTG1Za0d3eU9SN2JpUHRzMmxpcG9jYUpiU9IB5wFBVV95cUxQUm50UVI1QXAxUUc3ZG5od0ZLLWFocWRRdXBTdFRjYnlFWjNhLURpVjZzUEVOR0xUellHWmgtMlU3Q2FlR20tUWhSUTJueVh3YkZuZXU5anJMOTlWaHNhTzg3dl9fRUJ5Umh0b3BCWFRqeWJ2UER1V3pPVmdrbXR1SVV4SVBBY2xDMnNsNm5RYmVlQ2NqejRoRU5vZnBCTDNXa2pXNTYyX0c5YkxRbG91b3QwN3NJRUp5TjlPOHFLdW15c3lic2thVDhWTXNGeVZheWNZZFVWaEZiVmYyb0QyM2cwc0ppQTg?oc=5",
-   "time": "2027-01-01T16:13:02+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "008b9f8293",
-   "title_fa": "ترامپ در حالی که تهران درباره انتقام‌جویی هشدار می‌دهد، حملات تازه‌ای به ایران می‌سنجید: چه چیزی باعث این تصمیم می‌شود؟"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "3 Oil Tanker Stocks To Watch If Hormuz Risk Disrupts Shipping - Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTXM4UFVQUUUxdFBDSWZxWVV4MVR0QVc3V0tQVmJMUkJzd0RFclc1SFBVc01BcG1TbW5hdmp2WXltYmNGdUxIU0FyQnpVLURnWnNuYmlpeUZ1QVNoVVlLS2dMNDczQVNjb3JtVzhQek55OVZGRHN3YUtuWVhycW9tOFV0NEpzaThMYmg1QTVYODVJSUw0WnIyc1ZkR1FyeVVZM25DX3k1U1d4ZzRZNHNZdkRwV0FRTElORWZLNFRsbGhOR3FFZU5SWWJFZzFsc3ptd0tR0gHYAUFVX3lxTE5EWmxucUxDYmxzUkg3di1aaXFSbTh6d0xjTXpzU2RpUGdjeUE5MDRtbjlfM0ZDb0ZnVFFEaE1jN21UWUlsYjB4TjZzcHJ2ZVpqbnhnWTFrRFRKa0pEaGVBM2FadTcxLWdHb1B0VHNYYWhSNWRCSDBuNkd4R3FmYVlMbnBPNmVqWDlISWViNGpCTzBUY0JqVk00TGx4S1NMWlZQaWlBSjROS25oLU5YRU1ucEp1bGhSREkwX2ZqM2FuaUtOT0Izd19jZGJMVVB6aHZPNDdPN0YtZw?oc=5",
-   "time": "2027-01-01T16:09:19+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "8e2a17bcdc",
-   "title_fa": "اگر خطر هرمز باعث اختلال در حمل و نقل می شود، 3 انبار نفتکش باید مراقب باشید"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3cyb1ljVHFtQzZDOE14Yno1TGg1ellQU0dlZ1JNSGFTaVJfZGQ3YTVBRmtmaXZLcUlabkhKaUxNLURBNThMb2pBRnZzSDF3SzUxWXphRW5VZFhlcG04cDh5bXBIVE5MU1JqVmFEVDlsa2JGOEFjOGFycUF3dlBOOVNpOXZmakJJbTdXY2Vrcw?oc=5",
-   "time": "2027-01-01T16:06:41+00:00",
-   "score": 4,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "cbd8ec5efe",
-   "title_fa": "3 سرمایه‌گذاران خرده‌فروش سهام نفت در حال بررسی ریسک بازدهی تنگه هرمز هستند"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian autos, intensifying trade war - VOV5.VN",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnN5bmt2a29CUDhYNEc2MlpiQ1ZVaUVRbFJuZ1B1YURsT2VsZlo0NVhyc3NRQ096WGpYa3VfV3dUWUNBbHc0Nmw0THhuemRJeFE4Yk0yUk01QW5rYUI1R1BkYTVWMEpVbXBjVlUyN2VTdWFqNjVuQkp5cWNyVktldERSZC1KRWM3Ti1NMTJNVVE2d1R2bkYwWG5BWQ?oc=5",
-   "time": "2027-01-01T15:12:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "3c78408252",
-   "title_fa": "آمریکا تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran war in 2027: Will the US blockade force a deal or spark new fighting? - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hMV9JRU5JOGZNRWQzOG1hUkZtTzI2WVNLNUJ0SlJqc0EtcUY4V0xIRlQxREN5bDM1QkFXTUJTMmM4QmpSUG5jcWIxWnF3REduZ2c?oc=5",
-   "time": "2027-01-01T14:54:22+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "770da63605",
-   "title_fa": "جنگ ایران در سال 2027: آیا محاصره ایالات متحده منجر به توافق می شود یا جرقه جنگ های جدیدی را می زند؟"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices surge as US weighs fresh Iran strikes; OMC margins at risk - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYTJzS2FJNHllU3ZsbXVfZ19pZjRVOHUtWlYyQmcxRXlJQzRmeEdjeGp3WmcwSkNrNktqY2ZIU3p6THA2YlYxVzNNYUJ1VzZ3OGJmTGVfWWx3emxuc29weUdRUDF5b2VPcjZBanQ2Vi1NSHdnRjRVTVBSNjdMWnQ0Z2ZxYWt4MXBadWJKMWtSLUMyNVlvREhKWGlPWXZudnBSekNRUC1CZ2s0ZmFVRU13UkRYeXpMUUJJX0V3ZlZuUXdCUTRSWDFSMVA5QkNvbVJXbVNYZHh30gHbAUFVX3lxTE5LQXlzSzg4RTJDYWhjRGFVRUlNYUNYT2xXQ3F1UjltX19DYXhISEQ3Ylc1RjZKRXNLZGk0S2dwUmh3V3FvZDlKQURZZS15cXdLaU5zRTFsSlMxMWIxcE9EM2VMcmdtVU5FZ19oWnNsdFd5MHN5c0g4dUNlS1djM0I2LVVCa3hVY0E4X1VxV2gwUFB3RVVtWGpTTnlqS3RVV3JlZ3pLRHpVSE1zTXhvcnpjZUFHQlh1YnV5TmpNbzJxZ0puSG9RcXZSa3NCdDRMU0M0WERBbDJ6SEd0aw?oc=5",
-   "time": "2027-01-01T13:52:29+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "18bb1ce325",
-   "title_fa": "در حالی که ایالات متحده حملات جدید ایران را تحت فشار قرار می دهد، قیمت نفت افزایش یافت. حاشیه های OMC در خطر است"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’ - WBBH - Gulf Coast News and Weather",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWMyQkxOSU5jYUFaQURCaXdRY0dvNWRCeERvbXotblhTc0ZJWktYNWQtZloycmNZak9KVTZPY2VaaWdyNFNlYnNXd0RaZ3p0bVlwcVQzdzNvSFFMSl81bHhTZ1puSExtZGkxaGNfVzVWT0lOT2haQi1nWVpQZFlpNUx1QWpkTXVvNlJrbWxWX0hXQ0M3ZFE?oc=5",
-   "time": "2027-01-01T13:41:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "61655de2bf",
-   "title_fa": "ترامپ می‌گوید هیچ برنامه قریب‌الوقوعی برای حمله به ایران وجود ندارد، اما هشدار می‌دهد که رژیم در حال «بدرفتاری» است - WBBH"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Which Funds With Oil And Gas Exposure Best Track Iran Strike Oil Moves? - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHpQeWtPRlpmUnd6bGFXNXVJWGdsMWFLTFM3TWx4MUZ6TVVGbXJuVExhcmtVdUNsZmttTmwxVkdhUEllZFNkczVBMmd4RFhwbDFEWXNOLS1Cdi1YdEtHejBfTGotbkttYlRyTWxRUnhvREVMVi1FeG4xMEVpS2J6di1B?oc=5",
-   "time": "2027-01-01T13:07:17+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "126311ece5",
-   "title_fa": "کدام صندوق‌ها با قرار گرفتن در معرض نفت و گاز، حرکت‌های نفتی ایران را بهتر دنبال می‌کنند؟"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "U.S. raises tariff on Canadian autos, intensifying trade war - Awani International",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb1VMdm1QV01GbUozaTRrRUtDOVZ6S0M0VUlTVjhENnRIcUZLQkNZS01VM0tEZjNQTUhjbWVibDZvQnA4NFY4X2tKNVk3bndJbml6enBrUjZWRFptVFc4VDl1WnQtT1REMlpOaGlxVlVRQkk3RHdpbVp4QXVFTl9PWlhGX01SNlI3eHNSamVaMS1TTlpheGZTcENsVW1yWGhhbFh3UkVB?oc=5",
-   "time": "2027-01-01T12:22:45+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "03e5c53eb2",
-   "title_fa": "ایالات متحده تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "3 Funds With Oil And Gas Exposure Split On Iran Strike Risks - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVVxSWVuS1MzX05sOExJamY4alJ5VF9HTjZMN1d0OWhCYlBFSzBnc2VILVBiOXE4Ni1DVmFJMVdMNlR3cmFLQnJIekp0YzNEX3UyNGlzSWR2QVBlMlhPeG1EM2psdzZ1akhrNlF5OFBkVmZrLW4xcWE5MkUtaldJSktYN2lJRkE1?oc=5",
-   "time": "2027-01-01T12:07:48+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "5103fb1777",
-   "title_fa": "3 صندوق با قرار گرفتن در معرض نفت و گاز در خطرات اعتصاب ایران تقسیم شدند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran threatens 'painful' wider Middle East war as Trump weighs renewed strikes — CNN - The New Voice of Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDZYekNDV2VOSjJucjYyN3lVOGRDQ2tDTHE5NVc3RHVqTUdNQ0ZRejF2SnJMeHFHdW00UDVZQUp1TS1RZVdGb3hMMjJiTTdRMEtZWS1YT3EzWDY0T0JBdjNYLW9rZExTLUl1VFNFeU5ZeHNqaHFGMk9Kb0pneWZ2Uk5Td2NkdzNrUExsbVNNVUtGRHgtWFZIY2JsaE9ybmYwdXE2d9IBoAFBVV95cUxNZTdWWGFvM3F5NmJvSmszdXNNQW9vZDBCNFZKTExfbWF3Q2dLakJYRG5Sd0NJVjNBSUJTdXIxTlNGRFB2RTluRGdmWFF2U1J2bjE3eHBfcDc1VU5lZ3RJNnNuakRvQWVzbWlGRGNCcTBSa3N3YjBnSXZvNHRyeXNTblR3VVZKaDhYWG05dDlfRU5POTNaRGNPZ3FiLWRUSXVZ?oc=5",
-   "time": "2027-01-01T12:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "روسیه/اوکراین",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "301f559743",
-   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید است، ایران تهدید به جنگ «دردناک» گسترده‌تر خاورمیانه می‌کند - CNN"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices and U.S. Yields Jump on Middle East War Fears - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR0VGxndVFZUENRTUVsdWQtVHlvcnItb1gzT2pqandyV1U4MzBaWUxVcTlMT1lIeWpKUmJ3NXgxLUF2YndvM2tST19vMmVla2NabFRnTHdBN1kzdXJ6Vy1oUHYzRTNubzRFVXVDWUZNZWY1SGFYVnExTWFNcFgzNTRoSTBrSWI1QzJaSFJUbDJERHh0WTB0c01n?oc=5",
-   "time": "2027-01-01T11:38:38+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "ecb64ae847",
-   "title_fa": "افزایش قیمت نفت و بازدهی ایالات متحده به دلیل ترس از جنگ خاورمیانه"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Washington’s strategic contradictions over Iran’s peaceful nuclear program - نورنیوز",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWVKYXQtcGNNSkFRdkl1LU1mY1QyMk53Sy1ydGpYbldVeFlpTFhmWUN5ZmxZTmxvTVR2MENNdGVNVUZRWW0wY2NrTnc5T19YUm9qNDNLbEtXMXVXaFBtdUJob1h4dFZhSHFtY2xxby1GcC1rdTFDUll6Y0ljdnVLODc2RXl6TDRjZk9XeFN2SXBwSi0xbzdvM2tGeDNvajFqb0NBZGg4OUlWWi1Fenc?oc=5",
-   "time": "2027-01-01T11:08:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "47d8008cf9",
-   "title_fa": "تناقضات استراتژیک واشنگتن بر سر برنامه صلح آمیز هسته ای ایران"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-   "time": "2027-01-01T10:10:54+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "e311119fc7",
-   "title_fa": "آمریکا تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Trump’s war with Iran poised to slog into the new year - Las Vegas Sun",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWlvX3pXVTlQVjNobXVTZ1c2ckNZblJpdkdoaUJva0tmMThiQl8zT183ajRUeHhwRGdQRm96T1FEYTQ2clR2S29xV0U2bGNUVl9mT0J3bXFKMnpSaXFJUzBoTmdkRlE1VDFoSjNfSDRWR0ZnT2VMclJmSER1aHE1eXNVTTFsMjkyYnVVVXIwOWtvOG5zeHFR?oc=5",
-   "time": "2027-01-01T10:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "24e74bc3db",
-   "title_fa": "جنگ ترامپ با ایران در آستانه سال جدید است"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Regime Change In Iran: The Only Way to End Its Nuclear Ambitions - Gatestone Institute",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BVGg3YUNMVVEzc3FROThmNWRkb00wQXMzbWE5N1ltNHpLdVRBTmpzOVNaWWFaYThVQmYxMDRWQzdHSy0wbFFhc0ZFeHdFSDBDc2h5RDdQRlNjYm9hRG9KRzB0OWoxdkx3TkVB?oc=5",
-   "time": "2027-01-01T10:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "970368a5b4",
-   "title_fa": "تغییر رژیم در ایران: تنها راه برای پایان دادن به جاه طلبی های هسته ای آن"
-  },
-  {
    "src": "Investing·economy",
    "title": "US raises tariff on Canadian autos, intensifying trade war",
    "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
@@ -1301,161 +36,259 @@
     "+",
     "+"
    ],
-   "id": "364346aa0b"
+   "id": "364346aa0b",
+   "title_fa": "آمریکا تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
   },
   {
-   "src": "GoogleNews·US data",
-   "title": "Oil, Copper and Treasury Yields Surge at Start of New Year as Trump-Driven Inflation Fears Spread - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44NDB5OW5BcnFIbFd5a3JJNGE2VjItTGxXaDBIMGlIeUF0TFdDLXNvMndOcDR5a0dINmx5aXpJVGRsdkhCb18xdlFVeGJGUEdVNDI0VA?oc=5",
-   "time": "2027-01-01T09:08:14+00:00",
-   "score": 4,
+   "src": "Investing·economy",
+   "title": "Trump to impose 35% tariff on Canadian auto imports",
+   "link": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
+   "time": "2026-12-31T23:08:24+00:00",
+   "score": 3,
    "tags": [
-    "نفت",
-    "ترامپ",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "?",
-    "?",
-    "?"
-   ],
-   "id": "70de6c95ed"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices seen easing in 2027 as supply set to grow - Post and Courier",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc3Q1anUtRWtoN01xd3c5MzZySkw1RW03YUFyVkZzUEozdkJVUmlBcEhIdE93OER4SnFQdU55VzhiTVBNRlRNd1p0ekRBOTYtYmNuaXZjZ0JDbkU0YzNBRlhNMzNfUjVDNlR3NndjWm1ueGUzZzE4NDYybFdiel9WM3Jkb2V4bEJtSGl2NlQ3Z2NyeXBCdExSNGlqVW5aN2lQOUpEeUg3Y3owWVNNU0xjQWVEY2FKenRSRXItTzFnaS1Ec2hBU3lERW14S2g4X01FX3RvZGEyVzZXYV9fLU8xanBzaU9pUQ?oc=5",
-   "time": "2027-01-01T09:00:00+00:00",
-   "score": 4,
-   "tags": [
-    "سیاست پولی انبساطی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "8587984809"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Mountain Axe: Can Iran's Nuclear Site Withstand US Bombs? - Daily Beirut",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzg3TjNMcXJvUllzMkJsWlB2dm5NTXpNRy1mQVB4cDJqbEdFOUNHSV9TWURfUDBsS1VxZUJTQjFjWVRjMXJtM05nWjdVWDM4UjJVR2QwTEgyUnJPWHBhODAwbWJhQllKTVVHZHRLSjhVRHZFZFNMZ0FZM2dWQkhlZ2hESUc2UGpmNkYycA?oc=5",
-   "time": "2027-01-01T07:10:22+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "3ea90c4e17"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Will Trump attack Pickaxe Mountain in Iran, a country he said is \"behaving badly\"? - WION",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWXVjNU4tZl9BQXl3Rzk5WU5OYUs5UTE0UVAwZW1zYlJHR2RqenA5aVhnaGRNbFlOb29lTndWUnV2bVE2OExlZGtsc1lvWW9NYWlwQjRqekp2ZHY0RnJ0VjRLZzRMbEtLUl9wWXpnZjBSTDMzZzJlaXNYb3hUZksyWTdiUkllNFdaZXpsaFh2SDdlS1hMNnF4MU5YS0p6ODB1a2ZEX3hFYV8yUkJYWk56dlVibjl1a2dyYTBnWTQ3Y05DaWxjREgzeFA0cWFwQ0dkUi1MdnZRd2czZ9IB3wFBVV95cUxPNkFmRnlqQ1pWZVpGS0xxWndxMkNSazBaTFAzLU1tbkU2TkViX0pnVV9scWVORnNueUIyTkZfQnVfRUNZdjFqVmFuTFNiZDI5M0hSZWM1Tk83dWdUa0dZSllDYkJMWVJBeXFscmFGaXBnUkw3V2l0UjQ4ZEJJNzZRLTRtTmQzekVzek5leWhmWHQwelF5SHlHc05IR3lraDBackh6amkxdlRreTNEaHZNRGRBbEcyZFhSVUNQVlVQUVh2aUJIbUhFM0l6R3doS0RvbF8tUkU2TVp5YWVxODNR?oc=5",
-   "time": "2027-01-01T06:58:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
+    "جنگ تجاری",
     "ترامپ"
    ],
    "dirs": [
     "+",
-    "+",
     "?"
    ],
-   "id": "f1ad91ad45"
+   "id": "b3cbaaae2e",
+   "title_fa": "ترامپ بر واردات خودروهای کانادایی تعرفه 35 درصدی اعمال می کند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Six Tankers Catch Fire in Strait of Hormuz, Iran Naval Forces Say - Tasnim",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlJOVlBTcGh3WmRjV2xNVGhYekh3VXBSWU05T1JfR1lZeVh6LXpsSUxxNlh6dFdoT1ptbTZTWTJERS1qbEVqRDBiUWt4cnJXbG01X1A1M196WWZjSTU1LUJ4a1pkbDh6MDVGZ3BtU29hMXFHWklnRzNuU2lHYThzdGpjSlZSNkJZZGl2U29NRWVMSzNQYVNDZmRyZFFXVm9Fa3JLUVZPSnc1Q0o2UnRuRGg2bGRRTlVN0gG-AUFVX3lxTE04WEFpbHJVZDRYaTJ2cTRrMzA2X1ROZlpmV3pCQWFWSGhfdnhQYUl5VV9VQlh3N0wtSXRlVndmZ1JfMVU3UDdjdGtJZkpWVGNfSzVsNGZ2Nk5rSG52WGJCaEtHeXdldk91QVQyMU43VmtremVFM3g5Y3dMcmd6akZ3emhRMnp5ZlduR1VWOXdQMVlaY1FNNEVSNnRaUGhYTmI3MmZ5RjVXa0VUNEtQZ1BjTGtTTThnVzVvY3BjTEE?oc=5",
-   "time": "2027-01-01T06:11:19+00:00",
-   "score": 4,
+   "src": "MarketWatch",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "time": "2027-01-01T17:15:00+00:00",
+   "score": 2,
    "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
+    "ژئوپلیتیک"
    ],
    "dirs": [
-    "+",
     "+"
    ],
-   "id": "fedf83bab5"
+   "id": "5c385fae85"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Shafaq News..Trump: No imminent US strikes on Iran - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQnNqRS1xNEw2eGoxRG5HaEZpWkVUVmxleXJEdk1UMTdEeFNBZXdxSkQ1Ni1qYWpsaWE5SU5QQlRveVR6T2hCNDlDYUNfQ1pNT3Z2X2s0UjZIYWkwdW5jTVNGRjAxZHQ3UEphN2xvQ1NWQQ?oc=5",
-   "time": "2027-01-01T06:08:57+00:00",
-   "score": 4,
+   "src": "MarketWatch",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "time": "2027-01-01T16:00:00+00:00",
+   "score": 2,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
+    "ژئوپلیتیک"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "52a1a10c5a"
+  },
+  {
+   "src": "Investing·commodities",
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "link": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+   "time": "2027-01-01T14:36:31+00:00",
+   "score": 1,
+   "tags": [
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "78babd8a6b"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "China vows countermeasures over U.S. car ban",
+   "link": "https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641",
+   "time": "2027-01-01T08:18:42+00:00",
+   "score": 1,
+   "tags": [
+    "چین/شرق آسیا"
+   ],
+   "dirs": [
+    "?"
+   ],
+   "id": "1a05f2d319"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
+   "link": "https://www.investing.com/news/economy-news/new-trump-consumer-watchdog-rescinds-plan-to-slash-agency-workforce-email-says-5109068",
+   "time": "2027-01-01T02:48:24+00:00",
+   "score": 1,
+   "tags": [
     "ترامپ"
    ],
    "dirs": [
-    "+",
-    "+",
     "?"
    ],
-   "id": "1ed585084a"
+   "id": "142b94742c"
   },
   {
-   "src": "GoogleNews·dollar",
-   "title": "US Stocks Retreat as Oil Surges Over 5% and Treasury Yields Climb - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGJQQW9Cam5wZ0F1ZHVuUUxqQmpxamlBZUNFUG1CTGxtdHhsTnlZcXRvblJtYmZtTnNJUFR0UFNfc2hwSmtfSFFzYi1MSnNqYTJRbkpzSFdYaW5mSVNVdVFENDhzS3k2YUFhNVJORVBXMTZCRFJ1bE9YZ1VNRlgzcDJkSzZPS2JObnFGdHpVaVV0a09ZbkdoZ2E4VFhlVWtHN2hrY1pR?oc=5",
-   "time": "2027-01-01T05:38:59+00:00",
-   "score": 4,
+   "src": "Investing·commodities",
+   "title": "Gold prices see worst year since 2013, with spot prices down 36% from record high",
+   "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
+   "time": "2026-12-31T22:01:17+00:00",
+   "score": 1,
    "tags": [
-    "نفت",
-    "جهش نفت/تورم",
-    "بازده اوراق"
+    "طلا"
    ],
    "dirs": [
-    "?",
-    "+",
     "?"
    ],
-   "id": "a3088a2a2e"
+   "id": "07d6824fee"
   },
   {
-   "src": "GoogleNews·dollar",
-   "title": "editors take crude 90 dollar index bond yield jan - Zee Business",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXFPR1MwNXluUzlLZlNZRXBtaVlfX1pBazBEMGsxZFByVS1NT3h0UW4zSlZob3Z5VDNWU3R3dmNUeVd4RzAyRVk5b0FtZ2pnVmlQSVNRdGRYS0RKUzBJSjhFMUt4VzFManhWbmw5NnRzT2ZZR2M3dkgtUEwzOThWWG1qRzh5RWNZU2hLd3JzSFJoRXhwUkpVRnAzSEc4clBLRmRscFJxVkk?oc=5",
-   "time": "2027-01-01T05:30:01+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "دلار جهانی",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "?",
-    "-",
-    "?"
-   ],
-   "id": "dc0f92a5a0"
+   "src": "MarketWatch",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "time": "2027-01-01T18:04:00+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "ee63d44ef9"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTjNJdUktRHVYc2Frel9EZjMyby1fdTNubDRVb0taQndlQjdFdmVYM09ZQTdtNVFGcnBnRkVyVXA5VVFsa2VadXljVzUwVF9KMlItSE1seWxsMFJ2WmRLakppYXpQWTE3RDBpM1BNdTF2bU1K0gF6QVVfeXFMUENpa21PdDNrVzBzdF9PdmxCNWJkVXhOXzVEOWZoY29uVW53SDJ5Z0ZYNXM3UC1fRHJPN2lxVzlSWlFkVnZNOEtMLWUzWXc0dDZTWkpBMU1ldWphWEVJY3pXTWRjOTJaVzdidEVUSDFBQzR6dlQ5U25sM3c?oc=5",
-   "time": "2027-01-01T05:01:01+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "256f9a12c4"
+   "src": "MarketWatch",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "time": "2027-01-01T18:04:00+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "4051c391de"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "time": "2027-01-01T18:00:00+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "8d9c6fb88d"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "time": "2027-01-01T17:45:00+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "d0d37e493a"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "time": "2027-01-01T17:22:00+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "98689e656b"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "time": "2027-01-01T17:00:00+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "4afe77a066"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "time": "2027-01-01T16:01:00+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "0a81055a1d"
+  },
+  {
+   "src": "MarketWatch",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "time": "2027-01-01T15:45:00+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "56bb3b3afe"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "Binance Wallet suspends crypto relay services after security incident",
+   "link": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+   "time": "2027-01-01T12:00:54+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "a4ca0ccec8"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "US stocks stumble to end 2026, down for fourth straight day",
+   "link": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+   "time": "2027-01-01T00:48:24+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "f3cd3a0c64"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+   "link": "https://www.investing.com/news/economy-news/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital-5109580",
+   "time": "2027-01-01T00:06:22+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "fedb6c758b"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment",
+   "link": "https://www.investing.com/news/economy-news/norfolk-southern-reaches-165-million-settlements-tied-to-2023-ohio-train-derailment-5109565",
+   "time": "2026-12-31T23:54:15+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "cbe41f6582"
+  },
+  {
+   "src": "ForexLive",
+   "title": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+   "link": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+   "time": "2026-12-31T22:02:17+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "541751c036"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "Jobs data could provide early 2027 jolt for US stocks",
+   "link": "https://www.investing.com/news/economy-news/jobs-data-could-provide-early-2027-jolt-for-us-stocks-5108602",
+   "time": "2026-12-31T22:00:20+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "b41914b3f6"
+  },
+  {
+   "src": "Investing·economy",
+   "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
+   "link": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
+   "time": "2026-12-31T20:06:19+00:00",
+   "score": 0,
+   "tags": [],
+   "dirs": [],
+   "id": "139e92e60a"
   }
  ],
  "calendar": [
@@ -1485,22 +318,22 @@
   }
  ],
  "status": {
-  "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (46)",
-  "GoogleNews·banks": "ok (54)",
-  "GoogleNews·geopolitics": "ok (38)",
-  "GoogleNews·US data": "ok (100)",
-  "GoogleNews·oil": "ok (100)",
-  "GoogleNews·Hormuz": "ok (100)",
-  "GoogleNews·Iran nuclear": "ok (100)",
-  "GoogleNews·trade": "ok (100)",
-  "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (59)",
-  "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "ok (0)",
-  "GoogleNews·مذاکره و تحریم": "ok (0)",
-  "GoogleNews·بانک مرکزی و سکه": "ok (0)",
-  "GoogleNews·gold desks": "ok (100)",
+  "GoogleNews·gold": "HTTP 503 (0)",
+  "GoogleNews·Fed": "HTTP 503 (0)",
+  "GoogleNews·banks": "HTTP 503 (0)",
+  "GoogleNews·geopolitics": "HTTP 503 (0)",
+  "GoogleNews·US data": "HTTP 503 (0)",
+  "GoogleNews·oil": "HTTP 503 (0)",
+  "GoogleNews·Hormuz": "HTTP 503 (0)",
+  "GoogleNews·Iran nuclear": "HTTP 503 (0)",
+  "GoogleNews·trade": "HTTP 503 (0)",
+  "GoogleNews·central banks": "HTTP 503 (0)",
+  "GoogleNews·dollar": "HTTP 503 (0)",
+  "GoogleNews·فارسی": "HTTP 503 (0)",
+  "GoogleNews·دلار و ارز": "HTTP 503 (0)",
+  "GoogleNews·مذاکره و تحریم": "HTTP 503 (0)",
+  "GoogleNews·بانک مرکزی و سکه": "HTTP 503 (0)",
+  "GoogleNews·gold desks": "HTTP 503 (0)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
