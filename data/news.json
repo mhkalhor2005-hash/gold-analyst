@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:20:21.233580+00:00",
+ "updated": "2027-01-01T17:29:43.419424+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -293,25 +293,25 @@
    "title_fa": "قیمت نفت در حالی افزایش می‌یابد که طبق گزارش‌ها، رئیس‌جمهور ترامپ حملات نظامی علیه ایران را ارزیابی می‌کند"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5",
-   "time": "2026-12-31T18:44:42+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMEY1dzlNR3FTZTFhbDh5cjhhdkdDSVZ3c04yN1lPN1FSQVhnOHkyeWdleC05TDRSUVluNTdSd09kSXRmaEpsWEdQeDBBRENjaWJFUVNoZUNKS2hRZzBSX0NlY0wwNjY5T0E?oc=5",
+   "time": "2026-12-31T18:41:38+00:00",
    "score": 7,
    "tags": [
     "ژئوپلیتیک",
     "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم"
+    "تنگهٔ هرمز/کشتیرانی",
+    "ترامپ"
    ],
    "dirs": [
     "+",
     "+",
-    "?",
-    "+"
+    "+",
+    "?"
    ],
-   "id": "fe2589dc9a",
-   "title_fa": "معاملات آتی نفت: با توجه به بررسی حملات آمریکا به ایران، قیمت نفت خام بیش از 5 درصد افزایش یافت"
+   "id": "a59dcfb4a9",
+   "title_fa": "دونالد ترامپ حملات ایران را همزمان با تشدید تنش ها در تنگه هرمز ارزیابی می کند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -388,8 +388,8 @@
   {
    "src": "GoogleNews·Hormuz",
    "title": "Shafaq News..Iran reports supertanker explosions near Hormuz - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVDhqMi0tbXJndkp3RHpyY08yYzhEUlU1R0x0TGNJUDZCcGNRRDREZEJBOGNNRVZVbDJNM2thQWVzeWZySndnVXRPdURaN2dfVUxmU1V2QjNEVUFWeDd4eFlXRDlIUWhNVVEtZjNoMlJuelNkYVpza2J6cHNrZ3A5YQ?oc=5",
-   "time": "2027-01-01T12:46:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV1NXRUljdlNZcEhjR3JvcUh5Y2VqSzFEeWwyYXlzRHpDeGVEMkRNWXMyWjJDekhaeUtKdXRrLTYxWjF2N09zY0Fjc1pZakc5QlpnLTlpOF91TGxScWZIdm55cVJ3bmxrN01yR3U5Q0gxTXRUNTEtbDdGclg5NHNNbmFJYmZrdw?oc=5",
+   "time": "2027-01-01T12:47:58+00:00",
    "score": 6,
    "tags": [
     "ایران/خاورمیانه",
@@ -1506,16 +1506,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (44)",
+  "GoogleNews·Fed": "ok (46)",
   "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (44)",
+  "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (64)",
+  "GoogleNews·dollar": "ok (62)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
