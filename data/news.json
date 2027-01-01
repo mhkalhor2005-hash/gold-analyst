@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:02:53.478873+00:00",
+ "updated": "2027-01-01T22:12:14.700101+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -760,6 +760,25 @@
   },
   {
    "src": "GoogleNews·trade",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - KVII",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkpWalBTMWE5dFRqNlUtZmNSVDl5bG5EZWtQVVJPMW9aM2RIUWFKbU14c1h4QWhCSEZXQVdxSWFBeG1keTh5MVdremQ3ZnZzWUZrRmdScUxneGZvYjdJa0w2djFzaWtiNnZvTGRmWV84dG5SQTBkMUt6RHRqQVRhU3hoYXlvSXhMZDNXd1lrREtoTUpuZ2k0aFd1b21yMWEwYUktTnMxbnpjNHFWREZUZ0l4dGU3OF9USXlUT2h0WUJDNXJCV1E?oc=5",
+   "time": "2027-01-01T10:07:24+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "d9c37a62df",
+   "title_fa": "ترامپ تعرفه خودروهای کانادایی را تا 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
+  },
+  {
+   "src": "GoogleNews·trade",
    "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates - Motor1.com",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwV054WHZETjBLcFJfLW90YkotdG5WSVlpRFdRVDBoLThtejBsVUhRaGkwQ3kxUUJVaUVQVHYxc2FueTZEVHNDMnFVQkR0eGU1bkRsN2dELVhLVWJCazhLam0tMzVnLXRIY1FMOA?oc=5",
    "time": "2027-01-01T07:25:00+00:00",
@@ -1276,8 +1295,7 @@
     "+",
     "+"
    ],
-   "id": "e311119fc7",
-   "title_fa": "آمریکا تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
+   "id": "e311119fc7"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1428,24 +1446,6 @@
     "+"
    ],
    "id": "fedf83bab5"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Shafaq News..Trump: No imminent US strikes on Iran - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQnNqRS1xNEw2eGoxRG5HaEZpWkVUVmxleXJEdk1UMTdEeFNBZXdxSkQ1Ni1qYWpsaWE5SU5QQlRveVR6T2hCNDlDYUNfQ1pNT3Z2X2s0UjZIYWkwdW5jTVNGRjAxZHQ3UEphN2xvQ1NWQQ?oc=5",
-   "time": "2027-01-01T06:08:57+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "1ed585084a"
   }
  ],
  "calendar": [
@@ -1486,7 +1486,7 @@
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
   "GoogleNews·dollar": "ok (50)",
-  "GoogleNews·فارسی": "ok (0)",
+  "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
