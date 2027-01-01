@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:24:16.007719+00:00",
+ "updated": "2027-01-01T16:33:33.995707+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -48,6 +48,27 @@
    ],
    "id": "79e93b821f",
    "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت 7 درصد جهش کرد و به 90 دلار رسید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdG9WLWlQQ0pnSVdHRkYxQ3I2NExSalBLdmU0aHR0eVROdFlHNEFXbUs2M19ocTVyS3pxdFBZcmxHdmdlaEJDeFM5QjlEYjBTeXJZUVAyTFVLVG93bGYyTFdDVm5SOFNEVndmOVJqbmJuUHVRRDdITEgxekJua3VJZEZ2czlUd2NjQjV4d1hfUkF3c05SXy1PUWdtamVBOE1yc1hoYU9nMlotVVMybUlFbXpGQVNKZWRKVDFjWm5qRF83OU1SWDF6UVhjQUYzeUxXZUtxUDRUb1A5OVZBeXR5bkF0RlhGY3c?oc=5",
+   "time": "2027-01-01T05:32:54+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b00f851086",
+   "title_fa": "افزایش قیمت نفت خام در پی گزارشی مبنی بر اینکه خلیج فارس از حمله نظامی آمریکا به ایران خبر داده است."
   },
   {
    "src": "GoogleNews·oil",
@@ -394,7 +415,7 @@
    "title_fa": "محاصره آمریکا جریان نقدینگی را خفه می‌کند: درآمد نفتی ایران برای اولین بار به صفر می‌رسد، ۴۳ میلیون بشکه نفت در خلیج فارس گیر افتاده است."
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·Hormuz",
    "title": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline. - International Business Times",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkhPOXpSNUpYUEhvLVhmTm5aUXdHVnQyLXpIcG5QUk1rQXk4RmpHY01XVUR0VFlEMDRhNWYwTnJpYzVVZm12cVlaQ3pfWUk1bWpDdjJJcjBjaG5QUGVwQlJDLUszT0FVY283XzJjSFVUVUNQRXdQMkdBOTdGeHJHeDk3bURVQ2pjeTVr?oc=5",
    "time": "2027-01-01T13:43:57+00:00",
@@ -532,23 +553,6 @@
    ],
    "id": "0954f56a07",
    "title_fa": "ائتلاف تحت رهبری عربستان 26 مین مشکوک دریایی حوثی را از مسیرهای کشتیرانی دریای سرخ پاکسازی کرد."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
-   "time": "2027-01-01T09:00:27+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "1540e73df2",
-   "title_fa": "آمریکا کشتی های مین گذار در تنگه هرمز را در بحبوحه محاصره ای که بازارهای جهانی نفت را مختل می کند هدف قرار می دهد - ABC News"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1104,42 +1108,23 @@
    "title_fa": "جهش نفت و مس با اعمال تعرفه های ترامپ و عقب نشینی سهام آمریکا"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkg3V2F4WDdJc2RTR254TVpHMk5lY2libFlUbXo4WFBnM1J4aV9Fb0hkRFJkcExyd2NxelFTbG1OVWNmc2lYQmNMbC1vNkNXWXV0WEV5eE5oM1dKdEZ1LUZsNVVOLWNBRF9rc2ZLRl9hcUZwU3RFd3hVOGpCYUdUUEs0ektlNkFuTkFXem5RclZYWFMwT21Vd0d6eVlIdWwwLVB5TTU2QUJzbm9YZUpseGRhcmI?oc=5",
-   "time": "2026-12-31T16:29:00+00:00",
-   "score": 5,
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump weighs fresh strikes on Iran as Tehran warns of retaliation: What is driving the decision? - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGFPNWhaektiVjVjUFNNY1FiY1pUOXVkMFBNOE02UTh3a2JKMWI5aVo0S2FQV1VSek1zQ0pVbXhpQVJpMldpUkNZQ1BRMlpnNGtyRTd5M1ZqMVNIOHkwQ0VvV1JBSzVBcXItYTBxTzlOOUw2cmtMOTlja3V0NmdwT190aDdyQWtHQkhxUkQ3UmpRaEd6dFdUaXNPTHo2ZzhKa0dXaXlzNXhpMkZqV1FOcDF4Q3l1UDYzWnhpTG1Za0d3eU9SN2JpUHRzMmxpcG9jYUpiU9IB5wFBVV95cUxQUm50UVI1QXAxUUc3ZG5od0ZLLWFocWRRdXBTdFRjYnlFWjNhLURpVjZzUEVOR0xUellHWmgtMlU3Q2FlR20tUWhSUTJueVh3YkZuZXU5anJMOTlWaHNhTzg3dl9fRUJ5Umh0b3BCWFRqeWJ2UER1V3pPVmdrbXR1SVV4SVBBY2xDMnNsNm5RYmVlQ2NqejRoRU5vZnBCTDNXa2pXNTYyX0c5YkxRbG91b3QwN3NJRUp5TjlPOHFLdW15c3lic2thVDhWTXNGeVZheWNZZFVWaEZiVmYyb0QyM2cwc0ppQTg?oc=5",
+   "time": "2027-01-01T16:13:02+00:00",
+   "score": 4,
    "tags": [
+    "ژئوپلیتیک",
     "ایران/خاورمیانه",
-    "نفت",
     "ترامپ"
    ],
    "dirs": [
     "+",
-    "?",
+    "+",
     "?"
    ],
-   "id": "8db239aee3",
-   "title_fa": "قیمت نفت 6 درصد افزایش یافت - به 89 دلار در هر بشکه در حالی که ترامپ حملات بیشتری در ایران را سنگین می کند"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Will gas prices rise? Oil jumps on Iran tensions - USA Today",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPakYyNkNtVkJ6bGpUbnJlZVNUelcyR0hhYlowRHBRTDNReERBSEhRalI2TTU5QXhfV0lrVllZU3VmUlhQMWZ0a1ZzbnpVUGNtZ3F1WGh6MlhhOVNsUk5zS3h6UVl4WXpraHBVS21rUVU5NHpBYVVtczluSXR6ZkdiSHNMdWlLMzNjbUx2QURKcTh2VXBra1A3bXQtQUJsZw?oc=5",
-   "time": "2026-12-31T16:25:00+00:00",
-   "score": 5,
-   "tags": [
-    "ایران/خاورمیانه",
-    "نفت",
-    "جهش نفت/تورم"
-   ],
-   "dirs": [
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "58c608776d",
-   "title_fa": "آیا قیمت بنزین افزایش می یابد؟ جهش نفت بر تنش های ایران"
+   "id": "008b9f8293",
+   "title_fa": "ترامپ در حالی که تهران درباره انتقام‌جویی هشدار می‌دهد، حملات تازه‌ای به ایران می‌سنجید: چه چیزی باعث این تصمیم می‌شود؟"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1157,6 +1142,23 @@
    ],
    "id": "8e2a17bcdc",
    "title_fa": "اگر خطر هرمز باعث اختلال در حمل و نقل می شود، 3 انبار نفتکش باید مراقب باشید"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3cyb1ljVHFtQzZDOE14Yno1TGg1ellQU0dlZ1JNSGFTaVJfZGQ3YTVBRmtmaXZLcUlabkhKaUxNLURBNThMb2pBRnZzSDF3SzUxWXphRW5VZFhlcG04cDh5bXBIVE5MU1JqVmFEVDlsa2JGOEFjOGFycUF3dlBOOVNpOXZmakJJbTdXY2Vrcw?oc=5",
+   "time": "2027-01-01T16:06:41+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "cbd8ec5efe",
+   "title_fa": "3 سرمایه‌گذاران خرده‌فروش سهام نفت در حال بررسی ریسک بازدهی تنگه هرمز هستند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1352,7 +1354,7 @@
    "id": "364346aa0b"
   },
   {
-   "src": "GoogleNews·dollar",
+   "src": "GoogleNews·US data",
    "title": "Oil, Copper and Treasury Yields Surge at Start of New Year as Trump-Driven Inflation Fears Spread - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44NDB5OW5BcnFIbFd5a3JJNGE2VjItTGxXaDBIMGlIeUF0TFdDLXNvMndOcDR5a0dINmx5aXpJVGRsdkhCb18xdlFVeGJGUEdVNDI0VA?oc=5",
    "time": "2027-01-01T09:08:14+00:00",
@@ -1473,21 +1475,21 @@
   },
   {
    "src": "GoogleNews·dollar",
-   "title": "US Stocks Retreat as Oil Surges Over 5% and Treasury Yields Climb - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGJQQW9Cam5wZ0F1ZHVuUUxqQmpxamlBZUNFUG1CTGxtdHhsTnlZcXRvblJtYmZtTnNJUFR0UFNfc2hwSmtfSFFzYi1MSnNqYTJRbkpzSFdYaW5mSVNVdVFENDhzS3k2YUFhNVJORVBXMTZCRFJ1bE9YZ1VNRlgzcDJkSzZPS2JObnFGdHpVaVV0a09ZbkdoZ2E4VFhlVWtHN2hrY1pR?oc=5",
-   "time": "2027-01-01T05:38:59+00:00",
+   "title": "editors take crude 90 dollar index bond yield jan - Zee Business",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXFPR1MwNXluUzlLZlNZRXBtaVlfX1pBazBEMGsxZFByVS1NT3h0UW4zSlZob3Z5VDNWU3R3dmNUeVd4RzAyRVk5b0FtZ2pnVmlQSVNRdGRYS0RKUzBJSjhFMUt4VzFManhWbmw5NnRzT2ZZR2M3dkgtUEwzOThWWG1qRzh5RWNZU2hLd3JzSFJoRXhwUkpVRnAzSEc4clBLRmRscFJxVkk?oc=5",
+   "time": "2027-01-01T05:30:01+00:00",
    "score": 4,
    "tags": [
     "نفت",
-    "جهش نفت/تورم",
+    "دلار جهانی",
     "بازده اوراق"
    ],
    "dirs": [
     "?",
-    "+",
+    "-",
     "?"
    ],
-   "id": "a3088a2a2e"
+   "id": "dc0f92a5a0"
   }
  ],
  "calendar": [
@@ -1518,18 +1520,18 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (56)",
-  "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (46)",
-  "GoogleNews·US data": "HTTP 429 (0)",
+  "GoogleNews·Fed": "ok (54)",
+  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (66)",
+  "GoogleNews·dollar": "ok (65)",
   "GoogleNews·فارسی": "ok (1)",
-  "GoogleNews·دلار و ارز": "HTTP 429 (0)",
+  "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
   "GoogleNews·gold desks": "ok (100)",
