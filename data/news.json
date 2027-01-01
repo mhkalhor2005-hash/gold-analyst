@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:25:28.279405+00:00",
+ "updated": "2027-01-01T13:34:49.479132+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -51,24 +51,24 @@
   },
   {
    "src": "GoogleNews·oil",
-   "title": "Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdG9WLWlQQ0pnSVdHRkYxQ3I2NExSalBLdmU0aHR0eVROdFlHNEFXbUs2M19ocTVyS3pxdFBZcmxHdmdlaEJDeFM5QjlEYjBTeXJZUVAyTFVLVG93bGYyTFdDVm5SOFNEVndmOVJqbmJuUHVRRDdITEgxekJua3VJZEZ2czlUd2NjQjV4d1hfUkF3c05SXy1PUWdtamVBOE1yc1hoYU9nMlotVVMybUlFbXpGQVNKZWRKVDFjWm5qRF83OU1SWDF6UVhjQUYzeUxXZUtxUDRUb1A5OVZBeXR5bkF0RlhGY3c?oc=5",
-   "time": "2027-01-01T05:32:54+00:00",
-   "score": 8,
+   "title": "Oil Emerges as Top Gainer in 2026 Amidst Strait of Hormuz Crisis; Gold Declines Nearly 37% from Peak - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0NUQTRnYkdGYmhMMnBBR0JuZnIzWW40dkRBTmszWkZZQkFVRTYzVk1fdElMWXpxVHNMWVRNQ0QxZW9nTXZvOHE2WlJWWmxFYzdSX1pGVjFYbW1xc3lEcEdITzJ0NVdZY2pGcGRQWTdrajg5MjFBMERXdHRLNEppM3NLbERSVnZiaHBfLUM2aVk3c2lYdzk4?oc=5",
+   "time": "2027-01-01T13:26:23+00:00",
+   "score": 7,
    "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
     "تنگهٔ هرمز/کشتیرانی",
-    "نفت"
+    "نفت",
+    "طلا",
+    "ریسک بحران"
    ],
    "dirs": [
     "+",
-    "+",
-    "+",
-    "?"
+    "-",
+    "?",
+    "+"
    ],
-   "id": "b00f851086",
-   "title_fa": "افزایش قیمت نفت خام در پی گزارشی مبنی بر اینکه خلیج فارس از حمله نظامی آمریکا به ایران خبر داده است."
+   "id": "8b90b2acbe",
+   "title_fa": "نفت در سال 2026 در میان بحران تنگه هرمز به عنوان برترین سودآور ظاهر می شود. طلا نسبت به پیک نزدیک به 37 درصد کاهش یافت"
   },
   {
    "src": "GoogleNews·banks",
@@ -354,27 +354,6 @@
    ],
    "id": "4d5c35f1f5",
    "title_fa": "صندوق بین‌المللی پول: BSP قوانین شکست بانک‌ها را پس از بررسی 5 وام‌دهنده «بسیار بزرگ برای شکست» آماده می‌کند."
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Oil prices jump more than 5% as Iran reports tanker mine attacks and Trump weighs new strikes - CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlJFdU5vblluMElxdnlOLWF0Z2U1bURHZktGREU1cWRiZk5pbzBTT25fTDJtNTd1MGVFamU1dVFqQ3RDemxJUUVDaGlDSU8yenRmNnFnRGxtOHBIN295OEtPQy02aVZBSkEza2k0X3JIM0dmcVVkVnlQMkZCenZkZGRpanRGMkYzdEl5WXozWUU5bmV0dG9KUElVZ3V0WEJrQWJ3?oc=5",
-   "time": "2026-12-31T15:57:44+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "31221e27c2",
-   "title_fa": "قیمت نفت بیش از 5 درصد جهش کرد زیرا ایران از حملات مین نفتکش ها گزارش می دهد و ترامپ حملات جدید را ارزیابی می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -832,21 +811,6 @@
    "title_fa": "از زمان آغاز ماه دسامبر، حداقل 22 کشتی در حملات تنگه هرمز مورد اصابت قرار گرفته اند"
   },
   {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iranian navy says 2 more tankers hit sea mines in eastern Strait of Hormuz - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1NYazNrN0RleFltRHVnQk5Ldm5yVHdzTDZ2MTRSWXRyUktTSjNHR0ktV2NKd3VwLUVTRy1NeGNjTy1iM0pDeUotTVNHcGQ3T0luY29ZYWlTYWQ3YU9XRTBBTlRGRlJTUExkQUNZbHdEY1BMVTdxQWZkazFYSFlYX2xJUUFQSkppMVBzY2VOb1FfaHJXU0JvVjMzeHlaaFdOTk0xMDlQRHRpUWNOZkc0bE44ZWNFM19vS3I0?oc=5",
-   "time": "2026-12-31T14:06:44+00:00",
-   "score": 6,
-   "tags": [
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "0411bb8179",
-   "title_fa": "نیروی دریایی ایران اعلام کرد دو نفتکش دیگر در شرق تنگه هرمز با مین های دریایی برخورد کردند"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzQ4Sk9fSXVVVFJhN3RaSzBuUzIzcmRFWFBpNkpHZWlpUlZVWnRJUTFySVVYTUhkbXFjRUl1VEVKYWEyV3VPajhxaXZkb2d4TkRnZ0xVNnpsYWFSV2U1ekNaZkZidTdRamtyczlxcTRVWm1yaElwaGlYRThvczFyUDNDNndha2dEUm1aSVlxLTEycVItZTF2NlBzVTJrdlRXUW11czhTN0w3QXNJSWttdEFrOGd1ZTVOT3VWQVRaMW1vSk8x0gHMAUFVX3lxTE9UQ2lPN2JIZEJUQ0duOVNCWU5VY0VfWmlLY1dxVEVmNFFnektUSHEwekhOcnlYNWdmaXdweEgxa0RhYm1WU1UzOWI0dzQxZ0Z6SFNrcm82cmh4YUg0Mkp5ZE5PZkp5YkVGZ3hFRkR5bThoVUdfV05HMURpcXh0WnhUeDFzeTd4czNBVnMxcE10UHJSbVBPU0Z1YXdGRzhpVWNablN1ZElIQmFMdWxQQ0ZlUUh0RGxNNW9MMl9ReFc3WVE5Mlkyc09FWV80Ug?oc=5",
@@ -864,25 +828,6 @@
    ],
    "id": "9507bb2915",
    "title_fa": "با گزارش ایران از آتش سوزی 7 نفتکش در تنگه هرمز، قیمت نفت به بیش از 5 درصد افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkIxQVc2c2ZGb1pUdTZiQkpTa2FhSmRMYUg0SldwN2xPMmZvbjlJY2hOS2RtS1Q4YUpIUDd2Um13eVF1Z3pTVUJrcTVuNkxCalhxaDg0NHJCTUU1UHkzQnVUci1TRzVrYmZ3Z1AtZExTOHB5UWRFZWlNXzc3dklZNlRNZzM5c0t3VmdXcUNCTTYxSmdRMFB6ZkUwcmpiTjhCbEFzeW55QkNOdkFYR2pKVzNWN1dUZ096dnlV?oc=5",
-   "time": "2027-01-01T10:29:49+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "446eb6f46d",
-   "title_fa": "دونالد ترامپ با افزایش تعرفه ها بر خودروها و قطعات خودروهای کانادایی، جنگ تجاری را دوباره شعله ور می کند"
   },
   {
    "src": "GoogleNews·trade",
@@ -1335,7 +1280,8 @@
     "+",
     "?"
    ],
-   "id": "301f559743"
+   "id": "301f559743",
+   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید است، ایران تهدید به جنگ «دردناک» گسترده‌تر خاورمیانه می‌کند - CNN"
   },
   {
    "src": "GoogleNews·geopolitics",
@@ -1351,7 +1297,8 @@
     "+",
     "+"
    ],
-   "id": "c5d5c9eed2"
+   "id": "c5d5c9eed2",
+   "title_fa": "ایران تحویل پهپادها و مستشاران نظامی به کوبا را در پی ادعای آمریکا رد می کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1367,7 +1314,8 @@
     "+",
     "?"
    ],
-   "id": "ecb64ae847"
+   "id": "ecb64ae847",
+   "title_fa": "افزایش قیمت نفت و بازدهی ایالات متحده به دلیل ترس از جنگ خاورمیانه"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1484,6 +1432,58 @@
     "?"
    ],
    "id": "8587984809"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Mountain Axe: Can Iran's Nuclear Site Withstand US Bombs? - Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzg3TjNMcXJvUllzMkJsWlB2dm5NTXpNRy1mQVB4cDJqbEdFOUNHSV9TWURfUDBsS1VxZUJTQjFjWVRjMXJtM05nWjdVWDM4UjJVR2QwTEgyUnJPWHBhODAwbWJhQllKTVVHZHRLSjhVRHZFZFNMZ0FZM2dWQkhlZ2hESUc2UGpmNkYycA?oc=5",
+   "time": "2027-01-01T07:10:22+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "3ea90c4e17"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Will Trump attack Pickaxe Mountain in Iran, a country he said is \"behaving badly\"? - WION",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWXVjNU4tZl9BQXl3Rzk5WU5OYUs5UTE0UVAwZW1zYlJHR2RqenA5aVhnaGRNbFlOb29lTndWUnV2bVE2OExlZGtsc1lvWW9NYWlwQjRqekp2ZHY0RnJ0VjRLZzRMbEtLUl9wWXpnZjBSTDMzZzJlaXNYb3hUZksyWTdiUkllNFdaZXpsaFh2SDdlS1hMNnF4MU5YS0p6ODB1a2ZEX3hFYV8yUkJYWk56dlVibjl1a2dyYTBnWTQ3Y05DaWxjREgzeFA0cWFwQ0dkUi1MdnZRd2czZ9IB3wFBVV95cUxPNkFmRnlqQ1pWZVpGS0xxWndxMkNSazBaTFAzLU1tbkU2TkViX0pnVV9scWVORnNueUIyTkZfQnVfRUNZdjFqVmFuTFNiZDI5M0hSZWM1Tk83dWdUa0dZSllDYkJMWVJBeXFscmFGaXBnUkw3V2l0UjQ4ZEJJNzZRLTRtTmQzekVzek5leWhmWHQwelF5SHlHc05IR3lraDBackh6amkxdlRreTNEaHZNRGRBbEcyZFhSVUNQVlVQUVh2aUJIbUhFM0l6R3doS0RvbF8tUkU2TVp5YWVxODNR?oc=5",
+   "time": "2027-01-01T06:58:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "f1ad91ad45"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Trump says ‘nothing imminent’ on Iran as tanker comes under attack off Oman - Rudaw",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHo5RzNTLWR0VmVMX294ODFSVW5ROV9vYlR5V0YxR2EzSjRCREVlSHhHdHRJaHlicjY0SlRLeVlJdlFES3BacXlGYjkxNlhlR19pZG05elM2NmIwajNCbEdHa0FLZ2hGUVc1Y3lrdXlVc0FtcmVRejJNdkJhbjdHMnR6cHNnT0tqS1o1dDRWdXBsZUZMMFFaZmk5ajV1eGY5RS0ydnMtZ1hZOFIxd3MxT19jNnpsdTRsdGRkLUdWMVNjYmpScVFR?oc=5",
+   "time": "2027-01-01T06:56:24+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "3593b45280"
   }
  ],
  "calendar": [
@@ -1514,16 +1514,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (71)",
-  "GoogleNews·banks": "ok (52)",
-  "GoogleNews·geopolitics": "ok (49)",
+  "GoogleNews·Fed": "ok (70)",
+  "GoogleNews·banks": "ok (53)",
+  "GoogleNews·geopolitics": "ok (48)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (71)",
+  "GoogleNews·dollar": "ok (69)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
