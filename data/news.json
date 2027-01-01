@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:05:23.466741+00:00",
+ "updated": "2027-01-01T16:14:46.828519+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -48,6 +48,27 @@
    ],
    "id": "79e93b821f",
    "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت 7 درصد جهش کرد و به 90 دلار رسید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdG9WLWlQQ0pnSVdHRkYxQ3I2NExSalBLdmU0aHR0eVROdFlHNEFXbUs2M19ocTVyS3pxdFBZcmxHdmdlaEJDeFM5QjlEYjBTeXJZUVAyTFVLVG93bGYyTFdDVm5SOFNEVndmOVJqbmJuUHVRRDdITEgxekJua3VJZEZ2czlUd2NjQjV4d1hfUkF3c05SXy1PUWdtamVBOE1yc1hoYU9nMlotVVMybUlFbXpGQVNKZWRKVDFjWm5qRF83OU1SWDF6UVhjQUYzeUxXZUtxUDRUb1A5OVZBeXR5bkF0RlhGY3c?oc=5",
+   "time": "2027-01-01T05:32:54+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b00f851086",
+   "title_fa": "افزایش قیمت نفت خام در پی گزارشی مبنی بر اینکه خلیج فارس از حمله نظامی آمریکا به ایران خبر داده است."
   },
   {
    "src": "GoogleNews·oil",
@@ -278,6 +299,27 @@
    "title_fa": "قیمت نفت در حالی افزایش می‌یابد که طبق گزارش‌ها، رئیس‌جمهور ترامپ حملات نظامی علیه ایران را ارزیابی می‌کند"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5",
+   "time": "2026-12-31T18:44:42+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "fe2589dc9a",
+   "title_fa": "معاملات آتی نفت: با توجه به بررسی حملات آمریکا به ایران، قیمت نفت خام بیش از 5 درصد افزایش یافت"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate - The Jerusalem Post",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMEY1dzlNR3FTZTFhbDh5cjhhdkdDSVZ3c04yN1lPN1FSQVhnOHkyeWdleC05TDRSUVluNTdSd09kSXRmaEpsWEdQeDBBRENjaWJFUVNoZUNKS2hRZzBSX0NlY0wwNjY5T0E?oc=5",
@@ -318,6 +360,21 @@
    ],
    "id": "2f93bea9dd",
    "title_fa": "پس از اینکه ترامپ گفت در حال بررسی حملات جدید علیه ایران است، قیمت نفت جهش کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US CENTCOM releases new details on Strait of Hormuz blockade - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZMUJ0dDU5TV90NHpPdHVmbzlEaVJsRFhpZEk3S2VDeTJfUDRJSU1hR1RVYmxxSU9XU2k1Z2dlWVlrcmtrd2V5a1kydFdnUVJVZjJoVDdfdlh1eEJu?oc=5",
+   "time": "2027-01-01T16:09:31+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "5fa0c20688",
+   "title_fa": "CENTCOM آمریکا جزئیات جدیدی از محاصره تنگه هرمز منتشر کرد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -837,25 +894,6 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - KVII",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXBHeG1BeFhxWnk0QnF0cTlzNG9sdGZfTDZIanUwRlRtN0tiVEdFRnVQMmxVdzNWZk9HLXBTLTJ2bXM2dXAtOUNnZmlDeFY0UW1tTGgtcGs1X1JzODRyMU5ueTFDb0xaSS1TekpjV2h1clZSck91NUthR0Nuc0o1Y0VKWVM5UWlUdnRzZ0xYVEhGSGRqRjVIanlXTEhhenZiVGtHSVQ1RGs?oc=5",
-   "time": "2027-01-01T10:07:24+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "d9c37a62df",
-   "title_fa": "ترامپ تعرفه خودروهای کانادایی را تا 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
-  },
-  {
-   "src": "GoogleNews·trade",
    "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates - Motor1.com",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwV054WHZETjBLcFJfLW90YkotdG5WSVlpRFdRVDBoLThtejBsVUhRaGkwQ3kxUUJVaUVQVHYxc2FueTZEVHNDMnFVQkR0eGU1bkRsN2dELVhLVWJCazhLam0tMzVnLXRIY1FMOA?oc=5",
    "time": "2027-01-01T07:25:00+00:00",
@@ -910,6 +948,25 @@
    ],
    "id": "123d24728c",
    "title_fa": "ترامپ تعرفه خودروها و قطعات خودروهای کانادایی را به 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "time": "2027-01-01T02:39:54+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "21d45ec36e",
+   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
   },
   {
    "src": "GoogleNews·trade",
@@ -986,25 +1043,6 @@
    ],
    "id": "9b4072c070",
    "title_fa": "بازدهی خزانه داری آمریکا با افزایش قیمت نفت در ایران به 5.2 درصد رسید"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "time": "2026-12-31T21:46:51+00:00",
-   "score": 5,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "21d45ec36e",
-   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1229,6 +1267,23 @@
    "title_fa": "ایالات متحده تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "3 Funds With Oil And Gas Exposure Split On Iran Strike Risks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVVxSWVuS1MzX05sOExJamY4alJ5VF9HTjZMN1d0OWhCYlBFSzBnc2VILVBiOXE4Ni1DVmFJMVdMNlR3cmFLQnJIekp0YzNEX3UyNGlzSWR2QVBlMlhPeG1EM2psdzZ1akhrNlF5OFBkVmZrLW4xcWE5MkUtaldJSktYN2lJRkE1?oc=5",
+   "time": "2027-01-01T12:07:48+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "5103fb1777",
+   "title_fa": "3 صندوق با قرار گرفتن در معرض نفت و گاز در خطرات اعتصاب ایران تقسیم شدند"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran threatens 'painful' wider Middle East war as Trump weighs renewed strikes — CNN - The New Voice of Ukraine",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDZYekNDV2VOSjJucjYyN3lVOGRDQ2tDTHE5NVc3RHVqTUdNQ0ZRejF2SnJMeHFHdW00UDVZQUp1TS1RZVdGb3hMMjJiTTdRMEtZWS1YT3EzWDY0T0JBdjNYLW9rZExTLUl1VFNFeU5ZeHNqaHFGMk9Kb0pneWZ2Uk5Td2NkdzNrUExsbVNNVUtGRHgtWFZIY2JsaE9ybmYwdXE2d9IBoAFBVV95cUxNZTdWWGFvM3F5NmJvSmszdXNNQW9vZDBCNFZKTExfbWF3Q2dLakJYRG5Sd0NJVjNBSUJTdXIxTlNGRFB2RTluRGdmWFF2U1J2bjE3eHBfcDc1VU5lZ3RJNnNuakRvQWVzbWlGRGNCcTBSa3N3YjBnSXZvNHRyeXNTblR3VVZKaDhYWG05dDlfRU5POTNaRGNPZ3FiLWRUSXVZ?oc=5",
@@ -1280,8 +1335,7 @@
     "+",
     "?"
    ],
-   "id": "ecb64ae847",
-   "title_fa": "افزایش قیمت نفت و بازدهی ایالات متحده به دلیل ترس از جنگ خاورمیانه"
+   "id": "ecb64ae847"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1297,8 +1351,7 @@
     "+",
     "+"
    ],
-   "id": "47d8008cf9",
-   "title_fa": "تناقضات استراتژیک واشنگتن بر سر برنامه صلح آمیز هسته ای ایران"
+   "id": "47d8008cf9"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1316,8 +1369,23 @@
     "+",
     "?"
    ],
-   "id": "24e74bc3db",
-   "title_fa": "جنگ ترامپ با ایران در آستانه سال جدید است"
+   "id": "24e74bc3db"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Regime Change In Iran: The Only Way to End Its Nuclear Ambitions - Gatestone Institute",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BVGg3YUNMVVEzc3FROThmNWRkb00wQXMzbWE5N1ltNHpLdVRBTmpzOVNaWWFaYThVQmYxMDRWQzdHSy0wbFFhc0ZFeHdFSDBDc2h5RDdQRlNjYm9hRG9KRzB0OWoxdkx3TkVB?oc=5",
+   "time": "2027-01-01T10:00:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "970368a5b4"
   },
   {
    "src": "Investing·economy",
@@ -1418,76 +1486,6 @@
     "+"
    ],
    "id": "fedf83bab5"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Shafaq News..Trump: No imminent US strikes on Iran - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQnNqRS1xNEw2eGoxRG5HaEZpWkVUVmxleXJEdk1UMTdEeFNBZXdxSkQ1Ni1qYWpsaWE5SU5QQlRveVR6T2hCNDlDYUNfQ1pNT3Z2X2s0UjZIYWkwdW5jTVNGRjAxZHQ3UEphN2xvQ1NWQQ?oc=5",
-   "time": "2027-01-01T06:08:57+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "1ed585084a"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Trump says ‘nothing imminent’ on Iran as tanker comes under attack off Oman - Rudaw",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHo5RzNTLWR0VmVMX294ODFSVW5ROV9vYlR5V0YxR2EzSjRCREVlSHhHdHRJaHlicjY0SlRLeVlJdlFES3BacXlGYjkxNlhlR19pZG05elM2NmIwajNCbEdHa0FLZ2hGUVc1Y3lrdXlVc0FtcmVRejJNdkJhbjdHMnR6cHNnT0tqS1o1dDRWdXBsZUZMMFFaZmk5ajV1eGY5RS0ydnMtZ1hZOFIxd3MxT19jNnpsdTRsdGRkLUdWMVNjYmpScVFR?oc=5",
-   "time": "2027-01-01T05:56:24+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "3593b45280"
-  },
-  {
-   "src": "GoogleNews·dollar",
-   "title": "editors take crude 90 dollar index bond yield jan - Zee Business",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXFPR1MwNXluUzlLZlNZRXBtaVlfX1pBazBEMGsxZFByVS1NT3h0UW4zSlZob3Z5VDNWU3R3dmNUeVd4RzAyRVk5b0FtZ2pnVmlQSVNRdGRYS0RKUzBJSjhFMUt4VzFManhWbmw5NnRzT2ZZR2M3dkgtUEwzOThWWG1qRzh5RWNZU2hLd3JzSFJoRXhwUkpVRnAzSEc4clBLRmRscFJxVkk?oc=5",
-   "time": "2027-01-01T05:30:01+00:00",
-   "score": 4,
-   "tags": [
-    "نفت",
-    "دلار جهانی",
-    "بازده اوراق"
-   ],
-   "dirs": [
-    "?",
-    "-",
-    "?"
-   ],
-   "id": "dc0f92a5a0"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian autos, intensifying trade war By Reuters - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDgxNUtRbGNGMFJnQmpNdVhlRzUza01DSXNOSXppRzYtWEticnk2bDJVMW5fYTRyTnhUczFFRkNET0ZnUDVrTGE5dzFCSl9DejNDSTY0SkJlU1NxRXdkOGFjM1ZSRHM0Zm9FN3d0UlZ3MjJMX2JHSkhMaTFtLXl5eTN1TEdzWEt4cFVtV0xlX2FhRmJ1Q1dvOE13UjExMVZiUk42MVRCcktnajV0NGYxMGFwTQ?oc=5",
-   "time": "2027-01-01T05:03:35+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "5e6d672717"
   }
  ],
  "calendar": [
@@ -1527,7 +1525,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (64)",
+  "GoogleNews·dollar": "ok (66)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
