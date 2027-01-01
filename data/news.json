@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:27:52.562244+00:00",
+ "updated": "2027-01-01T15:37:08.149642+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -48,6 +48,27 @@
    ],
    "id": "79e93b821f",
    "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت 7 درصد جهش کرد و به 90 دلار رسید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdG9WLWlQQ0pnSVdHRkYxQ3I2NExSalBLdmU0aHR0eVROdFlHNEFXbUs2M19ocTVyS3pxdFBZcmxHdmdlaEJDeFM5QjlEYjBTeXJZUVAyTFVLVG93bGYyTFdDVm5SOFNEVndmOVJqbmJuUHVRRDdITEgxekJua3VJZEZ2czlUd2NjQjV4d1hfUkF3c05SXy1PUWdtamVBOE1yc1hoYU9nMlotVVMybUlFbXpGQVNKZWRKVDFjWm5qRF83OU1SWDF6UVhjQUYzeUxXZUtxUDRUb1A5OVZBeXR5bkF0RlhGY3c?oc=5",
+   "time": "2027-01-01T05:32:54+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b00f851086",
+   "title_fa": "افزایش قیمت نفت خام در پی گزارشی مبنی بر اینکه خلیج فارس از حمله نظامی آمریکا به ایران خبر داده است."
   },
   {
    "src": "GoogleNews·oil",
@@ -564,23 +585,6 @@
    ],
    "id": "5218eeb500",
    "title_fa": "حمله به نفتکش در تنگه هرمز: ۲ هندی ناپدید شدند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Tanker reports explosion off Oman as UK issues maritime warning near Strait of Hormuz - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTFzLWtGWmJhd3JFeFNZck9LekNHOWZNaFk2Yk9JS3B4YWtGSl9Nb09UMllSTGM0bWFPRmpBbHFrZWxYNnFXbVJWWjk5TVhERGZHa0ZNSkRSem5fTEZ4Qk5ibUxKejVYQVBXbndkbVAxQmo5TC1fTUx5YmlKYW1BZ3FYYldVeEJwM1R4eG1FbGdEbHdSSnV0THRNdFBKbHJpSnZRZlhOaTNkQUJ5Ry1RVTZtSVA4MC1Qb2dNRklocDlsbmdNTnZvMnI1SjdGQkHSAeQBQVVfeXFMUFJwazdWaDVxUWVRQTNyQTFibHFFQ1JMLTJBVXZVUVN6OTFmbUVocmVORWRpZThET28tUU0wanRzMDczeEF2cGc4NDdMcldJdWhRY18yazBZS1hmUnZQQ1g1dWxRaTdNUnM3TEphM3pCSVpNYkp6ZUdNd2dwdFlDUk91bVZjenNBVDh1RW9OOUhzRHQ4cVZIcUsyVm9jUDNMVXF5STB6MlhhVkh4Nzc5V3ZuaDVFaTI0YTI0R2xoQ3RTWXJNeTdtZFpsdkZSTElBenZGNlJvVWNVZnB3Mnc2aHFrel9F?oc=5",
-   "time": "2027-01-01T03:25:18+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "2102dad117",
-   "title_fa": "همزمان با صدور هشدار دریایی بریتانیا در نزدیکی تنگه هرمز، نفتکش از انفجار در سواحل عمان خبر داد"
   },
   {
    "src": "GoogleNews·oil",
@@ -1511,15 +1515,15 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (61)",
-  "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (45)",
+  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (66)",
+  "GoogleNews·dollar": "ok (63)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
