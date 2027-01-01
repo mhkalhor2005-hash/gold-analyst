@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:59:07.889091+00:00",
+ "updated": "2027-01-01T04:08:32.711318+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -191,27 +191,6 @@
    ],
    "id": "86b9933237",
    "title_fa": "قیمت نفت در بحبوحه گزارش هایی مبنی بر اینکه ترامپ در حال بررسی حملات جدید علیه ایران است، افزایش یافت"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Oil prices jump as President Trump reportedly weighs military strikes on Iran - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JdElocFk5dTVsbVNLeWNrcko1WXZoNkFhWk9udWJXcWg2eVBoa0pwOFV6cVlBOXFhbFFlakxFX0k5VGdKWFBCZlREWWJ0YnNUNHE3MXBkMlFkOVU?oc=5",
-   "time": "2026-12-31T19:15:04+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "239d617dcc",
-   "title_fa": "قیمت نفت در حالی افزایش می‌یابد که طبق گزارش‌ها، رئیس‌جمهور ترامپ حملات نظامی علیه ایران را ارزیابی می‌کند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1347,7 +1326,8 @@
     "?",
     "?"
    ],
-   "id": "377b5ec30e"
+   "id": "377b5ec30e",
+   "title_fa": "قیمت نفت بیش از 4 درصد افزایش یافت زیرا ایران از آتش سوزی 7 نفتکش خبر داد، ترامپ در حال بررسی حملات جدید است."
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1371,7 +1351,7 @@
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5",
-   "time": "2027-01-01T02:59:46+00:00",
+   "time": "2027-01-01T04:05:52+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1504,6 +1484,22 @@
     "+"
    ],
    "id": "27cf370a89"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Surge Amid Rising Tensions With Iran - Talk Radio 98.3 WLAC",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmRyWnM4aW5vc290OHhPb3FSSUUtVlFLSm13c1Fadm1teGVReUZ1eE13QUhwWkxWYTFPa2Jyb1djTWF1aVFzcmMzcnRGQ2NqYlRoSFBTS3hVc3pvNFN5OGtXUGo3bXNJc2tqYV9KbEo5UHZhdjU2V1RuNk0teGpoQXY0STlqYkFBUlhReFRod2tWRVNkWUE?oc=5",
+   "time": "2026-12-31T22:14:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "ad663a75cd"
   }
  ],
  "calendar": [
@@ -1536,14 +1532,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (50)",
-  "GoogleNews·geopolitics": "ok (40)",
+  "GoogleNews·geopolitics": "ok (42)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (83)",
+  "GoogleNews·dollar": "ok (84)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
