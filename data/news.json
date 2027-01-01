@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:48:35.078248+00:00",
+ "updated": "2027-01-01T17:57:59.878775+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -1232,6 +1232,23 @@
    "title_fa": "ایالات متحده تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
   },
   {
+   "src": "GoogleNews·oil",
+   "title": "3 Funds With Oil And Gas Exposure Split On Iran Strike Risks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVVxSWVuS1MzX05sOExJamY4alJ5VF9HTjZMN1d0OWhCYlBFSzBnc2VILVBiOXE4Ni1DVmFJMVdMNlR3cmFLQnJIekp0YzNEX3UyNGlzSWR2QVBlMlhPeG1EM2psdzZ1akhrNlF5OFBkVmZrLW4xcWE5MkUtaldJSktYN2lJRkE1?oc=5",
+   "time": "2027-01-01T12:07:48+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "5103fb1777",
+   "title_fa": "3 صندوق با قرار گرفتن در معرض نفت و گاز در خطرات اعتصاب ایران تقسیم شدند"
+  },
+  {
    "src": "GoogleNews·Iran nuclear",
    "title": "Iran threatens 'painful' wider Middle East war as Trump weighs renewed strikes — CNN - The New Voice of Ukraine",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDZYekNDV2VOSjJucjYyN3lVOGRDQ2tDTHE5NVc3RHVqTUdNQ0ZRejF2SnJMeHFHdW00UDVZQUp1TS1RZVdGb3hMMjJiTTdRMEtZWS1YT3EzWDY0T0JBdjNYLW9rZExTLUl1VFNFeU5ZeHNqaHFGMk9Kb0pneWZ2Uk5Td2NkdzNrUExsbVNNVUtGRHgtWFZIY2JsaE9ybmYwdXE2d9IBoAFBVV95cUxNZTdWWGFvM3F5NmJvSmszdXNNQW9vZDBCNFZKTExfbWF3Q2dLakJYRG5Sd0NJVjNBSUJTdXIxTlNGRFB2RTluRGdmWFF2U1J2bjE3eHBfcDc1VU5lZ3RJNnNuakRvQWVzbWlGRGNCcTBSa3N3YjBnSXZvNHRyeXNTblR3VVZKaDhYWG05dDlfRU5POTNaRGNPZ3FiLWRUSXVZ?oc=5",
@@ -1300,8 +1317,7 @@
     "+",
     "+"
    ],
-   "id": "47d8008cf9",
-   "title_fa": "تناقضات استراتژیک واشنگتن بر سر برنامه صلح آمیز هسته ای ایران"
+   "id": "47d8008cf9"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1454,24 +1470,6 @@
     "?"
    ],
    "id": "1ed585084a"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Trump says ‘nothing imminent’ on Iran as tanker comes under attack off Oman - Rudaw",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHo5RzNTLWR0VmVMX294ODFSVW5ROV9vYlR5V0YxR2EzSjRCREVlSHhHdHRJaHlicjY0SlRLeVlJdlFES3BacXlGYjkxNlhlR19pZG05elM2NmIwajNCbEdHa0FLZ2hGUVc1Y3lrdXlVc0FtcmVRejJNdkJhbjdHMnR6cHNnT0tqS1o1dDRWdXBsZUZMMFFaZmk5ajV1eGY5RS0ydnMtZ1hZOFIxd3MxT19jNnpsdTRsdGRkLUdWMVNjYmpScVFR?oc=5",
-   "time": "2027-01-01T05:56:24+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "3593b45280"
   }
  ],
  "calendar": [
@@ -1502,7 +1500,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (44)",
+  "GoogleNews·Fed": "ok (43)",
   "GoogleNews·banks": "ok (54)",
   "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
@@ -1511,7 +1509,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (64)",
+  "GoogleNews·dollar": "ok (65)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
