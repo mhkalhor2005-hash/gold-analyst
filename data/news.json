@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:18:56.179297+00:00",
+ "updated": "2027-01-01T01:28:08.602273+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -277,27 +277,6 @@
    "title_fa": "پس از اینکه ترامپ گفت در حال بررسی حملات جدید علیه ایران است، قیمت نفت جهش کرد"
   },
   {
-   "src": "GoogleNews·oil",
-   "title": "Oil Prices Jump 6% After Trump Weighs Restarting Iran Attacks - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc3I5NkpPUlM1RW03RkktVXpyMmlSSnBYVzhNMUtZWDVRZ0tFMTZnWjhvVjZmSl9xZXdXR0s2OUVtUWFPSG1POVdkaVo2NUEzdTJzcGxYOGUyb1FtX1JqODZHbEZlQmRJNFFkX0pDclFOTnZWel9QUXJZM21iakRZdTB4bGVxNzlGV04xTkVpWVJkZ0VuNzh5c1FpX0RBd1VhUDJlazdXQQ?oc=5",
-   "time": "2026-12-31T17:00:22+00:00",
-   "score": 7,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "?"
-   ],
-   "id": "c1f02aec45",
-   "title_fa": "پس از اینکه ترامپ درباره شروع مجدد حملات ایران تاکید کرد، قیمت نفت 6 درصد افزایش یافت"
-  },
-  {
    "src": "GoogleNews·banks",
    "title": "IMF: BSP prepares bank failure rules after reviewing 5 ‘too-big-to-fail’ lenders - Manila Bulletin",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhySU1CUFNMVXlTcHpxXzFKaHR0VUZyTnA3SjNUMHUxTXdBVmphMUIyQlN4QVV5TlY2XzY4MW5MYy1vajV5ZmN1bUhEMmRyYnJCSlItQ2UzYjJzX25LQVhBOElqckg1T2tzREtiamtfWEJWWmVrOFl5UjVJTGtDNXZWeExFb3hRdVVvWGpOVWpBb0k4RGdHN2loU3BEVDlmekNqckY3TmVLZw?oc=5",
@@ -313,7 +292,7 @@
    "title_fa": "صندوق بین‌المللی پول: BSP قوانین شکست بانک‌ها را پس از بررسی 5 وام‌دهنده «بسیار بزرگ برای شکست» آماده می‌کند."
   },
   {
-   "src": "GoogleNews·Hormuz",
+   "src": "GoogleNews·oil",
    "title": "Oil prices jump more than 5% as Iran reports tanker mine attacks and Trump weighs new strikes - CEO Economy",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlJFdU5vblluMElxdnlOLWF0Z2U1bURHZktGREU1cWRiZk5pbzBTT25fTDJtNTd1MGVFamU1dVFqQ3RDemxJUUVDaGlDSU8yenRmNnFnRGxtOHBIN295OEtPQy02aVZBSkEza2k0X3JIM0dmcVVkVnlQMkZCenZkZGRpanRGMkYzdEl5WXozWUU5bmV0dG9KUElVZ3V0WEJrQWJ3?oc=5",
    "time": "2026-12-31T15:57:44+00:00",
@@ -374,6 +353,27 @@
    ],
    "id": "07fef81105",
    "title_fa": "قیمت نفت در حالی افزایش می‌یابد که گفته می‌شود ترامپ حملات علیه ایران را تحت فشار قرار داده است"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil prices climb as Trump weighs new strikes on Iran - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZG5VWlVKMk5BWDJncjdDRVNLbXh2ZFZQd1BXMzBGcndQT2o3U1hjb0g5OWtqLTJNai1aVE5IVmI5bE9PdVU5ajh6TXVZYmZJQTRrV2wzVXl4dmtOV1NLcWM3WUFaekRhSXdNMkh5ZHpYNjhfLUNLR0Z1NlhrU0ZnNXZGOGl4WEZEMjNPNWJsTHpRYmd5R0J4cEo5b0oyeElP?oc=5",
+   "time": "2026-12-31T13:43:24+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "?"
+   ],
+   "id": "c22b7faa19",
+   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت افزایش یافت"
   },
   {
    "src": "GoogleNews·oil",
@@ -442,7 +442,7 @@
    "src": "GoogleNews·oil",
    "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-   "time": "2026-12-31T23:56:11+00:00",
+   "time": "2027-01-01T01:26:11+00:00",
    "score": 6,
    "tags": [
     "ژئوپلیتیک",
@@ -823,21 +823,6 @@
    "title_fa": "ایران می گوید هفت نفتکش دیگر پس از برخورد با مین در تنگه هرمز آتش گرفتند"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Video: Federal Reserve Raises Key Interest Rate - Vancouver Sun",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT19FNmZ6YzR6RGdvNDdOV3EteGRDaUJuMHZvdVBmYU1hODRhWkxzZ0ZUS3p1ZTdvM1ZnWFZjU21yWE1XUGFWcU5XbkhhVXJLcFYtMzBfYzBvclhsckpxV1MzNVRsdXowNEpvaUMwVEVqY0dNbXJJQUl5cG80VEhDVDhpc2o1dw?oc=5",
-   "time": "2026-12-31T08:50:43+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "af49fcc0ab",
-   "title_fa": "ویدئو: فدرال رزرو نرخ بهره کلیدی را افزایش داد"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "22 vessels struck in Strait of Hormuz in December, maritime center says - Iran International",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00OG1NYUFXWGp6bVZjTnRzQXhfUlducGVoaVNBMGdwcVRuTlBnN0o5TmFiMXpnekxhT2tmc2RSWFZFN2pJQVZRT2VadTc?oc=5",
@@ -1002,9 +987,9 @@
   },
   {
    "src": "GoogleNews·trade",
-   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - KTXS",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRlIxanFmYTNTOE1kdG5SeEpSY3paZ1lkcmR6akE3c092SzJDNTQyTlcyTlp2OUxlNFhIMnFOdkowQlpIMTFQc1UtaTZQWGFsS2czQzg0dkFFUGFqNnlUczlLdHN6WmNuWjFELWdKRWxERklLMWM1QkdSWWQ0aFFneWtZYWFFcmJnT1M3dzNOLWZEOTdDYXNNaUxRdVhfSWs?oc=5",
-   "time": "2026-12-31T22:45:31+00:00",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - WEAR-TV",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHRhZmJpZDRIcUEwSDBrQkNjUGw2Rkt1Vm1xS0RoWDh2Tmpwb042c1NtU3lPY25XT0dzOHVjcHZRczRtelJGMjg5R2dUci1FV21pQVNNOWlIaDk4VDV0V05PaVJTaklfMU5qS0hydHo3VjFKSHBtN0Nna013VVFPeDV0ckJxajJhV3YtbWlQOTR3YXlSandPckdiaWFRMXltUmc?oc=5",
+   "time": "2026-12-31T22:41:14+00:00",
    "score": 5,
    "tags": [
     "ژئوپلیتیک",
@@ -1016,8 +1001,8 @@
     "+",
     "?"
    ],
-   "id": "07451b0635",
-   "title_fa": "ترامپ تعرفه خودروهای کانادایی را تا 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
+   "id": "a21b538ab0",
+   "title_fa": "ترامپ تعرفه خودروهای کانادایی را به 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد - WEAR-TV"
   },
   {
    "src": "GoogleNews·trade",
@@ -1075,6 +1060,25 @@
    ],
    "id": "9b4072c070",
    "title_fa": "بازدهی خزانه داری آمریکا با افزایش قیمت نفت در ایران به 5.2 درصد رسید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5",
+   "time": "2026-12-31T21:49:00+00:00",
+   "score": 5,
+   "tags": [
+    "نفت",
+    "جهش نفت/تورم",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "+"
+   ],
+   "id": "9fb151de96",
+   "title_fa": "بازار سهام امروز، 31 دسامبر: داو، اس اند پی 500 و نزدک سقوط کردند زیرا افزایش قیمت نفت و تعرفه های مس وال استریت را در روز پایانی معاملات 2026 به لرزه درآورد."
   },
   {
    "src": "GoogleNews·oil",
@@ -1172,7 +1176,7 @@
    "title_fa": "ترامپ در تشدید جنگ تجاری به خودروهای کانادایی تعرفه 35 درصدی می‌زند"
   },
   {
-   "src": "GoogleNews·oil",
+   "src": "GoogleNews·gold desks",
    "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
    "time": "2026-12-31T17:38:19+00:00",
@@ -1227,6 +1231,25 @@
    ],
    "id": "58c608776d",
    "title_fa": "آیا قیمت بنزین افزایش می یابد؟ جهش نفت بر تنش های ایران"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Hassett Says Trump Is Confident Warsh Can Take Control at the Federal Reserve - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTlp2a2REZTFYV0U2Y3BDR05YRmNFM2FabWNZS3N4Zm05VERXMXM0NUl1MTZ4d2t0YkF4X2hkVnVWQW1oWlZ6RnRDOHRXcWtydEJleE9xazZMaVZZSTZtT3RGNVBkTHJWaUJnWV8xbmFNZ1NsZDdRNGRGbEdKb19PZ0lLMmNYMlhPQjhFblBtM2w0Vl9ydndWQ3J1eHpGSnJsOC1tQ0lwTlVZMWpiUzVWek91NklkV3pfZWFvUFJMdkpLckNQVl9MUDRUaDVhUGptUlN6ZWs0MA?oc=5",
+   "time": "2026-12-31T15:12:33+00:00",
+   "score": 5,
+   "tags": [
+    "فدرال رزرو",
+    "ژئوپلیتیک",
+    "ترامپ"
+   ],
+   "dirs": [
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "95dd14353d",
+   "title_fa": "هاست می گوید ترامپ مطمئن است که وارش می تواند کنترل فدرال رزرو را در دست بگیرد"
   },
   {
    "src": "GoogleNews·gold",
@@ -1320,8 +1343,7 @@
     "?",
     "-"
    ],
-   "id": "12f28580ec",
-   "title_fa": "دلار کانادا با بهبود قیمت نفت و افزایش قیمت دلار برای نفس کشیدن، تقویت می شود"
+   "id": "12f28580ec"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1476,24 +1498,6 @@
     "+"
    ],
    "id": "27cf370a89"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-   "time": "2026-12-31T23:26:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "8658e3428b"
   }
  ],
  "calendar": [
@@ -1525,7 +1529,7 @@
  "status": {
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
-  "GoogleNews·banks": "ok (51)",
+  "GoogleNews·banks": "ok (52)",
   "GoogleNews·geopolitics": "ok (38)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
@@ -1533,7 +1537,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (76)",
+  "GoogleNews·dollar": "ok (80)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
