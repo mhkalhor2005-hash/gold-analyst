@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:15:47.456357+00:00",
+ "updated": "2027-01-01T02:25:03.182403+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -534,6 +534,27 @@
    ],
    "id": "6a401fbc13",
    "title_fa": "در حالی که ترامپ از سرگیری حملات ایران را ارزیابی می کند، نفت 7 درصد افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Euronext Markets: Real-time Stock Market Data | live",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUlST0thcFdoUU5WZ3hsOVRWSkZRZGNVU1ZWeWVYOTVMOGk5QlllckpXbVNtbi0tajE0U2ZGcnVhT0RpcEFITm1lQTFGU3RtcDZiYjdKZXZ0RHVyWV9COWQtRGJZemJuOElXYTMzM0htTGMtV3VMUHdsTEFtQXBGcE9TdVFmdnZoNnV3TmtUTkNDMGdKV1E?oc=5",
+   "time": "2026-12-31T20:02:21+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "89dce6cd01",
+   "title_fa": "قیمت نفت 7 درصد افزایش یافت زیرا ترامپ از سرگیری حملات ایران را ارزیابی می کند - Euronext Markets: داده های لحظه ای بازار سهام | زندگی می کنند"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1324,8 +1345,7 @@
     "?",
     "?"
    ],
-   "id": "377b5ec30e",
-   "title_fa": "قیمت نفت بیش از 4 درصد افزایش یافت زیرا ایران از آتش سوزی 7 نفتکش خبر داد، ترامپ در حال بررسی حملات جدید است."
+   "id": "377b5ec30e"
   },
   {
    "src": "GoogleNews·gold desks",
@@ -1480,22 +1500,6 @@
     "+"
    ],
    "id": "5e6d672717"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "U.S. raises tariff on Canadian autos, intensifying trade war - The Japan Times",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGpIQjlvdGw2U3FnVWoxNFVFRks3VWpNdzZITmxZY2g4bnRqVmhsRUdtNWZidEpKMHU5TGR5SXc3YVIwUW4xb1lpWWFESE1GanFoOUJYNXRtdWJIWHc4VmxESGdYeVVJWFpHNE5sT3VXdndwRHd1azFYcGRkbHdEcWN3YzVHNVJaeFA2WW43ck9qZw?oc=5",
-   "time": "2026-12-31T23:43:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "99083d9556"
   }
  ],
  "calendar": [
@@ -1528,14 +1532,14 @@
   "GoogleNews·gold": "ok (100)",
   "GoogleNews·Fed": "ok (100)",
   "GoogleNews·banks": "ok (49)",
-  "GoogleNews·geopolitics": "ok (39)",
+  "GoogleNews·geopolitics": "ok (38)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (83)",
+  "GoogleNews·dollar": "ok (81)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
