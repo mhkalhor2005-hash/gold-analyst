@@ -17,7 +17,7 @@
   "geram18_short": "متمایل به صعود"
  },
  "move_pct": 1.5,
- "t_periodic": 1798790645.7495437,
+ "t_periodic": 1798791205.1989684,
  "chart_sent": [
   "2026-11-27:شکست سقف دیروز",
   "2026-11-29:شکست سقف دیروز",
@@ -70,7 +70,6 @@
   "2026-12-30:اشباع فروش (RSI<30)"
  ],
  "news_sent": [
-  "8be6940da7",
   "c88a2ce830",
   "7240ca2e72",
   "e3bcbe8d81",
@@ -269,12 +268,15 @@
   "0a91668db2",
   "9a0b4526a0",
   "eb63034edd",
+  "f766e398eb",
+  "040c76f0d6",
   "94db3e1717",
   "43aba7cf7f",
   "ee0596a715",
   "62b7bd8f2e",
   "972b1163d2",
   "2b00b8a9e4",
+  "734df26e5c",
   "ff8963961f",
   "815b479228",
   "6f2535796d",
@@ -292,11 +294,10 @@
   "1e20a5f350",
   "cf0c3b1f6a",
   "7398b34577",
-  "a9bd2fa952",
   "82b9c052da",
   "b93d979b27",
-  "fc2553d2a3",
   "81d630afc5",
+  "31ea418b58",
   "9020b3b7c4",
   "5b8697e549",
   "f3cd3a0c64",
@@ -318,6 +319,7 @@
   "fa1ede0d22",
   "59dbaa9adb",
   "9c62432550",
+  "cf205a264b",
   "fd7226d3a4",
   "541751c036",
   "82f7b586e2",
@@ -341,7 +343,6 @@
   "f58957f56e",
   "139e92e60a",
   "085172bc9b",
-  "6f2bee4fc2",
   "d34edb9a71",
   "a1916c8e4f",
   "bc77893ff9",
@@ -371,6 +372,7 @@
   "11e8a1afa0",
   "08da0e2847",
   "49b1eceb7f",
+  "5f15ab0b65",
   "5f178bdc54",
   "30fd46792a",
   "9f05b6b7ca",
@@ -467,29 +469,15 @@
   "23438ccd4a",
   "f50743693b",
   "633056e330",
-  "f51f0bfac1",
-  "6f02f3b900",
-  "868a514573"
+  "f51f0bfac1"
  ],
- "t_ai": 1798790567.5903165,
+ "t_ai": 1798791126.6820679,
  "mkt_open": true,
  "pending": {},
  "names": {
   "108115017": "Hamed Kalhor"
  },
  "sent_titles": [
-  [
-   "shafaq",
-   "saudi",
-   "iran",
-   "hormuz",
-   "blasts",
-   "arabia",
-   "news",
-   "tanker",
-   "reports",
-   "نيوز"
-  ],
   [
    "link",
    "iran",
@@ -1222,6 +1210,23 @@
    "astig",
    "risk",
    "leverage"
+  ],
+  [
+   "hormuz",
+   "using",
+   "over",
+   "control",
+   "ships",
+   "monitor",
+   "routes",
+   "unauthorised",
+   "strait",
+   "warns",
+   "tightens",
+   "iran",
+   "east",
+   "against",
+   "middle"
   ]
  ],
  "t_digest": 1798790084.5327764,

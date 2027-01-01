@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:04:12.477132+00:00",
+ "updated": "2027-01-01T08:13:32.515802+00:00",
  "items": [
   {
    "src": "GoogleNews·dollar",
@@ -477,6 +477,25 @@
    ],
    "id": "fb59491f3b",
    "title_fa": "قیمت نفت پس از گزارش هایی که ترامپ در حال بررسی حملات جدید علیه ایران است، افزایش یافت"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes - Middle East Monitor",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGlISmRTSUZUM09RblpQOUZoTTZiaDlxZDVBbTd6d2NJOGR3bUZNemw0cmp4WDh3R1VMVElsUFdIdUswUVE1TGZfRjVDWmZUOEdzanhJX2dNWlBlOExXUUgzcDk4blpFVTdTc0d5dGRxV2w0UllZeVpERVRYaEFUNElEdlBHS1FGOF9BVUtLYjEzMzNLazF5Nm9xSHB5Uy1XZnI3emRVQzdQaXAwNzlwSlZfRHVEQmV0VjA3VldKUGpOVXpyYXc4bGUtQVBuQdIB0wFBVV95cUxOdUw0RUFyY3BLZ294OVZ4cDZ1WUhTY2p2RldfTnlhaVphNFhYT0drSTlwWWxlS0NNRUNkNDFocDF3a1lrU2RyRTBMTUM2Y1BSVDQwbXA3X1lBaUZ4NlRaUV8zZ3lSRmxPb2FhckR6ekM4dVN0UnZoWUFINzNScThma3ljeEZrdy1CQWw4YkQ5ZUVOUlpiUkFlZUR0alh1d1YxWVExM2hpdk1ESEZIOE5GU2pCSWl0V2pXRGdseGk2cmktU3Z2SVIwNkJmSHZXNE43Y0xB?oc=5",
+   "time": "2027-01-01T08:01:14+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "c27a5d2a42",
+   "title_fa": "ایران کنترل تنگه هرمز را تشدید می کند و به کشتی ها در مورد استفاده از مسیرهای غیرمجاز هشدار می دهد"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1338,8 +1357,7 @@
     "?",
     "?"
    ],
-   "id": "c3eccde9e8",
-   "title_fa": "با توجه به گزارش افزایش قیمت نفت بر ایران، بازدهی 10 ساله خزانه داری تا پایان سال 2026 به 5.2 درصد رسید."
+   "id": "c3eccde9e8"
   },
   {
    "src": "GoogleNews·oil",
@@ -1494,22 +1512,6 @@
     "+"
    ],
    "id": "256f9a12c4"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5",
-   "time": "2027-01-01T04:32:53+00:00",
-   "score": 4,
-   "tags": [
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "cdd28b0422"
   }
  ],
  "calendar": [
@@ -1540,7 +1542,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (90)",
+  "GoogleNews·Fed": "ok (92)",
   "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (47)",
   "GoogleNews·US data": "ok (100)",
@@ -1549,7 +1551,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (86)",
+  "GoogleNews·dollar": "ok (85)",
   "GoogleNews·فارسی": "ok (1)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
