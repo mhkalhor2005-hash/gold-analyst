@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:23:39.012883+00:00",
+ "updated": "2027-01-02T04:33:07.403311+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -459,23 +459,6 @@
   },
   {
    "src": "GoogleNews·Hormuz",
-   "title": "Shafaq News..Iran reports supertanker explosions near Hormuz - شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVDhqMi0tbXJndkp3RHpyY08yYzhEUlU1R0x0TGNJUDZCcGNRRDREZEJBOGNNRVZVbDJNM2thQWVzeWZySndnVXRPdURaN2dfVUxmU1V2QjNEVUFWeDd4eFlXRDlIUWhNVVEtZjNoMlJuelNkYVpza2J6cHNrZ3A5YQ?oc=5",
-   "time": "2027-01-01T12:46:05+00:00",
-   "score": 6,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "bcf08d1d31",
-   "title_fa": "شفق نیوز..ایران از انفجار یک ابر نفتکش در نزدیکی هرمز خبر داد"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
    "title": "IRGC Navy: Two Tankers Explode; US Cannot Guarantee Tankers Security in Hormuz - WANA News Agency",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXFCNjQzYklUMHJabC1lZV9zbkoxZUdsOXNpeXRqc0V1U2oxekhoUFd2a2prZXI1LXNEZUpwWTlZZVF0RjVpT1hzUHBvaDBRelE3T0dscTlQRXJvVGxxZzFKSTBsakYyWHJ1NmgzT2NyN1VKdWFNQV9OdDZWSVB2anc4N2Z0TklQdXl6SGhzM0xXY2Vpa0NzaFByMmY?oc=5",
    "time": "2027-01-01T11:57:21+00:00",
@@ -837,6 +820,40 @@
    "title_fa": "ترامپ با تشدید جنگ تجاری، تعرفه 35 درصدی را بر خودروهای کانادایی امضا کرد"
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "The US and Israel resume strikes on Iran after months of relative quiet in the war. #dwnews - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQkoxTWRIRnMyXzNjNVB4b0J5T2R0Q3RwSEJGbUM5NjlMYlY2V25aS1F3YmtuZTYwejMtUEg3UlBhWlRHZlpFdEdmQmdHTFNFdTF0dGJBdmNLUm9JazlSR2FwNmNxaF9sbkdVNWhISUFHZF9ubnBoRmhNR3ViQ3BzTVZmWjU0MmY3aHBwcG1GcDkwaFc1cDBNdG00U01yWmpGZVFZdElGS2ZMOEtKNkloallZa2d6bG9QaDNsNjRXQmlIZ2d3TFgyV1BGemVsVW1NdHRWdm5tQUZDVl9UR1dVQw?oc=5",
+   "time": "2027-01-02T04:27:55+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "80c24475ca",
+   "title_fa": "ایالات متحده و اسرائیل پس از ماه‌ها سکوت نسبی در جنگ، حملات به ایران را از سر گرفتند. #dwnews"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "time": "2027-01-02T04:23:43+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "d2ec0bf699",
+   "title_fa": "حملات هوایی آمریکا و اسرائیل علیه ایران در تشدید شدید درگیری ها انجام شد"
+  },
+  {
    "src": "GoogleNews·geopolitics",
    "title": "US-Iran war: From Mother of all Bombs being dropped to counter attacks in West Asia, here’s what you need t... - Firstpost",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMDJVd0lmUW5lTzVYSURhYzlwMG4wN1pSMHRoX2pjMmdnV0I2TnVUSjNKSjQ4SVNDSHJvX3R0WmZtb1lqSk9kblpCaDhIY0pwME0tQzkzajZnSVo3WVh1TGdWME5mZFVxdUJMYzZpcVBNdzNBQ0I1N1dMeVVHQ1dTUElTc0NaMzJTR2JoOGhnN2oyZzNyLTd5Q1pkUDVzVjlWQVJaUU9fSmVpTU5BTzF3VDQ1a1J1dWJMT1R3b25yR1NTMjJSY0d6ZzVUZ3BpNXRIbWVzdEQwWmhSMWo2SERhV0lYSmFMM0VSQVZWNXhQMjBLVl9tRV9KdG1PLWlSYlZpMmF6aDhmVEfSAY4CQVVfeXFMUHZicU5pNlRTNjFtbkdYeF92dTdNQmZHTVpzeU1wa0lxOGthdC1lV3RKSll3ODVsanpHYUVXNC1mMFVvRXZWNGdEUmNLanI4SEczd3hBemh1TFNxRWI5dmQ1TWNTM0p1YjBPa2NWUFhvVGZEUkRwVXFUOUtXcGIwb1Y0RUh1WFFQVC1SYUVQVE5IYURjSjJ4eWRpQmpOalJCa0I4RGFuOEtIb1JXcWhJTjN3T29RUW9CQTNKaE94eV9jYkNyOWl0UkxkVkpkUVpscy16NWFXa2VzS2o1YU56S0ZSSUgydVp0X3REb19QYTBlY0pvWDNzTE9USFd2Ty1qUnJJbkcweWdhLXJLcWtB?oc=5",
@@ -869,23 +886,6 @@
    ],
    "id": "ed73677468",
    "title_fa": "آمریکا و اسرائیل با حملاتی که رهبر معظم انقلاب را هدف قرار می دهند، جنگ علیه ایران را از سر می گیرند"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "TIMELINE: Key moments in the Iran war as US and Israel resume strikes - KTXS",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOUGVTekdwWXB2dm9nb3F2RHRJR0NCdlZ2VnZPRTlzbnkza0t6N1gxYXdQVk84aFFYZFhZUjZGN0JiMk56ajRYX190ako3aWZRdHNRZm9LNVZ0cUdtY0RxLTY5ck1xN1NCei01VlZOSUo4TVpuc0toMjhkbncyb25qaDBMNGRIcVVTVUdoa2x0ZVZtZWMwVi0tTXViYVQ0Ty13Y0pmcW9faEhKaGRDX1VZS3BZZEZmWW1MNFJnNmhwdklXTkl4cnpWTFpJalFoTlF3WllwdFVrSjR2cTB0SXZhcGN2Y3pIeDd5dFU5MjFvVFB1SFBqMGxVWFBRYWM1YlFMUHNXVmFZQXh0WTlPUUl0YUF4bVRfRFl0d1JSUXU3eGdxSVpqZ0VuX3VoMmYtd2hEQlVEQTRQQU8?oc=5",
-   "time": "2027-01-02T03:59:45+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "-",
-    "-"
-   ],
-   "id": "73a15e173a",
-   "title_fa": "جدول زمانی: لحظات کلیدی در جنگ ایران با از سرگیری حملات آمریکا و اسرائیل"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -922,6 +922,23 @@
    ],
    "id": "a78346cf3d",
    "title_fa": "جنگ ایران: ترامپ می‌گوید آمریکا «به احتمال زیاد» به کوه کلنگ حمله خواهد کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "TIMELINE: Key moments in the Iran war as US and Israel resume strikes - WCTI",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNbkd6SXlWcXBwYlhYVnVnbC00RVQwMWRHRmRBQUM0eHlwRUVTNkk4M3dWbDRpSU5kdzVmYmdHdlpVTl9QUnJidGI0ZXM2dGx2ZTRtb2pza1BoWGRUV0V5ZGlqN2VLdlBQcmxWaXhJMHIyRVFTdUNCQTRJaV9xcmVDZHoybENtNmQ4dk5kZE41Y29tQV83M0xtYXRaMnlmcEdCeS1IUWZLR1RlYTBlNUxQRVN5R2dxaF8tRG9BMVg5R2FDSnJleXpZenQ0OUo1X3BpNlQxYndwMkY1SkhZN1JPMWtBaF9DRE5LTWl4QmpoQXUtckl1V19ZVnVFeXlDeVZFUGV5T3dtcWdxQ2VvUTU5OUpaZThpQXNBMTlOWUVhVFlVdVh1VWF5ZmU0MUlZX01MOUVYMjV0YmNuekszSG5IWDlXSXNSY3NORDVMVURZVkFOWGVDZ0pXZA?oc=5",
+   "time": "2027-01-02T03:57:20+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "e9dcf32ef0",
+   "title_fa": "جدول زمانی: لحظات کلیدی در جنگ ایران با از سرگیری حملات آمریکا و اسرائیل"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1164,23 +1181,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "(LEAD) U.S., Israel launch fresh strikes against Iran days after U.S. attack on Cuba - Yonhap News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXdkhoYU9pcjQ0WGQ3XzRNTEhqSkpQUVNtaWRMUE9iMk5YQXJET19DUVpVQnB2YVVZRHc3UnpYcHlxMEtORUROTW40YzZ3N1ZqLU53UElMOUxQQQ?oc=5",
-   "time": "2027-01-02T03:11:44+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1fe777a94d",
-   "title_fa": "(LEAD) ایالات متحده و اسرائیل چند روز پس از حمله ایالات متحده به کوبا حملات جدیدی را علیه ایران انجام دادند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "US and Israel launch major airstrikes at Iranian leaders, weapons sites; Iran fires ballistic missile salvos at Israel - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcWRHSEtkbkZZUmVJRzVyRUVwUXZQUjVLMWhsY2JreF9YR3dZN19IUEtRTU5ZdEJZeFgzd0FYaGh2RW1PMWROdV9JLVhKcVQ5ZWxwMFRNV1EzcmtLTGtmeTJ5VVJ1QXNTSGMtNWIxZjBRQ2xIbm9vUUxDLUV5NHhmeTVoWVZ0QldQNENpaEhnTGE2M3ZpMF9lN3VaZ2dqLTlZckkyVGwtbmdYb1dkczh2LXRvWF85bVM3Y3VoTjhuQjVZQlV3OGpRV3ZUTF9WNnAtaWtEbnM1Q2c2QjgzMjdWcdIB5gFBVV95cUxPM09SNHNsLVNkbVJKUk9KLU9NbHVZQjBfWldMMDhTeTdHaE5XWFEtc1U4QURzRUh2ak1pbV9jN2YzWHJ6QW5RRUtuaWd3YV94WVRPYjE1NU5waWNUUUhSWk1aNHM3elpZVnBRRS1STDJaQlQwcVRLcXpJc3BsbFpma2g4b09mN1FPMUlQWUsyREExbm9uN2RPOW1NZnJ2VVRZYjJUSzlnZjBUX1c0ZmcwLW15bGEybmQ5aGFmVG8xYnI1bm5hdmFVU1IxYVFEVDJyV0tUNEpBS1dfUVhTRHE4dENteGxSQQ?oc=5",
    "time": "2027-01-02T03:11:15+00:00",
@@ -1336,22 +1336,6 @@
    "id": "2ecb3d3639"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "time": "2027-01-02T02:43:39+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d2ec0bf699"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz - WHEC.com",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZEpUN0lRRmRZb1ZFQTh1LTRXSy12RnhrWHFWUFRBb3Y5TDBVNTh1MksyY1NXbTMzdVNkeXlSNG02YVlqWnBELVZ2OGw5TklURllDMHVQenVOaWZTeng2UXcxQzVHblJYU05ldkdUQnpRWjBPNHFqLXNBNHBfa0ZfZXk2Mk9KTkVXVWYzQTNEYWhOdFJhclF5eEZtdm01YWYySTdzaHc5aXhES1dJV25sRDV2ZU9zR2pFZC1KRExkUkxDcFc4c0N3dC1lV2lYWXBtY0hqdEhqbmNPdGZiMU12V2lMdGJvRDlsY0htb0tjNU1hSW8wcU5ma1JB?oc=5",
@@ -1433,19 +1417,39 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "US Drops 'Mother Of All Bombs' On Iran: How Powerful Is America's Biggest Non-Nuclear Weapon? - NDTV",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX3kwNU1ta2FqRVFfYzFYbHFtVDBEendTRGdJYjJBbmwwZ2NxUS1teE1qTVF6QTRueUYtNWkyUDFwd2F3QkgxVzJnZmY2Z0R1Mi1NRUZxeGtDT0NQa1VzMXdqbzRWYmtBMXIzTTN0d2NKQ2dXb1dFdHJMaVF3TnhmWVZ2c3JjRW5Nd19WY3hzb3A0Y3kzSjZ5Nm44S3dPVXY4Uk5qRmE3NWZQMTRBSkU4YnN0ZFN6NDFaMFl4LUFxUkN4Uk5IU3lISdIB0AFBVV95cUxPVWtjMk9BZUJ3eGFmYzFvanlVdDVmVk1QZDNTb3V4bFJtU1JUVVY4TnNuenJ6V0xLY19SdWZNV3l2WXRReGZELXBuNTZKZWZNaHJRUjFhYld5R2JQV3dSOGtqQXRkU3NHX05JdEZYVDRzaUJKUU9EY2YyWTVpWjdKeGhfZ0NTODZIbzZBZFVfbXpjdVhaZGFGRUc2ZXVPRTU4VVY2cERtU283ZUlwNmZuX1hoU2RkTXlOZEdkZGVuMjl6YS1FU2hHajRybjdVUGpq?oc=5",
-   "time": "2027-01-02T02:27:15+00:00",
+   "title": "IDF warns Iranians to stay away from military industry factories, nuclear sites - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjJxWG11SWFQSko5MTlZNE9IblRhMmpLUkF6WGl5dTgwRGp4WVVQMmdzaWFhd1RlUFhJcVpWNjFJdDZ0UWdHZUJmY0hzS1hHdmFaaGxqRFNvOHV4STJULVFkVjJXY2FGYTZxdkRwR2FESm44ZVYzbEpyYWgzcXdIZE9NVU9wUExLRVNvdUZPNy05bnk0SDFmMy1feU5GazZBLTdhbFVCc19yczYyVHdHdk13eFdZN3F5T0diYXdjM2RHZw?oc=5",
+   "time": "2027-01-02T02:26:39+00:00",
    "score": 4,
    "tags": [
+    "ژئوپلیتیک",
     "ایران/خاورمیانه",
     "پروندهٔ هسته‌ای"
    ],
    "dirs": [
     "+",
+    "+",
     "+"
    ],
-   "id": "9697079881"
+   "id": "4bbe78bce3"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran - PBS",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVFRVHdMTmZUWmR5UWVyUkNQTWtYeVlNUV81SFQxdXFpcEl3NDZkc3dHb29kRDJfS3lsLXpZbERaV2RVeGxjYzFjSTExN05EdzNjY1E3T2wyWEdRa09TSVBTQlhYS3V5RE05ZHI0RFFVWlpyQkhyX0N3ZEdMMUhzb25FeXpDdXNKVlVRVU10dHhjSEhmV0lSeXdfeXZaZWc?oc=5",
+   "time": "2027-01-02T02:25:34+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "50f72647c3"
   }
  ],
  "calendar": [
@@ -1484,7 +1488,7 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (53)",
+  "GoogleNews·Fed": "ok (54)",
   "GoogleNews·banks": "ok (52)",
   "GoogleNews·geopolitics": "ok (43)",
   "GoogleNews·US data": "ok (100)",
@@ -1493,7 +1497,7 @@
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (41)",
+  "GoogleNews·dollar": "ok (39)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
