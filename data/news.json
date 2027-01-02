@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:53:45.024661+00:00",
+ "updated": "2027-01-02T07:03:35.057202+00:00",
  "items": [
   {
    "src": "GoogleNews·Hormuz",
@@ -382,25 +382,6 @@
    ],
    "id": "63dc69716c",
    "title_fa": "کره بر عرضه نفت پس از حملات آمریکا به ایران نظارت دارد"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "U.S. Energy Stocks Dominate AI Stocks; Should Investors Add “Oil Stocks” Again This Year as Iran Airstrikes Resume? - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ETGF6QVlCQjh2Zm85a1RFanZCVW81c1VRcUV6T0U2TTVFcktZNWtpTENYbUkwWnpoNFV4cnMyem9lUkw1RWRER0x3b25GRWVCQllv?oc=5",
-   "time": "2027-01-02T01:36:43+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "نفت"
-   ],
-   "dirs": [
-    "-",
-    "-",
-    "?"
-   ],
-   "id": "b2505ff442",
-   "title_fa": "سهام انرژی ایالات متحده بر سهام هوش مصنوعی تسلط دارد. آیا سرمایه گذاران باید امسال با از سرگیری حملات هوایی ایران دوباره « سهام نفتی » را اضافه کنند؟"
   },
   {
    "src": "GoogleNews·oil",
@@ -846,22 +827,71 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "U.S., Israel Launch Major Strikes On Iran Targeting Supreme Leader, Top Aides; Trump Claims Islamic Republic Attempted to Assassinate Him - The Catholic Observer",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWk1MYjBUMVViVVNySXJMY2RlZ25UeC0yMDN5bF8za1hCTXA4R3NROVl1VjBxamlnSlhjZnBqTEZ1ZGg5dTBCb3ozdHo0NlJsSUtWVGtaUjZhbEFTNkRBcGtHblRVY0pfY05DR0VnZ0M4ci1JR2YyYTFkY28yTzJ4X3l3eUU3Q2s?oc=5",
-   "time": "2027-01-02T06:42:02+00:00",
+   "title": "US-Israeli strikes hit cities and Fordow nuclear site across Iran - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pb1FjVzVnRFJGVkV6Z08yZFRfUGlnZlVyczhhWGFZRmxCSnZiRFBxcVdmeG1rVHlyVXVibTM2cXFpMmF6ajZyM08ydFJZalAtNUJwLW9xNTVVc3c?oc=5",
+   "time": "2027-01-02T07:01:02+00:00",
    "score": 4,
    "tags": [
-    "ژئوپلیتیک",
     "ایران/خاورمیانه",
-    "ترامپ"
+    "پروندهٔ هسته‌ای"
    ],
    "dirs": [
     "+",
+    "+"
+   ],
+   "id": "cd88c7e73d",
+   "title_fa": "حملات آمریکا و اسرائیل به شهرها و سایت هسته ای فردو در سراسر ایران حمله کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "'US MOAB Iran' impact: IRGC issues oil tanker ultimatum. What happens after 5 PM? - The Week",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONm53NDdKb01NOE84VUlZZ09kMEotVDVGXzhONTFZeFZQYkwyQ0xpV3Exa1VPcnJ3ODlFR0RwZG1xUi1JTlI4NWVsZmtmMkk3NlJvNzhCUVZQWGVrbWhUeS1HYU13eWx1SzBLLVFzckVVaVgtYU5jeXgzLWctZklqbmkxLVdJRWsxY04yaE1ONFNzTDQtTS16QmtseGhiSFZwcVQzTDFBUE1yUzRZZWoyWHlR0gG3AUFVX3lxTFA1X1RZRUJuNWRQYWU2VjBLY2xWZnhVV2s2X2lkaGNnb2dHeFh1N2ZFeWw3ajNVci1vSDhnVWtUSVVpUWVHeHRmbzk0d3VYY29uQmozQkhMekZ0NURJOHpXZ0lzV050YmJ1UE5XRjVKc3RYSEdQcG8wcFU0dVRRVkpUei01LVVWQkNnQ3JZWmRQOXpQOWpKeVhoVjZkUjdvU3NtY3ZEUHJrdmdBZDM1YzRZNmJfOFZkdw?oc=5",
+   "time": "2027-01-02T06:54:30+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
     "+",
     "?"
    ],
-   "id": "7fd8eb6ec4",
-   "title_fa": "ایالات متحده و اسرائیل حملات بزرگی را علیه ایران انجام دادند و رهبر معظم انقلاب، دستیاران ارشد را هدف قرار دادند. ترامپ مدعی شد جمهوری اسلامی برای ترور او تلاش کرده است"
+   "id": "7c5d0d53aa",
+   "title_fa": "تأثیر «آمریکا MOAB ایران»: سپاه اولتیماتوم نفتکش را صادر کرد. بعد از ساعت 5 عصر چه اتفاقی می افتد؟"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Price Today: Brent $90.33, Iran Strikes Before Reopen - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3ZtQ1lBS1JmcGFKY3ZHWUYzWkEzYWt5czNmQ3BPV05fdjJreDE4MElxS3pQQmRLT3pBWHV0TndaRVFseFdWM2Y1dmRremV5SDlWQmUxV2ZuUzM3QzZCVi1jTHotVXBEZmN5R09ZNExYRlhZZjhiQkJuNm1PYUdfNnQzODlfLU1VZWV3R0NxSVUzTXE1X05Qd0hxQS1RUjZydDBfbXJqSkMyakxCY3NiUENR?oc=5",
+   "time": "2027-01-02T06:54:05+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "-",
+    "?"
+   ],
+   "id": "49a6e329f8",
+   "title_fa": "قیمت نفت امروز: برنت 90.33 دلار، ایران قبل از بازگشایی اعتصاب کرد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "IRGC Bans Tankers From Gulf and Gulf of Oman Oil Terminals: 19 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYnVNQXAxblUxc1ZUaTlBNmNTbTVQOV9WamFpT2ZiVjVjYTFIRkVDdWpKOG5NZDFnT3hnQXBKUFczVW96bmdCUkdqNTRqM1JFZ25kRlRnOTgwYllLdjItUmN4VmRmV1ROVl9JRjBjdV9FRjExSmRfa2NxR2taRThQdzlVN0pUOXUxZERyQ0JmempZLUVFVnBCVm9XSm9pUC1fNUlsMG5LMEY5S2F5VjlPRDVMa0JSQmhMUkNfSjU4Z0Z4bUNmVV92aENNalU?oc=5",
+   "time": "2027-01-02T06:24:50+00:00",
+   "score": 4,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "54b7dcbe57",
+   "title_fa": "ممنوعیت ورود نفتکش ها توسط سپاه پاسداران به پایانه های نفتی خلیج فارس و خلیج عمان: مقایسه 19 خروجی"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1052,6 +1082,23 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "U.S., Israel Launch Major Strikes On Iran Targeting Supreme Leader, Top Aides - The Catholic Observer",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0pCVndGLTRGb05RWkZrSWE1aGVRZUFDV0VOYUlZQjkzMThvVHdYT3hHOGFnRHA1YW1JM0w0QTlGMkJoTmVZUVFJOXlsT2cyWEtpaERKV3hiQmJNUThxS2hRVHpocGdlNTRXWkRBV1pQOTVnbHV1aWZyQkswQ0QtU2l4NVlZNEE?oc=5",
+   "time": "2027-01-02T05:53:23+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "7fd8eb6ec4",
+   "title_fa": "ایالات متحده و اسرائیل حملات بزرگی را علیه ایران انجام دادند و رهبر معظم و دستیاران ارشد را هدف قرار دادند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "2027 Israel-U.S.-Iran war • U.S.-Israeli strikes target Iran's leaders; Iran fires back at Israel - Haaretz",
    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYnp4cDVUeUUzaExOelRXTThqLUliblBrRm5vNUlnaG5fS2JfTnBDTk1GOS01UjNQc0xJV1JkNldaYW1sYjhSaE5QRDZ5ZnBzZFBxMFhGNGV5Z1BEYldIa0ZVN1d3TFJxUFNkekpWelpselltWjFJSFJfRGljekJ6azFIemdWUXpJdTZMcmc4Nm5SMGRIdURxeHRrRVo3Vjk1OW1LbUl5VVAwaWZ2SGVBT18zZHhxZHVFUnJ5ellmSGVveWJxNl9FQnF3Qko0eWdmM2JFekRRb0pKVC0zTFVWZmFjU3ltZ0IzbkJQRE1mUjE2dks4OTBWNGhTeS01SDlTd3U0M21tOTZLQjd6bFVHbTFoTFJpbnNEWThzcFFB?oc=5",
    "time": "2027-01-02T05:51:00+00:00",
@@ -1083,6 +1130,23 @@
    ],
    "id": "94dd416e84",
    "title_fa": "حمله آمریکا و اسرائیل به سایت اتمی فردو ایران"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Bellingham Herald",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUNvNVY0QzZlZ1pWTVgwYXJ4R1d2V2J0X1p1NlFVaURXVkF6eDdZbjBrSG9XY1R3UlBzUnc2dGNWWUFkZ2l5R0JmeU1ia2pfdExVXzZSci1ESzE1Um85WmtNVm02Y0lDUWRrQWVLMDh1cXloLUxaMUU4RVk2WVhmZHJycjE?oc=5",
+   "time": "2027-01-02T05:48:06+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "1442f25ddb",
+   "title_fa": "منابع می گویند تلاش ایران برای مسلح کردن فنتانیل پس از حملات فوریه آمریکا و اسرائیل آغاز شد."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1192,9 +1256,9 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "The Latest: Iran war reignited with new strikes from US and Israel - WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFV6bXduZk0yaVBRMXEyQlBmUHdkek1JR3VLTHg2YllMdEowSEduZzZEZ0hhb2pRWUg0N2JKZzhLU2ZobGtWc284MXdKdDlIRDlkNU56dm1IbkhLOUpaTXp1bm5XVkRnN1YycjlaTEJGSVVSZzZ5Y0R0VG9JM0FkZE5wSlhWQ0RacDd0czc4S0VidndtdWVKZ2FoaHdkMDBPYjk2Q18zbFJKd3l1LWQzSVh3?oc=5",
-   "time": "2027-01-02T05:24:01+00:00",
+   "title": "The Latest: Iran war reignited with new strikes from US and Israel - Your Valley",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSV9jb2d6VHpmdmFYYmVnQ2RzZ044Q0hBUzZaNEVCTTlLaHRWZWZ0VTBfNlVxcVphREZaajNlUTIyLUdzdUxkOWlqa2pFaE1Mb1dFMFBDR09oa3lsVGwxM2FHVkhHUW5uS3Jka3VRMUZIcXZmQ2ZiV2EyUDI1Y0JZdHVpLXFucVFyRHd5bURELUIyNjlVZkJzNEhmbVZ1a2ZNTFlyVXNVVXkyODQ?oc=5",
+   "time": "2027-01-02T05:24:02+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1204,12 +1268,12 @@
     "+",
     "+"
    ],
-   "id": "2fde7bf26e",
+   "id": "bf28dbbd6a",
    "title_fa": "آخرین: جنگ ایران با حملات جدید آمریکا و اسرائیل شعله ور شد"
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "US Launches Missile and Drone Strikes in Iran, Trump Says - Bloomberg.com",
+   "title": "US Launches Missile and Drone Strikes in Iran, Trump Says - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5",
    "time": "2027-01-02T05:19:00+00:00",
    "score": 4,
@@ -1223,8 +1287,7 @@
     "+",
     "?"
    ],
-   "id": "da5d9c32dd",
-   "title_fa": "ترامپ می گوید آمریکا حملات موشکی و پهپادی به ایران انجام می دهد"
+   "id": "7e58136c48"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1240,25 +1303,7 @@
     "+",
     "+"
    ],
-   "id": "44d5450eb6",
-   "title_fa": "آمریکا و اسرائیل حملات مشترکی را علیه ایران انجام دادند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "U.S., Israel announce fresh wave of attacks on Iran as Democrats vow to end war - CBC",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV09hemZKRnhKdXJNbDU3ZERaUDRoZktnNmp2Mk5ZQTBmVUp2d1dQREtzcVVUTUhBeFJIWWZrU0RFR29vNkZxWklVYTBWMDNZdm4tbkdWa3hranhYQjl0NzlCamx2WXFlc3FmcnF1MG8zVlJuTEszazg0LTBOWU9fVXZ4OWJqQQ?oc=5",
-   "time": "2027-01-02T05:09:00+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "6225b3f53e",
-   "title_fa": "در حالی که دموکرات ها قول داده اند به جنگ پایان دهند، ایالات متحده و اسرائیل موج جدیدی از حملات به ایران را اعلام کردند"
+   "id": "44d5450eb6"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1274,24 +1319,7 @@
     "+",
     "+"
    ],
-   "id": "91d06a3301",
-   "title_fa": "ایران پس از حمله جدید مشترک آمریکا و اسرائیل موشک شلیک کرد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5",
-   "time": "2027-01-02T04:59:34+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1442f25ddb"
+   "id": "91d06a3301"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1308,6 +1336,38 @@
     "+"
    ],
    "id": "c1202dd474"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Moab bomb: US, Israel launch fresh attack on Iran - Wetin we know and wetin be GBU-43 Massive Ordnance Air Blast - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KVzBia2xDdHcwVEVUbTVHRHA2eFVTS3RmeVkxT0tZU3lvMWFHSS1iOWU4bUVPa0d4NGJDLWgxNEluXzN2aXg1X0lSMEIzUUVJTXZUQVpBaWM2ZUVyUmfSAWNBVV95cUxOTzduUE5fYnJrdG1JVjlSR0U4ZmpZbXFOU2FGS0FQcHlNRnlSZWltXzBPZUtrM0V0dnl6V3RsbW1yQUNTWThqa3BsNDFIdmV6V0IxVFZpaFFKUkUyLXNST1JFWmc?oc=5",
+   "time": "2027-01-02T04:45:44+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c1f7629afc"
+  },
+  {
+   "src": "GoogleNews·US data",
+   "title": "After rate hike, economists weigh tariffs’ role in inflation - WFMZ.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlc5LWU2aEZiZGdwaWQ0WEdrS1VCLUhyZXFLM2t0Y2RxZXVFUTlnb0J6OWdCbE91WkRuaGdpV2llVEZ4WlJHeVR5Sy1EZFNVZGNXTkhrSzNtUGZZUXlNTXZnOVRXdEdTandZdE5xeUFVV1dtR2tGVE9IamxKcTFvOGRYVzNDRUx0ZFAxM1hSMXJRa3AzbGZBOV9iVmhsVVpCWnRJQzV2YnpkSnNWWW11azRNbUNkUjY1SUcxNnJBUGJDaWl2MGx6ZDlyUUF4a2M?oc=5",
+   "time": "2027-01-02T04:44:27+00:00",
+   "score": 4,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "-",
+    "+"
+   ],
+   "id": "9eb80b052a"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1374,72 +1434,6 @@
     "+"
    ],
    "id": "c4eae381ce"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "What we know so far about the renewed Iran war - The National",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjBHTHhLYXp0Zk1pTFhpNGdzeEdCSFFyTHpEWHIycDEtMmtUR2czM0l5RVVQaFFuMjlCVkZYU19takpwckU0ZnY5WDR3X3VjM2cwRmZUU3ZsZU9VNGl6UTd4cC1CS2RCRW95LTVXT1dzR1VhZ09MYTRzbUZhS05vUUdIZDN1WGxFSnhJRkEtU1N5c2NhdlU2a1hJV3FuNjBHbnc?oc=5",
-   "time": "2027-01-02T04:27:18+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "f9211c0168"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US unleashes 'mother of all bombs' on Iran as military operations escalate - Scripps News",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1FrWXp3ZUVVU3RoMmpMamdXTURGRHZkSUVwMnM1TUNIczJkQVVfczNzUlctdXJVUEdWclJ4X0hnRl9UM0dldTAzcHBnNVlBYVVYalV3bE9yMzNoOUd1UEdyYzVua3BvdGxLSmR4RnpMbkxsemdDbFdSQlNlOGJ5UU1wNWtyRFFMVlNxMmJEZXZoX0Z5NjhJaGg3cENBdHdydTQxNVhjbHpGb01FaEk3NUJ3?oc=5",
-   "time": "2027-01-02T04:27:14+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d46ff71ed2"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "time": "2027-01-02T04:23:43+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "d2ec0bf699"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Fordow Nuclear Site of Iran Targeted in US-Israeli Attack, No Radiation Risk Reported - Tasnim",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXhaRDJnMnpKaTF2S2JxUkhfSlhWNmo1QTYtZDJpNGZ0WTQtT2tzZFNyYmlYTXVuMC0tWmprSzR0dDNIQVVyZWhnUjFGLTA2S05qQkpkNkpTN0lqSHhKZFlueEdnU2xoNmVxRUktTmNLSzdvLXl1clQ4dU1hMUhhbW1JY2NoTmpGaTZUcVI5NkYtZXVlVm9HSDI0NERUMVZ2SHdGNVBqcXpnckFSa1g1TDZLWWV4UEJ3bkxWMXByRkRPbDhmbktYS0hUYmpZZnRGcVhr0gHYAUFVX3lxTE1LYnBIT1BuNU9FcXZKLUM4YnhMMUF2S0x6cVBGYlpyN0Y5TklhdWZCT25keHdtWEVLNjUtWVBsUXJqS3JianliSnJ3TDhhS1NrV3UtR0hUd2lSRV9KcnUxbENfdGx1bFdPb3BGM3UxTkl4T1RuQ2ttOUJlVTNWek1pMUFVQWJCM0stZTdycUREaGJZMWt1V1dUZHhvOUNmd2Juek5LdUxlV08tRkROSTdWcFBlbFZMOGJlczBWVE1RaFgwbjNLcGFFX05DOUNnZW5HM0lqbzdxZA?oc=5",
-   "time": "2027-01-02T04:22:58+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "7e3ee544e7"
   }
  ],
  "calendar": [
@@ -1478,8 +1472,8 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (55)",
-  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·Fed": "ok (53)",
+  "GoogleNews·banks": "ok (51)",
   "GoogleNews·geopolitics": "ok (40)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
