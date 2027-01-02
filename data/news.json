@@ -1,6 +1,27 @@
 {
- "updated": "2027-01-02T11:02:09.055531+00:00",
+ "updated": "2027-01-02T11:11:44.932935+00:00",
  "items": [
+  {
+   "src": "GoogleNews·oil",
+   "title": "Iran Threatens to Control Strait of Hormuz Following US-Israeli Reinvasion, Raising Oil Crisis Fears - SBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hNWhfV3NDU1RUSmlrdXdHeWtISkNLXzJNVkdHeUpBMWI0ekxxR2lvcldyek1fY24tWmpDRHNlbjk4TTRxcE82am5aSUJoeW1KNXJudVI2cjZCM1ZOT1ZfM3VmUWpkRXFSclUtYnl30gFmQVVfeXFMT0lOWVBDTG10REd4YW9YVi1UdEdxMTltMGFGVUJRdGw5azl0bVMtUkRERFdzQUxTOEQwd0FLS1NaQWZwRkdBSHpvWnhnVXVwMVRXM1FKbWRNVjRTRFhKSXFzbUtOWnJn?oc=5",
+   "time": "2027-01-02T10:55:00+00:00",
+   "score": 8,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "8f654ed2ff",
+   "title_fa": "تهدید ایران به کنترل تنگه هرمز در پی تهاجم مجدد آمریکا و اسرائیل و افزایش نگرانی ها از بحران نفت"
+  },
   {
    "src": "GoogleNews·Hormuz",
    "title": "#Daily_Brief: #US suspends security support for ships crossing #Strait_of_Hormuz following renewed US-#Israel attacks on #Iran \n\nThe suspension follows renewed US and Israeli airstrikes against Iran, which have intensified military tensions across the Persian Gulf and heightened risks to commercial shipping.\n\nEarlier today, Iran’s Islamic Revolutionary Guard Corps (IRGC) announced restrictions on oil tankers docking at terminals in the Persian Gulf and Gulf of Oman, effective from 5 p.m. Tehran time on 2 January.\n\nThe UK Maritime Trade Operations (UKMTO), in an advisory issued on 2 January, reported significant military activity in the Strait of Hormuz and warned vessels of potential electronic interference affecting navigation and communications systems. It advised mariners to transit with caution.\n\nhttps://addisstandard.com/short-news/ - Facebook",
@@ -21,27 +42,6 @@
    ],
    "id": "21a5e30c26",
    "title_fa": "#دیلی_بریف: #آمریکا حمایت امنیتی از کشتی‌های عبوری از #تنگه_هرمز را در پی حملات مجدد آمریکا و #اسرائیل به #ایران متوقف کرد. \n\nاین تعلیق به دنبال حملات هوایی مجدد ایالات متحده و اسرائیل علیه ایران صورت می گیرد که تنش های نظامی در سراسر خلیج فارس را تشدید کرده و خطرات کشتیرانی تجاری را تشدید کرده است.\n\nپیش از این، سپاه پاسداران انقلاب اسلامی ایران محدودیت‌هایی را برای پهلوگیری نفتکش‌ها در پایانه‌های خلیج فارس و خلیج عمان از ساعت ۱۷ اعمال می‌کند. 2 ژانویه به وقت تهران.\n\nعملیات تجارت دریایی بریتانیا (UKMTO)، در توصیه‌ای که در 2 ژانویه صادر شد، فعالیت نظامی قابل توجهی را در تنگه هرمز گزارش کرد و به کشتی‌ها درباره تداخل احتمالی الکترونیکی که بر سیستم‌های ناوبری و ارتباطات تأثیر می‌گذارد هشدار داد. به دریانوردان توصیه کرد با احتیاط تردد کنند.\n\nhttps://addisstandard.com/short-news/"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Iran Threatens to Control Strait of Hormuz Following US-Israeli Reinvasion, Raising Oil Crisis Fears - SBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hNWhfV3NDU1RUSmlrdXdHeWtISkNLXzJNVkdHeUpBMWI0ekxxR2lvcldyek1fY24tWmpDRHNlbjk4TTRxcE82am5aSUJoeW1KNXJudVI2cjZCM1ZOT1ZfM3VmUWpkRXFSclUtYnl30gFmQVVfeXFMT0lOWVBDTG10REd4YW9YVi1UdEdxMTltMGFGVUJRdGw5azl0bVMtUkRERFdzQUxTOEQwd0FLS1NaQWZwRkdBSHpvWnhnVXVwMVRXM1FKbWRNVjRTRFhKSXFzbUtOWnJn?oc=5",
-   "time": "2027-01-02T09:28:41+00:00",
-   "score": 8,
-   "tags": [
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی",
-    "نفت",
-    "ریسک بحران"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?",
-    "+"
-   ],
-   "id": "8f654ed2ff",
-   "title_fa": "تهدید ایران به کنترل تنگه هرمز در پی تهاجم مجدد آمریکا و اسرائیل و افزایش نگرانی ها از بحران نفت"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -306,21 +306,6 @@
    "title_fa": "افزایش قیمت نفت پس از حملات مجدد آمریکا و اسرائیل به ایران"
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
-   "time": "2027-01-02T09:42:43+00:00",
-   "score": 6,
-   "tags": [
-    "فدرال رزرو"
-   ],
-   "dirs": [
-    "?"
-   ],
-   "id": "cd7137516a",
-   "title_fa": "فدرال رزرو برای اولین بار از سال 2023 نرخ بهره را افزایش داد - ABC News"
-  },
-  {
    "src": "GoogleNews·oil",
    "title": "Is the Strait of Hormuz closed? US tells ships not to cross as Iran bans tankers at Gulf terminals - Nacionale",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdEVKR3pNT0R0MlRHWTAxQ2s3TjRRWU9ORVh5Nm44blFJNkpzcm5qOXVVeWhLYnhFM1VIdmMwQmhFNHFHWVlGZmNIakFOZFBCYS1hNzZLcnMteFVIWnNPbm8tQV9wb2JxcVd1eXFRV3F0TDFjOVFycU4yTi1Yd0kzOXJEVEI5MVByVkhvLUNxb2t2X2Z6SFAtbVlmcnY3LU95cEU2Q3kyTU9lTFJ0US15RXozT0V2M1l3Yk9ERldDS0QyZ2M?oc=5",
@@ -436,7 +421,7 @@
    "src": "GoogleNews·Hormuz",
    "title": "Iran's Revolutionary Guard Bans Oil Tankers From Persian Gulf Terminals - 조선일보",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUjZwRWJEWHJBSlJFZWlQTUxVeFNTSGlBT1ZaM2oybXpJa2dXX0V5ZTE5cnZxQ1ZsNVlzNmdheFVxVGhUaG5NSDhrNFhEbHhHQkw3dUtCV1dzWnJFWHNmT29OT1pMWXY0Q1JPMjZhdHJiUDhudW40LTB6Mm1vNGVJUkZPQ1Q?oc=5",
-   "time": "2027-01-02T09:00:00+00:00",
+   "time": "2027-01-02T08:43:31+00:00",
    "score": 6,
    "tags": [
     "ایران/خاورمیانه",
@@ -902,6 +887,27 @@
    "title_fa": "واکنش نفت برنت به دوازده نقطه عطف جنگ ایران"
   },
   {
+   "src": "GoogleNews·geopolitics",
+   "title": "Sadatian: Beijing’s Moves to Draw Closer to Taiwan Amid Washington’s Preoccupation / Trump’s Visit to China / Beijing’s Strengthening of North Korea / Continuation of the Tariff War - ایلنا",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPM2VMU05SX1hhLW1yUkRNNFgtQ2M0cG5yMEF3VldIOWk1WUgxLVpXTS1jVmJqNndieFBURU1BSUQxQVIwX3R4ajFQeVNfVHpBQUdFQmpwaUNRUklwZGF0OWRibkw2eThsYTBTd0lFam9yNG5fWExfZ2h3OVE1T2EwcjFZN3NLdnNfMEsteW0xenRoSXhVNHdYRnptTGx4ZG1BeTZ3c09uSTdCMmoyZlBjcE40T1lsVHVybUNrcHFjelBDYWRwWkpnUnZnTHdKSTMydU8tSWgwYWpFeTRhM2puYk52Q2xmVjd4V2Zpb09tV0xaVGFTUXJMRHpBTnBfZ016NFhpOFNWbzNhYVVYaVNndmUtd3JyMFNyUFZhOFAxN2lIMlRha1NXN3pJWWpPR2ZDdjA1T1ZqSnAwbjUyOS1z?oc=5",
+   "time": "2027-01-01T14:24:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "9e9fd88af6",
+   "title_fa": "ساداتیان: اقدامات پکن برای نزدیک شدن به تایوان در میان مشغله های واشنگتن / سفر ترامپ به چین / تقویت کره شمالی توسط پکن / ادامه جنگ تعرفه ها"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline. - International Business Times",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkhPOXpSNUpYUEhvLVhmTm5aUXdHVnQyLXpIcG5QUk1rQXk4RmpHY01XVUR0VFlEMDRhNWYwTnJpYzVVZm12cVlaQ3pfWUk1bWpDdjJJcjBjaG5QUGVwQlJDLUszT0FVY283XzJjSFVUVUNQRXdQMkdBOTdGeHJHeDk3bURVQ2pjeTVr?oc=5",
@@ -1130,10 +1136,29 @@
    "title_fa": "جنگ تعرفه‌های ترامپ با ضربات مس آمریکا، بستن خودروهای چینی و افزایش تعرفه خودروهای کانادایی دوباره شعله‌ور می‌شود."
   },
   {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IAEA seeks clarification from Iran over reported strike on nuclear facility - Muslim Network TV",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEVyZ2I2ZUtkU0dWVmtQSl9YYWs1dU5vTE9BLXJ6djJBanh0ZmFvb1ltdGVDNGx1VVhGS0tBX3prVUhGZWFXOTlyQTFsR0pjSEJfY0J4blgxX190OGVoVnlwc1RXVzBMd1dXT1hDdkpNWkRnbFc2c092bTh1U0pNZ1UxbVNpekJJUEw3eFhUd01lRlFMYTd5b2xxaU5VR1VrdFgtTFZtM3I?oc=5",
+   "time": "2027-01-02T11:03:45+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "5d6748ba12",
+   "title_fa": "آژانس بین‌المللی انرژی اتمی به دنبال توضیح از ایران درباره حمله گزارش شده به تاسیسات هسته‌ای است"
+  },
+  {
    "src": "GoogleNews·Hormuz",
    "title": "US Suspends Security Support For Ships Crossing Strait Of Hormuz Amid Iran Conflict - Arise News",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOERkNVhpZS16OWMtS2JXMlNqT08xdHN1OXhuTGhNdHZFWTdvaUs4Z0ZzYkl3MXFfek52dWZWODZSSjlSeEJhOVY2WVVTRk5UeVo1NkdqbFNOUWhqZ1VmbkpwMG9EaWRLMWVFbHp6WFg2TkUtUW1HY29KbWZiVDdvUWszNGpJdlhFRGhzV0w2Ql84aTZCTkZaZzZ4NFVvdWp0Wll0ZkxuZWI?oc=5",
-   "time": "2027-01-02T10:56:40+00:00",
+   "time": "2027-01-02T11:00:47+00:00",
    "score": 4,
    "tags": [
     "ایران/خاورمیانه",
@@ -1182,6 +1207,25 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmExb2JaSDZueC1iOE5idGRfTHF3SGJlUTBFa0lSOGFiUGRDQVV1N2dyTXlrSnlkd052Qm5EeXJVQmJUUWh4QVlEbEtYcE8xVGtwdlBuci1VeUlnTXM2VW5STUFmWE1GQ0hudHhPSktlQU15TW9nMUZmbVVWTEVyRFVHMHVxSTJtWDc1aXpzSmNGbDRiVnZGQ3c2d0wwX3hvNzg0TFlMUENiU18yTWpBQg?oc=5",
+   "time": "2027-01-02T10:48:30+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "818b0a5148",
+   "title_fa": "آمریکا بزرگترین بمب غیر هسته ای خود را در تشدید جنگ ایران پرتاب کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Zohran Mamdani condemns renewed strikes on Iran as world leaders urge restraint - The Jerusalem Post",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55YlM4RHJHbjdOUDRCeXI4a3pQWVo1MllvYVJVYm5Rcy1NSzFwLU9OZ0ZHZWpoQnFGSGxFWUkxSXVodEZGNVdSWllPNk9VYzZvT3Z5TXlSbXpwNDhCTmQ0?oc=5",
    "time": "2027-01-02T10:44:42+00:00",
@@ -1199,9 +1243,43 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
+   "title": "Iran’s former nuclear negotiator Saeed Jalili killed in US-Israeli strikes - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbGE1Q0o1TTl3dlZsaEx3NEl1RGNsQnRob2I2dHcyNWpnQUQxd0RkRHhkcWFHSkRQRHMzeXZ4NF9DMGRBOVh5WmYyRFc5aEhyaXhCMDJERXlIVWt6ckZsSjJPLWFBRk4zTEgzejhDdVlrWVplbU9UWDlqZkw3bjQtVV81S1NJeExweHVJd09OY2I1WXdCRFNyYlhiOG1vcTdaOVV2ZjVUeTZDRFhZQmtHcDdXVlB5MTRXbjg5RVlmUQ?oc=5",
+   "time": "2027-01-02T10:40:34+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "c1202dd474",
+   "title_fa": "سعید جلیلی، مذاکره کننده سابق هسته ای ایران در حملات آمریکا و اسرائیل کشته شد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Here's where things stand as US and Israel attack Iran and Tehran responds - WESH",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2RGYU9MVjlsZzA0SnhldVFpUE5TMUxXamh0WTRzaWZOS3FwLWR6aHBDUjdrSTZqTXFVSDIxMGFhYkQ0ZVIzSmUzd2hoazdBRzlzNzV1ak1CdXp1WVBSbnNzUU04YmlBYVdhTEpSa0dDVUd0Q3A4ZU5vQ1d0Q2oxV3dIdjg?oc=5",
+   "time": "2027-01-02T10:37:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ecf5c82cc8",
+   "title_fa": "وقتی آمریکا و اسرائیل به ایران حمله می‌کنند و تهران پاسخ می‌دهد، اوضاع اینجاست"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
    "title": "Israeli official said to deny strikes on Iranian nuclear sites after Tehran claims Fordo hit - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNHVub09yaWJTMlJvSTAtMzBidHg0ZzBITVNnbjF6ZUowTWlIX0pJUFFiYjdwZlNDeFRYdkc1NWRhSUp3ZnlSSFI4MEdQcGxLeTFScFVHTm1xbkVFM1BGZHI1Z1M3RjRMeHo2eUpkQ3d0LWFhSjdoSlFicGpfWXFZOTV4M1JSMk5iOEItZUo0Nk5iRkc5ZHF5dW9QUUo4SUd4N29ObE5wWHNvVlV2TUhhNS1mTGk1SkV0SjBKU0IyUFVUbU1aTXJ6alI4S3ZGUmVOclFDVw?oc=5",
-   "time": "2027-01-02T10:34:03+00:00",
+   "time": "2027-01-02T10:36:39+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
@@ -1249,8 +1327,23 @@
     "+",
     "+"
    ],
-   "id": "6a4f14c752",
-   "title_fa": "ایران آژانس بین‌المللی انرژی اتمی را از حمله به تاسیسات هسته‌ای فردو مطلع کرد"
+   "id": "6a4f14c752"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Renewed strikes on Iran threaten Europe’s hopes of cheaper energy in 2027 - EU Perspectives",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFBNeTRKcnJjWXFteWtNRXRyOHpGU212Ykg0ck1lUzBHUEhzZTdMNDN3c01NZ2xKUVdyMlh2YnJxcTJLUE1MWHRaNzFTdnlJTTJQSHpUekJnX2RLT0doY05JbDJIbzA1U1pQdThQQzhKTGhlVzBEODZQUmZRNThqdWVLeE11YmFQ?oc=5",
+   "time": "2027-01-02T10:07:17+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "2f747d3c87"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1266,8 +1359,7 @@
     "+",
     "+"
    ],
-   "id": "8edd76a62f",
-   "title_fa": "حمله آمریکا و اسرائیل به ایران در تشدید بزرگ جنگ 10 ماهه - هونولولو استار-آدورتیزر"
+   "id": "8edd76a62f"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -1283,25 +1375,23 @@
     "+",
     "+"
    ],
-   "id": "5a16b85fb5",
-   "title_fa": "ارتش آمریکا حمایت امنیتی دریایی در تنگه هرمز را به حالت تعلیق درآورد"
+   "id": "5a16b85fb5"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran Fires Repeated Missile Barrages at Israel as US and Israeli Forces Strike Hundreds of Targets - Calcalist Tech",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBENkFOZWRPLW9wbVpsc2NtRDItLTJhZHZrT1ZITUJQSmo4cVZsaDNLeUFyVURpMHJBUnVYOFU2Q0ZNTjJYRnYybmtfenkxbkRhN0tmbFBtbGo4dGlpa2tjRzMzczBrQThK?oc=5",
-   "time": "2027-01-02T10:02:00+00:00",
+   "src": "GoogleNews·Hormuz",
+   "title": "The US military suspends security assistance to ships transiting the Strait of Hormuz and warns of maritime navigation risks. - شبكة يافا الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVUNFVVI2UG1ZNDNyeWVYSGlCdzMyQVdscG9hTU9pSk54MkozdEVacVY5LXUyVWc3ZFdwbnRnMHZJdGJkSjhQRDFtOFBLNW5q?oc=5",
+   "time": "2027-01-02T09:56:48+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "ایران/خاورمیانه"
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
     "+",
     "+"
    ],
-   "id": "155a798210",
-   "title_fa": "در حالی که نیروهای آمریکایی و اسرائیلی صدها هدف را هدف قرار دادند، ایران بارها به سمت اسرائیل شلیک موشک کرد."
+   "id": "40a86f746f"
   },
   {
    "src": "GoogleNews·oil",
@@ -1380,86 +1470,6 @@
     "+"
    ],
    "id": "ba3b73a26e"
-  },
-  {
-   "src": "GoogleNews·oil",
-   "title": "Deadly Airstrikes Sweep Iraq as U.S. Embassy Comes Under Attack - Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2RGOVM5NzhOTTRJcTUxem5aY1VzRTE4U19LSTNONjhIWVRpZENRRncxX3hxQnE0YUgxMHVRaVo4Q0ZwUjN4V2xhQm5wZ1N3Z0ZaMzR5cGNjOXlWYWhuX1l6NG9VeW55R0ZvSWF5ZnNGTk9XYUtHZ25UQTlGUGxhMkZEQnNkRHZHcXBtN2FGcHh2OXBKRFNIUHZfbjhBcDFQYVpORDZ2VVN3VWtWWFpGa2E2bkVQLTli0gG-AUFVX3lxTE1KUVd4ZGQtZVpTWXZ4Q3pwREpZYmhIb1lHa0hWbEl1ZHk2My0tQ2toM1p2R3NfNlVUVVZ0aWJxclRVRFFab1RHWkZTU1JFNVlzQ2g4RXlrMDNBME5kb3E0cWxSaXdmS2NBU0d6VnFKMXl3ejZKOHF3T3hqVTd5enBoMmlzOEJiTVNKTUdrMV9GS3lQbHEwTC1Gai1QTzZzOVkwYU9FUDVBV25QVW1PWmRESUFtbjBiMmc3MzJKZUE?oc=5",
-   "time": "2027-01-02T09:42:39+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "نفت"
-   ],
-   "dirs": [
-    "+",
-    "?"
-   ],
-   "id": "fa11d90caa"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "What we know about US and Israel's latest strikes on Iran - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZWp6R19CR2NQbG5JbmdIdG01YjZHT196cDRFRjFEMVdKSHV3YzRNZW1SZng5MFFDSEpXU25vMVQwbk5ya1otVFExSmxrQkhiX2hGaElTbkZQNHM?oc=5",
-   "time": "2027-01-02T09:33:32+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "8ade0a5763"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "TIMELINE: How 10 months of US-Israeli war on Iran unfolded - TRT World",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56dXh5MWp0bTQ5bXlOcHRxZl8zN3A1T3dLMENZY1p6NkdQQVVpWkx1YlVUQmhDRW56WXhOX09aNHFmTVZ5WkF0RkRlWEItX2NkLWRWQ3NESXM?oc=5",
-   "time": "2027-01-02T09:15:58+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "f9b80f8cc2"
-  },
-  {
-   "src": "GoogleNews·trade",
-   "title": "US raises tariff on Canadian cars, intensifying trade war - Business Day",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMVY1NmFXSzEyMkxEZk5FOFRfNzBLM0dSNTZSaS1RZ2JCNDJKMlBwMUdUdE02bUlQd05oRjFuWldpbk9LNDBPbmRpV3RHeWk1ZlpKcnN0dzg1ajRnLVdVT0VPLTl2RF9IMjE5Y09MczhRdzM3V194LWdoWVdKODlmZThLVWdKRENIWS1GaUxUOHRoRHdfQ2VpNnpSMF9EYTl4R1BfZ0U4SQ?oc=5",
-   "time": "2027-01-02T09:10:40+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "جنگ تجاری"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "54a4355ca7"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran pledges military response after new US-Israel attacks on key officials - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ21JRnBLNmpRZWdMOEg4M016RHh3dlM3ZlJobE9iUTE4dDI4WURDSklkWjNVTm9WZFp3aVJVb1oxWWpBc1pOeGNZZkZzRU01NGdIU0pLZGppdV85ejFSbmZkdGJnb0JnbG92aFhpNGlrcExyLUp5MVFTNTZvMzRHc1FmSFFkblpJQktxVXFBSU5NZVNXVzFMZ2taMXVSQ2NEUFdvMDQ2aEM5MFdTOU14R2xDVEVSQdIBuwFBVV95cUxOV3Q4eXJ0TDB4QTRIZ1F5eDJQUVBKUGhFZVZ2QVRSVC1RMC1BMGhGYmxENnhocHAxVzhPMmhGQURUQXZSZ3FCaXlYclJ6Ry01WHFGM01BVFZhb0NHTU84RmdWQlZTTWVHaEtDTFA2dC1XdXdYWXZiT2dXM3c2N3BDS21PNFBISDdHeEliemRoZURQWEFfMDh0V3B4XzNzZElZN1dmeHhtLWt5cndXXzBNVXlVUFJSTXVtdW1N?oc=5",
-   "time": "2027-01-02T09:07:57+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1bd3f92b37"
   }
  ],
  "calendar": [
@@ -1498,21 +1508,21 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (57)",
-  "GoogleNews·banks": "ok (51)",
-  "GoogleNews·geopolitics": "HTTP 429 (0)",
+  "GoogleNews·Fed": "ok (56)",
+  "GoogleNews·banks": "ok (52)",
+  "GoogleNews·geopolitics": "ok (49)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (54)",
+  "GoogleNews·dollar": "ok (53)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
   "GoogleNews·بانک مرکزی و سکه": "ok (0)",
-  "GoogleNews·gold desks": "HTTP 429 (0)",
+  "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
