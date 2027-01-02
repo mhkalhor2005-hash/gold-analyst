@@ -1,29 +1,824 @@
 {
- "updated": "2027-01-02T00:27:51.379767+00:00",
+ "updated": "2027-01-02T00:35:47.040033+00:00",
  "items": [
   {
-   "src": "Investing·economy",
-   "title": "US raises tariff on Canadian autos, intensifying trade war",
-   "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
-   "time": "2027-01-01T09:48:36+00:00",
-   "score": 4,
+   "src": "GoogleNews·oil",
+   "title": "Oil Jumps 7% to $90 as Trump Weighs New Strikes on Iran - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTJjYUNYRFI4OUU0QW9PM2pIbW9DMU1VcWw1TEpTRU42cFV3Z0tCRjM2dGZOTEt5Sjg4RW54WjN1M1FJVWZqYWNveWVjemZxVWR5clFjMXpTb0NDdzBrSlhRZWNGQUM4LUc4ZGVpcWpLTHJ2UDJwalRjMTVNYTZ4Y1E1RHpENVVa?oc=5",
+   "time": "2027-01-01T07:16:29+00:00",
+   "score": 8,
    "tags": [
     "ژئوپلیتیک",
-    "جنگ تجاری"
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "79e93b821f",
+   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید علیه ایران است، قیمت نفت 7 درصد جهش کرد و به 90 دلار رسید"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdG9WLWlQQ0pnSVdHRkYxQ3I2NExSalBLdmU0aHR0eVROdFlHNEFXbUs2M19ocTVyS3pxdFBZcmxHdmdlaEJDeFM5QjlEYjBTeXJZUVAyTFVLVG93bGYyTFdDVm5SOFNEVndmOVJqbmJuUHVRRDdITEgxekJua3VJZEZ2czlUd2NjQjV4d1hfUkF3c05SXy1PUWdtamVBOE1yc1hoYU9nMlotVVMybUlFbXpGQVNKZWRKVDFjWm5qRF83OU1SWDF6UVhjQUYzeUxXZUtxUDRUb1A5OVZBeXR5bkF0RlhGY3c?oc=5",
+   "time": "2027-01-01T05:32:54+00:00",
+   "score": 8,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b00f851086",
+   "title_fa": "افزایش قیمت نفت خام در پی گزارشی مبنی بر اینکه خلیج فارس از حمله نظامی آمریکا به ایران خبر داده است."
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "FDIC FIL-74-2026 Raises Restitution Threshold to $50,000 Jan. 1 - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanBfUEpCclB0MEhFajNCZlhhWmU0QzZwNGs1Y0FWeGtvUjNnZFd3Z0tjcDZicnNMUEdJdkEzaVBuWWdXOEg3WGRfSEFzLXQ4ZzFHUzJOeERwNlk3d2l6bzFBWU9sSmd6LVZZMUJLREV2NFhDRVZMT05MVWtEem52V3dBWmRoOHFqSUdkTXozd3RUVEk3UkNBN0hB?oc=5",
+   "time": "2027-01-01T16:48:50+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "b35e4676b5",
+   "title_fa": "FDIC FIL-74-2026 آستانه بازپرداخت را به 50000 دلار افزایش می دهد."
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil jumps as traders weigh risk of renewed US strikes on Iran - Goa Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcXNKYVp6ZU1oMmRHNURMcnZEU1hoWmFfWWg0V2h2SUViV2FESEVPeGstREFnbW5FQ1dra2VvajJpWjFaRnROUHNDdWRQYkVPTzhCbjhBbmUzeTlwSUR5OFhjLVRaZzFBeFV1OC1aa0c3OVRSWU9qRWFPQzllOVdzRi03ejdGLU9qY2xmZ0tYMEk?oc=5",
+   "time": "2027-01-01T16:32:56+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "5def47c9b6",
+   "title_fa": "در حالی که تجار خطر حملات مجدد ایالات متحده به ایران را ارزیابی می کنند، نفت جهش می کند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Emerges as Top Gainer in 2026 Amidst Strait of Hormuz Crisis; Gold Declines Nearly 37% from Peak - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0NUQTRnYkdGYmhMMnBBR0JuZnIzWW40dkRBTmszWkZZQkFVRTYzVk1fdElMWXpxVHNMWVRNQ0QxZW9nTXZvOHE2WlJWWmxFYzdSX1pGVjFYbW1xc3lEcEdITzJ0NVdZY2pGcGRQWTdrajg5MjFBMERXdHRLNEppM3NLbERSVnZiaHBfLUM2aVk3c2lYdzk4?oc=5",
+   "time": "2027-01-01T13:26:23+00:00",
+   "score": 7,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت",
+    "طلا",
+    "ریسک بحران"
+   ],
+   "dirs": [
+    "+",
+    "-",
+    "?",
+    "+"
+   ],
+   "id": "8b90b2acbe",
+   "title_fa": "نفت در سال 2026 در میان بحران تنگه هرمز به عنوان برترین سودآور ظاهر می شود. طلا نسبت به پیک نزدیک به 37 درصد کاهش یافت"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "OCC and FDIC GENIUS Act Rules Take Effect January 18, 2027 - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzRHckl5NlRJVHR4by11RENfaXdZSFFuNW1KN2l1V19ad29xWDhyWEZXQW1mWnA5VUZfd29ybGhEYjBDWWNEak5mSS1aQ3lLM09VYmpjMjRCZ1VKdEVXM0UxOHYtaTJOLWFEQ1Z6SmMzbXNJcUoxQXhVMk91ZUh4bU1MRmd0Umk1S1dXaEZRNzd2blZOR1E?oc=5",
+   "time": "2027-01-01T13:01:09+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "bdcf089b0b",
+   "title_fa": "قوانین OCC و FDIC GENIUS از 18 ژانویه 2027 اجرایی می شود"
+  },
+  {
+   "src": "GoogleNews·banks",
+   "title": "BSP is writing a rulebook for a big bank failure by June 2028, and the IMF says the leverage risk is already here - astig.ph",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0NzblNxd3dva1dhUE5mX0NhTGhnSXQxM012dWhzV3BFVVN2WlZXd2loRjZPUTdwQmgzNWxEU3Uwa1I0c2p4M1ZZb0xJZ2Z6ZDdjN3RXZno5dGZBc18yNWJYRjNqSHRqdlFZYXphMS1KQl9PakFaOHlvUVJkQkdERg?oc=5",
+   "time": "2027-01-01T06:35:19+00:00",
+   "score": 7,
+   "tags": [
+    "بحران بانکی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "543c009cbe",
+   "title_fa": "BSP در حال نوشتن آیین نامه ای برای یک ورشکستگی بزرگ بانکی تا ژوئن 2028 است و صندوق بین المللی پول می گوید که ریسک اهرمی در حال حاضر وجود دارد."
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Iran says it is ready for war as Trump weighs fresh strikes, Hormuz shipping faces mounting danger - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVWhJS0VVZDZZVER0cUd3U2NNWXprMTc0Y0NHSXRHOHV4V0F0SXdOblJjSDdleXcwVGZ2Tk1GNmNIclMzQzkyZmdfZDZLWmRmazlIQ2RZWHNocEJmbFBWcFRfSktRZU50VEF0eTBlRDVLTWJxODUxZjM5dEU3cEszRHgzamFlVXBXU2hWM0F2bmdOVDVKRUgxWjZUaE9ldkwtQmwyYVJWRXc4UmdSc0Zpd0RHdXA5VktQMUxLWjIyR0JLTkdvVjV5S3RoZkxIam5FSTVldC1mV0xkbWPSAeABQVVfeXFMUEJ0YnRybzJQNjd1bmktZjd2TS1tLUpvMkJycWc1LUNmMVJybndMTkpFQzFaMHpabkdzNzdDMnlQTlpJSnkxZGU1dXMzMEZ6NUwtNnp3SXlkRlgwLUpFcUtsS0MtcHZ6Y0FHMUVKUG45eVZDY2h0SV9iX3AyRnF0RlFybXEzMGRYUDRoTTlsVWZ2djRHNXAyZXR4UnZFQ1lyckMwODl1d0JtV1dOb21JWTBGZ1l6OFVFaWc4TGpKQkVZTHBkV1NBM050ZUhDUXZtS0o2MlJET0JqV0tMbmgzMFA?oc=5",
+   "time": "2027-01-01T05:53:39+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b80ebe8b78",
+   "title_fa": "ایران می‌گوید آماده جنگ است، زیرا ترامپ در حال بررسی حملات جدید است، کشتی‌رانی هرمز با خطر فزاینده‌ای مواجه است."
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5",
+   "time": "2027-01-01T04:48:00+00:00",
+   "score": 7,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "a0d5b4bbef",
+   "title_fa": "با افزایش قیمت نفت خام به دلیل ترس از جنگ ایران، سهام کاهش می یابد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "How Brent crude reacted to twelve turning points of the Iran war - globaloilshock.com",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TU2pLaHktUzdhcVI0MEpSbXZLNjQ0NXBKckZQUnRpUlR5X0d4UmRfanhmZjJ0NGxiOFVvZk9QZUNOR1loVVppYjFPRXRxajZfbDNuZG9SLVE4eFZUWWxDTHlvX091MURPb1ZMdXZQV2I?oc=5",
+   "time": "2027-01-01T20:25:26+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "115848eb9c",
+   "title_fa": "واکنش نفت برنت به دوازده نقطه عطف جنگ ایران"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Supertankers Explode in Strait of Hormuz; Trump Faces Weapons and Energy Reserve Crises - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGNoQkpKbUhaT1JDQjJEN0dwWUxhbDQtYXZhQUZILVIxRjdMcVpEWElJbFpTa1ZqVkRMOTY4WFRpcC1lWFRXMk14RHQ3TGdEZ254RUxka3JwRnFZLXF5aWZBZWp4MW1mN3F3NGpaZjFHQ2pJVHNrdzFWT1FOc2hvNFI0R2t6Z2w0azJUbGcwY1UzbVZWTy15UFh2eEhEM1p5YW55SjlzWWJiYTJpb01kcGtGWmZBSC10d0NScUN3?oc=5",
+   "time": "2027-01-01T17:24:45+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "be9cde57f2",
+   "title_fa": "انفجار ابر نفتکش در تنگه هرمز ترامپ با بحران تسلیحات و ذخایر انرژی مواجه است"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US CENTCOM releases new details on Strait of Hormuz blockade - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZMUJ0dDU5TV90NHpPdHVmbzlEaVJsRFhpZEk3S2VDeTJfUDRJSU1hR1RVYmxxSU9XU2k1Z2dlWVlrcmtrd2V5a1kydFdnUVJVZjJoVDdfdlh1eEJu?oc=5",
+   "time": "2027-01-01T16:09:31+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "5fa0c20688",
+   "title_fa": "CENTCOM آمریکا جزئیات جدیدی از محاصره تنگه هرمز منتشر کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US obliterates suspected mine-laying Iranian drone in Strait of Hormuz as Trump weighs new strikes - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaU9FQy1abG1rTFZJM2ttWFRQS2ZCS01vbTZCWlFtcnNPTGpHR1oweHhFX21FNWJock1RUVl2TFhyTnBiVWZFNUpMOXAySDNHd1p3WUpNbmVSNlpkaWpncXAzTEtYVkxSWDJqMnlTVnZMVGZnRlRxSF92MU1pVk8xOGFwRkxsUkktUC1WT0dR?oc=5",
+   "time": "2027-01-01T15:50:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "7aef5d5715",
+   "title_fa": "در حالی که ترامپ در حال بررسی حملات جدید است، ایالات متحده پهپاد مظنون به مین‌گذاری ایران را در تنگه هرمز نابود می‌کند"
+  },
+  {
+   "src": "GoogleNews·geopolitics",
+   "title": "Sadatian: Beijing’s Moves to Draw Closer to Taiwan Amid Washington’s Preoccupation / Trump’s Visit to China / Beijing’s Strengthening of North Korea / Continuation of the Tariff War - ایلنا",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPM2VMU05SX1hhLW1yUkRNNFgtQ2M0cG5yMEF3VldIOWk1WUgxLVpXTS1jVmJqNndieFBURU1BSUQxQVIwX3R4ajFQeVNfVHpBQUdFQmpwaUNRUklwZGF0OWRibkw2eThsYTBTd0lFam9yNG5fWExfZ2h3OVE1T2EwcjFZN3NLdnNfMEsteW0xenRoSXhVNHdYRnptTGx4ZG1BeTZ3c09uSTdCMmoyZlBjcE40T1lsVHVybUNrcHFjelBDYWRwWkpnUnZnTHdKSTMydU8tSWgwYWpFeTRhM2puYk52Q2xmVjd4V2Zpb09tV0xaVGFTUXJMRHpBTnBfZ016NFhpOFNWbzNhYVVYaVNndmUtd3JyMFNyUFZhOFAxN2lIMlRha1NXN3pJWWpPR2ZDdjA1T1ZqSnAwbjUyOS1z?oc=5",
+   "time": "2027-01-01T14:24:00+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "چین/شرق آسیا",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "9e9fd88af6",
+   "title_fa": "ساداتیان: اقدامات پکن برای نزدیک شدن به تایوان در میان مشغله های واشنگتن / سفر ترامپ به چین / تقویت کره شمالی توسط پکن / ادامه جنگ تعرفه ها"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz - Middle East Monitor",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3BkQi1VNjAzX2N1Qm9USExhOGtxeHFpSF9FLXZlYVdpRU5fand4V0R1U1R2ekF1WTBhVEcxSDZ0X01tSGsxSVB4My1DZW5PZFRGbnRhUU9sQThidFNyb2tNb09Namw5V3pBc20xbnhVVUJfZS1lREYzZVpFRlhNa3ZEcWFJTmpSZzliS3JncGtOcmRmUmNSRW1CQ0hXenJVbjl3RmZ6UldsajJtUGpkZE9mRmNIaDRicTY3bjFjdDFhTk3SAcgBQVVfeXFMTlJOT0ZOd2lRSkx4UGJPRnVwQldBcGFJSy1PWXJVLVF5X05sM2pfRmJwT1RNYkR4cElOa2l1d0lxREk1d3RDOWkwODRQTGx4dm94MjZEOWp2c2M2SUNMZzZCN3JaVE53bkhuLWw2YlVkQ2hjU0xVSXMybk5lcEpHLXRzeENlVUEtMV82NmExQVFDWk5mMjlSWlY4YkdNSmNqUFMydzV4bEdubGhCWnpNNzVHYmVybjBtc1dmRnNnSkdRc1oxVTBjdWo?oc=5",
+   "time": "2027-01-01T14:05:15+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "7dee42c76a",
+   "title_fa": "ایران می گوید دو نفتکش پس از اصابت به مین دریایی در تنگه هرمز آتش گرفتند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "U.S. Blockade Chokes Off Cash Flow: Iran's Oil Revenue Estimated to Hit Zero for First Time, 43 Million Barrels Stranded in Persian Gulf - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xalJ1aDRoYkZDdXhTZS1wWnFBWkNoNHhGQjhrZnR1QXpkeVAwS2ZxcWRMMzhNZm5jWm1lbVJ4ZlNubW9yVEUxUnduZVFqajRHVk9iM3RvU2ZXLVRDdVJoWkFrcU9JTWY4VG94N0tOMVV3NHNDMUE?oc=5",
+   "time": "2027-01-01T14:05:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b3fea4219b",
+   "title_fa": "محاصره آمریکا جریان نقدینگی را خفه می‌کند: درآمد نفتی ایران برای اولین بار به صفر می‌رسد، ۴۳ میلیون بشکه نفت در خلیج فارس گیر افتاده است."
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline. - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkhPOXpSNUpYUEhvLVhmTm5aUXdHVnQyLXpIcG5QUk1rQXk4RmpHY01XVUR0VFlEMDRhNWYwTnJpYzVVZm12cVlaQ3pfWUk1bWpDdjJJcjBjaG5QUGVwQlJDLUszT0FVY283XzJjSFVUVUNQRXdQMkdBOTdGeHJHeDk3bURVQ2pjeTVr?oc=5",
+   "time": "2027-01-01T13:43:57+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "f5f2b833d2",
+   "title_fa": "عربستان سعودی برای فرار از تهدید هرمز ایران به دریای سرخ روی آورد. اکنون متحدان تهران خط حیات نفتی آن را تهدید می کنند."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Shafaq News..Iran reports supertanker explosions near Hormuz - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVDhqMi0tbXJndkp3RHpyY08yYzhEUlU1R0x0TGNJUDZCcGNRRDREZEJBOGNNRVZVbDJNM2thQWVzeWZySndnVXRPdURaN2dfVUxmU1V2QjNEVUFWeDd4eFlXRDlIUWhNVVEtZjNoMlJuelNkYVpza2J6cHNrZ3A5YQ?oc=5",
+   "time": "2027-01-01T12:46:05+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
    ],
    "dirs": [
     "+",
     "+"
    ],
-   "id": "364346aa0b",
-   "title_fa": "آمریکا تعرفه خودروهای کانادایی را افزایش داد و جنگ تجاری را تشدید کرد"
+   "id": "bcf08d1d31",
+   "title_fa": "شفق نیوز..ایران از انفجار یک ابر نفتکش در نزدیکی هرمز خبر داد"
   },
   {
-   "src": "ForexLive",
-   "title": "Trump expected to authorize more strikes on Iran - report",
-   "link": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/",
-   "time": "2027-01-01T22:36:56+00:00",
-   "score": 3,
+   "src": "GoogleNews·oil",
+   "title": "Oil Prices Jump 5% over possible New US strikes on Iran - GBC Ghana Online",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHI0LTB0NGVHZy1fTUFMRzZ3dW55a09faUFhY0J1OHljbU80RkZHYnowWXVxOHA5UGsxRmNVTGRLSEJieTlQTnZhRG16d21QNG9tUDZWRmswN3AxVGs4SGZrenptMEItNEVEMElpMGg0dk1LQV9VRmRINW0yTjktSmhtallRZEtyaFNxLXNkZFlyUnZt?oc=5",
+   "time": "2027-01-01T12:32:40+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "12e38b94cc",
+   "title_fa": "افزایش 5 درصدی قیمت نفت در پی حملات احتمالی جدید آمریکا به ایران"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC Navy: Two Tankers Explode; US Cannot Guarantee Tankers Security in Hormuz - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXFCNjQzYklUMHJabC1lZV9zbkoxZUdsOXNpeXRqc0V1U2oxekhoUFd2a2prZXI1LXNEZUpwWTlZZVF0RjVpT1hzUHBvaDBRelE3T0dscTlQRXJvVGxxZzFKSTBsakYyWHJ1NmgzT2NyN1VKdWFNQV9OdDZWSVB2anc4N2Z0TklQdXl6SGhzM0xXY2Vpa0NzaFByMmY?oc=5",
+   "time": "2027-01-01T11:57:21+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "1a0ac20189",
+   "title_fa": "نیروی دریایی سپاه: دو نفتکش منفجر شد. آمریکا نمی تواند امنیت نفتکش ها را در هرمز تضمین کند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Oil Jumps Nearly 6% on Report Trump Weighs New Iran Strikes, Nears Best Year Since 2021 - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmt1YmhLMVNjR1AyWFVvWlZlSjlTQTc3WGJCeVkwTmI0Ulcza1h1bkd1M2lmWUxUNW5pN2lLWk0tUkNMZzdhbHAtT1VXTG9xU1BRdHIzcDlwR0cyRDNOVXo4X1FEd0tjQ1JLY1duWFJyTzlTQVpXa1VvTG15Z25GUHlualVUdHFlbGNZQjZpTFFoekJrZGVJUndCVQ?oc=5",
+   "time": "2027-01-01T10:56:53+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+",
+    "?"
+   ],
+   "id": "4b87a9ed43",
+   "title_fa": "قیمت نفت نزدیک به 6 درصد جهش کرد بر اساس گزارش ترامپ درباره حملات جدید ایران وزن می‌دهد و به بهترین سال از سال 2021 نزدیک می‌شود - immigration-analytics.com"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran says two other tankers collided with naval mines in Strait of Hormuz - The New Region",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YQ0FvYzlyUE0zanFfVVlSVDBvOFFxVXNleEItcHRwY2xwUXc2TnhyVjFsUW1qZWRZVnJ0Q3hOY2c0NE9FN2t0cEVzTQ?oc=5",
+   "time": "2027-01-01T09:52:03+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b554b071cb",
+   "title_fa": "ایران می گوید دو نفتکش دیگر با مین های دریایی در تنگه هرمز برخورد کردند"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "The New Year begins with tanker explosions in the Strait of Hormuz · Near East News - Yakın Doğu Haber",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWZTUkhaZjRVSndrTDU3Tk5EeEJhbzNQTEZjcVVpUTN4a3dsSk1Kb3hJWV81TEw1Wm14Um5qT0t2Y0RSS2Fhck1lNHp5Uk1aTWxCWkpjMC1Tc0daRXNKbk9GTkpFVy1xcWdBc0NPejB5dTdRR2MtNnBzb2lfb2ZvQThRd29sUFcyWkJKOExyTlFEWmszYjI5blhoRjI?oc=5",
+   "time": "2027-01-01T09:34:38+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "0fc4110447",
+   "title_fa": "سال نو با انفجار نفتکش‌ها در تنگه هرمز آغاز می‌شود · اخبار خاور نزدیک"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Saudi-Led Coalition Clears 26 Suspected Houthi Naval Mines From Red Sea Shipping Routes - The Media Line",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2J3NzRuRmdFaUpXUFp1RzJzbmFqcXEtbkNPMy1Jd2tsSXc3UTRGcGlmdDJiMlZ3RkFHX2xrUkdockdLMU5QUmlYZGhuSzI0TWdURk91MFVBMDNzenk1RWpSeUYxdWc0TGtjQmZKQ09adW1PQkpmWElyWks4Q0kxWjFlR21IVnZvOFU1bURjT2ZUT3lGbnhzNHVJMFkwX2E5aGJFbFhHMEFpaUhCd19CaXEtZGpLV2NSRVlRODZwMWc?oc=5",
+   "time": "2027-01-01T09:21:45+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "0954f56a07",
+   "title_fa": "ائتلاف تحت رهبری عربستان 26 مین مشکوک دریایی حوثی را از مسیرهای کشتیرانی دریای سرخ پاکسازی کرد."
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "IRGC Navy says four tankers suffer explosions around Strait of Hormuz - 巴士的報",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWlh5Vk5Jc2djX2V1Z1RYWjlKM0ZiZGZNdFFGOGtxbmR1dVYyVXR3N1luSG45TlRTaXFCdlIwWVppV1l3bFB1VUE3YmhpS1pYdXJKRWZHUTUtRTBpNldha0tJdGQtZk9FaEFRVEJGZ3ZDd0NoNXgxaGF3WjlNdENDMlBDb2NoSHpkTGJFV2hfdFhCWWwwLXNiWUFlUTRTektXcXZHRlBjSHIyZzFPUW4xT2g0azlnd3lLMWh3QnJB?oc=5",
+   "time": "2027-01-01T08:10:00+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "195dd94922",
+   "title_fa": "نیروی دریایی سپاه از انفجار چهار نفتکش در اطراف تنگه هرمز خبر داد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes - Middle East Monitor",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGlISmRTSUZUM09RblpQOUZoTTZiaDlxZDVBbTd6d2NJOGR3bUZNemw0cmp4WDh3R1VMVElsUFdIdUswUVE1TGZfRjVDWmZUOEdzanhJX2dNWlBlOExXUUgzcDk4blpFVTdTc0d5dGRxV2w0UllZeVpERVRYaEFUNElEdlBHS1FGOF9BVUtLYjEzMzNLazF5Nm9xSHB5Uy1XZnI3emRVQzdQaXAwNzlwSlZfRHVEQmV0VjA3VldKUGpOVXpyYXc4bGUtQVBuQdIB0wFBVV95cUxOdUw0RUFyY3BLZ294OVZ4cDZ1WUhTY2p2RldfTnlhaVphNFhYT0drSTlwWWxlS0NNRUNkNDFocDF3a1lrU2RyRTBMTUM2Y1BSVDQwbXA3X1lBaUZ4NlRaUV8zZ3lSRmxPb2FhckR6ekM4dVN0UnZoWUFINzNScThma3ljeEZrdy1CQWw4YkQ5ZUVOUlpiUkFlZUR0alh1d1YxWVExM2hpdk1ESEZIOE5GU2pCSWl0V2pXRGdseGk2cmktU3Z2SVIwNkJmSHZXNE43Y0xB?oc=5",
+   "time": "2027-01-01T08:01:14+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "c27a5d2a42",
+   "title_fa": "ایران کنترل تنگه هرمز را تشدید می کند و به کشتی ها در مورد استفاده از مسیرهای غیرمجاز هشدار می دهد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Attack on oil tanker in Strait of Hormuz: 2 Indians missing - Madhyamam",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlJuUGZ0MHo2UGpoLVY2Z1VEYWluYVl4OV9SYmNDOEFNeTU2dDJUNndvMU5vMXpCWko3TVNDb1duLWRtV2VqeDVnVHRvVWxnT1B1NGk2VVN4ZEpIZDNWdFdvR1FFX3N6NUlrVGRCVTY5ZW1RbTV5THlKYVF0aEdoQ0dGWGFRTDFTcEZpOVZqOWZBcmZOandjTXp1cG5BRldjQlHSAacBQVVfeXFMTmttTUY3RFd4WU11NEpZTmphQzg3dzRuRUQyU2ViN1dmX2x1R2JkNzRVTUtvcWNVS0VFaWlJcjI1NUV1c09rdnVPNFdSbkFPZ1M0U0NkdnJlNDVkbnJ4SWY3NnFpRHhldkk3QXlJWkVhXzdFMkVfejJzRjN1cm5lcU90N0lNMURjN0NOQW1KWmVENV9SSy1QR0dLQXpmbTNsU1N4SnYwZ1k?oc=5",
+   "time": "2027-01-01T04:57:42+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "5218eeb500",
+   "title_fa": "حمله به نفتکش در تنگه هرمز: ۲ هندی ناپدید شدند"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+   "time": "2027-01-01T03:24:49+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "7058736692",
+   "title_fa": "بازارها در پایان سال با تعرفه های جدید و ترس از حملات آمریکا به ایران نوسان می کنند"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
+   "time": "2027-01-01T21:28:26+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "822f42bde7",
+   "title_fa": "با تشدید جنگ تجاری ترامپ با کانادا، کارنی به عقب راندن می پردازد"
+  },
+  {
+   "src": "GoogleNews·Fed",
+   "title": "Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2FuRkJvaUpvNWNyN2QxWjN2UHE1WlJLQXA5ampZNkdpdEhPUElPV1dzV2s2OGgyZ09URmYwOGMxSDltemQySUlSUXNjcmdRNDRUdXFxSzRaUXNlcnV4eWFOUDE4SjBId3dCYlExemJ1ODhTR1JoUlJEN2lMZkctNUhCMXlYRDJqWGZJaw?oc=5",
+   "time": "2027-01-01T17:12:49+00:00",
+   "score": 5,
+   "tags": [
+    "سیاست پولی انقباضی",
+    "فدرال رزرو",
+    "طلا"
+   ],
+   "dirs": [
+    "-",
+    "?",
+    "?"
+   ],
+   "id": "0f9fb47ead",
+   "title_fa": "لبه های طلا کاهش یافت زیرا لحن تندرو فدرال رزرو آمریکا و دلار قوی همچنان در کانون توجه قرار دارند"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "How Trump’s tariff increase to 35 per cent is a ‘tactic’ in the trade war: Lisa Raitt - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGRYVUZ4MW1BaFNGaTVlcVlZMDJ3WkVtMGFqTVpSSjVNelRuSW1Ud0JpMjk5ald4ZlFWMXZWWWFVaG5fNndaYmNJbkVJcXhvMlFXM1pjOXFGcWtaOFlCNDRmVjhhYzNReGoxTXRZSlpsenZ0Vll5WEpWWi04aWVIQ25sWU1QQjFIZ1ltdDMwN3JiMFRvYlNEaEl4XzRSbTV6UWU4YXlTNDBXZnpOdWZYV3A3Vi15dlZsNFFZTFpFUQ?oc=5",
+   "time": "2027-01-01T15:45:32+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "e2ee9f2d82",
+   "title_fa": "لیزا رایت: چگونه افزایش تعرفه ترامپ به 35 درصد یک \"تاکتیک\" در جنگ تجاری است"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
+   "time": "2027-01-01T14:18:30+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "e40a1bcf98",
+   "title_fa": "ترامپ تعرفه‌های خودروی کانادا را افزایش می‌دهد: چرا این تشدید بزرگ جنگ تجاری است"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump's Tariff War Reignites as U.S. Hits Copper, Bars Chinese Cars and Raises Duties on Canadian Autos - Garowe Online",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWJxSWJmRklxY3NMNnV3aHdwR0ZVZ3hxLWFxVUdCZlJUU1J1MFRFQmU5VFhwTDhNZjFTUkxsXzRNZTRnMmV4T2ZWWlV0eGZGeVJQN1l2cjc4QzNUVFNsWmhkSi1PUU81VHVnV0F4T2hxeGxqOTBBRXBicU5udkNid25oSjA5TXNFSzJZSkozekdVS2VwRnRyV3U4ZmhNX2k5cWhjUXhfVjFvaVk3RXRyN3NyNXJ2V2c1bG1BanlsZEdLRkVBR0U0bTE1bFFnUU5ubFhKUTNUa0gzb1hDSFFqRDJB?oc=5",
+   "time": "2027-01-01T13:37:29+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "2c200a2d65",
+   "title_fa": "جنگ تعرفه‌های ترامپ با ضربات مس آمریکا، بستن خودروهای چینی و افزایش تعرفه خودروهای کانادایی دوباره شعله‌ور می‌شود."
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "China Implements Lower Tariffs on Selected Olive Oil Imports - Olive Oil Times",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYXRQZHFuRlo4ZDBKWm8wZWxKWklQQ1JLcm9rb1NjZ1FvMzRDd3RtUXFySGh0b2dSOENRSklNQnU4dklQSXlnUVJkaENGZ3pld0dKVG9Dc2NOeE1SR0JhZ2cxenFESktRamhRQ0FfYzc2aUdRRnN5LTg4U3pleGhpU3AtTDBKNWFSVld0RUR0X21POTlQU1V0eHd1Sk5RNEhPdEE1VGdEWFhhdw?oc=5",
+   "time": "2027-01-01T10:46:00+00:00",
+   "score": 5,
+   "tags": [
+    "نفت",
+    "چین/شرق آسیا",
+    "جنگ تجاری"
+   ],
+   "dirs": [
+    "?",
+    "?",
+    "+"
+   ],
+   "id": "863e6d6d17",
+   "title_fa": "چین تعرفه های کمتری را بر واردات روغن زیتون منتخب اعمال می کند"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkIxQVc2c2ZGb1pUdTZiQkpTa2FhSmRMYUg0SldwN2xPMmZvbjlJY2hOS2RtS1Q4YUpIUDd2Um13eVF1Z3pTVUJrcTVuNkxCalhxaDg0NHJCTUU1UHkzQnVUci1TRzVrYmZ3Z1AtZExTOHB5UWRFZWlNXzc3dklZNlRNZzM5c0t3VmdXcUNCTTYxSmdRMFB6ZkUwcmpiTjhCbEFzeW55QkNOdkFYR2pKVzNWN1dUZ096dnlV?oc=5",
+   "time": "2027-01-01T10:29:49+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "446eb6f46d",
+   "title_fa": "دونالد ترامپ با افزایش تعرفه ها بر خودروها و قطعات خودروهای کانادایی، جنگ تجاری را دوباره شعله ور می کند"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Escalating 'Foolish Trade War,' Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35% - Common Dreams",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oTkNLUGZaVGU0dmpwb3RoRkVSVWpaZk9vM1FYdUpOME5LaEdLbWNQNGRfMDV5VEE2c3JxSHQyTnJFVUtQWTNOR216dVlpOHU1QUFvQ0dOOWtzS2hCUWEzOWdmeXJyUGd0Zm9n?oc=5",
+   "time": "2027-01-01T10:18:07+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "f10b9b28e7",
+   "title_fa": "تشدید «جنگ تجاری احمقانه»، ترامپ تعرفه خودروهای کانادایی و قطعات خودرو را به 35 درصد افزایش داد"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - KVII",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkpWalBTMWE5dFRqNlUtZmNSVDl5bG5EZWtQVVJPMW9aM2RIUWFKbU14c1h4QWhCSEZXQVdxSWFBeG1keTh5MVdremQ3ZnZzWUZrRmdScUxneGZvYjdJa0w2djFzaWtiNnZvTGRmWV84dG5SQTBkMUt6RHRqQVRhU3hoYXlvSXhMZDNXd1lrREtoTUpuZ2k0aFd1b21yMWEwYUktTnMxbnpjNHFWREZUZ0l4dGU3OF9USXlUT2h0WUJDNXJCV1E?oc=5",
+   "time": "2027-01-01T10:07:24+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "d9c37a62df",
+   "title_fa": "ترامپ تعرفه خودروهای کانادایی را تا 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
+  },
+  {
+   "src": "GoogleNews·oil",
+   "title": "Energy Stocks Climb, Cruise Lines and Airlines Sink as Oil Spikes on Iran Report - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaElSZ1NCbUJKYVVYWDRMVUZObFNEMkV0ekdkOTRXd3Q4NmJKYjFkZnJyWnZNR3VYeUxtM0tHTDBfU0RDUTVUZ2dCbTJZUkptb0ZxYmxKdjIxeDhfRlZ5QXlDSFFxMTVILUVhUlJCR0ZHNTYySHVmLXh4UmNJZDZ4cVQ3ZFZ6dktFZEVVSjZXQ2tQNTVDY2x2LTJ3UzQ3RlF5QURwYm1FQU9tRkdjMjVnZWhKWlU5SHNNbHJoVjdHMWpURVVRXzNzM3Z5WlcwYTNR?oc=5",
+   "time": "2027-01-01T09:07:15+00:00",
+   "score": 5,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت",
+    "جهش نفت/تورم"
+   ],
+   "dirs": [
+    "+",
+    "?",
+    "+"
+   ],
+   "id": "0fb40cd9cd",
+   "title_fa": "با افزایش قیمت نفت در گزارش ایران، سهام انرژی بالا رفت، خطوط کروز و خطوط هوایی سقوط کردند"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates - Motor1.com",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwV054WHZETjBLcFJfLW90YkotdG5WSVlpRFdRVDBoLThtejBsVUhRaGkwQ3kxUUJVaUVQVHYxc2FueTZEVHNDMnFVQkR0eGU1bkRsN2dELVhLVWJCazhLam0tMzVnLXRIY1FMOA?oc=5",
+   "time": "2027-01-01T07:25:00+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "0a7c3394ad",
+   "title_fa": "ترامپ با تشدید جنگ تجاری، تعرفه 35 درصدی را بر خودروهای کانادایی امضا کرد"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+   "time": "2027-01-01T04:10:27+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "e7f1e6985b",
+   "title_fa": "ترامپ در تشدید جنگ تجاری، تعرفه های خودروی آمریکا بر کانادا را افزایش داد"
+  },
+  {
+   "src": "GoogleNews·trade",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "time": "2027-01-01T02:39:54+00:00",
+   "score": 5,
+   "tags": [
+    "ژئوپلیتیک",
+    "جنگ تجاری",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "21d45ec36e",
+   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Sarraille on Iran’s Nuclear Sites: Given How Deeply They’re Buried, You Can Take Out the Infrastructure Around Them - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jSEdCU01DcDU4TExJU2liWTRpN1F3bm9LTXBfdWlxeG9yV2FDZFdMNENQTjVXcHJpRFBn?oc=5",
+   "time": "2027-01-02T00:32:34+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e60672d59b",
+   "title_fa": "سارایل در مورد سایت‌های هسته‌ای ایران: با توجه به عمق مدفون شدن آنها، می‌توانید زیرساخت‌های اطراف آن‌ها را از بین ببرید"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Eisenkot: Operation aims at inflicting 'significant, long-term damage' on Iran’s 'accelerated' nuclear and military efforts - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmJDUEl4TkY3eDhHeEFOdV9OSkVkZmwtX0FpRU5DdzFRZ1h3anl4VXZsVHJDN2tNOFdSMUhWdXB1YzhfOTFzUjY2dUVIYU5DemRpNDZDcFNYbTB2bURjeEdyZ19vNVBEZ0UxUld2Nm9jdGtQaEZ5eWYxY296OXl3d3c3T0U3X2wyTFpPOG5namxRZ0oxT2dMM2p5MVdKaEN4bnJWR3V0N2k5dzdtX01lNHVGdzRDa0Qyd2RndDhhb1cwUUVlVFFBQWpKWjhKSmJwMUZuRHZxV1p3WUd4UVVWOVZ4eEN4YlRFOE1BVTJzc296a0Ju?oc=5",
+   "time": "2027-01-02T00:27:53+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "8d71a65aae",
+   "title_fa": "آیزنکوت: هدف از عملیات وارد کردن «خسارت قابل توجه و بلندمدت» به تلاش‌های هسته‌ای و نظامی «شتاب‌یافته» ایران است."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "BREAKING: US, Israel launch fresh strikes on Iran - Punch Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFl4Vkw5c1RESmtYaDlQUWZ2NDA1MjM3WWhxbXpuZUhnWnd4MzZpMHU3bUtEVjNOYVVwTjF6NjZIZENiODI2c1NuVWx2dUlSUExpT3lSanNwUE0yTG1IVDByam5sa0d4T3FicE05dWd3OUdoR3JSdlJiREFvbjF2Z1JXTjg0cEV5ai16TXNwazBXdUhpYWo4ekU1X2pkSkNhVVJ0VkdyYjlFRXBPc0Fv?oc=5",
+   "time": "2027-01-02T00:24:41+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "031dd31323",
+   "title_fa": "آخرین خبر: آمریکا و اسرائیل حملات جدیدی به ایران انجام دادند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "BREAKING: US, Israel Launch Fresh Attacks on Iran, Trump Issues Fresh Threat - thenewsnigeria.com.ng",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGlfQXN6ZXRJelVpVHQyQlVBVUtzRUQ4a3RkTXNmN3NnLXM5WE1ZOC1ZbGZUdzN1N1ROVjU1ZjZBRVlmNWNCUEozaVRMem9WQW1Fa2lKajVpQVFMbVc2WXhlOE5ZQnpOQTFMaEdYZmhHOXV3cE10d0lzRmFRdUM5RlhockxEUkhxRnRtUXlZODNjVFp6ZlUybVVwT2JDTTNWcnlvZkU1Y2ljU2hUVUhoWDFnVHBwQQ?oc=5",
+   "time": "2027-01-02T00:24:17+00:00",
+   "score": 4,
    "tags": [
     "ژئوپلیتیک",
     "ایران/خاورمیانه",
@@ -34,178 +829,637 @@
     "+",
     "?"
    ],
-   "id": "2e0e57a518",
-   "title_fa": "ترامپ انتظار داشت که اجازه حملات بیشتر به ایران را بدهد"
+   "id": "c17e4140cb",
+   "title_fa": "فرارو: آمریکا و اسرائیل حملات جدیدی به ایران انجام دادند، ترامپ تهدید جدیدی را مطرح کرد"
   },
   {
-   "src": "MarketWatch",
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "time": "2027-01-01T17:15:00+00:00",
-   "score": 2,
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Iran Nuclear Sites Face U.S. Strikes, New York Times Reports - ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc01saWY4MnhlSVFzVjN5Z0ktY3FLY2RjWHpndGVMcUsyaHgyNFl4MnVNSXBaUTJwMGxJcnBmM1BGcnlHMzlKRzQ1cThtYk1HM2xJVjdkWWdwRGthQm5NcHNUellyM194Zl9KNVhPcFA0WFBGX3poblQwM2VUMnJPZmNuT0NQU29faGZUcWRhemNvZTdCVkRDQnBDRlNoTjFFVGl1dWlJVXpKUzdwYWVpYkpMNA?oc=5",
+   "time": "2027-01-02T00:16:00+00:00",
+   "score": 4,
    "tags": [
-    "ژئوپلیتیک"
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
    ],
    "dirs": [
+    "+",
     "+"
    ],
-   "id": "5c385fae85"
+   "id": "3a1fb9286e",
+   "title_fa": "نیویورک تایمز گزارش می دهد که سایت های هسته ای ایران با حملات آمریکا روبرو هستند"
   },
   {
-   "src": "MarketWatch",
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "time": "2027-01-01T16:00:00+00:00",
-   "score": 2,
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Israel says joint strikes with US aim to weaken Iran's nuclear program - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHlSOGk3eE1vclhqNGNIS3RHVGtVOGkxZmxCZUFjM3NpRVU3VnNzT3lTRGRSVUstNWlXS3I3dHhlM3JsOFJFU2RKR1lpektTUkpVSEdmV2hUM0NQRGJKZklibElPTzF5U1hDZVAxb1VaendnSndLVmJnUk51OExVNjFTTnQyR1d00gGcAUFVX3lxTE9Hb0pIUUlRdWVuSnJxLUxDYlhIUnN2Z3RZbTFFeXZ6ZlpNX2VVYjZ0TEFRaFd0RzFhTXlsZWFrUHR2VGp3V3FMMnBMOTYzSVI4Qi1IVHlxekJ3RU0zY2FtLTNGRkpDSVdYRlFiZ29QNDBNMEhlYlVJeUZlN0YxekVDSzZvUlRYc1hSSWliTk5qNE1QUmxQdTR0NXpZRA?oc=5",
+   "time": "2027-01-02T00:15:00+00:00",
+   "score": 4,
    "tags": [
-    "ژئوپلیتیک"
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
    ],
    "dirs": [
+    "+",
     "+"
    ],
-   "id": "52a1a10c5a"
+   "id": "7517a398b1",
+   "title_fa": "اسرائیل می گوید هدف حملات مشترک با آمریکا تضعیف برنامه هسته ای ایران است"
   },
   {
-   "src": "Investing·commodities",
-   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "link": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
-   "time": "2027-01-01T22:36:19+00:00",
-   "score": 1,
+   "src": "GoogleNews·Iran nuclear",
+   "title": "War With Iran Resumes as Sirens Sound in Israel on Shabbos - COLlive",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY0I2Z2xjSzZXVDJBMmFiT3RSQzBzSTRjZnY3bE12YzExaDFGUEVOM1JlRFRKeVh1RFhHcktmdmlaMHVmUTViN2pRbTFveUIxbGUzXzktVVc3YmI5SHpiRnhGUTVESjd4b1NYYjUyR09FcTJsNWwydFlsUnk0R0hlMUIyMjlEZw?oc=5",
+   "time": "2027-01-02T00:14:06+00:00",
+   "score": 4,
    "tags": [
-    "چین/شرق آسیا"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
    ],
    "dirs": [
-    "?"
+    "-",
+    "-"
    ],
-   "id": "78babd8a6b"
+   "id": "365de32813",
+   "title_fa": "جنگ با ایران با به صدا درآمدن آژیر در اسرائیل در شبس از سر گرفته می شود"
   },
   {
-   "src": "Investing·economy",
-   "title": "China vows countermeasures over U.S. car ban",
-   "link": "https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641",
-   "time": "2027-01-01T08:18:42+00:00",
-   "score": 1,
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Israel, US launch Operation True Alliance against Iran; repeated missile barrages trigger sirens across Israel - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zSG9qeUFsME1NcUhrX1ozUGhuRWxyMnAtaU5vbkFDOU1pS01zRGctNVJnLWx4YTFPUENHYVhoNVEwaVpnTExmcURHTXhfbzJNZk92bU93?oc=5",
+   "time": "2027-01-02T00:13:43+00:00",
+   "score": 4,
    "tags": [
-    "چین/شرق آسیا"
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
    ],
    "dirs": [
-    "?"
+    "+",
+    "+"
    ],
-   "id": "1a05f2d319"
+   "id": "ed9c0c584c",
+   "title_fa": "اسرائیل و آمریکا عملیات اتحاد راستین را علیه ایران آغاز کردند. رگبارهای موشکی مکرر آژیر را در سراسر اسرائیل به صدا در می آورد"
   },
   {
-   "src": "Investing·economy",
-   "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
-   "link": "https://www.investing.com/news/economy-news/new-trump-consumer-watchdog-rescinds-plan-to-slash-agency-workforce-email-says-5109068",
-   "time": "2027-01-01T02:48:24+00:00",
-   "score": 1,
+   "src": "GoogleNews·Iran nuclear",
+   "title": "LIVE: US and Israel launch fresh airstrikes against Iran – Latest updates - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekhoaFkwUG8wcW1CRl8wdXVlRTJ3TUNmU3RzU01ZOHBxcFN5R0hMNGVYbWpZWGUwYlRfVDhXZExMWDNuNHBJQ0YwdEJjUnhMZ3MyM0tfRzRKYy1CT2N0R09VQUtvYXcxcnpaOFZkQUswVWdLclpsSy1PRVcyTXJQWHFrYnJTQmR5U19HU0pPdUgxY3M3bWc?oc=5",
+   "time": "2027-01-02T00:09:03+00:00",
+   "score": 4,
    "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "b4971cb89d",
+   "title_fa": "LIVE: ایالات متحده و اسرائیل حملات هوایی جدیدی علیه ایران انجام می دهند - آخرین به روز رسانی ها"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "israeli sources: Joint attack on Iran was agreed on by Trump and Eisenkot at Mar-a-Lago; Iran was advancing nuclear and other weapons programs - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYlpDSVBhM25uNERPNkZxNUZlOG80dDZMODRMSTJDV2hHdk9ocnNQMG5oWmRETnRwcmRxSXZtdU1yWnJEUDJSU0d5WlJfZk1Wc2RGLUE0ZEdPSEI2UE53alR3RTF5T2IxRGQ5bWxLUHloeE84NlhvbWwtQ0s1LVVkUDJPUkNFaXp3dHVkaG54TjVDV3l2U0thVmNKSVBSTlZOaDBOR3hOek1wYkRMQ2psd25lTWw2Y3ZDWm50Mk9JMlhwSmdWeVU1eEhxWUstQnhFc2owc0p4WEVZZzZHeXpOQzdWeVlGWkE4NFdrY0tMMGtxcS1IRHVsVEJxU2tkRFg2QktYeVQ0LW1oT3JXMDdXYkwxNUs?oc=5",
+   "time": "2027-01-02T00:07:33+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
     "ترامپ"
    ],
    "dirs": [
+    "+",
+    "+",
+    "+",
     "?"
    ],
-   "id": "142b94742c"
+   "id": "ea8a8298f4",
+   "title_fa": "منابع اسرائیلی: حمله مشترک به ایران مورد توافق ترامپ و آیزنکوت در مارآ لاگو بود. ایران در حال پیشبرد برنامه های هسته ای و دیگر تسلیحات بود"
   },
   {
-   "src": "MarketWatch",
-   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-   "time": "2027-01-01T20:30:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "4051c391de"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Israeli military: Operation against Iran aims to strike its nuclear program - Apa.az",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXdjYm16Um9RZHRGUFBGM05sMl9YRlh3bUVpSHJvRFItWVB2cDg0QU5uVEltcnVJRmtVQzhPVW9FNEhMT2pmUkRRc2pjc01hd3ZfSlVpYzVaOF9DS3JBRjdQbTdRZnpITzFWUXNRWjNrUDdHMjd0bUE2aGUwbm9YNUN6UUY2NGEwcGNuWDZqaUVkeklGaGRKZ044ODRnZVBZYnJfMGFWbXVMZw?oc=5",
+   "time": "2027-01-02T00:02:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+"
+   ],
+   "id": "a9fadf7a77",
+   "title_fa": "ارتش اسرائیل: هدف از عملیات علیه ایران ضربه زدن به برنامه هسته‌ای آن است"
   },
   {
-   "src": "MarketWatch",
-   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "time": "2027-01-01T18:04:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "ee63d44ef9"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "What is behind the renewed US-Israeli military strikes against Iran? - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0d3UUxQa1dnaWlieGpqeDJCLW5VRjQzdjQxdXZkMHBreDd4aDB0Q2lWRE02N1UteFd1M2IzU3JfOXo2bXhKS0pvZF82S0xiQXZDSzJmVVA2YTBMa2R2a2VEakpHRzBRYjRLZGY5azN3cmZ5dGNKSGp5MzlSOENJa0U5TVFUYVJaN0NOUEZmeUQ0Zw?oc=5",
+   "time": "2027-01-02T00:00:37+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "34f72dd719",
+   "title_fa": "چه چیزی پشت حملات نظامی جدید آمریکا و اسرائیل علیه ایران است؟"
   },
   {
-   "src": "MarketWatch",
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "time": "2027-01-01T18:00:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "8d9c6fb88d"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
+   "time": "2027-01-02T00:00:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "caac6e6b87",
+   "title_fa": "آمریکا و اسرائیل پس از 10 ماه درگیری به ایران حمله کردند و مجتبی خامنه ای را هدف قرار دادند."
   },
   {
-   "src": "MarketWatch",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "time": "2027-01-01T17:45:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "d0d37e493a"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump announces launch of large-scale US military operation against Iran - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmNkcnZYOGRLbWxJWkVTekFkbEpfMGJ4SG8yLU5HLUtHamVEZG5nZUkyTy0tZXhpellRbmdYZHY0cjNIeHhxV3NfNVFqT01nSkVXZEY1cE1sMFpXcEZnVEdmUV9FVzhBaUpKb18xR2NSRmRDaFBuSjVNN3NlZWdHY29mdW11SkV3bDB1WFV0dkFuV29ud1RFbg?oc=5",
+   "time": "2027-01-01T23:58:32+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "09f56cb113",
+   "title_fa": "ترامپ از آغاز عملیات نظامی گسترده آمریکا علیه ایران خبر داد"
   },
   {
-   "src": "MarketWatch",
-   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "time": "2027-01-01T17:22:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "98689e656b"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "U.S. and Israel Unleash Massive Strikes on Iran—Tehran Fires Back (Live Videos) - South Florida Reporter",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRV9nSGlNYkd3NDNJTm85cEdtUkt0NlFvNjFBbFdqZW5jSF9yM2t2MUVGMTlEVkp1WDRJU1RvNC05eHlXdVpjdmVkR0x1UDdzX2VKSDJwd3l4TDBvSjM3NVRmb0w0Umh0RzVDRXZRTndBZjhqdDM5YzVOVnVfOENaMWotVVpmbzRDTWJ5ZEVPVVg2T05xSmYwNG5TNXVtNTFteHBlNzQ5dXRGRVpCdVM0?oc=5",
+   "time": "2027-01-01T23:55:59+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "fb889fbc4a",
+   "title_fa": "حملات گسترده آمریکا و اسرائیل به ایران - تهران به آتش می زند (ویدیوهای زنده)"
   },
   {
-   "src": "MarketWatch",
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "time": "2027-01-01T17:00:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "4afe77a066"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "In his first statement after the attack on Iran, Trump issued threats: The long wait is over - Haberler.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnpjYnNHLWdlX2VHQTBzVl9HdEFKcjdsYnZrWXlJeHpabUNuTjgtdTJIaFk1YThyYktpaks0RWJjdk4yMzdzQWRXMzdWM09jdERTNzhidmxzNTFiYTFGR0FhbEZWWEI4UDFzRExWZV94Mk85UXNpT1A2czV5dUgxRXBmWVBXa0E?oc=5",
+   "time": "2027-01-01T23:54:17+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "46fd86cd0c",
+   "title_fa": "ترامپ در اولین بیانیه خود پس از حمله به ایران تهدید کرد: انتظار طولانی به پایان رسیده است"
   },
   {
-   "src": "MarketWatch",
-   "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "time": "2027-01-01T16:01:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "0a81055a1d"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Joint US-Israeli strikes on Iran's Mashhad target Supreme Leader Mojtaba Khamenei, source says - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NT1NwSUd0MDdoRDFNWlRvLWRnMG5LQnl1VHNxUWJ0WTR2SlVoZXI0S3kwYXREeEQ1UDdYbVpiU0xnbjQ2ZWVMaWpCWUZ0VVVOVkdUS2c1bUY4Z041ekZDbUkwd2M4dTlDRFE?oc=5",
+   "time": "2027-01-01T23:54:11+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "ec53af178b",
+   "title_fa": "یک منبع آگاه می گوید حملات مشترک آمریکا و اسرائیل به هدف ایران در مشهد، مجتبی خامنه ای، رهبر ایران"
   },
   {
-   "src": "MarketWatch",
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "time": "2027-01-01T15:45:00+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "56bb3b3afe"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "2027 Israel-U.S.-Iran war • Israel, U.S. launch strikes on Iran; IDF orders Israelis to stay near shelters - Haaretz",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSnpvbEFYdEhqU0VkUHNPaTJwZHh4SXRUQS1CUVl4Mi1fQVRtZEVwR2UzY3N2Ny1hTnh4SXdqRGNyc3VtaEFjMHEwcVZRQXY1YVdoRHZmNy04cUJ2VDEwWWdiZnV2SjJWVWdiX2EtZWdUSGh0VzFqcGVCV1UzX1otRldSUFVfekhiNmF6X3NNcDJPUnZNVDBFNXJOLUtFaDR1YlpQbW02SFJVSjNCRXpFYkhSOFFtZUxlWU45RUZjTHJGODh5dWx0aXhBYWI0QnhGV0hiV0NvY2tzaFBNSkZOQzduS2tfRklaX3hEM1VxNUhEVFRnRVg3NlgzSVBRcllJZndMT2VCYndGekpLNDU3eEln?oc=5",
+   "time": "2027-01-01T23:53:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "96388de092",
+   "title_fa": "2027 جنگ اسرائیل-ایالات متحده-ایران • حملات اسرائیل و ایالات متحده به ایران. ارتش اسرائیل به اسرائیلی ها دستور می دهد در نزدیکی پناهگاه ها بمانند"
   },
   {
-   "src": "Investing·economy",
-   "title": "Binance Wallet suspends crypto relay services after security incident",
-   "link": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
-   "time": "2027-01-01T12:00:54+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "a4ca0ccec8"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump: US striking Iran over nuclear ambitions, assassination plots, 'increasingly brazen conduct' - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVdEYtMEhVTVBXZkFDVHFPa1p0SEhNTEtjYWVXQTdvNzk3X0pNN1FlTjVnVTJLTllTWGRGRm9iRHc4aFAtYzBLeTUtbVI1blV5bm5CaU9ITXBLemx2VzRvUEo3MjEtUVRESkE?oc=5",
+   "time": "2027-01-01T23:52:03+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "9ab1346b23",
+   "title_fa": "ترامپ: حمله آمریکا به ایران به دلیل جاه طلبی های هسته ای، توطئه های ترور، \"رفتار وقیحانه فزاینده\""
   },
   {
-   "src": "Investing·economy",
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "link": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-   "time": "2027-01-01T00:48:24+00:00",
-   "score": 0,
-   "tags": [],
-   "dirs": [],
-   "id": "f3cd3a0c64"
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "time": "2027-01-01T23:51:43+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e2dfd1a70c",
+   "title_fa": "آمریکا و اسرائیل پس از ماه‌ها استراحت در نبرد، حملات هوایی جدیدی را علیه ایران انجام دادند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US, Israel launch attacks on multiple targets in Iran - https://aapnews.aap.com.au/",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUm5HNjFLTEppMlVibmNhTFRpRGdUVGJhNzF3dXdJMFBvRUk0ZjU0LVhMcmc1aVBZN1dNM1pTSkFTdmRISVdSXzFNU3VrNnhNVjZ6WVFhdjhPU2hUOXlMeDE3SDhkelpHanlTUm1WYUFudG1EV3d0cWYtbENkQm14b1NuWHJHdmVDeFJ1eFhHNA?oc=5",
+   "time": "2027-01-01T23:50:05+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "58e0dae82d",
+   "title_fa": "آمریکا و اسرائیل به چندین هدف در ایران حمله کردند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "IDF: Operation seeks to 'distance' nuclear, chemical, other threats posed by Iran, weaken regime - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekxhTmk3QnhwN0p6OWxVcTZMaml2Y3ltbXgzOUQ0UlY4MkZKYTU3ZWxkZFhHeVVlX3NVMVQxbVpGR05KYVVtaXFXUkdLbTdTeGxzdkg0Uko4ODJzUVJTUHRndTZ0ODFuOG84WDhldmE2S25QZGZrM1oxTmZWVGYwS2tIWjk2M05wOVRMYlhHeVVPSXlQZXQ1SW9mNDN0VHNWWjBMaUNXUHRYZTBxZE95SXVYeTg3TlhkZVVHMV9fOVhSd3A1al9aUDA1ZkVqVDZiZFE?oc=5",
+   "time": "2027-01-01T23:48:45+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "3d6f016129",
+   "title_fa": "ارتش اسرائیل: عملیات به دنبال «فاصله انداختن» تهدیدات هسته‌ای، شیمیایی و سایر تهدیدهای ایران و تضعیف رژیم است."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump announces US strikes on Iran, vows to prevent nuclear weapons - Roya News English",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RM1dyTFJlN0M0WjFMdkd1dzRac3FsR29MMHc2SFNDdzdFQ0N2dkNCWWFpRkdtRkM3cm5FdExRNHpKTTFEcXdjYQ?oc=5",
+   "time": "2027-01-01T23:46:45+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "b0d46a17b6",
+   "title_fa": "ترامپ از حملات آمریکا به ایران خبر داد و قول داد از سلاح های هسته ای جلوگیری کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "BREAKING: Donald Trump has confirmed that the US and Israel have launched strikes on Iran 🚨 - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOHJRaG9XcDVQeTJZTkllYm5fRHdVdzI2bHhMUVR1c0ZyTEtGNlpiUVpJeFZmTkIzbXQ1NWZPcWpBd3JpUllPLTN6TUZaN05EXzBTdkxGaVJ4M01QVXRJdjhmN3FzR1JDTTFtZ1ZQa19ZWkZhN1doUzc2bFRpRDlGRFJRN2JMZzdBSVdlV1RXOGU5QkdKUzNDNS15MHp3RlZaZHZjMk1ISXNWNnRiSDNxRzRtc3QyTjZwSnNtX0lNampycXZzeG1YMUJwanNhcnVJZjR4bmM0SXRXdHJZS3QxeGpUUF9xM1k?oc=5",
+   "time": "2027-01-01T23:46:02+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "67dd7ff07a",
+   "title_fa": "خبر فوری: دونالد ترامپ تایید کرده است که آمریکا و اسرائیل به ایران حمله کرده اند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran - WFIW",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWG5wV3FLRkJMNERRT2s1UEM5ZGRaaWpJYllQT05QN0xaYTMxRGhPc19fam1ILWVjbmhRS0NhNEwzZlQ3Rk9RcTJSTDFOT3JSRjl3S0RSR0NVRld4VHIzWmc0R21ZVm51WmF6eVlWZ1ZGRFdIcmFmdlZ1bTVCellqbjNockdjOUpKdkF1Uk1HMUhXVkpEZUpHcDE2aEZxbFptUnNLMElrYjRZZ0txWXdhdU00cFdPa1lNNzNWYTBGWlBHd3VRYnloMXY0cw?oc=5",
+   "time": "2027-01-01T23:45:23+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "30929a2242",
+   "title_fa": "ایالات متحده پس از مذاکرات ترامپ و آیزنکوت حملات جدیدی را علیه ایران انجام داد و فشار بر تهران را تشدید کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Flash Brief: U.S. and Israeli Strikes on Iran, January 1, 2027 - Middle East Forum",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEUyNHZ5ZXJEQWxBVmZnbldLbW1vbnZoZUpGbnhkdDdrdmdVZWJlaTQ2aDBHbHNhRjRIT2RxQ29YMWE3djBuZkFjYnJsUlNRZWE1Q2c2TXhENGpueHhhRDhWVFQ2WDEtR3V3TTA5UGt6N0lzV0pPMzNCUnc3aUJXa2NsSnl0c3RxbDdocjJab0xhZnV3V2xXS19n?oc=5",
+   "time": "2027-01-01T23:44:25+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "f7e5e967cb",
+   "title_fa": "فلش بریف: حملات ایالات متحده و اسرائیل به ایران، 1 ژانویه 2027"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTnRrT2txQnV0dUJPUW5Mb1d6eUhPNWk0b1ZUc2FONEJmTE9nVWNNbEJpeHBIWVRlekdiZTNaLUV4MjlpMVl6dUxzbmdDVHR1QjdrS042QkZtMUcxUEpNdkpGZWVvbVdMa3FnZlFuU2NQUDR6VlZBamhuUDNpRG1velZWcGlPbThtd3lacXNQUXk5Y3NKdFFjc25LaE1qMmszeVNJQmJCb0U3WmsxbGFScG5BNWFCcVRONnB3S3EyenE?oc=5",
+   "time": "2027-01-01T23:43:42+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "0260464e78",
+   "title_fa": "ایالات متحده و اسرائیل حملات گسترده ای را در سراسر ایران انجام می دهند، ترامپ به تهران در مورد مقابله به مثل هشدار داد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US and Israel reignite war with sweeping strikes across Iran - Middle East Online",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFBXX2E1Q2RjSTc0TXREYkd2TDZKTDNlMmxpT0dkNHJNbm41akRSUXRJeHgzelE2NEFRWU5Qcjg0STVVOXYwVW5nYy1ueUprbXUtOHpGMkVSWWdyUDM0alB4d3p3NExQclR4M3dKNHB0MVBiQkhOUHZJa2xIbS1KR1ZTMnpvWFFGR3hBZE1SSHl1VVk?oc=5",
+   "time": "2027-01-01T23:41:42+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "731cf93644",
+   "title_fa": "آمریکا و اسرائیل با حملات گسترده در سراسر ایران جنگ را دوباره شعله ور می کنند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US, Israel launch joint attack on Iran - Jewish Telegraphic Agency",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGhHanlMSEFHeHFWODhxVzZFY2ltRWp5bGl5MVFLNUh3SHMwTncwMTl2bkttLVpwelJ5eDFqUzJBR2tvdmd2cHg5MW9HWWgwSmpsVDFidlJWYWNuNm44T084bjdreG5JWmlRMnRlbTZqLWFaLS02bkVvRG1GamdBZw?oc=5",
+   "time": "2027-01-01T23:39:51+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "2449c3f0a7",
+   "title_fa": "حمله مشترک آمریکا و اسرائیل به ایران"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYdjRDdXc3dlpfanNnSVpjWkFfOXk1WmVGbktsWWY0SzhwSVNIbnRiekU5S19zRkpPOUs1SExlSDktRHplN0E2STRNNkNkQTUwOWdOY21Dekkybi1vdWdUUnlWa1BKUUpORVE?oc=5",
+   "time": "2027-01-01T23:39:41+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "eb30e32e07"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump announces launch of large-scale military operation against Iran - Apa.az",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkpIZ1BUTHVwQnZmTVBNZHVVemxwT2t4TS16bE9IMXpPY0tYNkxFZkxYRm9xZFNvRTNVMW5td1FqUEdCUE0xUmFmdXZOR0h5dmFlaTcxU29hZFRWMVo4UzFXUzYzNDlHX0hsdTlEMDZ6ZTM1WWNOUmlJZWNoTzl5NnVDMG1iQXBkTzc0UnoyUnRkWkhxQXVkYnh1SVF1QzF6?oc=5",
+   "time": "2027-01-01T23:39:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "8c56de9f12"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump Takes Responsibility for US Military Attack on Iran - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTjRTQWdYaFZ0bVQzYi1OZzItS2ZESWRVeEkxUE9TejZ0WEJpT0hZSDFFVFhnM1czemlzSW1IcTlsMGZ2MEFoaE8xYWppOVI0UDY1S21YTnRMMzNmLXlxRWpieHNNRFE2eHZVYUZ1LWJROWE5YmxkZ2c1MmdGQVozLVoybw?oc=5",
+   "time": "2027-01-01T23:38:38+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "103e62346d"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump: 'Iran Can Never Have Nuclear Weapons'; Orders Attack on Iran on New Year's Day - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlTEk2NEdJOG5sZFZOMktLR0RaamVta3VCNkV6dWFGY2sySzg4UlV1UnhGNXVHcXN5dk9lN0xmbTRHTlJkc3lrdkJtbU5xUFRjUHk4dkctNkU?oc=5",
+   "time": "2027-01-01T23:36:35+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1ec41fe265"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump Says US Launched Unprecedented Attack on Iran, Won't Allow Nuclear Weapons - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pZnVRRXRXRjBmcHFkUUloSk0weE5wR09FdlJIVkdpUVlLVGF6MHllQ3JwdWF3MUM4SlZ2aFM0cXd2aEt6UmlxRGNyQjRNQks5aW5CVw?oc=5",
+   "time": "2027-01-01T23:35:41+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "93eb7cd743"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "JUST IN: US President Donald Trump on Friday (US time) said the US struck Iran in a missile, aerial, and drone attack, warning that if Iran attacks regional energy, they will be \"simultaneously obliterated.\"\n\n\"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" Trump said in a post on Truth Social. | via Reuters\n\nVisit gmanetwork.com/news for more updates. - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVnd6c0pxdjNsOEQwOEdPbkhPNFVNcWxfVm5aMEJuNVBzemE3eVBnYU9Bb3F6Vi0xdTZQV0d5Y3FJSm9QUDZwOEdIUnJSS3AwTmo4WkpyODJycldxc2lhZ19JOUNfOWNMZlJMcGphTzhWRTkwbFVZNGZnX1hERWRsWU5LOVlweDhZRTByZWticS1WRjNNNTVDd1pYWTB3YzR3TWx1NE5XeTFFckhnNUR3ZzA2VUVqWE4tMUVVekcxWVBHdlFtLWs4UFRsdlRhdXAyNUJHNg?oc=5",
+   "time": "2027-01-01T23:35:07+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "9462a3baa9"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "President Trump orders major new round of US airstrikes on Iran - The Daily Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdEx0UExJZ3BYX1EtYkVSS3hBMFFrWUNHcHQ1bjF6VlZPVHN1TGE1SUl3Sk9uWEIzRVdCRWI5VF93b1g0RnlIQnVST0swWEotdFNoRHVoamtHWTZnLWM3dkZYMnZpcnhwal9qTDdDdFg4Q0Y3OU0zaEI5WFgyclJBWXRmS2NyZGVkSzlSeDFlTHVfbm55aGxpU044Q2Z3R3JqNWs4Nm9VeDUxV1RuWFloSzZQemttTHY3VF9XNFF2cU9kOWRtbkVBVDhCQ0lvV0Z4YnhlazZHYVVacUZQdzdNRkxiNDlQNXRaVXBnZk5zYzhBNGlUZHA4SjFXZ0JfQQ?oc=5",
+   "time": "2027-01-01T23:32:11+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "1852f3624d"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump orders renewed strikes on Iran after talks with Eisenkot - www.dukagjini.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW5QVGt6MHlvVUZhWE5pVXVNTXNQbENVTTJyS3NkQjZGN0pDNGtHZkhqRmE0X2EzVC02M0lJNkRaRU0taHlUSnROM012clpPN190a0otSVJSQ1pXTFlZV0ZGTmpYd2V5TGRBU2pYV3FERTNwc0V4TVdRTnFCZkYxckpWazE?oc=5",
+   "time": "2027-01-01T23:21:24+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "d77183dc71"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US, Israel launch new wave of airstrikes on Iran - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmVxaVB3dDBzQ0hpVXhseTBlUEJvWnYtY3dnamVnRGY2ZkhWLUdSRzR6YUllTmVkRFAzZ05jWm43TE5nMS1TR29YQTBKN3J3ZjJDakJnVzduNjJmdG95VW9zOGdhNV9wanJUUDFHT3BHYXpxcURlZTFIdDdQY3FhaG1fdGtublZQSUpVdXJGSQ?oc=5",
+   "time": "2027-01-01T23:16:55+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "43fd8c04b1"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump orders new strikes on Iran, escalating war after 10 months of fighting - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa25DSHJaUFZBVDN1OGx4THJYSzBrcmc0WmdLS0EtZGZheXU3c0R4dVB5OVY4Yk5admJfbS1VbWxLWHZzdjJTbkpkN2wwbDZXM3RfREJuaDM3dzVTN29WM3dfV2VBMFBLVVFHb2wtVll5ejE3ZUhFVExaMUNiSEo4Y1lqZnpRVVM1WjhqZ0N3SW9xaURrcUxBRF9wMkI3Mi1VRE05Y0x2aG50U2sycDVQb044OTBqYWl0aC13YWsybjJOak15LXhDOVdSNnI3bmxtRllzeFgxcXhhWG92RWNPUklFWWRiRFExc2x1T3Rn?oc=5",
+   "time": "2027-01-01T22:34:00+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "3109441e0b"
   }
  ],
  "calendar": [
@@ -235,22 +1489,22 @@
   }
  ],
  "status": {
-  "GoogleNews·gold": "HTTP 503 (0)",
-  "GoogleNews·Fed": "HTTP 503 (0)",
-  "GoogleNews·banks": "HTTP 503 (0)",
-  "GoogleNews·geopolitics": "HTTP 503 (0)",
-  "GoogleNews·US data": "HTTP 503 (0)",
-  "GoogleNews·oil": "HTTP 503 (0)",
-  "GoogleNews·Hormuz": "HTTP 503 (0)",
-  "GoogleNews·Iran nuclear": "HTTP 503 (0)",
-  "GoogleNews·trade": "HTTP 503 (0)",
-  "GoogleNews·central banks": "HTTP 503 (0)",
-  "GoogleNews·dollar": "HTTP 503 (0)",
-  "GoogleNews·فارسی": "HTTP 503 (0)",
-  "GoogleNews·دلار و ارز": "HTTP 503 (0)",
-  "GoogleNews·مذاکره و تحریم": "HTTP 503 (0)",
-  "GoogleNews·بانک مرکزی و سکه": "HTTP 503 (0)",
-  "GoogleNews·gold desks": "HTTP 503 (0)",
+  "GoogleNews·gold": "ok (100)",
+  "GoogleNews·Fed": "ok (46)",
+  "GoogleNews·banks": "ok (53)",
+  "GoogleNews·geopolitics": "ok (41)",
+  "GoogleNews·US data": "ok (100)",
+  "GoogleNews·oil": "ok (100)",
+  "GoogleNews·Hormuz": "ok (100)",
+  "GoogleNews·Iran nuclear": "ok (100)",
+  "GoogleNews·trade": "ok (100)",
+  "GoogleNews·central banks": "ok (100)",
+  "GoogleNews·dollar": "ok (37)",
+  "GoogleNews·فارسی": "ok (1)",
+  "GoogleNews·دلار و ارز": "ok (0)",
+  "GoogleNews·مذاکره و تحریم": "ok (0)",
+  "GoogleNews·بانک مرکزی و سکه": "ok (0)",
+  "GoogleNews·gold desks": "ok (100)",
   "ForexLive": "ok (25)",
   "Investing·commodities": "ok (10)",
   "Investing·economy": "ok (10)",
