@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:45:17.472656+00:00",
+ "updated": "2027-01-02T00:54:46.874363+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -780,23 +780,74 @@
    "title_fa": "ترامپ در تشدید جنگ تجاری، تعرفه های خودروی آمریکا بر کانادا را افزایش داد"
   },
   {
-   "src": "GoogleNews·trade",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "time": "2027-01-01T02:39:54+00:00",
-   "score": 5,
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US, Israel Launch Joint Attack on Iran, Which Launched Missiles at Israel in Retaliation - Philadelphia Jewish Exponent",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFZXaVhDTTh1ZWtMXzE5WWVyaFk2ZHJzQnR3aFppTnVSS2p3VkpoVHNsb19YWFJMQUZ2enNpaVJvWmtIVGhaZUNwNngzNS1aeGUzWUEtbm1EalFrSFM3Q0lEOWN6LTl2eGI4Q3NKczFiN3FWSGpmRHVLWG1zLWJJdF9CMl81Q00yeDY1LTNuNTc1NVp0VkZWek85Yjc0cWNMek5uMHF5S0RNcS0weGthQW5DTVY?oc=5",
+   "time": "2027-01-02T00:51:17+00:00",
+   "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "جنگ تجاری",
-    "ترامپ"
+    "ایران/خاورمیانه"
    ],
    "dirs": [
     "+",
+    "+"
+   ],
+   "id": "16b58af01f",
+   "title_fa": "آمریکا و اسرائیل حملات مشترکی را به ایران انجام دادند که در تلافی، موشک هایی را به سمت اسرائیل پرتاب کرد"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "White House Prepares to Declassify Iran Nuclear and Assassination Plot Information - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmw3UVRCbmxYZUR6UjhNUkQteUhiYnFWQ1U3WXdZUE5fRzVNbjZnVUk2LU41MVRpTnp5WEtGOTZTdFMwWllROE5GVWV3djFyMktNOENaZzhNRG5GcDlRUGxZejRQOHhmSHlsQXJCdTVSekZxZVQtZVlfN2VSWXNIY0wyNjg?oc=5",
+   "time": "2027-01-02T00:47:57+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "پروندهٔ هسته‌ای"
+   ],
+   "dirs": [
     "+",
+    "+"
+   ],
+   "id": "238edaa62c",
+   "title_fa": "کاخ سفید آماده می شود تا اطلاعات مربوط به توطئه هسته ای و ترور ایران را از حالت طبقه بندی خارج کند"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "Trump says U.S. launched large-scale missile, air and drone strikes on Iran as Operation Epic Fury resumes - Defence Industry Europe",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVkZnYXZlVVlYUnU2cDNual8zaElWNldWTld1d01HUkxRMmxIQm02MXJEN1F6UHRaT1lFWElxcVN0LVlPU0pLanBYR3BKNGpGSFRjX3c4TVJXVEhHa1FsVUsyOTN5U2tjMzlhRGZIQWhGTUZ6dTk3MnVBdGFUSWJfQU1xYjRtdmxBVzdIbUxjdDNEdjFkeDRpZ0hLdHZtajIyODV5Q1paQ1lvTmFITmwwTmhIT1J6ajJZN29KTzk2X2t1N2xWbWZEY2lQRy1IQQ?oc=5",
+   "time": "2027-01-02T00:46:51+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "ترامپ"
+   ],
+   "dirs": [
+    "-",
+    "-",
     "?"
    ],
-   "id": "21d45ec36e",
-   "title_fa": "ترامپ تعرفه‌های خودروهای کانادایی را افزایش می‌دهد و جنگ تجاری را دوباره شعله‌ور می‌کند"
+   "id": "d24393b3ca",
+   "title_fa": "ترامپ می گوید همزمان با از سرگیری عملیات Epic Fury، ایالات متحده حملات موشکی، هوایی و پهپادی گسترده ای را به ایران انجام داده است."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "United States and Israel resume strikes on Iran and threaten to widen the war - Aviacionline",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSTVtUC1hbUVpckpUZGxjYVl6c3ZoQUpLTFZRZ05QbGlpMHRIN1hkODBvcHgwS2pFaG5TQ19FSTRuejVtdVhQdE5LdjV1YzBFX21TMzU0TXdYc1pNcGNYRnZLS0o3V3had09uWExxekpEZDdqVGNYUjB4c2dxRURHVEIyejMxVFc3UlhkaTNYdnZNUGFsaXh6SkNJQ0hMdVFyek1YZFBrZGtjLWo3XzFleUdZZFJCb3Q2eDRDVU5DNExCZmZxTEo4WUZrS3VDb1poMG9JWl9QdGFmYXJoVnpDaFJB?oc=5",
+   "time": "2027-01-02T00:45:13+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "869fa47b87",
+   "title_fa": "ایالات متحده و اسرائیل حملات خود را به ایران از سر می گیرند و تهدید به گسترش جنگ می کنند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -835,40 +886,6 @@
    ],
    "id": "b3f04caf0b",
    "title_fa": "آیزنکوت: حمله به دنبال آسیب طولانی مدت به تلاش های هسته ای ایران است"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran fires back as US and Israel launch major military offensive - News24",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOXhNZldmeENKVXhaU3NDSFNoaTlDRjBlOGRQQkNRWU5mYWlJODhrcE1oYmNfeS1CRXBQSU5KYjV0SkdjdlhzZW5rdGhPS01ScS1LS05na3NJRklhMDFVRmZvN2dqbkxPMjZjYXJYWjExeXU1LW5CV2dqMFpqWGhJWm5QNk5QWU0tOUE0Nmw5dmV4Q3hjTVc1TEdTeXFrM2tRUVZfZDJ2M1JGb3ZhMENGNVFzTHFqUHVwLWVNU2JYWEdkdF8tSHVXWkpreTF6VjRGTDFFdGxB0gHbAUFVX3lxTE1NQmd3ZW1RbkZWY0xKV1oxbjJNbTVaSDhEeVZsYWNYRndGZ3ZQVU1lQ2stOXpUa1ZYbmZ4UHN3RHFBaFloR0dnYjNFc3MzTldqc3lOeU5mYjlpbFVuMms0MmdmOXpZWE83Y05UWFNOVUJJS0dKZHlVaFMtNG5uRG9JZWd5Tm5QdVhZeGh0bUFuY0w3MjFmTE5vakxkalpzYnVFMXpzc3JSTmxzbXZZRlVoei0zMTZvbGZLQURBYW41YXY1cWNnOGVKUUs0anN6cE0tQy1POE1aWGZMQQ?oc=5",
-   "time": "2027-01-02T00:35:49+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "4bce2f6374",
-   "title_fa": "ایران در حالی که آمریکا و اسرائیل حمله نظامی بزرگی را آغاز کردند، پاسخ داد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "United States, Israel Target Iran’s Supreme Leader Mojtaba Khamenei in Airstrikes - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TcnhkV2E2bVFHU0k5dXhLcUxTd0ZnUEpWdU1ReWo0OFZYSzh3MlhaV3RXa25fU1FqNzFtS0gxdXhLOVpQcE1aRUUzZ1oyV2M?oc=5",
-   "time": "2027-01-02T00:34:49+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "3a769f6929",
-   "title_fa": "آمریکا و اسرائیل مجتبی خامنه ای رهبر ایران را هدف حملات هوایی قرار دادند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -922,6 +939,23 @@
    ],
    "id": "8d71a65aae",
    "title_fa": "آیزنکوت: هدف از عملیات وارد کردن «خسارت قابل توجه و بلندمدت» به تلاش‌های هسته‌ای و نظامی «شتاب‌یافته» ایران است."
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US and Israel launch joint airstrikes against Iran - International - World - Ahram Online",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU21Ia1N2SVNEeF9DVU9wUC1RWlpldlQ3eEFIQk5SM18teGdYZTZTXzRjSWFNblFSc1hYUklPbjRmZjdvQmN3OVNhUEpBVTFYc1hPZVEwR3ZUN18wTFZIbjFoc3hfc0JUbVhhSFFiWHFaRV9HaE0xRkdoSmJtaDVqS0l6X1hWUkJldFIwMDd5N3hqX1JhdWFXSWs2bC16cnpDZnFPMDB4akZJUFhWb3ZkeE5B?oc=5",
+   "time": "2027-01-02T00:22:13+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "e83d183645",
+   "title_fa": "حملات هوایی مشترک آمریکا و اسرائیل علیه ایران - بین الملل - جهان"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1243,42 +1277,6 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Trump announces major US-Israeli strikes on Iran, warns against targeting regional energy infrastructure - Rudaw",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa19KeXA4UXJJVHhEYkxXOUJWVkpvWHdtbHNjdHFEcUxpOWFiaWl0a09Mc0hCZGQ2OHJjWWZUODNsb0NXbDIzZnNSanlaTU9hRFpaY0RfY1hsN3o0UFJhOGlldGVreHJKYURsc2JpMl9HY3l5Vmt3RVFVUFlmR0FZeEFOcm8wSkFKOHRWeE5uZ2RsbGRwWHQ2eVFWYTFHMWNZRnBNTk4yU0VIMjZ1R3hUSmxaUUxOVDd5d3ZSX0pYZ00ya193TmR4bjlPdEVLaGlST2JwV3hiMnZ3QQ?oc=5",
-   "time": "2027-01-01T23:51:36+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "ترامپ"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "?"
-   ],
-   "id": "bb7c22b4d1",
-   "title_fa": "ترامپ از حملات بزرگ آمریکا و اسرائیل به ایران خبر داد و نسبت به هدف قرار دادن زیرساخت های انرژی منطقه هشدار داد"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US, Israel launch attacks on multiple targets in Iran - https://aapnews.aap.com.au/",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUm5HNjFLTEppMlVibmNhTFRpRGdUVGJhNzF3dXdJMFBvRUk0ZjU0LVhMcmc1aVBZN1dNM1pTSkFTdmRISVdSXzFNU3VrNnhNVjZ6WVFhdjhPU2hUOXlMeDE3SDhkelpHanlTUm1WYUFudG1EV3d0cWYtbENkQm14b1NuWHJHdmVDeFJ1eFhHNA?oc=5",
-   "time": "2027-01-01T23:50:05+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "58e0dae82d",
-   "title_fa": "آمریکا و اسرائیل به چندین هدف در ایران حمله کردند"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
    "title": "IDF: Operation seeks to 'distance' nuclear, chemical, other threats posed by Iran, weaken regime - The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekxhTmk3QnhwN0p6OWxVcTZMaml2Y3ltbXgzOUQ0UlY4MkZKYTU3ZWxkZFhHeVVlX3NVMVQxbVpGR05KYVVtaXFXUkdLbTdTeGxzdkg0Uko4ODJzUVJTUHRndTZ0ODFuOG84WDhldmE2S25QZGZrM1oxTmZWVGYwS2tIWjk2M05wOVRMYlhHeVVPSXlQZXQ1SW9mNDN0VHNWWjBMaUNXUHRYZTBxZE95SXVYeTg3TlhkZVVHMV9fOVhSd3A1al9aUDA1ZkVqVDZiZFE?oc=5",
    "time": "2027-01-01T23:48:45+00:00",
@@ -1315,19 +1313,21 @@
   },
   {
    "src": "GoogleNews·Iran nuclear",
-   "title": "Iran War Resource Guide - Middle East Forum",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EZUJDNjdUOFlxemk3RzZwNlk0TkI4dDUtOW9hVzlWejFneGxzQjhXVFFwcGNhUVFMcEFNcDVNdlVLSXM1VFM3TmtBQVV2WlZnTUM2ZW9jTWNhSTNBNWd3VGEtclJiN3dfRDlv?oc=5",
-   "time": "2027-01-01T23:45:44+00:00",
+   "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran - WFIW",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWG5wV3FLRkJMNERRT2s1UEM5ZGRaaWpJYllQT05QN0xaYTMxRGhPc19fam1ILWVjbmhRS0NhNEwzZlQ3Rk9RcTJSTDFOT3JSRjl3S0RSR0NVRld4VHIzWmc0R21ZVm51WmF6eVlWZ1ZGRFdIcmFmdlZ1bTVCellqbjNockdjOUpKdkF1Uk1HMUhXVkpEZUpHcDE2aEZxbFptUnNLMElrYjRZZ0txWXdhdU00cFdPa1lNNzNWYTBGWlBHd3VRYnloMXY0cw?oc=5",
+   "time": "2027-01-01T23:45:23+00:00",
    "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "ایران/خاورمیانه"
+    "ایران/خاورمیانه",
+    "ترامپ"
    ],
    "dirs": [
     "+",
-    "+"
+    "+",
+    "?"
    ],
-   "id": "77de67e5f6"
+   "id": "30929a2242"
   },
   {
    "src": "GoogleNews·Iran nuclear",
