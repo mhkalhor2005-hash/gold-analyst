@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:56:26.509869+00:00",
+ "updated": "2027-01-02T10:05:56.275599+00:00",
  "items": [
   {
    "src": "GoogleNews·oil",
@@ -167,21 +167,6 @@
   },
   {
    "src": "GoogleNews·banks",
-   "title": "US Federal Deposit Insurance Corporation Issues Report Summarizing Fourth Quarter Financial Results For FDIC-Insured Institutions - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRGZvdjZSY2JrZ29BNDBzNk4zMXdRWWJBVXg2QWdVc1RrMHJRZlJQOVdDSTZxSlVoc0RLNk1rV01MbjlwTmhNWjF2ZlE5OWU1dkE4dzVMRjVYeFh0cFZhaFZrMExEQ0x5djZYbzA0QnVILVJZdjl1NTI1MEtwT09JOUk5QjdwVGVDcHRkX0dJMTV0ekpRYkpyR1AwNFlKWGVUYjhoNTZ4YzNydkVlbGhueW1BNzZYSUYwZlVLNnd0UnJ0VHNCMUQ3N3N1TXpNbERUV0tKZzBGaXpNdmVPOXEyMENxQnRUSDRPMDI1OEphTFRPQllYSDA1ZjdrT3lJdFRRZWk1MTlnRklFWC1qTGxoR0NzX0lOcUxzLVhqOGhNcTlXWnlSNFRxeA?oc=5",
-   "time": "2027-01-01T17:20:53+00:00",
-   "score": 7,
-   "tags": [
-    "بحران بانکی"
-   ],
-   "dirs": [
-    "+"
-   ],
-   "id": "4fcf7aad6a",
-   "title_fa": "گزارش مسائل مربوط به شرکت بیمه سپرده فدرال ایالات متحده که نتایج مالی سه ماهه چهارم را برای مؤسسات بیمه شده FDIC خلاصه می کند"
-  },
-  {
-   "src": "GoogleNews·banks",
    "title": "FDIC FIL-74-2026 Raises Restitution Threshold to $50,000 Jan. 1 - JournalArta",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanBfUEpCclB0MEhFajNCZlhhWmU0QzZwNGs1Y0FWeGtvUjNnZFd3Z0tjcDZicnNMUEdJdkEzaVBuWWdXOEg3WGRfSEFzLXQ4ZzFHUzJOeERwNlk3d2l6bzFBWU9sSmd6LVZZMUJLREV2NFhDRVZMT05MVWtEem52V3dBWmRoOHFqSUdkTXozd3RUVEk3UkNBN0hB?oc=5",
    "time": "2027-01-01T16:48:50+00:00",
@@ -209,6 +194,42 @@
    ],
    "id": "bdcf089b0b",
    "title_fa": "قوانین OCC و FDIC GENIUS از 18 ژانویه 2027 اجرایی می شود"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "US suspends transit support for Strait of Hormuz as Iran strikes resume - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYXEzdkVlS0w1ZS0tUnVLeFlqcHNFeWhzVzVTSHF0WnV6VjlMQnp4YWFoaHBqM1g4dkJTUkpqRVU0YTZQMDBRWGkzVDdSdFZEYm9OZERkVnhNRzZlckh5RFdEZkt4SjZCY04tcmxMeWVBSm8teUJFRDRfMVdENnhxd3dGaVlvcnllODBPUmxGWlZYMTE5QWtyQjE3cFJMZHdpWFpfeXRtOUkxN0QzbHRRbDJYckh1cUVqbGU0WnVvSkFacTNITEp1U2RtUFc1UFRhX0HSAdcBQVVfeXFMTUhhNkpINjkzQW9iYUZfWFdRUmkzYk0yMTRveXlaOEt3X0RJcW4zM2ZNMEhzaktRQ2dhcFR4U0piMFYyV28xd1BnVEtsNGhlcFljRWxhazB1a0NUdE8xelZUNnE5NHlvRWxyc2k1bEJjOHlBbmE1QldJYUl1Z3Q5aUtDRlJFU0E3bHRjMGZudVljbGJBWHJfQ29PdFVPUnhzQXdXMUZsQ3UtUkNmYmtua0FvYWo2R3BWWDBMaUsxWUs2VENfZjVCWTdJVjlXVGoxQUN2R2RpMTQ?oc=5",
+   "time": "2027-01-02T09:55:30+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "-",
+    "-"
+   ],
+   "id": "feb5c771c6",
+   "title_fa": "آمریکا پشتیبانی ترانزیتی از تنگه هرمز را با از سرگیری حملات ایران به حالت تعلیق درآورد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "U.S. Military Suspends Security Support for Ships in Strait of Hormuz Shortly After Resuming Airstrikes on Iran - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5YjVOYlNRZk5NSUxuN0d1VTZ6UWpjSlVMTS00cTIyQnZROVphaElHd280cU9FazZYUHJZa0FFcUVudVFXOENYOEpZVkZzdFZaNlNnV1RIUzN1QlBUZmpQdXB5Nnc?oc=5",
+   "time": "2027-01-02T09:54:28+00:00",
+   "score": 6,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "-",
+    "-",
+    "-"
+   ],
+   "id": "fa3f454144",
+   "title_fa": "ارتش آمریکا مدت کوتاهی پس از از سرگیری حملات هوایی به ایران، حمایت امنیتی از کشتی‌ها در تنگه هرمز را تعلیق کرد."
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -362,6 +383,25 @@
   },
   {
    "src": "GoogleNews·Hormuz",
+   "title": "Iran's Revolutionary Guard Bans Oil Tankers From Persian Gulf Terminals - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUjZwRWJEWHJBSlJFZWlQTUxVeFNTSGlBT1ZaM2oybXpJa2dXX0V5ZTE5cnZxQ1ZsNVlzNmdheFVxVGhUaG5NSDhrNFhEbHhHQkw3dUtCV1dzWnJFWHNmT29OT1pMWXY0Q1JPMjZhdHJiUDhudW40LTB6Mm1vNGVJUkZPQ1Q?oc=5",
+   "time": "2027-01-02T09:00:00+00:00",
+   "score": 6,
+   "tags": [
+    "ایران/خاورمیانه",
+    "تنگهٔ هرمز/کشتیرانی",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "+",
+    "?"
+   ],
+   "id": "fb16d1a8df",
+   "title_fa": "سپاه پاسداران ایران ورود نفتکش ها به پایانه های خلیج فارس را ممنوع کرد"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
    "title": "US military halts security escort for vessels in Strait of Hormuz following strikes on Iran - UkrMedia News",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HVmU0SkxNUkVsSzJMTkZIYWpIOXhSMnpVcldzMGo2Y3htRWVyWlNYVG5ONlZ4NXlHRkFtUTc2SXBreFZpZVpOel9TOWRwRVhlNEVGVkxOeVcyTnFteTY1Sk04bVB0Tk5HVU11azNzRWMwUDJ1LTNjTk8tMUhQQm8?oc=5",
    "time": "2027-01-02T08:43:27+00:00",
@@ -490,25 +530,6 @@
    ],
    "id": "e67746bad0",
    "title_fa": "به دنبال حملات مجدد نظامی آمریکا به ایران، قیمت نفت در حال افزایش است"
-  },
-  {
-   "src": "GoogleNews·Hormuz",
-   "title": "Renewed strikes on Iran: Why the Strait of Hormuz matters - CGTN",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2lMaFZsVEhicHFqd3gzUHV0Tk4tbEx1dkNHb1AyQkd3bkR4Q0owU0NLR3pzVUZiNzhKUHdCbnNDMnZhYTk3RmZ2dWMxTWZ3SURoeVVxbjZaQ2I4aFRtX2g5VVllNEhiUkQ1Y3BYLW5zc2t4ZEdfNUh3Ukszb2w4ZVYzNmd0c1YwSHFadC0xZHNWZ0xydEQ0T0ZCUEtBVUM5ODZWaUhOeVRzQXJOMjZjZENNVQ?oc=5",
-   "time": "2027-01-02T07:37:13+00:00",
-   "score": 6,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "تنگهٔ هرمز/کشتیرانی"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "c4e9d0fa6b",
-   "title_fa": "حملات مجدد به ایران: چرا تنگه هرمز اهمیت دارد؟"
   },
   {
    "src": "GoogleNews·Hormuz",
@@ -811,6 +832,21 @@
    "title_fa": "واکنش نفت برنت به دوازده نقطه عطف جنگ ایران"
   },
   {
+   "src": "GoogleNews·Hormuz",
+   "title": "US CENTCOM releases new details on Strait of Hormuz blockade - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZMUJ0dDU5TV90NHpPdHVmbzlEaVJsRFhpZEk3S2VDeTJfUDRJSU1hR1RVYmxxSU9XU2k1Z2dlWVlrcmtrd2V5a1kydFdnUVJVZjJoVDdfdlh1eEJu?oc=5",
+   "time": "2027-01-01T16:09:31+00:00",
+   "score": 6,
+   "tags": [
+    "تنگهٔ هرمز/کشتیرانی"
+   ],
+   "dirs": [
+    "+"
+   ],
+   "id": "5fa0c20688",
+   "title_fa": "CENTCOM آمریکا جزئیات جدیدی از محاصره تنگه هرمز منتشر کرد"
+  },
+  {
    "src": "GoogleNews·geopolitics",
    "title": "Sadatian: Beijing’s Moves to Draw Closer to Taiwan Amid Washington’s Preoccupation / Trump’s Visit to China / Beijing’s Strengthening of North Korea / Continuation of the Tariff War - ایلنا",
    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPM2VMU05SX1hhLW1yUkRNNFgtQ2M0cG5yMEF3VldIOWk1WUgxLVpXTS1jVmJqNndieFBURU1BSUQxQVIwX3R4ajFQeVNfVHpBQUdFQmpwaUNRUklwZGF0OWRibkw2eThsYTBTd0lFam9yNG5fWExfZ2h3OVE1T2EwcjFZN3NLdnNfMEsteW0xenRoSXhVNHdYRnptTGx4ZG1BeTZ3c09uSTdCMmoyZlBjcE40T1lsVHVybUNrcHFjelBDYWRwWkpnUnZnTHdKSTMydU8tSWgwYWpFeTRhM2puYk52Q2xmVjd4V2Zpb09tV0xaVGFTUXJMRHpBTnBfZ016NFhpOFNWbzNhYVVYaVNndmUtd3JyMFNyUFZhOFAxN2lIMlRha1NXN3pJWWpPR2ZDdjA1T1ZqSnAwbjUyOS1z?oc=5",
@@ -1041,25 +1077,6 @@
    "title_fa": "جنگ تعرفه‌های ترامپ با ضربات مس آمریکا، بستن خودروهای چینی و افزایش تعرفه خودروهای کانادایی دوباره شعله‌ور می‌شود."
   },
   {
-   "src": "GoogleNews·Fed",
-   "title": "Stocks slump, dollar jumps as inflation boosts US rate hike bets - AFP.com",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5UG5aVlJLMmEtNGRNSXFKSVh2R29ZQkxtUGpnM2hhczFFdklNdmRKTVl4SzRHb0lPaDhYMUF2ZXRadGYxYk9aZ0xpbw?oc=5",
-   "time": "2027-01-01T10:32:17+00:00",
-   "score": 5,
-   "tags": [
-    "سیاست پولی انقباضی",
-    "دادهٔ اقتصادی آمریکا",
-    "دلار جهانی"
-   ],
-   "dirs": [
-    "-",
-    "?",
-    "-"
-   ],
-   "id": "7001cd4da6",
-   "title_fa": "سهام سقوط می کند، دلار جهش می کند زیرا تورم شرط بندی های افزایش نرخ در ایالات متحده را افزایش می دهد"
-  },
-  {
    "src": "GoogleNews·trade",
    "title": "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkIxQVc2c2ZGb1pUdTZiQkpTa2FhSmRMYUg0SldwN2xPMmZvbjlJY2hOS2RtS1Q4YUpIUDd2Um13eVF1Z3pTVUJrcTVuNkxCalhxaDg0NHJCTUU1UHkzQnVUci1TRzVrYmZ3Z1AtZExTOHB5UWRFZWlNXzc3dklZNlRNZzM5c0t3VmdXcUNCTTYxSmdRMFB6ZkUwcmpiTjhCbEFzeW55QkNOdkFYR2pKVzNWN1dUZ096dnlV?oc=5",
@@ -1117,23 +1134,38 @@
    "title_fa": "ترامپ تعرفه خودروهای کانادایی را تا 35 درصد افزایش داد و جنگ تجاری را دوباره شعله ور کرد"
   },
   {
-   "src": "GoogleNews·geopolitics",
-   "title": "China’s military build-up raises crisis risk with US and allies, Pentagon warns - The Star",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGwtNVVQcHpaVFVZdWcyY3BBS2lPaVRsWlRoQTM3dXl6RFpoUGpnQW5TM0dfY3hCMlFLOXJBWVdWQVcwM2l3Vl9zbElVeDRCNnVTT2Mtd3gwOXYyLUQtRjZ4T0ttZFpLSGptMElGVXgwUm5mblNiMUZaMVBJdmoybU1SMUVYbzIxeW8xOWNObDFpbGEwZVFRcXpXRF9YdWlvWGhXN05uWEhTblBCMlBTTm1DY0lOY3hLTkRGdzhPRE54QllZSGRCN2EzNnJYUVdjbzFFT2lCRQ?oc=5",
-   "time": "2027-01-01T10:03:00+00:00",
-   "score": 5,
+   "src": "GoogleNews·Iran nuclear",
+   "title": "10 months of war: How US-Israeli conflict with Iran unfolded - A News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2F2VDV1blV3ZEtYVTBJT0dLVWcydXZickswVGcxX3poU3U3SlhVUFctMlVEbU1kWGRuc1ZGa2NyQlBRVklSdG9QSXVnNWtZVXJmS1NPT1Z0YnRySjJwQm1FNVUzU2stUERUUTlsU0c5UGpvaHV3OXUySnQ1QlhGNTBUWTZOamM1RXJXUmtvSUFINVVLNi1MamVScDUyVEpNNlVR0gGoAUFVX3lxTE12SGFxRHZNaV93YUNnX0gtVDBoUlVaV3dMeDZyQ3pVZUdGQWFiYnFTdzNvWm9HbjUydThBcHF2TWtlNzdxS0pGQzhIS3FVcXF4ZFJVWXdxUkZLNkN1eHNjN3Y2MENNN3lLWGE1eDJTMVJaeTRkd3BCdmFBc3hGRE1MWHZidjI1Ul8xb25nWnM1ZmM5ZlA4MGFYVHJtVGpSWDNvV1ZZSVJyMA?oc=5",
+   "time": "2027-01-02T09:56:10+00:00",
+   "score": 4,
    "tags": [
     "ژئوپلیتیک",
-    "چین/شرق آسیا",
-    "ریسک بحران"
+    "ایران/خاورمیانه"
    ],
    "dirs": [
     "+",
-    "?",
     "+"
    ],
-   "id": "3db6b56f7f",
-   "title_fa": "پنتاگون هشدار داد که افزایش نظامی چین خطر بحران را برای ایالات متحده و متحدانش افزایش می دهد"
+   "id": "bce21e609a",
+   "title_fa": "10 ماه جنگ: درگیری آمریکا و اسرائیل با ایران چگونه شکل گرفت"
+  },
+  {
+   "src": "GoogleNews·Iran nuclear",
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "time": "2027-01-02T09:54:46+00:00",
+   "score": 4,
+   "tags": [
+    "ژئوپلیتیک",
+    "ایران/خاورمیانه"
+   ],
+   "dirs": [
+    "+",
+    "+"
+   ],
+   "id": "83f779e7b7",
+   "title_fa": "آمریکا و اسرائیل در تشدید جنگ 10 ماهه به ایران حمله کردند"
   },
   {
    "src": "GoogleNews·oil",
@@ -1185,23 +1217,6 @@
    "title_fa": "چرا آمریکا و اسرائیل امروز حملات خود را به ایران از سر گرفتند؟"
   },
   {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "time": "2027-01-02T09:44:02+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "83f779e7b7",
-   "title_fa": "آمریکا و اسرائیل در تشدید جنگ 10 ماهه به ایران حمله کردند"
-  },
-  {
    "src": "GoogleNews·Hormuz",
    "title": "Iran bans tanker berthing in Gulf as US restarts savage military campaign - TradeWinds News",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHJmUW9nRjk5cUZiSHlPWW1KUm5sV0hkSXBlSFhicGxHbVJSNXU1dWRZX3lLY3F0Vk9xZWtnRzM1VTRuaDlGMm04SFMtTHkxRnhDUEdLVVdtSklPQ0Qtc3BEeHpmRTJmTURFbVRhTXozZ1BKRlU0YktLaS11TngyaHB4bHYyN05mS24xVk93RkNCa0k5OEV1bWpfUUlrTkNoZ21YbmdmSkhhbnIwbjhpdXpHTF8ySFFzN1hBR0NEUlVLQQ?oc=5",
@@ -1234,23 +1249,6 @@
    ],
    "id": "fa11d90caa",
    "title_fa": "همزمان با حمله سفارت ایالات متحده، حملات هوایی مرگبار عراق را فرا گرفت"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "Iran missile fire forces Tel Aviv residents underground - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQy1NakthNXlXckZTY1plMUNOdFE3ZTdXLURhRHZ5VzhFMXpHd3hTYVg5LU1jaXl1UHJ0YXdmaXZ5NFBfQkhyUXFrODh6bGNPejZJR3NUdjlpbGpQOVplWWxBSUVta3l2clloT3FETUlydUxRRDhRc2pzY3BfYXBLMktBV0FBREJLRmp1OU9Nay1oSjZWc3ZuYjk3U2N1SzQ0U0E?oc=5",
-   "time": "2027-01-02T09:42:24+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه"
-   ],
-   "dirs": [
-    "+",
-    "+"
-   ],
-   "id": "1a58a16d80",
-   "title_fa": "شلیک موشکی ایران ساکنان تل آویو را زیرزمینی مجبور می کند"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1336,6 +1334,22 @@
     "?"
    ],
    "id": "d23cc039dd"
+  },
+  {
+   "src": "GoogleNews·Hormuz",
+   "title": "Iran Revolutionary Guard bans oil tanker docking in Gulf ports - Nessma TV",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzhuWmVaMENLejF0VXFydHBrWXF6YkVGSnZNVENtc1JoVmw5cDFtNmxXTmdYYTItZkJUQWJJWi1CLURxRUY3Vmx5ODBPNFJMVFpjR3ZFM1Bld0t6SERfNWpPRnhvX19lbzNlVDNxYVR2d0xHb1NoUXhkVVFvbXdUeVM3NVNwanA0aFB1a2ltcEFxVnhRQzBvWk14TjVocy1qNmFYaklDUnTSAa4BQVVfeXFMUEJ1U0pUNFlCX3pZeU5CeW1yRVVzdngyNGt5YXR3dEpGUVNhUWtJTWt0NGp3THllRUFzOVB2N3FWcEVjal9rNmJqQmE4YzRjY0s0MlhGX2xRbVVFUFJla0tpSWhKXy1kS0hUVzBwN281MTdpd2ZQZ1l6WUxHNlNGVXg5V0V2MXRVVk55NF8wRW9uUDhZQWk2dlBVQzhadGhXZ2Z1TWVkV2JCa1RSWkJR?oc=5",
+   "time": "2027-01-02T08:41:00+00:00",
+   "score": 4,
+   "tags": [
+    "ایران/خاورمیانه",
+    "نفت"
+   ],
+   "dirs": [
+    "+",
+    "?"
+   ],
+   "id": "d6cc6abe75"
   },
   {
    "src": "GoogleNews·Iran nuclear",
@@ -1450,24 +1464,6 @@
     "+"
    ],
    "id": "f249022c48"
-  },
-  {
-   "src": "GoogleNews·Iran nuclear",
-   "title": "UN watchdog IAEA says Iran confirms attacks on Fordo nuclear facility; no radiation reported - The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUHFRQS1ZVmNTa1pNWHkxV2hOdk9McmktQ19PSU9tN1ljTTB5TDI5YzluVDFqY1JPclY5d2dKMFBKYkJKWW1XaDJpRDdnSkVLZjFJRVg4N3lWWWVJcFkxTmdCQ0F3NklWb1V6czlKR2Z5VFNObU9lTTF4YkZNekZMTWpSREE3ZF9zenVtX05YVmRHeFQtVEJCaFFrTG11b3JuLW1sN1Y2eTRFTWpZaGRBYlQ2YmZSTVhibmJ3YWdiQmFiYTdrRUpvLWJmMUNEaTJmUDM0?oc=5",
-   "time": "2027-01-02T08:19:32+00:00",
-   "score": 4,
-   "tags": [
-    "ژئوپلیتیک",
-    "ایران/خاورمیانه",
-    "پروندهٔ هسته‌ای"
-   ],
-   "dirs": [
-    "+",
-    "+",
-    "+"
-   ],
-   "id": "079c877a3c"
   }
  ],
  "calendar": [
@@ -1506,16 +1502,16 @@
  ],
  "status": {
   "GoogleNews·gold": "ok (100)",
-  "GoogleNews·Fed": "ok (57)",
-  "GoogleNews·banks": "ok (53)",
-  "GoogleNews·geopolitics": "ok (43)",
+  "GoogleNews·Fed": "ok (56)",
+  "GoogleNews·banks": "ok (49)",
+  "GoogleNews·geopolitics": "ok (45)",
   "GoogleNews·US data": "ok (100)",
   "GoogleNews·oil": "ok (100)",
   "GoogleNews·Hormuz": "ok (100)",
   "GoogleNews·Iran nuclear": "ok (100)",
   "GoogleNews·trade": "ok (100)",
   "GoogleNews·central banks": "ok (100)",
-  "GoogleNews·dollar": "ok (52)",
+  "GoogleNews·dollar": "ok (53)",
   "GoogleNews·فارسی": "ok (0)",
   "GoogleNews·دلار و ارز": "ok (0)",
   "GoogleNews·مذاکره و تحریم": "ok (0)",
